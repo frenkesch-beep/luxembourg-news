@@ -155,6 +155,148 @@
       "query": "Lucembursko"
     }
   ],
+  "gdelt": {
+    "enabled": true,
+    "timespan": "2d",
+    "maxrecords": 250,
+    "gapMs": 10000,
+    "retry429Ms": 15000,
+    "timeoutMs": 20000,
+    "budgetMs": 60000,
+    "queries": [
+      {
+        "lang": "en",
+        "query": "(luxembourg OR luxemburg OR luxemburgo OR lussemburgo OR luksemburg OR lucembursko)"
+      },
+      {
+        "lang": "en",
+        "query": "(lüksemburg OR люксембург OR λουξεμβούργο OR لوكسمبورغ OR 卢森堡 OR ルクセンブルク OR 룩셈부르크)"
+      }
+    ]
+  },
+  "bingNewsEnabled": false,
+  "bingNews": [
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-GB",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "fr",
+      "mkt": "fr-FR",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "de",
+      "mkt": "de-DE",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "es",
+      "mkt": "es-ES",
+      "query": "Luxemburgo"
+    },
+    {
+      "lang": "pt",
+      "mkt": "pt-BR",
+      "query": "Luxemburgo"
+    },
+    {
+      "lang": "it",
+      "mkt": "it-IT",
+      "query": "Lussemburgo"
+    },
+    {
+      "lang": "nl",
+      "mkt": "nl-NL",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "pl",
+      "mkt": "pl-PL",
+      "query": "Luksemburg"
+    },
+    {
+      "lang": "ja",
+      "mkt": "ja-JP",
+      "query": "ルクセンブルク"
+    },
+    {
+      "lang": "ko",
+      "mkt": "ko-KR",
+      "query": "룩셈부르크"
+    },
+    {
+      "lang": "ar",
+      "mkt": "ar-SA",
+      "query": "لوكسمبورغ"
+    },
+    {
+      "lang": "tr",
+      "mkt": "tr-TR",
+      "query": "Lüksemburg"
+    },
+    {
+      "lang": "sv",
+      "mkt": "sv-SE",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "ru",
+      "mkt": "ru-RU",
+      "query": "Люксембург"
+    },
+    {
+      "lang": "zh",
+      "mkt": "zh-TW",
+      "query": "盧森堡"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-IN",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-AU",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-CA",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "de",
+      "mkt": "de-AT",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "de",
+      "mkt": "de-CH",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "fr",
+      "mkt": "fr-BE",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "es",
+      "mkt": "es-MX",
+      "query": "Luxemburgo"
+    },
+    {
+      "lang": "nl",
+      "mkt": "nl-BE",
+      "query": "Luxemburg"
+    }
+  ],
   "outlets": [
     {
       "name": "Politico Europe",
@@ -181,7 +323,7 @@
       "name": "BBC News Europe",
       "country": "GB",
       "lang": "en",
-      "feedUrl": "http://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "feedUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "keywordFilter": true
     },
     {
@@ -295,6 +437,706 @@
       "lang": "ko",
       "feedUrl": "https://www.yna.co.kr/rss/news.xml",
       "keywordFilter": true
+    },
+    {
+      "name": "Der Spiegel – Luxemburg",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.spiegel.de/thema/luxemburg/index.rss",
+      "keywordFilter": false
+    },
+    {
+      "name": "Financial Times – Europe",
+      "country": "GB",
+      "lang": "en",
+      "feedUrl": "https://www.ft.com/world/europe?format=rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Financial Times – Companies",
+      "country": "GB",
+      "lang": "en",
+      "feedUrl": "https://www.ft.com/companies?format=rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Bloomberg – Markets",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://feeds.bloomberg.com/markets/news.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Bloomberg – Politics",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://feeds.bloomberg.com/politics/news.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Euractiv",
+      "country": "BE",
+      "lang": "en",
+      "feedUrl": "https://www.euractiv.com/feed/",
+      "keywordFilter": true
+    },
+    {
+      "name": "CNBC – Europe",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://www.cnbc.com/id/19794221/device/rss/rss.html",
+      "keywordFilter": true
+    },
+    {
+      "name": "The Economist – Europe",
+      "country": "GB",
+      "lang": "en",
+      "feedUrl": "https://www.economist.com/europe/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "The New York Times – Europe",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "The Independent – Europe",
+      "country": "GB",
+      "lang": "en",
+      "feedUrl": "https://www.independent.co.uk/news/world/europe/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Sky News – World",
+      "country": "GB",
+      "lang": "en",
+      "feedUrl": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Deutsche Welle (English)",
+      "country": "DE",
+      "lang": "en",
+      "feedUrl": "https://rss.dw.com/rdf/rss-en-all",
+      "keywordFilter": true
+    },
+    {
+      "name": "RTÉ – World",
+      "country": "IE",
+      "lang": "en",
+      "feedUrl": "https://www.rte.ie/feeds/rss/?index=/news/world/",
+      "keywordFilter": true
+    },
+    {
+      "name": "WSJ – World",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Le Monde – Europe",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.lemonde.fr/europe/rss_full.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Le Figaro – International",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.lefigaro.fr/rss/figaro_international.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Le Figaro – Économie",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.lefigaro.fr/rss/figaro_economie.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Libération",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "France 24 – Europe",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.france24.com/fr/europe/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Franceinfo – Europe",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.francetvinfo.fr/monde/europe.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Le Républicain Lorrain",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.republicain-lorrain.fr/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "RTBF Info",
+      "country": "BE",
+      "lang": "fr",
+      "feedUrl": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "La Libre Belgique",
+      "country": "BE",
+      "lang": "fr",
+      "feedUrl": "https://www.lalibre.be/arc/outboundfeeds/rss/?outputType=xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "RTS Info",
+      "country": "CH",
+      "lang": "fr",
+      "feedUrl": "https://www.rts.ch/info/?format=rss/news",
+      "keywordFilter": true
+    },
+    {
+      "name": "tagesschau",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Der Spiegel – Ausland",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.spiegel.de/ausland/index.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "FAZ – Ausland",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.faz.net/rss/aktuell/politik/ausland/",
+      "keywordFilter": true
+    },
+    {
+      "name": "Süddeutsche Zeitung – Politik",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://rss.sueddeutsche.de/rss/Politik",
+      "keywordFilter": true
+    },
+    {
+      "name": "Die Welt – Ausland",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.welt.de/feeds/section/politik/ausland.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "n-tv – Politik",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.n-tv.de/politik/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Trierischer Volksfreund – Region",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.volksfreund.de/region/feed.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Saarbrücker Zeitung – Saarland",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.saarbruecker-zeitung.de/saarland/feed.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "NZZ – International",
+      "country": "CH",
+      "lang": "de",
+      "feedUrl": "https://www.nzz.ch/international.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "SRF News – International",
+      "country": "CH",
+      "lang": "de",
+      "feedUrl": "https://www.srf.ch/news/bnf/rss/1922",
+      "keywordFilter": true
+    },
+    {
+      "name": "Der Standard – International",
+      "country": "AT",
+      "lang": "de",
+      "feedUrl": "https://www.derstandard.at/rss/international",
+      "keywordFilter": true
+    },
+    {
+      "name": "ORF News",
+      "country": "AT",
+      "lang": "de",
+      "feedUrl": "https://rss.orf.at/news.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "El Mundo – Internacional",
+      "country": "ES",
+      "lang": "es",
+      "feedUrl": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "ABC – Internacional",
+      "country": "ES",
+      "lang": "es",
+      "feedUrl": "https://www.abc.es/rss/2.0/internacional/",
+      "keywordFilter": true
+    },
+    {
+      "name": "La Vanguardia – Internacional",
+      "country": "ES",
+      "lang": "es",
+      "feedUrl": "https://www.lavanguardia.com/rss/internacional.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Europa Press – Internacional",
+      "country": "ES",
+      "lang": "es",
+      "feedUrl": "https://www.europapress.es/rss/rss.aspx?ch=00069",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Mundo",
+      "country": "GB",
+      "lang": "es",
+      "feedUrl": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Público",
+      "country": "PT",
+      "lang": "pt",
+      "feedUrl": "https://feeds.feedburner.com/PublicoRSS",
+      "keywordFilter": true
+    },
+    {
+      "name": "RTP Notícias – Mundo",
+      "country": "PT",
+      "lang": "pt",
+      "feedUrl": "https://www.rtp.pt/noticias/rss/mundo",
+      "keywordFilter": true
+    },
+    {
+      "name": "Observador",
+      "country": "PT",
+      "lang": "pt",
+      "feedUrl": "https://observador.pt/feed/",
+      "keywordFilter": true
+    },
+    {
+      "name": "Notícias ao Minuto – Mundo",
+      "country": "PT",
+      "lang": "pt",
+      "feedUrl": "https://www.noticiasaominuto.com/rss/mundo",
+      "keywordFilter": true
+    },
+    {
+      "name": "g1 – Mundo",
+      "country": "BR",
+      "lang": "pt",
+      "feedUrl": "https://g1.globo.com/rss/g1/mundo/",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC News Brasil",
+      "country": "GB",
+      "lang": "pt",
+      "feedUrl": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Corriere della Sera – Esteri",
+      "country": "IT",
+      "lang": "it",
+      "feedUrl": "https://xml2.corriereobjects.it/rss/esteri.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "la Repubblica – Esteri",
+      "country": "IT",
+      "lang": "it",
+      "feedUrl": "https://www.repubblica.it/rss/esteri/rss2.0.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Il Sole 24 Ore – Mondo",
+      "country": "IT",
+      "lang": "it",
+      "feedUrl": "https://www.ilsole24ore.com/rss/mondo.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "ANSA – Mondo",
+      "country": "IT",
+      "lang": "it",
+      "feedUrl": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "NU.nl – Buitenland",
+      "country": "NL",
+      "lang": "nl",
+      "feedUrl": "https://www.nu.nl/rss/Buitenland",
+      "keywordFilter": true
+    },
+    {
+      "name": "VRT NWS",
+      "country": "BE",
+      "lang": "nl",
+      "feedUrl": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "TVN24 – Świat",
+      "country": "PL",
+      "lang": "pl",
+      "feedUrl": "https://tvn24.pl/swiat.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "RMF24 – Świat",
+      "country": "PL",
+      "lang": "pl",
+      "feedUrl": "https://www.rmf24.pl/fakty/swiat/feed",
+      "keywordFilter": true
+    },
+    {
+      "name": "ČT24 – Svět",
+      "country": "CZ",
+      "lang": "cs",
+      "feedUrl": "https://ct24.ceskatelevize.cz/rss/svet",
+      "keywordFilter": true
+    },
+    {
+      "name": "Digi24",
+      "country": "RO",
+      "lang": "ro",
+      "feedUrl": "https://www.digi24.ro/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "SVT Nyheter – Utrikes",
+      "country": "SE",
+      "lang": "sv",
+      "feedUrl": "https://www.svt.se/nyheter/utrikes/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Anadolu Ajansı – Dünya",
+      "country": "TR",
+      "lang": "tr",
+      "feedUrl": "https://www.aa.com.tr/tr/rss/default?cat=dunya",
+      "keywordFilter": true
+    },
+    {
+      "name": "TRT Haber – Dünya",
+      "country": "TR",
+      "lang": "tr",
+      "feedUrl": "https://www.trthaber.com/dunya_articles.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Türkçe",
+      "country": "GB",
+      "lang": "tr",
+      "feedUrl": "https://feeds.bbci.co.uk/turkce/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "TASS",
+      "country": "RU",
+      "lang": "ru",
+      "feedUrl": "https://tass.ru/rss/v2.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Russian",
+      "country": "GB",
+      "lang": "ru",
+      "feedUrl": "https://feeds.bbci.co.uk/russian/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "Ukrinform",
+      "country": "UA",
+      "lang": "uk",
+      "feedUrl": "https://www.ukrinform.ua/rss/block-lastnews",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Ukrainian",
+      "country": "GB",
+      "lang": "uk",
+      "feedUrl": "https://feeds.bbci.co.uk/ukrainian/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Arabic",
+      "country": "GB",
+      "lang": "ar",
+      "feedUrl": "https://feeds.bbci.co.uk/arabic/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "NHK – International",
+      "country": "JP",
+      "lang": "ja",
+      "feedUrl": "https://www3.nhk.or.jp/rss/news/cat6.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Japanese",
+      "country": "GB",
+      "lang": "ja",
+      "feedUrl": "https://feeds.bbci.co.uk/japanese/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Korean",
+      "country": "GB",
+      "lang": "ko",
+      "feedUrl": "https://feeds.bbci.co.uk/korean/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Chinese",
+      "country": "GB",
+      "lang": "zh",
+      "feedUrl": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "China News – World",
+      "country": "CN",
+      "lang": "zh",
+      "feedUrl": "https://www.chinanews.com.cn/rss/world.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "BBC Hindi",
+      "country": "GB",
+      "lang": "hi",
+      "feedUrl": "https://feeds.bbci.co.uk/hindi/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "France 24 – Luxembourg tag (FR)",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.france24.com/fr/tag/luxembourg/rss",
+      "keywordFilter": false
+    },
+    {
+      "name": "France 24 – Luxembourg tag (EN)",
+      "country": "FR",
+      "lang": "en",
+      "feedUrl": "https://www.france24.com/en/tag/luxembourg/rss",
+      "keywordFilter": false
+    },
+    {
+      "name": "RFI – Luxembourg tag",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.rfi.fr/fr/tag/luxembourg/rss",
+      "keywordFilter": false
+    },
+    {
+      "name": "Politico Europe – Luxembourg tag",
+      "country": "BE",
+      "lang": "en",
+      "feedUrl": "https://www.politico.eu/tag/luxembourg/feed/",
+      "keywordFilter": false
+    },
+    {
+      "name": "Le Monde – Luxembourg",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.lemonde.fr/luxembourg/rss_full.xml",
+      "keywordFilter": false
+    },
+    {
+      "name": "netzpolitik.org – Luxemburg tag",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://netzpolitik.org/tag/luxemburg/feed/",
+      "keywordFilter": false
+    },
+    {
+      "name": "taz – Luxemburg",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://taz.de/!t5018773;rss/",
+      "keywordFilter": false
+    },
+    {
+      "name": "Trierischer Volksfreund – Luxemburg",
+      "country": "DE",
+      "lang": "de",
+      "feedUrl": "https://www.volksfreund.de/region/luxemburg/feed.rss",
+      "keywordFilter": false
+    },
+    {
+      "name": "Blick – Luxemburg",
+      "country": "CH",
+      "lang": "de",
+      "siteUrl": "https://www.blick.ch/themen/luxemburg",
+      "keywordFilter": false
+    },
+    {
+      "name": "SpaceNews – Luxembourg tag",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://spacenews.com/tag/luxembourg/feed/",
+      "keywordFilter": false
+    },
+    {
+      "name": "Il Post – Lussemburgo",
+      "country": "IT",
+      "lang": "it",
+      "feedUrl": "https://www.ilpost.it/tag/lussemburgo/feed/",
+      "keywordFilter": false
+    },
+    {
+      "name": "L'Est Républicain",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.estrepublicain.fr/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Vosges Matin",
+      "country": "FR",
+      "lang": "fr",
+      "feedUrl": "https://www.vosgesmatin.fr/rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "L'Avenir – Monde",
+      "country": "BE",
+      "lang": "fr",
+      "feedUrl": "https://www.lavenir.net/arc/outboundfeeds/rss/section/actu/monde/?outputType=xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "SWR Aktuell – Rheinland-Pfalz",
+      "country": "DE",
+      "lang": "de",
+      "siteUrl": "https://www.swr.de/swraktuell/rheinland-pfalz/",
+      "keywordFilter": true
+    },
+    {
+      "name": "LusoJornal",
+      "country": "FR",
+      "lang": "pt",
+      "siteUrl": "https://www.lusojornal.com/",
+      "keywordFilter": true
+    },
+    {
+      "name": "IPE",
+      "country": "GB",
+      "lang": "en",
+      "siteUrl": "https://www.ipe.com/",
+      "keywordFilter": true
+    },
+    {
+      "name": "Global Custodian",
+      "country": "GB",
+      "lang": "en",
+      "siteUrl": "https://www.globalcustodian.com/",
+      "keywordFilter": true
+    },
+    {
+      "name": "SpaceNews",
+      "country": "US",
+      "lang": "en",
+      "feedUrl": "https://spacenews.com/feed/",
+      "keywordFilter": true
+    },
+    {
+      "name": "Space.com",
+      "country": "US",
+      "lang": "en",
+      "siteUrl": "https://www.space.com/",
+      "keywordFilter": true
+    },
+    {
+      "name": "European Spaceflight",
+      "country": "NL",
+      "lang": "en",
+      "siteUrl": "https://europeanspaceflight.com/",
+      "keywordFilter": true
+    },
+    {
+      "name": "Cyclingnews",
+      "country": "GB",
+      "lang": "en",
+      "siteUrl": "https://www.cyclingnews.com/",
+      "keywordFilter": true
+    },
+    {
+      "name": "The Japan Times",
+      "country": "JP",
+      "lang": "en",
+      "feedUrl": "https://www.japantimes.co.jp/feed/",
+      "keywordFilter": true
+    },
+    {
+      "name": "The Straits Times – World",
+      "country": "SG",
+      "lang": "en",
+      "feedUrl": "https://www.straitstimes.com/news/world/rss.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "The Hindu – International",
+      "country": "IN",
+      "lang": "en",
+      "feedUrl": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "keywordFilter": true
+    },
+    {
+      "name": "Times of India – World",
+      "country": "IN",
+      "lang": "en",
+      "feedUrl": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "keywordFilter": true
+    },
+    {
+      "name": "Yonhap (English)",
+      "country": "KR",
+      "lang": "en",
+      "feedUrl": "https://en.yna.co.kr/RSS/news.xml",
+      "keywordFilter": true
+    },
+    {
+      "name": "South China Morning Post – Europe",
+      "country": "HK",
+      "lang": "en",
+      "siteUrl": "https://www.scmp.com/news/world/europe",
+      "keywordFilter": true
     }
   ],
   "youtube": [
@@ -341,6 +1183,38 @@
     {
       "lang": "ja",
       "query": "ルクセンブルク ニュース"
+    },
+    {
+      "lang": "en",
+      "query": "Luxembourg",
+      "label": "plain"
+    },
+    {
+      "lang": "en",
+      "query": "Luxembourg travel",
+      "label": "travel"
+    },
+    {
+      "lang": "de",
+      "query": "Luxemburg",
+      "label": "plain"
+    },
+    {
+      "lang": "es",
+      "query": "Luxemburgo",
+      "label": "plain"
+    },
+    {
+      "lang": "pl",
+      "query": "Luksemburg"
+    },
+    {
+      "lang": "tr",
+      "query": "Lüksemburg"
+    },
+    {
+      "lang": "ko",
+      "query": "룩셈부르크"
     }
   ],
   "excludeDomains": [
@@ -376,7 +1250,14 @@
     "moien.lu",
     "clervaux.lu",
     "editus.lu",
-    "wikipedia.lu"
+    "wikipedia.lu",
+    "visitluxembourg.com",
+    "luxembourg-city.com",
+    "luxembourgforfinance.com",
+    "voltluxembourg.org",
+    "luxtoday.lu",
+    "bomdia.lu",
+    "lux-airport.lu"
   ],
   "keywords": {
     "en": [
@@ -458,7 +1339,19 @@
     "lëtzebuerg",
     "luxembourg herald",
     "gouvernement.lu",
-    "rtl today"
+    "rtl today",
+    "virgule",
+    "contacto",
+    "reporter\\.lu",
+    "l[ëe]tzebuerger journal",
+    "luxtoday",
+    "lux today",
+    "bom dia lu",
+    "luxembourg wort",
+    "wort\\.lu",
+    "luxembourg for finance",
+    "visit luxembourg",
+    "luxembourg city tourist"
   ],
   "movies": {
     "queries": [
@@ -467,9 +1360,10 @@
   },
   "tiktok": {
     "queries": [
-      "luxembourg",
-      "luxemburg"
+      "luxembourg"
     ],
-    "resultsPerQuery": 25
+    "resultsPerQuery": 10,
+    "intervalDays": 7,
+    "backoffDaysOn402": 30
   }
 }

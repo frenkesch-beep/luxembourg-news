@@ -82,13 +82,18 @@ const FP_REGEXES = [
   /palais\s+du\s+luxembourg/i,
   /luxembourg\s+palace/i,
   /province\s+de\s+luxembourg/i,       // Belgian province (fr)
+  /province\s+du\s+luxembourg/i,       // Belgian province (fr, "du")
+  /luxembourg\s+belge/i,               // Belgian province ("en Luxembourg belge")
   /provincie\s+luxemburg/i,            // Belgian province (nl)
   /provinz\s+luxemburg/i,              // Belgian province (de)
   /provincia\s+di\s+lussemburgo/i,     // Belgian province (it)
   /jard[ií][mn]s?\s+d[eo]l?\s+luxemburgo/i, // Paris garden (es "jardín del", pt "jardim do")
   /pal[áa]cio\s+d[eo]l?\s+luxemburgo/i,     // Paris palace (es/pt)
   /rue\s+de\s+luxembourg/i,            // street name (Paris/Brussels)
-  /rosa\s+(de\s+)?luxemburgo?/i,       // the German revolutionary (+ places named after her)
+  /rosa[\s-]+(de\s+)?luxemburgo?/i,       // the German revolutionary (+ places named after her)
+  /роз[аыеуо]\w*\s+люксембург/i,       // Rosa Luxemburg (ru/uk) — streets named after her
+  /r[óo][żz][aeyę]?\s+luksemburg/i,      // Rosa Luxemburg (pl "Róża/Róży Luksemburg")
+  /盧森堡公園|卢森堡公园|盧森堡宮|卢森堡宫/,    // Paris garden / palace (zh)
   /vanderlei\s+luxemburgo/i,           // Brazilian football coach
   /luxemburgo['’]s\b/i,                // English possessive of "Luxemburgo" = the coach
   /\b(dr|mr|mrs|ms|miss|prof(essor)?)\.?\s+(\w+\s+)?luxembourg\b/i, // person named Luxembourg
@@ -240,4 +245,111 @@ export function withTimeout(promise, ms, label) {
     timer = setTimeout(() => reject(new Error(`timeout after ${ms}ms: ${label}`)), ms);
   });
   return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
+// True for aggregator/redirect URLs that are not the publisher's own article
+// (Google News opaque redirects, Bing click-tracking links).
+export function isAggregatorUrl(url) {
+  const d = domainOf(url);
+  return d === 'news.google.com' || d === 'bing.com' || d.endsWith('.bing.com');
+}
+
+// Upgrade http:// image URLs to https:// (the site is served over https, so
+// mixed-content images would be blocked). Returns null for non-http(s) input.
+export function forceHttps(url) {
+  if (!url || typeof url !== 'string') return null;
+  const u = url.trim();
+  if (/^\/\//.test(u)) return 'https:' + u;
+  if (/^http:\/\//i.test(u)) return 'https://' + u.slice(7);
+  if (/^https:\/\//i.test(u)) return u;
+  return null;
+}
+
+// Exclusion rule 1 applied to a finished item (used to re-filter history):
+// excluded by article URL domain, by stored sourceDomain, or by source name.
+export function isExcludedItem(item, excludeDomains = [], excludeSources = []) {
+  if (!item) return true;
+  if (isExcludedDomain(domainOf(item.url), excludeDomains)) return true;
+  if (item.sourceDomain && isExcludedDomain(item.sourceDomain, excludeDomains)) return true;
+  if (matchesExcludedSource(item.source, excludeSources)) return true;
+  return false;
+}
+
+// False-positive guard applied to a finished item (title + summary; videos
+// also include the channel name, matching the YouTube fetch-time check).
+export function isFalsePositiveItem(item) {
+  if (!item) return false;
+  const parts = [item.title, item.summary];
+  if (item.type === 'video') parts.push(item.source);
+  return isFalsePositive(parts.filter(Boolean).join(' '));
+}
+
+// ---- Caption language detection (TikTok) -----------------------------------
+// Captions are short and hashtag-heavy, so keyword lists (every language has
+// "luxembourg"-like spellings) say nothing about the language. Strategy:
+// strip hashtags/mentions/URLs/emoji, then (1) non-Latin script → language,
+// (2) Latin text → stopword/diacritic scoring. Returns `fallback` when the
+// remaining text is undecidable (e.g. a caption made only of hashtags).
+const STOPWORDS = {
+  en: ['the', 'and', 'of', 'to', 'in', 'is', 'you', 'for', 'on', 'with', 'my', 'this', 'that', 'it', 'by', 'at', 'from', 'what', 'have', 'don\'t', 'your', 'are', 'was', 'we', 'a', 'an', 'times', 'day', 'city', 'nice', 'happy', 'morning', 'over', 'vs'],
+  fr: ['le', 'la', 'les', 'des', 'du', 'de', 'et', 'est', 'un', 'une', 'pour', 'avec', 'dans', 'au', 'aux', 'sur', 'qui', 'que', 'pas', 'en', 'ville', 'tu', 'je', 'vous', 'nous', 'ce', 'cette', 't\'accompagne', 'étudier', 'c\'est'],
+  de: ['der', 'die', 'das', 'und', 'ist', 'nicht', 'mit', 'ein', 'eine', 'ich', 'auf', 'für', 'den', 'dem', 'im', 'zu', 'von', 'wir', 'sie', 'es', 'auch', 'aus', 'heute', 'schön'],
+  es: ['el', 'los', 'las', 'y', 'es', 'por', 'para', 'con', 'una', 'del', 'que', 'en', 'mi', 'muy', 'pero', 'como', 'más', 'este', 'esta'],
+  pt: ['o', 'os', 'as', 'e', 'é', 'não', 'com', 'uma', 'do', 'da', 'dos', 'das', 'em', 'para', 'que', 'muito', 'mais', 'meu', 'minha', 'você'],
+  it: ['il', 'lo', 'gli', 'e', 'è', 'non', 'con', 'una', 'di', 'della', 'del', 'che', 'per', 'sono', 'nel', 'alla', 'questo'],
+  nl: ['de', 'het', 'een', 'en', 'is', 'niet', 'met', 'van', 'ik', 'op', 'voor', 'dat', 'zijn', 'naar', 'mijn', 'wij'],
+  pl: ['i', 'w', 'na', 'z', 'jest', 'nie', 'się', 'to', 'do', 'że', 'jak', 'mój', 'dla', 'po'],
+  tr: ['ve', 'bir', 'bu', 'için', 'ile', 'çok', 'da', 'de', 'ben', 'mi', 'gibi', 'değil'],
+  sv: ['och', 'att', 'är', 'det', 'som', 'en', 'på', 'med', 'jag', 'inte', 'för', 'av'],
+  ro: ['și', 'în', 'este', 'nu', 'cu', 'pe', 'la', 'din', 'o', 'un', 'care', 'să', 'pentru'],
+  cs: ['a', 'je', 've', 'na', 'se', 'že', 'to', 'jsem', 'pro', 's', 'jak', 'není'],
+};
+const DIACRITIC_HINTS = [
+  ['pl', /[ąęłńśźż]/], ['ro', /[șță]/], ['tr', /[ğış]/], ['cs', /[ěřůčš]/],
+  ['pt', /[ãõ]/], ['es', /[ñ¿¡]/], ['de', /[äöüß]/], ['fr', /[éèêçàùœ]/],
+];
+
+export function detectTextLang(text, fallback = 'en') {
+  const clean = String(text || '')
+    .replace(/https?:\/\/\S+/g, ' ')
+    .replace(/[#@][\p{L}\p{N}_.©®]+/gu, ' ')
+    .replace(/[\p{Extended_Pictographic}\p{Emoji_Presentation}\u{1F1E6}-\u{1F1FF}]/gu, ' ')
+    .toLowerCase();
+  const letters = clean.match(/\p{L}/gu) || [];
+  if (letters.length < 3) return fallback;
+  const count = (re) => (clean.match(re) || []).length;
+  const scripts = [
+    ['ja', count(/[\p{Script=Hiragana}\p{Script=Katakana}]/gu) * 3],
+    ['ko', count(/\p{Script=Hangul}/gu)],
+    ['zh', count(/\p{Script=Han}/gu)],
+    ['ru', count(/\p{Script=Cyrillic}/gu)],
+    ['ar', count(/\p{Script=Arabic}/gu)],
+    ['el', count(/\p{Script=Greek}/gu)],
+    ['hi', count(/\p{Script=Devanagari}/gu)],
+  ].sort((a, b) => b[1] - a[1]);
+  const latin = count(/\p{Script=Latin}/gu);
+  if (scripts[0][1] > latin) {
+    const [lang] = scripts[0];
+    if (lang === 'ru' && /[іїєґ]/.test(clean)) return 'uk';
+    if (lang === 'zh' && count(/[\p{Script=Hiragana}\p{Script=Katakana}]/gu) > 0) return 'ja';
+    return lang;
+  }
+  const words = clean.split(/[^\p{L}']+/u).filter(Boolean);
+  const scores = {};
+  for (const [lang, list] of Object.entries(STOPWORDS)) {
+    const set = new Set(list);
+    scores[lang] = words.filter((w) => set.has(w)).length;
+  }
+  for (const [lang, re] of DIACRITIC_HINTS) if (re.test(clean)) scores[lang] += 1.5;
+  const ranked = Object.entries(scores).sort((a, b) => b[1] - a[1]);
+  if (ranked[0][1] === 0 || ranked[0][1] === ranked[1][1]) return fallback;
+  return ranked[0][0];
+}
+
+// True when a signed CDN URL (TikTok `x-expires=<unix seconds>`) has expired.
+export function isExpiredSignedUrl(url, now = Date.now()) {
+  if (!url || typeof url !== 'string') return false;
+  const m = url.match(/[?&]x-expires=(\d{9,11})(?:&|$)/);
+  if (!m) return false;
+  return Number(m[1]) * 1000 <= now;
 }

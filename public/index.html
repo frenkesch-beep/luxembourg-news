@@ -26,7 +26,6 @@
         <button type="button" class="lang-btn" data-uilang="fr" aria-pressed="false">FR</button>
         <button type="button" class="lang-btn" data-uilang="en" aria-pressed="false">EN</button>
       </div>
-      <span class="last-updated" id="last-updated" role="status" aria-live="polite">Loading…</span>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
         <span class="theme-icon" aria-hidden="true">🌙</span>
         <span class="theme-label">Dark</span>
@@ -36,6 +35,26 @@
 </header>
 
 <main id="main">
+  <section class="masthead" id="masthead" aria-labelledby="masthead-title">
+    <div class="masthead-inner">
+      <h2 class="masthead-title" id="masthead-title">Luxembourg in the world&rsquo;s news</h2>
+      <div class="stats" id="stats">
+        <div class="stat"><span class="stat-value" id="stat-stories">–</span><span class="stat-label" id="stat-stories-label">stories</span></div>
+        <div class="stat"><span class="stat-value" id="stat-languages">–</span><span class="stat-label" id="stat-languages-label">languages</span></div>
+        <div class="stat"><span class="stat-value" id="stat-outlets">–</span><span class="stat-label" id="stat-outlets-label">outlets</span></div>
+        <div class="stat"><span class="stat-value" id="last-updated">–</span><span class="stat-label" id="stat-updated-label">updated</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero" id="hero" aria-label="Top stories" hidden></section>
+
+  <section class="coverage" id="coverage" aria-labelledby="coverage-title" hidden>
+    <h2 class="section-title" id="coverage-title">Who&rsquo;s writing about Luxembourg</h2>
+    <p class="section-hint" id="coverage-hint"></p>
+    <ul class="coverage-list" id="coverage-list"></ul>
+  </section>
+
   <div class="controls-bar">
     <div class="controls-inner">
       <nav class="type-tabs" aria-label="Content type">
@@ -44,32 +63,43 @@
         <button type="button" class="tab" data-type="video" aria-pressed="false">Videos</button>
         <button type="button" class="tab" data-type="tiktok" aria-pressed="false">TikTok</button>
         <button type="button" class="tab" data-type="movie" aria-pressed="false">Movies</button>
+        <button type="button" class="tab" data-type="saved" aria-pressed="false">Saved</button>
       </nav>
 
       <div class="search-wrap">
-        <label class="visually-hidden" for="search-input">Search news</label>
+        <label class="visually-hidden" for="search-input" id="search-label">Search news</label>
         <input type="search" id="search-input" class="search-input" placeholder="Search titles, summaries, sources…" autocomplete="off">
       </div>
 
-      <div class="select-wrap">
-        <label class="visually-hidden" for="source-select">Filter by source</label>
-        <select id="source-select" class="source-select">
-          <option value="">All sources</option>
-        </select>
-      </div>
+      <button type="button" class="filters-btn" id="filters-btn" aria-expanded="false" aria-controls="filters-panel">
+        <span id="filters-btn-label">Filters</span>
+        <span class="filters-badge" id="filters-badge" hidden>0</span>
+      </button>
     </div>
 
-    <div class="chips-row" id="lang-chips" aria-label="Filter by language">
-      <span class="chips-label" id="lang-chips-label">Language</span>
-      <div class="chips-list" id="lang-chips-list">
-        <button type="button" class="chip is-active" data-lang="" aria-pressed="true">All languages</button>
+    <div class="filters-panel" id="filters-panel" hidden>
+      <div class="chips-row" id="lang-chips" aria-label="Filter by language">
+        <span class="chips-label" id="lang-chips-label">Language</span>
+        <div class="chips-list" id="lang-chips-list">
+          <button type="button" class="chip is-active" data-lang="" aria-pressed="true">All languages</button>
+        </div>
       </div>
-    </div>
 
-    <div class="chips-row" id="topic-chips" aria-label="Filter by topic">
-      <span class="chips-label" id="topic-chips-label">Topic</span>
-      <div class="chips-list" id="topic-chips-list">
-        <button type="button" class="chip is-active" data-topic="" aria-pressed="true">All topics</button>
+      <div class="chips-row" id="topic-chips" aria-label="Filter by topic">
+        <span class="chips-label" id="topic-chips-label">Topic</span>
+        <div class="chips-list" id="topic-chips-list">
+          <button type="button" class="chip is-active" data-topic="" aria-pressed="true">All topics</button>
+        </div>
+      </div>
+
+      <div class="chips-row">
+        <label class="chips-label" for="source-select" id="source-label">Source</label>
+        <div class="select-wrap">
+          <select id="source-select" class="source-select">
+            <option value="">All sources</option>
+          </select>
+        </div>
+        <button type="button" class="link-btn" id="filters-clear-btn">Clear filters</button>
       </div>
     </div>
   </div>
@@ -103,7 +133,10 @@
 
 <footer class="site-footer">
   <p id="footer-text">Lëtz World aggregates public news coverage of Luxembourg from outlets outside Luxembourg. Not affiliated with any government or media outlet. Links go to original sources.</p>
+  <p><a id="rss-link" class="rss-link" href="feed-lb.xml" type="application/rss+xml">RSS</a></p>
 </footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="app.js"></script>
 </body>

@@ -30,12 +30,13 @@ jobs:
       - name: Fetch news
         run: npm run fetch
         env:
+          # Optional (free Apify credit): TikTok runs at most weekly, backs off 30 days on HTTP 402.
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
       - name: Commit updated data
         run: |
           git config user.name "letz-world-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add public/data/items.json
+          git add public/data/items.json public/feed-lb.xml public/feed-de.xml public/feed-fr.xml public/feed-en.xml
           if git diff --cached --quiet; then
             echo "No data changes."
           else

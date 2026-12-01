@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>Example Outlet</title><link>https://www.example-news.com/</link><description>x</description>
+<item><title>Luxembourg to host EU finance ministers</title><link>https://www.example-news.com/eu/lux-finance</link>
+<description><![CDATA[<p>Ministers meet in <b>Luxembourg</b> next week.</p>]]></description>
+<pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+<media:content url="http://img.example-news.com/a.jpg" medium="image" width="1200"/></item>
+<item><title>Luxembourg wins space contract</title><link>https://www.example-news.com/tech/space</link>
+<description>Satellite deal for Luxembourg firm.</description>
+<pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+<content:encoded><![CDATA[<figure><img class="x" src="/images/space.webp" alt=""></figure><p>Body</p>]]></content:encoded></item>
+<item><title>Luxembourg podcast episode</title><link>https://www.example-news.com/pod/1</link>
+<description>Audio about Luxembourg.</description>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<enclosure url="https://cdn.example-news.com/ep1.mp3" type="audio/mpeg" length="1"/>
+<media:thumbnail url="https://img.example-news.com/pod.png"/></item>
+<item><title>Paris weather</title><link>https://www.example-news.com/fr/weather</link>
+<description>Rain.</description><pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate></item>
+</channel></rss>

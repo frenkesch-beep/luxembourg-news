@@ -1,0 +1,93 @@
+name: v2 preview fetch (no deploy)
+
+# Runs the v2 pipeline on a real GitHub runner (open network) for the
+# v2-redesign branch, uploads the outputs as an artifact AND commits them back
+# to v2-redesign (public/data/items.json, public/feed-*.xml, preview/fetch.log,
+# preview/fetch-status.txt) so they can be inspected without downloading
+# artifacts. No secrets (TikTok runs in its keyless skip mode), no Pages deploy,
+# never pushes to main. The production workflow is update.yml (main only).
+
+on:
+  push:
+    branches: [v2-redesign]
+    # Never list public/** or preview/** here: the data commit below would
+    # retrigger this workflow in a loop.
+    paths:
+      - "fetcher/**"
+      - "data/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/v2-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: v2-preview
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Fetch news (timed)
+        shell: bash
+        run: |
+          set -o pipefail
+          start=$(date +%s)
+          set +e
+          npm run fetch 2>&1 | tee fetch.log
+          code=$?
+          set -e
+          end=$(date +%s)
+          echo "exit=${code} elapsed=$((end - start))s start=$(date -u -d @${start} +%FT%TZ) end=$(date -u -d @${end} +%FT%TZ)" | tee fetch-status.txt
+          exit ${code}
+      - name: Copy logs into preview/
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p preview
+          cp -f fetch.log fetch-status.txt preview/ 2>/dev/null || true
+      - name: Upload outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v2-data
+          if-no-files-found: warn
+          path: |
+            public/data/items.json
+            public/feed-*.xml
+            fetch.log
+            fetch-status.txt
+      - name: Commit preview data to v2-redesign
+        # Only ever on the v2-redesign branch; never pushes to main.
+        if: always() && github.ref == 'refs/heads/v2-redesign'
+        shell: bash
+        run: |
+          git config user.name "letz-world-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/items.json public/feed-*.xml preview/
+          if git diff --cached --quiet; then
+            echo "No preview data changes."
+            exit 0
+          fi
+          git commit -m "Preview data $(date -u +'%Y-%m-%dT%H:%MZ') ($(cat preview/fetch-status.txt 2>/dev/null | cut -d' ' -f1-2))"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:v2-redesign; then
+              exit 0
+            fi
+            echo "Push rejected (attempt ${attempt}) — rebasing on origin/v2-redesign."
+            git pull --rebase origin v2-redesign
+          done
+          echo "Could not push preview data after 3 attempts."
+          exit 1
