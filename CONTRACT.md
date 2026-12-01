@@ -84,12 +84,16 @@ must not depend on it. Unknown keys inside `meta` must be preserved by the fetch
       //         release year, exempt from the 30-day window/cap
       // tiktok = via Apify TikTok scraper; requires APIFY_TOKEN env (GitHub secret),
       //          stage skipped when absent; LU-region creators excluded
-  "lang": "ISO 639-1 code of the item's language",
+  "lang": "ISO 639-1 code of the item's language (TikTok: detected from the caption text with
+          hashtags/emoji stripped — script + stopword heuristic; hashtag-only captions fall back
+          to tiktok.lang, default \"en\"; re-detected for history items every run)",
   "publishedAt": "ISO-8601 UTC",
   "summary": "plain-text snippet, may be \"\" — strip HTML (feed snippet, else og:description
           from link-preview enrichment)",
   "imageUrl": "https://... or null (feed image / Bing <News:Image> thumbnail / og:image or
           twitter:image from link-preview enrichment; http upgraded to https)",
+  // Signed CDN image URLs (TikTok `x-expires=<unix s>`) are set to null once expired,
+  // on every run, so the frontend never receives a dead image.
   "enrichedAt": "ISO-8601 UTC — optional; set when link-preview enrichment fetched this item's
           page (success or failure), so it is not re-fetched every run. Absent = never tried.",
   "topics": ["politics"|"economy"|"finance"|"eu"|"sport"|"culture"|"travel"|"tech"|"other", ...],  // 1+ entries
@@ -183,7 +187,8 @@ Google News RSS URL pattern:
 Bing News RSS URL pattern (`fetcher/lib/bing.js`):
 `https://www.bing.com/news/search?q=<query>&format=rss&mkt=<mkt>&setlang=<lang part of mkt>`
 — real publisher URL = the `url=` query parameter of `<link>` (items without one are
-dropped); `<News:Image>` → `imageUrl` (entity-decoded, https); `<News:Source>` → `source`;
+dropped); `<News:Image>` → `imageUrl` (entity-decoded, https, sized up to the feed's
+`<News:ImageMaxWidth/Height>` via Bing's `w`/`h`/`c=7` thumbnail parameters, default 700×366); `<News:Source>` → `source`;
 `<description>` → `summary`; real URL hostname → `sourceDomain`.
 
 ## Filtering rules (fetcher)
@@ -226,7 +231,13 @@ dropped); `<News:Image>` → `imageUrl` (entity-decoded, https); `<News:Source>`
 - Show `generatedAt` as "Last updated …" in the header.
 - Accessible (semantic elements, focus states), responsive down to 375px.
 
-## GitHub Actions (`update.yml`)
+## GitHub Actions (`update.yml`, `v2-preview.yml`)
+
+`v2-preview.yml` (branch `v2-redesign` only, `contents: read`, no secrets, no push/deploy):
+`npm ci` → `npm test` → timed `npm run fetch` → artifact `v2-data` with `items.json`,
+`feed-*.xml`, `fetch.log`, `fetch-status.txt` (`exit=<code> elapsed=<s>s …`).
+
+`update.yml`:
 
 - Triggers: `schedule` (hourly cron), `workflow_dispatch`, `push` to `main`.
 - Job 1: checkout → setup Node 20 → `npm ci` → `npm run fetch` (env: `APIFY_TOKEN`,

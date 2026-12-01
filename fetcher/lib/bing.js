@@ -61,10 +61,29 @@ export function realUrlFromBingLink(link) {
   }
 }
 
-// Bing thumbnails: decode &amp; (tagText already did) and force https.
-export function bingImageUrl(raw) {
+// Bing thumbnails: decode &amp; (tagText already did) and force https. The
+// <News:Image> URL (bing.com/th?id=…&pid=News) serves a small thumbnail by
+// default; Bing's thumbnail service takes w/h (+ c=7 smart crop) parameters,
+// so ask for the largest size the feed advertises (<News:ImageMaxWidth/Height>,
+// typically 700×366) for the card / hero images.
+export function bingImageUrl(raw, maxW, maxH) {
   if (!raw) return null;
-  return forceHttps(decodeEntities(raw.trim()));
+  const url = forceHttps(decodeEntities(raw.trim()));
+  if (!url) return null;
+  try {
+    const u = new URL(url);
+    if (/(^|\.)bing\.com$/.test(u.hostname) && u.pathname === '/th' && !u.searchParams.has('w')) {
+      const w = Number(maxW) > 0 ? Math.min(Number(maxW), 1200) : 700;
+      const h = Number(maxH) > 0 ? Math.min(Number(maxH), 1200) : Math.round((w * 366) / 700);
+      u.searchParams.set('w', String(w));
+      u.searchParams.set('h', String(h));
+      u.searchParams.set('c', '7');
+      return u.href;
+    }
+  } catch {
+    return null;
+  }
+  return url;
 }
 
 // Parse a Bing News RSS document into contract Items (pure; no network).
@@ -82,7 +101,8 @@ export function parseBingRss(xml, cfg, keywords = {}, excludeDomains = [], exclu
     const sourceName = stripHtml(tagText(block, 'News:Source'), 120);
     const summaryRaw = stripHtml(tagText(block, 'description'), 300);
     const summary = summaryRaw && summaryRaw.toLowerCase() !== title.toLowerCase() ? summaryRaw : '';
-    const imageUrl = bingImageUrl(tagText(block, 'News:Image'));
+    const imageUrl = bingImageUrl(tagText(block, 'News:Image'),
+      tagText(block, 'News:ImageMaxWidth'), tagText(block, 'News:ImageMaxHeight'));
     const pub = new Date(tagText(block, 'pubDate'));
     if (!title || !url || isNaN(pub)) { dropped++; continue; }
     const sourceDomain = domainOf(url);

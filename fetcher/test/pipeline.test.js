@@ -12,7 +12,7 @@ import { buildFeed, xmlEscape } from '../lib/feeds.js';
 import { gtxLang, normalizeLine } from '../lib/translate.js';
 import {
   isExcludedItem, isFalsePositiveItem, isAggregatorUrl, forceHttps, domainOf,
-  isFalsePositive, matchesExcludedSource,
+  isFalsePositive, matchesExcludedSource, detectTextLang, isExpiredSignedUrl,
 } from '../lib/util.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -47,8 +47,13 @@ test('realUrlFromBingLink extracts the publisher URL and rejects aggregators', (
   assert.equal(realUrlFromBingLink('https://example.org/story'), 'https://example.org/story');
 });
 
-test('bingImageUrl decodes &amp; and forces https', () => {
-  assert.equal(bingImageUrl('http://www.bing.com/th?id=OVFT.a&amp;pid=News'), 'https://www.bing.com/th?id=OVFT.a&pid=News');
+test('bingImageUrl decodes &amp;, forces https and requests the large size', () => {
+  assert.equal(bingImageUrl('http://www.bing.com/th?id=OVFT.a&amp;pid=News'),
+    'https://www.bing.com/th?id=OVFT.a&pid=News&w=700&h=366&c=7');
+  assert.equal(bingImageUrl('http://www.bing.com/th?id=OVFT.a&amp;pid=News', '640', '360'),
+    'https://www.bing.com/th?id=OVFT.a&pid=News&w=640&h=360&c=7');
+  assert.equal(bingImageUrl('https://www.bing.com/th?id=X&w=300&h=200'), 'https://www.bing.com/th?id=X&w=300&h=200');
+  assert.equal(bingImageUrl('http://img.example.com/a.jpg'), 'https://img.example.com/a.jpg');
 });
 
 test('parseBingRss: real URLs, images, sources, summaries, filters', () => {
@@ -73,13 +78,14 @@ test('parseBingRss: real URLs, images, sources, summaries, filters', () => {
   }
   const [reuters, jt, ft] = items;
   assert.equal(reuters.source, 'Reuters');
-  assert.equal(reuters.imageUrl, 'https://www.bing.com/th?id=OVFT.abcDEF123&pid=News');
+  assert.equal(reuters.imageUrl, 'https://www.bing.com/th?id=OVFT.abcDEF123&pid=News&w=700&h=366&c=7');
   assert.match(reuters.summary, /higher rates & tighter lending/);
   assert.equal(reuters.publishedAt, '2026-11-30T14:03:00.000Z');
   assert.equal(jt.source, 'The Japan Times');
   assert.equal(ft.title, "Luxembourg economy grows 1.2% — and that's a <surprise>");
   assert.equal(ft.summary, 'Statec data show Luxembourg growth beat forecasts.');
-  assert.equal(ft.imageUrl, 'https://www.bing.com/th?id=OVFT.ft&pid=News');
+  assert.equal(ft.imageUrl, 'https://www.bing.com/th?id=OVFT.ft&pid=News&w=700&h=366&c=7');
+  for (const it of items) assert.match(it.imageUrl || 'https://', /^https:\/\//);
 });
 
 test('parseLinkPreview reads og:image / og:description in any attribute order', () => {
@@ -198,4 +204,23 @@ test('buildFeed writes valid RSS 2.0 with translated titles, latest 50', () => {
   // Well-formedness smoke check: no raw ampersands outside entities.
   assert.ok(!/&(?!amp;|lt;|gt;|quot;|apos;)/.test(en));
   assert.equal(xmlEscape('a\u0001b'), 'ab');
+});
+
+test('detectTextLang: caption language from text, hashtags ignored', () => {
+  assert.equal(detectTextLang("If you don't suffer from acrophobia, you don't know what the Lord has done for you. #acrophobia #luxembourg"), 'en');
+  assert.equal(detectTextLang("Étudier au Luxembourg en 2027, New World Assistance t'accompagne. #luxembourg🇱🇺 #etudes"), 'fr');
+  assert.equal(detectTextLang('Ich liebe Luxemburg und die Stadt'), 'de');
+  assert.equal(detectTextLang('Премьер Люксембурга посетил Киев'), 'ru');
+  assert.equal(detectTextLang('ルクセンブルクの旅'), 'ja');
+  assert.equal(detectTextLang('#CapCut #luxembourg🇱🇺', 'en'), 'en');
+  assert.equal(detectTextLang('#CapCut #luxembourg🇱🇺', 'de'), 'de', 'undecidable → fallback');
+});
+
+test('isExpiredSignedUrl detects dead TikTok CDN URLs', () => {
+  const now = Date.parse('2026-12-01T00:00:00Z');
+  const dead = 'https://p16-common-sign.tiktokcdn.com/tos/abc~tplv.image?dr=14575&x-expires=1794967200&x-signature=xyz';
+  const live = 'https://p16-common-sign.tiktokcdn.com/tos/abc~tplv.image?x-expires=1899999999&x-signature=xyz';
+  assert.equal(isExpiredSignedUrl(dead, now), true);
+  assert.equal(isExpiredSignedUrl(live, now), false);
+  assert.equal(isExpiredSignedUrl('https://www.bing.com/th?id=X', now), false);
 });

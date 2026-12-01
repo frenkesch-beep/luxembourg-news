@@ -1,0 +1,61 @@
+name: v2 preview fetch (no deploy)
+
+# Runs the v2 pipeline on a real GitHub runner (open network) for the
+# v2-redesign branch and uploads the outputs as an artifact. Read-only: no
+# secrets (TikTok/Claude stages run in their degraded, keyless mode), no git
+# push, no Pages deploy. The production workflow is update.yml (main only).
+
+on:
+  push:
+    branches: [v2-redesign]
+    paths:
+      - "fetcher/**"
+      - "data/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/v2-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v2-preview
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Fetch news (timed)
+        shell: bash
+        run: |
+          set -o pipefail
+          start=$(date +%s)
+          set +e
+          npm run fetch 2>&1 | tee fetch.log
+          code=$?
+          set -e
+          end=$(date +%s)
+          echo "exit=${code} elapsed=$((end - start))s start=$(date -u -d @${start} +%FT%TZ) end=$(date -u -d @${end} +%FT%TZ)" | tee fetch-status.txt
+          exit ${code}
+      - name: Upload outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v2-data
+          if-no-files-found: warn
+          path: |
+            public/data/items.json
+            public/feed-*.xml
+            fetch.log
+            fetch-status.txt

@@ -2,7 +2,10 @@
 // (clockworks/tiktok-scraper). Requires APIFY_TOKEN in the environment — the
 // stage is skipped (not failed) when it's absent. Luxembourgish creators are
 // excluded by account region (LU) and by the excludeSources name patterns.
-import { sha1, passesKeyword, isFalsePositive, detectTopics, withTimeout, matchesExcludedSource } from './util.js';
+import {
+  sha1, passesKeyword, isFalsePositive, detectTopics, withTimeout, matchesExcludedSource,
+  detectTextLang, isExpiredSignedUrl,
+} from './util.js';
 
 const ACTOR = 'clockworks~tiktok-scraper';
 const TIMEOUT_MS = 240000; // actor run-sync can take a couple of minutes
@@ -10,17 +13,6 @@ const TIMEOUT_MS = 240000; // actor run-sync can take a couple of minutes
 // Distinctly Luxembourgish words — a caption using them means a local creator
 // (de uses "ich/schön", nl "ik/mooi", so these don't collide).
 const LB_CAPTION = /\b(ech|mäin?|sch[éè]in|moien|gutt|hunn|l[ëe]tzebuerg\w*)\b/i;
-
-// Naive language tag from which keyword list matches the caption; UI uses it
-// for the language filter chips. Defaults to 'en'.
-function detectLang(text, keywords) {
-  const hay = (text || '').toLowerCase();
-  for (const [lang, words] of Object.entries(keywords)) {
-    if (lang === 'en') continue;
-    if ((words || []).some((w) => w && hay.includes(w.toLowerCase()))) return lang;
-  }
-  return 'en';
-}
 
 export async function fetchTikTok(cfg, keywords, excludeSources = []) {
   const result = { source: 'TikTok (Apify)', kept: 0, dropped: 0, error: null, items: [] };
@@ -81,10 +73,14 @@ export async function fetchTikTok(cfg, keywords, excludeSources = []) {
         sourceCountry: (author.region || '').length === 2 ? author.region.toUpperCase() : '',
         sourceDomain: 'tiktok.com',
         type: 'tiktok',
-        lang: detectLang(caption, keywords),
+        // Language of the caption text itself (hashtags ignored); captions that
+        // are only hashtags fall back to the query's language (cfg.lang, default en).
+        lang: detectTextLang(caption, (cfg && cfg.lang) || 'en'),
         publishedAt,
         summary: caption.length > 160 ? caption : '',
-        imageUrl: (v.videoMeta && v.videoMeta.coverUrl) || null,
+        // Signed CDN cover URLs expire (x-expires); fetch.js drops them once dead.
+        imageUrl: (v.videoMeta && v.videoMeta.coverUrl && !isExpiredSignedUrl(v.videoMeta.coverUrl))
+          ? v.videoMeta.coverUrl : null,
         topics: detectTopics(caption),
       });
       result.kept++;

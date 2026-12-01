@@ -7,7 +7,9 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { runPool, isExcludedItem, isFalsePositiveItem } from './lib/util.js';
+import {
+  runPool, isExcludedItem, isFalsePositiveItem, detectTextLang, isExpiredSignedUrl,
+} from './lib/util.js';
 import { dedupe, backfillSourceDomains } from './lib/merge.js';
 import { fetchGoogleNews, fetchOutlet } from './lib/rss.js';
 import { fetchBing } from './lib/bing.js';
@@ -95,6 +97,7 @@ async function main() {
 
   const deduped = dedupe(clean);
   backfillSourceDomains(deduped);
+  const repaired = repairItems(deduped, tiktok);
 
   // Rule 5: 30-day window, sort desc, cap. Movies are timeless (publishedAt is
   // the film's release year) — exempt from the window and the cap.
@@ -124,7 +127,25 @@ async function main() {
   await writeFile(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n', 'utf8');
   await writeFeeds(items, PUBLIC_DIR, generatedAt);
 
-  printSummary(results, items, { tstats, estats, filteredOut, seconds: (Date.now() - t0) / 1000 });
+  printSummary(results, items, { tstats, estats, filteredOut, repaired, seconds: (Date.now() - t0) / 1000 });
+}
+
+// Per-run fixes applied to fresh AND history items:
+//  - TikTok `lang` re-detected from the caption text (older runs tagged nearly
+//    every caption "fr" because "luxembourg" is a French keyword);
+//  - signed CDN image URLs past their `x-expires` are dropped so the frontend
+//    never receives a dead image (it falls back to its favicon panel).
+function repairItems(items, tiktokCfg) {
+  let relabeled = 0;
+  let expired = 0;
+  for (const it of items) {
+    if (it.type === 'tiktok') {
+      const lang = detectTextLang(`${it.title || ''} ${it.summary || ''}`, (tiktokCfg && tiktokCfg.lang) || 'en');
+      if (lang !== it.lang) { it.lang = lang; relabeled++; }
+    }
+    if (it.imageUrl && isExpiredSignedUrl(it.imageUrl)) { it.imageUrl = null; expired++; }
+  }
+  return { relabeled, expired };
 }
 
 async function loadPrior() {
@@ -143,7 +164,7 @@ async function loadPrior() {
   }
 }
 
-function printSummary(results, items, { tstats, estats, filteredOut, seconds }) {
+function printSummary(results, items, { tstats, estats, filteredOut, repaired, seconds }) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
   console.log(`${pad('SOURCE', 26)} ${pad('KEPT', 6)} ${pad('DROPPED', 8)} ERROR`);
@@ -170,6 +191,9 @@ function printSummary(results, items, { tstats, estats, filteredOut, seconds }) 
     `summary ${pct(recent.filter((i) => i.summary).length, recent.length)}, ` +
     `sourceDomain ${pct(recent.filter((i) => i.sourceDomain).length, recent.length)}`);
   console.log(`Feeds with errors: ${totalErrors}/${results.length}`);
+  if (repaired) {
+    console.log(`Repairs: ${repaired.relabeled} TikTok language labels fixed, ${repaired.expired} expired signed image URLs dropped`);
+  }
   if (estats) {
     console.log(`Link previews: ${estats.attempted}/${estats.candidates} candidates fetched — ` +
       `+${estats.images} images, +${estats.summaries} summaries, ${estats.failed} failed` +
