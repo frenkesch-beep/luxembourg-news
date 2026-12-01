@@ -1171,6 +1171,19 @@
   function renderGrid() {
     var now = Date.now();
     var feed = state.filtered.filter(function (it) { return !state.heroIds[it.id]; });
+    if (state.type === "all" && !state.query.trim()) {
+      // Within each date group: items with a usable image first (newest first),
+      // then the rest (newest first). Group order stays chronological.
+      var order = { today: 0, yesterday: 1, week: 2, earlier: 3 };
+      var meta = new Map();
+      feed.forEach(function (it, i) {
+        meta.set(it, { g: order[groupKey(it, now)], img: usableImage(it) ? 0 : 1, i: i });
+      });
+      feed = feed.slice().sort(function (a, b) {
+        var x = meta.get(a), y = meta.get(b);
+        return x.g - y.g || x.img - y.img || x.i - y.i;
+      });
+    }
     var toShow = feed.slice(0, state.visibleCount);
 
     els.grid.innerHTML = "";
