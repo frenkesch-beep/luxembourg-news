@@ -167,18 +167,22 @@ language), else the original text. `<link>` = item `url`, `<guid isPermaLink="fa
     { "lang": "zh", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans", "query": "卢森堡" }
   ],
   "gdelt": {                          // GDELT DOC 2.0 API (free, keyless) — see below
-    "enabled": true, "timespan": "3d", "maxrecords": 250, "gapMs": 5500, "budgetMs": 175000,
-    "queries": [ { "lang": "en", "query": "(luxembourg OR luxemburg) sourcelang:english" },
-                 { "lang": "zh", "query": "(luxembourg OR luxemburg OR 卢森堡 OR 盧森堡) sourcelang:chinese" } ]
+    "enabled": true, "timespan": "2d", "maxrecords": 250, "gapMs": 10000, "retry429Ms": 15000,
+    "timeoutMs": 20000, "budgetMs": 60000,
+    "queries": [ { "lang": "en", "query": "(luxembourg OR luxemburg OR luxemburgo OR lussemburgo OR luksemburg OR lucembursko)" },
+                 { "lang": "en", "query": "(lüksemburg OR люксембург OR … OR 卢森堡)" } ]  // 2nd only if 1st succeeded
   },
   "bingNewsEnabled": false,           // Bing is OFF: 0 requests unless true (or env BING=1)
   "bingNews": [                       // Bing News RSS, one entry per market (~16)
     { "lang": "en", "mkt": "en-US", "query": "Luxembourg" },
     { "lang": "zh", "mkt": "zh-TW", "query": "盧森堡" }   // zh-CN returns nothing (Bing China)
   ],
-  "outlets": [
+  "outlets": [                        // ~110 direct RSS/Atom feeds of foreign outlets
     { "name": "Politico Europe", "country": "BE", "lang": "en",
-      "feedUrl": "https://...", "keywordFilter": true }
+      "feedUrl": "https://...", "keywordFilter": true },   // generic feed → keyword-filtered
+    { "name": "The Guardian – Luxembourg", "country": "GB", "lang": "en",
+      "feedUrl": "https://www.theguardian.com/world/luxembourg/rss", "keywordFilter": false }
+                                       // Luxembourg topic/tag feed → every item kept (FP guard still applies)
   ],
   "youtube": [
     { "lang": "en", "query": "Luxembourg news" }
@@ -201,19 +205,32 @@ Google News RSS URL pattern:
 `https://news.google.com/rss/search?q=<query>&hl=<hl>&gl=<gl>&ceid=<ceid>`
 
 GDELT DOC 2.0 URL pattern (`fetcher/lib/gdelt.js`):
-`https://api.gdeltproject.org/api/v2/doc/doc?query=<q>&mode=artlist&format=json&maxrecords=250&timespan=3d&sort=datedesc`
-— one query per language (`(luxembourg OR luxemburg OR <native>) sourcelang:<name>`,
-~20 languages), run **sequentially, ≥5 s apart** (GDELT's published limit), whole
-stage ≤ `budgetMs` (~3 min; it runs in parallel with the other feeds). Mapping:
-`url` → `url` (real publisher URL), `socialimage` → `imageUrl` (https only, empty
-skipped), `domain` → `sourceDomain`, readable `source` name derived from the domain,
-`seendate` (`YYYYMMDDTHHMMSSZ`) → `publishedAt`, `language` (English name) → ISO 639-1
-`lang`, `sourcecountry` → `sourceCountry` (best effort), `summary` = "" (filled by
-link-preview enrichment), `id` = sha1(url). Same exclusion / keyword (title) /
-false-positive rules; items whose `sourcecountry` is Luxembourg are dropped too.
-Plain-text answers (rate-limit / syntax messages) are logged and the next query runs;
-a query with native-script terms that GDELT rejects is retried once ASCII-only.
-Disable with `"enabled": false` or env `GDELT=0`.
+`https://api.gdeltproject.org/api/v2/doc/doc?query=<q>&mode=artlist&format=json&maxrecords=250&timespan=2d&sort=datedesc`
+— GDELT allows 1 request / 5 s per IP and GitHub runner IPs are shared (per-language
+queries 5.5 s apart got HTTP 429), so: **one combined query per run** (all Latin
+spellings, no `sourcelang`); a second (native-script) query only if the first
+succeeded, ≥ `gapMs` (10 s) later. HTTP 429 → one retry after `retry429Ms` (15 s), then
+the stage gives up quietly; a network error or non-JSON answer also ends the stage for
+the run. Requests use `node:https` with a 20 s connect/response timeout (fetch's connect
+timeout is fixed at 10 s); whole stage ≤ `budgetMs` (60 s), in parallel with the other
+feeds. Mapping: `url` → `url` (real publisher URL), `socialimage` → `imageUrl` (https
+only, empty skipped), `domain` → `sourceDomain`, readable `source` name derived from the
+domain, `seendate` (`YYYYMMDDTHHMMSSZ`) → `publishedAt`, `language` (English name) →
+ISO 639-1 `lang`, `sourcecountry` → `sourceCountry` (best effort), `summary` = "" (filled
+by link-preview enrichment), `id` = sha1(url). Same exclusion / keyword / false-positive
+rules — the keyword check runs on the **title only** (GDELT has no snippet and matches
+the query against full text, so most drops are titles that never name Luxembourg);
+items whose `sourcecountry` is Luxembourg are dropped too. Drops are counted per reason
+(`invalid`, `aggregator`, `excludedDomain`, `excludedSource`, `luCountry`, `keyword`,
+`falsePositive`, `duplicate`) and logged. Disable with `"enabled": false` or env `GDELT=0`.
+
+Outlet feeds (`fetcher/lib/rss.js`): 10 s timeout per feed; a dead feed logs its error
+and the run continues (the summary prints one `Outlets: … with errors — name (error); …`
+line for pruning). `imageUrl` from enclosure / `media:content` / `media:thumbnail` /
+`media:group` / `<image>` / first `<img>` in the content; `summary` from the item
+snippet. `keywordFilter: false` marks a Luxembourg topic/tag feed: all items are kept,
+unless fewer than 15 % of the feed's items name Luxembourg (dead tag URL redirected to a
+generic feed), in which case it is keyword-filtered and flagged in the log.
 
 **Bing News is disabled by default** (`bingNewsEnabled: false` → zero requests): from
 GitHub Actions runner IPs Bing answers every market with an HTML page instead of RSS

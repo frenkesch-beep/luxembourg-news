@@ -28,7 +28,7 @@ const SOURCES_PATH = resolve(ROOT, 'data/sources.json');
 const PUBLIC_DIR = resolve(ROOT, 'public');
 const OUTPUT_PATH = resolve(PUBLIC_DIR, 'data/items.json');
 
-const CONCURRENCY = 8;
+const CONCURRENCY = 10;
 const WINDOW_DAYS = 30;
 const MAX_ITEMS = 1500;
 const DAY_MS = 86400000;
@@ -71,7 +71,7 @@ async function main() {
     }))
     : Promise.resolve(null);
 
-  console.log(`Fetching ${tasks.length} feeds (concurrency ${CONCURRENCY})${gdelt ? ' + GDELT queries (sequential)' : ''}…`);
+  console.log(`Fetching ${tasks.length} feeds (concurrency ${CONCURRENCY})${gdelt ? ' + GDELT (1–2 queries)' : ''}…`);
   const results = await runPool(tasks, CONCURRENCY);
   const gdeltResult = await gdeltPromise;
   if (gdeltResult) results.push(gdeltResult);
@@ -169,12 +169,15 @@ async function main() {
       withImage: gdeltResult.items.filter((it) => it.imageUrl).length,
       inOutput: gOut.length,
       outWithSummary: gOut.filter((it) => it.summary).length,
+      reasons: gdeltResult.reasons || {},
+      error: gdeltResult.error,
       seconds: gdeltResult.seconds,
     };
   }
 
   printSummary(results, items, {
-    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, seconds: (Date.now() - t0) / 1000,
+    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs: outlets,
+    seconds: (Date.now() - t0) / 1000,
   });
 }
 
@@ -212,7 +215,9 @@ async function loadPrior() {
   }
 }
 
-function printSummary(results, items, { tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, seconds }) {
+function printSummary(results, items, {
+  tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs = [], seconds,
+}) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
   console.log(`${pad('SOURCE', 26)} ${pad('KEPT', 6)} ${pad('DROPPED', 8)} ERROR`);
@@ -242,8 +247,17 @@ function printSummary(results, items, { tstats, estats, filteredOut, repaired, v
   if (gdeltStats) {
     console.log(`GDELT: ${gdeltStats.fetched} fetched, kept ${gdeltStats.kept}, with image ${gdeltStats.withImage}` +
       ` (in output ${gdeltStats.inOutput}, with summary ${gdeltStats.outWithSummary}` +
-      `${gdeltStats.seconds != null ? `; ${gdeltStats.seconds.toFixed(0)} s` : ''})`);
+      `${gdeltStats.seconds != null ? `; ${gdeltStats.seconds.toFixed(0)} s` : ''})` +
+      ` — dropped by reason ${JSON.stringify(gdeltStats.reasons)}${gdeltStats.error ? ` — ${gdeltStats.error}` : ''}`);
   }
+  const outletNames = new Set(outletCfgs.map((o) => o.name));
+  const outletResults = results.filter((r) => outletNames.has(r.source));
+  const outletErrors = outletResults.filter((r) => r.error);
+  console.log(`Outlets: ${outletResults.length} feeds, ${outletResults.reduce((n, r) => n + r.kept, 0)} items kept, ` +
+    `${outletErrors.length} with errors` +
+    (outletErrors.length ? ` — ${outletErrors.map((r) => `${r.source} (${r.error})`).join('; ')}` : ''));
+  const generic = outletResults.filter((r) => r.note);
+  if (generic.length) console.log(`Outlet topic feeds that look generic: ${generic.map((r) => r.source).join('; ')}`);
   if (videoFunnel) {
     console.log(`Videos: fetched ${videoFunnel.fetched} → after filters ${videoFunnel.afterFilters} → ` +
       `after dedupe ${videoFunnel.afterDedupe} → in output ${videoFunnel.inOutput}; ` +

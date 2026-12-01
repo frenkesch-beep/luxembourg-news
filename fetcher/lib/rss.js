@@ -5,8 +5,12 @@ import {
   detectTopics, stripSourceSuffix, withTimeout, matchesExcludedSource, forceHttps,
 } from './util.js';
 
-const UA = 'Mozilla/5.0 (compatible; LuxembourgNewsBot/1.0; +https://github.com/luxembourg-news)';
-const FEED_TIMEOUT_MS = 15000;
+const UA = 'Mozilla/5.0 (compatible; LetzWorldBot/2.0; +https://github.com/frenkesch-beep/luxembourg-news)';
+const FEED_TIMEOUT_MS = 10000;
+// A keywordFilter:false (Luxembourg topic/tag) feed in which fewer than this
+// share of items name Luxembourg is probably a generic feed (dead tag URL
+// redirected to the front page) — keyword-filter it after all.
+const TOPIC_FEED_MIN_SHARE = 0.15;
 
 const parser = new Parser({
   timeout: FEED_TIMEOUT_MS,
@@ -74,7 +78,11 @@ function pickImage(item) {
 
 async function fetchRaw(url) {
   const res = await withTimeout(
-    fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/rss+xml, application/xml, text/xml, */*' } }),
+    fetch(url, {
+      redirect: 'follow',
+      headers: { 'User-Agent': UA, Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' },
+      signal: AbortSignal.timeout(FEED_TIMEOUT_MS),
+    }),
     FEED_TIMEOUT_MS, url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return await res.text();
@@ -160,7 +168,9 @@ export async function fetchOutlet(cfg, keywords, excludeDomains) {
   try {
     return await parseOutletFeed(await fetchRaw(cfg.feedUrl), cfg, keywords, excludeDomains);
   } catch (e) {
-    return { source: cfg.name, kept: 0, dropped: 0, error: e.message, items: [] };
+    const msg = e.name === 'TimeoutError' || e.name === 'AbortError' ? 'timeout'
+      : e.cause?.code || e.cause?.message || e.message;
+    return { source: cfg.name, kept: 0, dropped: 0, error: String(msg).slice(0, 80), items: [] };
   }
 }
 
@@ -171,6 +181,15 @@ export async function parseOutletFeed(xml, cfg, keywords, excludeDomains) {
   try {
     const feed = await parser.parseString(String(xml).replace(/^\uFEFF/, ''));
     const langKeywords = keywords[cfg.lang] || [];
+    let keywordFilter = cfg.keywordFilter !== false;
+    if (!keywordFilter && feed.items.length >= 5) {
+      const hits = feed.items.filter((it) =>
+        passesKeyword(`${it.title || ''} ${summarize(it, false)} ${(it.categories || []).map((c) => (typeof c === 'string' ? c : c?._ || '')).join(' ')}`, langKeywords)).length;
+      if (hits / feed.items.length < TOPIC_FEED_MIN_SHARE) {
+        keywordFilter = true;
+        result.note = `topic feed looks generic (${hits}/${feed.items.length} mention Luxembourg) — keyword-filtered`;
+      }
+    }
     for (const item of feed.items) {
       const link = item.link || '';
       const domain = domainOf(link);
@@ -179,8 +198,8 @@ export async function parseOutletFeed(xml, cfg, keywords, excludeDomains) {
       const title = (item.title || '').trim();
       const summary = summarize(item, false);
       const haystack = `${title} ${summary}`;
-      // Rule 2 (keywordFilter is true for all configured outlets)
-      if (cfg.keywordFilter !== false && !passesKeyword(haystack, langKeywords)) { result.dropped++; continue; }
+      // Rule 2 (keywordFilter:false only for Luxembourg topic/tag feeds)
+      if (keywordFilter && !passesKeyword(haystack, langKeywords)) { result.dropped++; continue; }
       if (isFalsePositive(haystack)) { result.dropped++; continue; }
       const publishedAt = isoDate(item);
       if (!publishedAt) { result.dropped++; continue; }

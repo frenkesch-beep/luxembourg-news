@@ -13,12 +13,12 @@ import { buildFeed, xmlEscape } from '../lib/feeds.js';
 import { gtxLang, normalizeLine } from '../lib/translate.js';
 import {
   parseGdeltArticles, parseGdeltBody, parseSeenDate, gdeltLang, gdeltCountry, outletNameFromDomain,
-  gdeltUrl, asciiOnlyQuery, fetchGdelt,
+  gdeltUrl, fetchGdelt,
 } from '../lib/gdelt.js';
 import { tiktokPlan } from '../lib/tiktok.js';
 import {
   isExcludedItem, isFalsePositiveItem, isAggregatorUrl, forceHttps, domainOf,
-  isFalsePositive, matchesExcludedSource, detectTextLang, isExpiredSignedUrl,
+  isFalsePositive, matchesExcludedSource, detectTextLang, isExpiredSignedUrl, isExcludedDomain,
 } from '../lib/util.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -37,32 +37,43 @@ test('sources.json has ~16 Bing markets with lang/mkt/query', () => {
   assert.equal(sources.bingNewsEnabled, false, 'Bing is off by default (HTML on runner IPs)');
 });
 
-test('sources.json: sporadic TikTok + GDELT queries for every keyword language', () => {
+test('sources.json: sporadic TikTok, one combined GDELT query, many outlet feeds', () => {
   assert.deepEqual(sources.tiktok.queries, ['luxembourg']);
   assert.equal(sources.tiktok.resultsPerQuery, 10);
   assert.equal(sources.tiktok.intervalDays, 7);
   assert.equal(sources.tiktok.backoffDaysOn402, 30);
   const g = sources.gdelt;
   assert.equal(g.enabled, true);
-  const langs = new Set(g.queries.map((q) => q.lang));
-  for (const l of Object.keys(keywords)) assert.ok(langs.has(l), `GDELT query for ${l}`);
-  for (const q of g.queries) assert.match(q.query, /^\(.+ OR .+\) sourcelang:[a-z]+$/);
-  // ≥ 5 s apart, sequential, whole stage ≤ ~3 min
-  assert.ok(g.gapMs >= 5000);
-  assert.ok(g.budgetMs <= 180000);
-  assert.ok(g.queries.length * g.gapMs < g.budgetMs, 'all queries fit the budget');
+  assert.ok(g.queries.length >= 1 && g.queries.length <= 2);
+  assert.ok(!/sourcelang/.test(g.queries[0].query));
+  assert.match(g.queries[0].query, /luxembourg OR luxemburg OR luxemburgo OR lussemburgo OR luksemburg/);
+  assert.ok(g.gapMs >= 10000 && g.budgetMs <= 60000 && g.timeoutMs >= 20000);
+  // outlets: 60+ foreign feeds, unique names/URLs, no .lu, known languages
+  const o = sources.outlets;
+  assert.ok(o.length >= 60, `outlets: ${o.length}`);
+  assert.equal(new Set(o.map((x) => x.name)).size, o.length);
+  assert.equal(new Set(o.map((x) => x.feedUrl)).size, o.length);
+  for (const x of o) {
+    assert.ok(!isExcludedDomain(domainOf(x.feedUrl), excludeDomains), x.feedUrl);
+    assert.ok(keywords[x.lang], `keywords for ${x.lang}`);
+    assert.equal(typeof x.keywordFilter, 'boolean');
+  }
+  assert.ok(o.some((x) => x.keywordFilter === false), 'has Luxembourg topic feeds');
 });
 
 test('parseGdeltArticles: real URLs, https images, lang/country mapping, filters', () => {
   const json = parseGdeltBody(fixture('gdelt-artlist.json'));
   assert.ok(json, 'repairs invalid escapes in GDELT JSON');
-  const { items, dropped, raw } = parseGdeltArticles(json, { lang: 'en' }, keywords, excludeDomains, excludeSources);
+  const { items, dropped, raw, reasons } = parseGdeltArticles(json, { lang: 'en' }, keywords, excludeDomains, excludeSources);
   assert.equal(raw, 11);
   assert.deepEqual(items.map((i) => i.sourceDomain),
     ['reuters.com', 'lemonde.fr', 'xinhuanet.com', 'example-news.co.uk']);
   // dropped: wort.lu, RTL Today (name), LU source country, Jardin du Luxembourg,
   // off-topic, bad seendate, news.google.com
   assert.equal(dropped, 7);
+  assert.deepEqual(reasons, {
+    excludedDomain: 1, excludedSource: 1, luCountry: 1, falsePositive: 1, keyword: 1, invalid: 1, aggregator: 1,
+  });
   const [reuters, lemonde, xinhua, ex] = items;
   assert.equal(reuters.url, 'https://www.reuters.com/world/europe/luxembourg-pm-visits-kyiv-2026-11-30/');
   assert.equal(reuters.id, createHash('sha1').update(reuters.url).digest('hex'));
@@ -105,36 +116,66 @@ test('GDELT helpers', () => {
   assert.equal(gdeltUrl('(luxembourg OR luxemburg) sourcelang:french', { timespan: '3d' }),
     'https://api.gdeltproject.org/api/v2/doc/doc?query=(luxembourg%20OR%20luxemburg)%20sourcelang%3Afrench' +
     '&mode=artlist&format=json&maxrecords=250&timespan=3d&sort=datedesc');
-  assert.equal(asciiOnlyQuery('(luxembourg OR luxemburg OR 卢森堡) sourcelang:chinese'),
-    '(luxembourg OR luxemburg) sourcelang:chinese');
 });
 
-test('fetchGdelt: sequential, logs plain-text errors and continues, dedupes across queries', async () => {
-  const calls = [];
-  const bodies = [
-    fixture('gdelt-artlist.json'),
-    'Please limit requests to one every 5 seconds or contact us for larger queries.',
-    fixture('gdelt-artlist.json'),
-  ];
-  const fakeFetch = async (url) => {
-    calls.push(url);
-    const body = bodies[calls.length - 1];
-    return { ok: true, status: 200, text: async () => body };
-  };
+test('fetchGdelt: 429 → one retry after 15 s, then quiet give-up; second query only after success', async () => {
+  const cfg = { queries: [{ query: 'a' }, { query: 'b' }], gapMs: 10000, retry429Ms: 15000, budgetMs: 60000 };
   const waits = [];
-  const r = await fetchGdelt(
-    { queries: [{ lang: 'en', query: 'a OR b' }, { lang: 'fr', query: 'c' }, { lang: 'de', query: 'd' }], gapMs: 5000 },
-    keywords, excludeDomains, excludeSources,
-    { fetch: fakeFetch, sleep: async (ms) => { waits.push(ms); } });
-  assert.equal(calls.length, 3);
+  const sleep = async (ms) => { waits.push(ms); };
+  const rl = 'Please limit requests to one every 5 seconds or contact someone@example.org for larger queries.';
+  // 1) success, then the second query after a ≥ 10 s gap; cross-query duplicates counted
+  let calls = [];
+  let r = await fetchGdelt(cfg, keywords, excludeDomains, excludeSources, {
+    sleep, get: async (url) => { calls.push(url); return { status: 200, body: fixture('gdelt-artlist.json') }; },
+  });
+  assert.equal(calls.length, 2);
   assert.equal(r.fetched, 22);
-  assert.equal(r.kept, 4, 'second copy of the same URLs is deduped');
-  assert.match(r.error, /1\/3 queries failed/);
-  assert.ok(r.diag.some((l) => /non-JSON: "Please limit requests/.test(l)));
-  assert.ok(waits.length >= 2 && waits.every((ms) => ms > 0 && ms <= 5000), 'waits between requests');
+  assert.equal(r.kept, 4);
+  assert.equal(r.reasons.duplicate, 4);
+  assert.equal(r.error, null);
+  assert.ok(waits.some((ms) => ms > 9000 && ms <= 10000), 'gap before the second request');
+  // 2) 429 twice → exactly one retry after 15 s, no second query, no throw, e-mail redacted
+  calls = []; waits.length = 0;
+  r = await fetchGdelt(cfg, keywords, excludeDomains, excludeSources, {
+    sleep, get: async (url) => { calls.push(url); return { status: 429, body: rl }; },
+  });
+  assert.equal(calls.length, 2);
+  assert.ok(waits.includes(15000));
+  assert.equal(r.items.length, 0);
+  assert.match(r.error, /429/);
+  assert.ok(r.diag.every((l) => !l.includes('@example.org')));
+  // 3) 429 then success
+  calls = [];
+  r = await fetchGdelt({ ...cfg, queries: [{ query: 'a' }] }, keywords, excludeDomains, excludeSources, {
+    sleep, get: async (url) => { calls.push(url); return calls.length === 1 ? { status: 429, body: rl } : { status: 200, body: fixture('gdelt-artlist.json') }; },
+  });
+  assert.equal(calls.length, 2);
+  assert.equal(r.kept, 4);
+  // 4) network failure → give up, no second query
+  calls = [];
+  r = await fetchGdelt(cfg, keywords, excludeDomains, excludeSources, {
+    sleep, get: async (url) => { calls.push(url); throw new Error('connect timeout'); },
+  });
+  assert.equal(calls.length, 1);
+  assert.match(r.error, /network/);
   const off = await fetchGdelt({ enabled: false, queries: [{ query: 'x' }] }, keywords, [], [],
-    { fetch: async () => { throw new Error('must not be called'); } });
+    { get: async () => { throw new Error('must not be called'); } });
   assert.equal(off.items.length, 0);
+});
+
+test('topic feeds (keywordFilter:false) keep all on-topic items; generic-looking ones get keyword-filtered', async () => {
+  const { parseOutletFeed } = await import('../lib/rss.js');
+  const mk = (titles) => `<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>${titles.map((t, i) =>
+    `<item><title>${t}</title><link>https://ex.com/${i}</link><pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>` +
+    `<enclosure url="https://ex.com/${i}.jpg" type="image/jpeg"/></item>`).join('')}</channel></rss>`;
+  const topic = await parseOutletFeed(mk(['Luxembourg PM in Paris', 'Grand Duke visits Japan', 'Statec: growth 1%',
+    'Luxembourg budget', 'Fund industry hits record']), { name: 'T', lang: 'en', keywordFilter: false }, keywords, excludeDomains);
+  assert.equal(topic.kept, 5);
+  assert.equal(topic.items[1].imageUrl, 'https://ex.com/1.jpg');
+  const generic = await parseOutletFeed(mk(['Luxembourg PM in Paris', 'a', 'b', 'c', 'd', 'e', 'f', 'g']),
+    { name: 'G', lang: 'en', keywordFilter: false }, keywords, excludeDomains);
+  assert.equal(generic.kept, 1);
+  assert.match(generic.note, /looks generic/);
 });
 
 test('tiktokPlan: weekly at most, 402 backoff, silent without token', () => {

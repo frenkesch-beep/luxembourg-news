@@ -6,14 +6,17 @@
 //   https://api.gdeltproject.org/api/v2/doc/doc?query=<q>&mode=artlist&format=json
 //     &maxrecords=250&timespan=<3d>&sort=datedesc
 //
-// Politeness: GDELT asks for at most one request every 5 seconds, so queries
-// run strictly sequentially with a gap of `gapMs` between request starts, and
-// the whole stage stops after `budgetMs` (default ~3 min). GDELT sometimes
-// answers with a plain-text message (rate limit, query syntax) instead of JSON
-// — that is logged and the stage continues with the next query.
+// Politeness: GDELT allows one request per 5 s per IP, and GitHub runner IPs
+// are shared, so even 5.5 s spacing got HTTP 429s. Hence: ONE combined query
+// per run (all Latin spellings, no sourcelang), optionally a second one only
+// if the first succeeded and ≥ `gapMs` (10 s) later. HTTP 429 → wait
+// `retry429Ms` (15 s), retry once, then give up quietly. Connect/read timeout
+// 20 s (node:https — fetch()'s connect timeout is fixed at 10 s); whole stage
+// ≤ `budgetMs` (~60 s). Plain-text answers are logged, never thrown.
 //
 // Items go through the same rules as every other source: Luxembourgish media
 // exclusion (domain + source name), keyword relevance, false-positive guard.
+import https from 'node:https';
 import {
   sha1, decodeEntities, domainOf, isExcludedDomain, passesKeyword, isFalsePositive,
   detectTopics, matchesExcludedSource, isAggregatorUrl, forceHttps,
@@ -23,11 +26,12 @@ export const GDELT_ENDPOINT = 'https://api.gdeltproject.org/api/v2/doc/doc';
 const UA = 'LetzWorldBot/2.0 (news aggregator; +https://github.com/frenkesch-beep/luxembourg-news)';
 
 export const GDELT_DEFAULTS = {
-  timespan: '3d',
+  timespan: '2d',
   maxrecords: 250,
-  gapMs: 5500,       // ≥ 5 s between request starts (GDELT's published limit)
-  timeoutMs: 20000,  // per request
-  budgetMs: 175000,  // whole stage (≈ 3 min)
+  gapMs: 10000,      // between request starts (GDELT's limit is 5 s; runner IPs are shared)
+  retry429Ms: 15000, // one retry after an HTTP 429
+  timeoutMs: 20000,  // connect + response, per request
+  budgetMs: 60000,   // whole stage
 };
 
 // GDELT `language` (English names) → ISO 639-1.
@@ -158,7 +162,8 @@ function cleanTitle(t) {
 export function parseGdeltArticles(json, cfg = {}, keywords = {}, excludeDomains = [], excludeSources = []) {
   const articles = Array.isArray(json?.articles) ? json.articles : [];
   const items = [];
-  let dropped = 0;
+  const reasons = {};
+  const drop = (why) => { reasons[why] = (reasons[why] || 0) + 1; };
   for (const a of articles) {
     const title = cleanTitle(a?.title);
     let url = '';
@@ -167,21 +172,21 @@ export function parseGdeltArticles(json, cfg = {}, keywords = {}, excludeDomains
       if (/^https?:$/.test(u.protocol)) url = u.href;
     } catch { /* invalid */ }
     const publishedAt = parseSeenDate(a?.seendate);
-    if (!title || !url || !publishedAt || isAggregatorUrl(url)) { dropped++; continue; }
+    if (!title || !url || !publishedAt) { drop('invalid'); continue; }
+    if (isAggregatorUrl(url)) { drop('aggregator'); continue; }
     const sourceDomain = domainOf(url) || String(a?.domain || '').toLowerCase().replace(/^www\./, '');
     const source = outletNameFromDomain(a?.domain || sourceDomain) || sourceDomain;
     const sourceCountry = gdeltCountry(a?.sourcecountry);
     // Rule 1: Luxembourgish media — real domain, GDELT's domain, outlet name, LU country.
     if (isExcludedDomain(sourceDomain, excludeDomains) ||
-        isExcludedDomain(String(a?.domain || '').toLowerCase(), excludeDomains) ||
-        matchesExcludedSource(source, excludeSources) || sourceCountry === 'LU') {
-      dropped++;
-      continue;
-    }
+        isExcludedDomain(String(a?.domain || '').toLowerCase(), excludeDomains)) { drop('excludedDomain'); continue; }
+    if (matchesExcludedSource(source, excludeSources)) { drop('excludedSource'); continue; }
+    if (sourceCountry === 'LU') { drop('luCountry'); continue; }
     const lang = gdeltLang(a?.language, cfg.lang || 'en');
-    // Rule 2 (keyword relevance, title only — GDELT has no snippet) + false positives.
-    if (!passesKeyword(title, keywords[lang] || [])) { dropped++; continue; }
-    if (isFalsePositive(title)) { dropped++; continue; }
+    // Rule 2 (keyword relevance, title only — GDELT has no snippet; it matches
+    // the query against the full text, so many titles never name Luxembourg).
+    if (!passesKeyword(title, keywords[lang] || [])) { drop('keyword'); continue; }
+    if (isFalsePositive(title)) { drop('falsePositive'); continue; }
     const img = String(a?.socialimage || '').trim();
     const imageUrl = img && /^https:\/\//i.test(img) ? forceHttps(img) : null;
     items.push({
@@ -199,117 +204,105 @@ export function parseGdeltArticles(json, cfg = {}, keywords = {}, excludeDomains
       topics: detectTopics(title),
     });
   }
-  return { items, dropped, raw: articles.length };
+  const dropped = Object.values(reasons).reduce((n, v) => n + v, 0);
+  return { items, dropped, raw: articles.length, reasons };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Strip non-ASCII alternatives from "(a OR b OR 卢森堡) sourcelang:x" — used once
-// as a retry when GDELT rejects a query containing native-script terms.
-export function asciiOnlyQuery(q) {
-  return String(q).replace(/\(([^)]*)\)/g, (m, inner) => {
-    const terms = inner.split(/\s+OR\s+/i).map((t) => t.trim()).filter((t) => t && /^[\x20-\x7e]+$/.test(t));
-    if (!terms.length) return m;
-    return terms.length === 1 ? terms[0] : `(${terms.join(' OR ')})`;
+// GET via node:https so the connect timeout can exceed undici's fixed 10 s.
+function httpsGet(url, timeoutMs) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } }, (res) => {
+      const chunks = [];
+      res.on('data', (c) => chunks.push(c));
+      res.on('end', () => resolve({ status: res.statusCode, body: Buffer.concat(chunks).toString('utf8') }));
+      res.on('error', reject);
+    });
+    req.setTimeout(timeoutMs, () => req.destroy(new Error(`timeout after ${timeoutMs}ms`)));
+    req.on('error', reject);
   });
 }
 
-// Run all configured GDELT queries sequentially. Returns the usual feed result
-// shape plus `fetched` (raw article count) and `diag` lines.
+// GDELT's rate-limit text contains a contact e-mail; keep it out of our logs.
+const redact = (s) => String(s).replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g, '<email>');
+
+// Run the configured GDELT queries (normally one, at most two). Returns the
+// usual feed result shape plus `fetched` (raw article count), `reasons`
+// (drops by category) and `diag` lines.
 export async function fetchGdelt(cfg, keywords = {}, excludeDomains = [], excludeSources = [], deps = {}) {
-  const result = { source: 'GDELT', kept: 0, dropped: 0, error: null, items: [], fetched: 0, diag: [] };
+  const result = {
+    source: 'GDELT', kept: 0, dropped: 0, error: null, items: [], fetched: 0, reasons: {}, diag: [],
+  };
   if (!cfg || cfg.enabled === false || process.env.GDELT === '0') {
     result.error = 'disabled';
     return result;
   }
-  const doFetch = deps.fetch || fetch;
+  const get = deps.get || httpsGet;
   const wait = deps.sleep || sleep;
-  const opts = {
-    ...GDELT_DEFAULTS,
-    ...(cfg.timespan ? { timespan: cfg.timespan } : {}),
-    ...(cfg.maxrecords ? { maxrecords: cfg.maxrecords } : {}),
-    ...(cfg.gapMs != null ? { gapMs: cfg.gapMs } : {}),
-    ...(cfg.budgetMs ? { budgetMs: cfg.budgetMs } : {}),
-  };
-  const queries = Array.isArray(cfg.queries) ? cfg.queries : [];
+  const opts = { ...GDELT_DEFAULTS };
+  for (const k of Object.keys(GDELT_DEFAULTS)) if (cfg[k] != null) opts[k] = cfg[k];
+  const queries = (Array.isArray(cfg.queries) ? cfg.queries : []).slice(0, Number(cfg.maxQueries) || 2);
   const start = Date.now();
   const deadline = start + opts.budgetMs;
   const seen = new Set();
   let lastStart = 0;
-  let errors = 0;
-  let netFailStreak = 0; // consecutive requests with no HTTP response at all
+  const log = (line) => { result.diag.push(line); console.log(`  [gdelt] ${line}`); };
+  const fits = (delay) => Date.now() + delay + 5000 <= deadline;
 
   const request = async (query) => {
-    const gap = lastStart + opts.gapMs - Date.now();
+    const gap = lastStart ? lastStart + opts.gapMs - Date.now() : 0;
     if (gap > 0) await wait(gap);
     lastStart = Date.now();
-    const res = await doFetch(gdeltUrl(query, opts), {
-      headers: { 'User-Agent': UA, Accept: 'application/json' },
-      signal: AbortSignal.timeout(opts.timeoutMs),
-    });
-    const body = await res.text();
-    return { status: res.status, body, json: res.ok ? parseGdeltBody(body) : null };
+    const timeout = Math.max(3000, Math.min(opts.timeoutMs, deadline - Date.now()));
+    const r = await get(gdeltUrl(query, opts), timeout);
+    const ok = r.status >= 200 && r.status < 300;
+    return { ...r, json: ok ? parseGdeltBody(r.body) : null };
   };
 
   for (const q of queries) {
     const query = typeof q === 'string' ? q : q.query;
     const qcfg = typeof q === 'string' ? {} : q;
     if (!query) continue;
-    // Next request must fit in the budget (gap + a typical response time).
-    if (Date.now() + opts.gapMs + 3000 > deadline) {
-      const line = `GDELT budget (${Math.round(opts.budgetMs / 1000)} s) reached — skipped remaining queries from "${query}"`;
-      result.diag.push(line);
-      console.log(`  [gdelt] ${line}`);
+    if (lastStart && !fits(Math.max(0, lastStart + opts.gapMs - Date.now()))) {
+      log(`budget (${Math.round(opts.budgetMs / 1000)} s) — skipped "${query}"`);
       break;
     }
+    let r;
     try {
-      let r = await request(query);
-      netFailStreak = 0;
-      let used = query;
-      if (!r.json && r.status < 500 && r.status !== 429 && /[^\x00-\x7f]/.test(query) &&
-          Date.now() + opts.gapMs + 3000 < deadline) {
-        // GDELT may reject native-script terms — retry once with the ASCII terms only.
-        console.log(`  [gdelt] "${query}" → HTTP ${r.status} non-JSON ${JSON.stringify(r.body.slice(0, 160))} — retrying ASCII-only`);
-        used = asciiOnlyQuery(query);
-        r = await request(used);
+      r = await request(query);
+      if (r.status === 429 && fits(opts.retry429Ms)) {
+        log(`"${query}" → HTTP 429 — retrying once in ${opts.retry429Ms / 1000} s`);
+        await wait(opts.retry429Ms);
+        lastStart = 0;
+        r = await request(query);
       }
-      if (!r.json) {
-        errors++;
-        const msg = r.body.replace(/\s+/g, ' ').trim().slice(0, 200);
-        const line = `"${used}" → HTTP ${r.status} non-JSON: ${JSON.stringify(msg)}`;
-        result.diag.push(line);
-        console.log(`  [gdelt] ${line}`);
-        if (r.status === 429 || /limit requests|rate limit|too many/i.test(msg)) await wait(opts.gapMs);
-        continue;
-      }
-      const { items, dropped, raw } = parseGdeltArticles(r.json, qcfg, keywords, excludeDomains, excludeSources);
-      result.fetched += raw;
-      result.dropped += dropped;
-      let added = 0;
-      for (const it of items) {
-        if (seen.has(it.id)) continue;
-        seen.add(it.id);
-        result.items.push(it);
-        added++;
-      }
-      const line = `"${used}" → HTTP ${r.status} articles=${raw} kept=${items.length} new=${added}`;
-      result.diag.push(line);
-      console.log(`  [gdelt] ${line}`);
     } catch (e) {
-      errors++;
       const msg = e.cause?.message ? `${e.message} (${e.cause.message})` : e.message;
-      result.diag.push(`"${query}" → ${msg}`);
-      console.log(`  [gdelt] "${query}" → ${msg}`);
-      // Host unreachable (offline sandbox / outage): don't spend the budget waiting.
-      if (++netFailStreak >= 3) {
-        result.diag.push('GDELT unreachable (3 network failures in a row) — stopped');
-        console.log('  [gdelt] unreachable (3 network failures in a row) — stopped');
-        break;
-      }
+      log(`"${query}" → ${msg} — giving up for this run`);
+      result.error = `network: ${msg}`;
+      break;
     }
+    if (!r.json) {
+      const msg = redact(String(r.body || '').replace(/\s+/g, ' ').trim().slice(0, 160));
+      log(`"${query}" → HTTP ${r.status} non-JSON: ${JSON.stringify(msg)} — giving up for this run`);
+      result.error = r.status === 429 ? 'HTTP 429 (rate-limited) — skipped' : `HTTP ${r.status} non-JSON`;
+      break; // a further query would only hit the same limit / error
+    }
+    const { items, raw, reasons } = parseGdeltArticles(r.json, qcfg, keywords, excludeDomains, excludeSources);
+    result.fetched += raw;
+    let added = 0;
+    for (const it of items) {
+      if (seen.has(it.id)) { reasons.duplicate = (reasons.duplicate || 0) + 1; continue; }
+      seen.add(it.id);
+      result.items.push(it);
+      added++;
+    }
+    for (const [k, v] of Object.entries(reasons)) result.reasons[k] = (result.reasons[k] || 0) + v;
+    log(`"${query}" → HTTP ${r.status} articles=${raw} kept=${added} dropped=${JSON.stringify(reasons)}`);
   }
   result.kept = result.items.length;
-  if (errors) result.error = `${errors}/${queries.length} queries failed${netFailStreak >= 3 ? ' (unreachable — stopped)' : ''}`;
+  result.dropped = Object.values(result.reasons).reduce((n, v) => n + v, 0);
   result.seconds = (Date.now() - start) / 1000;
   return result;
 }
