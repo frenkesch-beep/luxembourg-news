@@ -16,3 +16,20 @@ Verified by fresh agents that had not built anything: Haiku ran the scripted che
 | 8 | Hero top story with a real image | FAIL | `.hero img` is null. The only images in the data are 12 expiring TikTok CDN URLs. |
 | 9 | Bing items carry real publisher URLs | FAIL | 0 Bing items (bing.com blocked). Parser unit-tested on a fixture: 13/13 tests pass. |
 | 10 | CONTRACT.md documents the new fields | PASS | sourceDomain (l.76), enrichedAt (l.93), meta.lastTikTokAt (l.49-50), feeds (l.140) |
+
+## Final status (after round 3)
+
+C1–C4 and C9 are measured on a real GitHub runner (`v2-preview.yml` run 46638143525, open network, no secrets). C5, C6, C7, C8 and C10 are measured on the committed `public/data/items.json` by fresh verifiers that had not built anything. The sandbox blocks the news hosts.
+
+| # | Criterion | Result | Evidence |
+|---|---|---|---|
+| 1 | `npm run fetch` exits 0 in < 15 min | ✅ PASS | Runner: `exit=0 elapsed=18s`. Tests 16/16 pass. No secrets, so Apify and Claude are skipped and gtx returns 429 without failing the run. |
+| 2 | ≥40 % of 7-day items have image; 100 % of videos | ❌ FAIL | Runner: 521 items in the last 7 days, image 4 %. Videos come from YouTube with thumbnails. Bing, the main image source, is unavailable from runners (see C9). |
+| 3 | ≥40 % of 7-day items have summary | ❌ FAIL | Runner: summary 4 %. Same root cause as C2. |
+| 4 | ≥25 YouTube videos | ✅ PASS (runner) | Runner `Types: {"video":41}`; trace: fetched 177 → after dedupe 75 → 41 in the 30-day window. Local data has 0 videos because the sandbox can't reach YouTube. |
+| 5 | No excluded sources, no Vanderlei or landmark false positives | ✅ PASS | 0 violations over 1604 items. History is re-filtered every run. |
+| 6 | ≥95 % of the first 60 cards in the UI language | ✅ PASS | lb, de, fr and en are each 60/60. |
+| 7 | No console errors, no 375 px horizontal scroll, light and dark | ✅ PASS | 0 JS errors and 0 failed loads across 16 runs. scrollWidth is 375/375. Background is rgb(247,247,248) light and rgb(18,19,23) dark. |
+| 8 | Hero top story with a real image | ❌ FAIL | The data has no non-expired imageUrl, so the hero renders the text-on-gradient variant. |
+| 9 | Bing items carry real publisher URLs | ❌ FAIL | On runner IPs Bing ignores `format=rss` and returns HTML (`HTTP 200 type=text/html bytes≈140000 rawItems=0`) in all markets. Parsing Bing's HTML would be scraping, which the boundaries rule out. The parser is unit-tested on a fixture. |
+| 10 | CONTRACT.md documents the new fields | ✅ PASS | sourceDomain, enrichedAt, meta.lastTikTokAt, feeds, bingNews, translation env vars |
