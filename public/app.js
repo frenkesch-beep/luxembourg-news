@@ -298,6 +298,23 @@
       .replace(/'/g, "&#039;");
   }
 
+  var LB_UNITS = {
+    minute: ["Minutt", "Minutten"], hour: ["Stonn", "Stonnen"], day: ["Dag", "Deeg"],
+    week: ["Woch", "Woochen"], month: ["Mount", "Méint"], year: ["Joer", "Joer"]
+  };
+
+  function formatAgo(n, unit) {
+    if (state.uiLang === "lb" || typeof Intl === "undefined" || !Intl.RelativeTimeFormat) {
+      var w = LB_UNITS[unit][n === 1 ? 0 : 1];
+      return t().timeAgo.replace("{v}", n + " " + w);
+    }
+    try {
+      return new Intl.RelativeTimeFormat(state.uiLang, { numeric: "always", style: "long" }).format(-n, unit);
+    } catch (e) {
+      return t().timeAgo.replace("{v}", n + " " + unit);
+    }
+  }
+
   function relativeTime(iso, now) {
     var then = new Date(iso).getTime();
     if (isNaN(then)) return "";
@@ -306,20 +323,14 @@
     var sec = Math.round(diffMs / 1000);
     if (sec < 60) return t().justNow;
     var min = Math.round(sec / 60);
-    var v;
-    if (min < 60) v = min + " min";
-    else {
-      var hr = Math.round(min / 60);
-      if (hr < 24) v = hr + " h";
-      else {
-        var day = Math.round(hr / 24);
-        if (day < 7) v = day + " d";
-        else if (day < 30) v = Math.round(day / 7) + " w";
-        else if (day < 365) v = Math.round(day / 30) + " mo";
-        else v = Math.round(day / 365) + " y";
-      }
-    }
-    return t().timeAgo.replace("{v}", v);
+    if (min < 60) return formatAgo(min, "minute");
+    var hr = Math.round(min / 60);
+    if (hr < 24) return formatAgo(hr, "hour");
+    var day = Math.round(hr / 24);
+    if (day < 7) return formatAgo(day, "day");
+    if (day < 30) return formatAgo(Math.round(day / 7), "week");
+    if (day < 365) return formatAgo(Math.round(day / 30), "month");
+    return formatAgo(Math.round(day / 365), "year");
   }
 
   function formatAbsolute(iso) {
@@ -925,6 +936,22 @@
     return h;
   }
 
+  function isTikTokItem(item) {
+    return item.type === "tiktok" || /tiktokcdn\.com/.test(String(item.imageUrl || ""));
+  }
+
+  // False for missing images and for signed TikTok CDN URLs that have expired
+  // (those are never requested).
+  function usableImage(item) {
+    var u = item && item.imageUrl;
+    if (!u || typeof u !== "string") return false;
+    if (/tiktokcdn\.com/.test(u)) {
+      var m = /[?&]x-expires=(\d+)/.exec(u);
+      if (m && Number(m[1]) * 1000 < Date.now()) return false;
+    }
+    return true;
+  }
+
   function buildFallback(item) {
     var box = document.createElement("div");
     box.className = "img-fallback";
@@ -940,7 +967,16 @@
     var row = document.createElement("span");
     row.className = "fb-row";
     var dom = domainFor(item);
-    if (dom) {
+    var glyph = "";
+    if (item.type === "tiktok" || /(^|\.)tiktok\.com$/.test(dom)) glyph = "♪";
+    else if (/(^|\.)(youtube\.com|youtu\.be)$/.test(dom) || item.type === "video") glyph = "▶";
+    if (glyph) {
+      var gl = document.createElement("span");
+      gl.className = "fb-glyph";
+      gl.setAttribute("aria-hidden", "true");
+      gl.textContent = glyph;
+      row.appendChild(gl);
+    } else if (dom) {
       var ico = document.createElement("img");
       ico.className = "fb-icon";
       ico.alt = "";
@@ -960,7 +996,7 @@
   }
 
   // 16:9 image block; on image error the <img> is swapped for the fallback panel.
-  function buildImageBlock(item, eager) {
+  function buildImageBlock(item, eager, onFail) {
     var wrap = document.createElement("div");
     wrap.className = "card-image";
     var img = document.createElement("img");
@@ -970,7 +1006,14 @@
     img.decoding = "async";
     img.referrerPolicy = "no-referrer";
     img.addEventListener("error", function () {
-      if (img.parentNode) img.parentNode.replaceChild(buildFallback(item), img);
+      if (onFail) {
+        onFail();
+        return;
+      }
+      if (img.parentNode) {
+        wrap.classList.add("is-fallback");
+        img.parentNode.replaceChild(buildFallback(item), img);
+      }
     });
     wrap.appendChild(img);
     return wrap;
@@ -978,21 +1021,29 @@
 
   function pickHero() {
     var now = Date.now();
-    var withImg = state.allItems.filter(function (it) {
-      if (!it.imageUrl || it.type === "movie") return false;
+    var recent = function (it) {
       var ts = new Date(it.publishedAt).getTime();
       return !isNaN(ts) && ts <= now + 3600 * 1000;
-    });
-    if (!withImg.length) return null;
+    };
+    var base = state.allItems.filter(function (it) { return it.type !== "movie" && recent(it); });
+    var withImg = base.filter(usableImage);
+    var nonTik = withImg.filter(function (it) { return !isTikTokItem(it); });
+    var pool = nonTik.length ? nonTik : withImg;
+    if (!pool.length) {
+      // Typographic hero: no image candidates at all.
+      pool = base.filter(function (it) { return !isTikTokItem(it); });
+      if (!pool.length) pool = base;
+    }
+    if (!pool.length) return null;
     var top = null;
-    for (var i = 0; i < withImg.length; i++) {
-      if (now - new Date(withImg[i].publishedAt).getTime() <= HERO_WINDOW_MS) {
-        top = withImg[i];
+    for (var i = 0; i < pool.length; i++) {
+      if (now - new Date(pool[i].publishedAt).getTime() <= HERO_WINDOW_MS) {
+        top = pool[i];
         break;
       }
     }
-    if (!top) top = withImg[0];
-    var rest = withImg.filter(function (it) { return it !== top; });
+    if (!top) top = pool[0];
+    var rest = pool.filter(function (it) { return it !== top; });
     var sec = [];
     var usedSources = {};
     usedSources[top.source] = 1;
@@ -1014,9 +1065,16 @@
     art.className = "hero-card " + (isTop ? "hero-top" : "hero-sec");
     art.dataset.id = item.id || "";
 
-    var media = buildImageBlock(item, isTop);
-    media.classList.add("hero-media");
-    art.appendChild(media);
+    if (usableImage(item)) {
+      var media = buildImageBlock(item, isTop, function () {
+        media.remove();
+        art.classList.add("no-media");
+      });
+      media.classList.add("hero-media");
+      art.appendChild(media);
+    } else {
+      art.classList.add("no-media");
+    }
 
     var body = document.createElement("div");
     body.className = "hero-body";
@@ -1193,7 +1251,7 @@
 
     var text = textFor(item);
 
-    if (item.imageUrl) card.appendChild(buildImageBlock(item, false));
+    if (usableImage(item)) card.appendChild(buildImageBlock(item, false));
 
     var meta = document.createElement("div");
     meta.className = "card-meta";

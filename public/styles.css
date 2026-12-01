@@ -1409,3 +1409,59 @@ a {
     position: static;
   }
 }
+
+/* ---- round 2: compact fallbacks, typographic hero ---- */
+.card-image.is-fallback {
+  aspect-ratio: auto;
+  margin: -1.1rem -1.1rem 0.2rem;
+}
+
+.card-image .img-fallback {
+  aspect-ratio: auto;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 0.6rem;
+  padding: 0.45rem 1.1rem;
+  min-height: 2.4rem;
+}
+
+.card-image .img-fallback .fb-flag {
+  font-size: 1.3rem;
+}
+
+.fb-glyph {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.hero-top.no-media {
+  min-height: 0;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(234, 20, 29, 0.55), transparent 55%),
+    linear-gradient(135deg, #0b4f73, #00A2E1 130%);
+}
+
+.hero-top.no-media .hero-body {
+  background: none;
+  padding: 2.2rem 1.6rem 1.8rem;
+}
+
+.hero-top.no-media .hero-title {
+  font-size: clamp(1.5rem, 3.6vw, 2.6rem);
+  line-height: 1.15;
+}
+
+.hero-top.no-media .hero-summary {
+  -webkit-line-clamp: 3;
+  font-size: 1rem;
+}
+
+.hero-sec.no-media .hero-title {
+  -webkit-line-clamp: 5;
+}
+
+@media (max-width: 640px) {
+  .hero-top.no-media .hero-body {
+    padding: 1.4rem 1.1rem 1.2rem;
+  }
+}
