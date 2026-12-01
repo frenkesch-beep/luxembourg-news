@@ -1,0 +1,100 @@
+
+> luxembourg-news@0.1.0 fetch
+> node fetcher/fetch.js
+
+Bing News: disabled (bingNewsEnabled=false) — 0 requests.
+Fetching 61 feeds (concurrency 8) + GDELT queries (sequential)…
+  [gdelt] "(luxembourg OR luxemburg) sourcelang:english" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+  [gdelt] "(luxembourg OR luxemburg) sourcelang:french" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+  [gdelt] "(luxembourg OR luxemburg) sourcelang:german" → HTTP 200 articles=49 kept=1 new=1
+  [gdelt] "(luxembourg OR luxemburg OR luxemburgo) sourcelang:spanish" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+  [gdelt] "(luxembourg OR luxemburg OR luxemburgo) sourcelang:portuguese" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+  [gdelt] "(luxembourg OR luxemburg OR lussemburgo) sourcelang:italian" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+  [gdelt] "(luxembourg OR luxemburg) sourcelang:dutch" → fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))
+  [gdelt] "(luxembourg OR luxemburg OR luksemburg) sourcelang:polish" → fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))
+  [gdelt] "(luxembourg OR luxemburg OR люксембург) sourcelang:russian" → fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))
+  [gdelt] unreachable (3 network failures in a row) — stopped
+
+Enriching link previews…
+
+Translating into site languages (lb, de, fr, en)…
+  gtx: 5 consecutive HTTP 429 — stopping gtx for this run.
+  gtx: 5 consecutive HTTP 429 — stopping gtx for this run.
+
+=== Feed summary ===
+SOURCE                     KEPT   DROPPED  ERROR
+GoogleNews[en/US]          42     58       
+GoogleNews[en/GB]          40     60       
+GoogleNews[fr/FR]          27     73       
+GoogleNews[de/DE]          12     88       
+GoogleNews[es/ES]          87     13       
+GoogleNews[pt/PT]          37     63       
+GoogleNews[it/IT]          48     1        
+GoogleNews[nl/NL]          46     5        
+GoogleNews[pl/PL]          32     11       
+GoogleNews[ru/RU]          42     34       
+GoogleNews[uk/UA]          88     12       
+GoogleNews[tr/TR]          86     9        
+GoogleNews[ar/EG]          23     6        
+GoogleNews[zh/CN]          37     6        
+GoogleNews[zh/TW]          92     8        
+GoogleNews[ja/JP]          39     2        
+GoogleNews[ko/KR]          64     4        
+GoogleNews[hi/IN]          26     25       
+GoogleNews[el/GR]          88     12       
+GoogleNews[sv/SE]          24     9        
+GoogleNews[ro/RO]          69     20       
+GoogleNews[cs/CZ]          70     30       
+Politico Europe            0      10       
+Euronews                   0      50       
+EUobserver                 0      20       
+BBC News Europe            0      23       
+Al Jazeera English         0      25       
+France 24 English          0      24       
+Deutsche Welle (German)    0      79       
+Deutsche Welle (Arabic)    0      50       
+Deutsche Welle (Russian)   0      75       
+Deutsche Welle (Chinese)   0      61       
+Deutsche Welle (Turkish)   0      15       
+Deutsche Welle (Polish)    0      32       
+Deutsche Welle (Ukrainian) 0      40       
+Al Jazeera Arabic          0      25       
+RFI (French)               0      30       
+Le Monde International     0      20       
+ANSA                       0      29       
+NOS                        0      20       
+El País                    0      154      
+Yonhap News Agency         0      120      
+YouTube[en]                11     9        
+YouTube[fr]                7      13       
+YouTube[de]                7      13       
+YouTube[es]                8      12       
+YouTube[pt]                0      20       
+YouTube[it]                7      13       
+YouTube[nl]                8      15       
+YouTube[ru]                13     7        
+YouTube[ar]                8      12       
+YouTube[zh]                4      16       
+YouTube[ja]                9      11       
+YouTube[en/plain]          15     0        
+YouTube[en/travel]         6      0        
+YouTube[de/plain]          15     0        
+YouTube[es/plain]          15     0        
+YouTube[pl]                15     0        
+YouTube[tr]                15     0        
+YouTube[ko]                15     0        
+QuoDB movies               118    82       
+GDELT                      1      48       ERR: 8/20 queries failed (unreachable — stopped)
+
+=== Output ===
+Total items: 1618  (history items removed by exclusion/false-positive filters: 0)
+Languages (20): {"ru":90,"ko":51,"de":119,"fr":161,"el":68,"tr":47,"es":122,"ar":42,"nl":31,"pt":46,"ro":77,"zh":130,"en":400,"it":72,"ja":24,"pl":69,"cs":13,"sv":10,"uk":38,"hi":8}
+Types: {"article":1447,"video":53,"movie":118}
+Last 7 days: 523 items — image 4%, summary 4%, sourceDomain 59%
+Feeds with errors: 1/62
+GDELT: 49 fetched, kept 1, with image 1 (in output 1, with summary 1; 123 s)
+Videos: fetched 85 → after filters 178 → after dedupe 85 → in output 53; dropped at fetch by reason {"excludedChannel":123,"luxHandle":8,"keyword":10}
+Repairs: 0 TikTok language labels fixed, 0 expired signed image URLs dropped
+Link previews: 2/2 candidates fetched — +1 images, +1 summaries, 0 failed
+Translations [gtx]: 0 new (gtx 0; 6 requests, 0 failed, gtx rate-limited, 400 deferred) — 1508/1618 items fully translated
+Done in 134.4 s.
