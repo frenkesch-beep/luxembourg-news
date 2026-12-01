@@ -1,6 +1,229 @@
 {
-  "generatedAt": "2026-12-01T14:23:59.325Z",
-  "meta": {},
+  "generatedAt": "2026-12-01T14:37:32.035Z",
+  "meta": {
+    "publisherFeeds": {
+      "site:https://www.welt.de/themen/luxemburg/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:50.027Z"
+      },
+      "site:https://www.sudinfo.be/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:51.201Z"
+      },
+      "site:https://www.swr.de/swraktuell/rheinland-pfalz/": {
+        "feed": "https://www.swr.de/~rss/swraktuell/rheinland-pfalz/index.xml",
+        "checkedAt": "2026-12-01T14:35:51.375Z"
+      },
+      "site:https://www.blick.ch/themen/luxemburg": {
+        "feed": "https://www.blick.ch/rss",
+        "checkedAt": "2026-12-01T14:35:50.032Z"
+      },
+      "site:https://www.ipe.com/": {
+        "feed": "https://www.ipe.com/8126.rss",
+        "checkedAt": "2026-12-01T14:35:51.942Z"
+      },
+      "site:https://www.fnlondon.com/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:52.708Z"
+      },
+      "site:https://www.space.com/": {
+        "feed": "https://www.space.com/feeds.xml",
+        "checkedAt": "2026-12-01T14:35:53.054Z"
+      },
+      "site:https://www.lokalo.de/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:51.596Z"
+      },
+      "site:https://europeanspaceflight.com/": {
+        "feed": "https://europeanspaceflight.com/feed/",
+        "checkedAt": "2026-12-01T14:35:53.367Z"
+      },
+      "site:https://www.cyclingnews.com/": {
+        "feed": "https://www.cyclingnews.com/feeds.xml",
+        "checkedAt": "2026-12-01T14:35:53.778Z"
+      },
+      "site:https://www.sr.de/sr/home/nachrichten/index.html": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:51.259Z"
+      },
+      "site:https://www.privateequityinternational.com/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:52.684Z"
+      },
+      "site:https://citywire.com/selector": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:52.640Z"
+      },
+      "site:https://www.lusojornal.com/": {
+        "feed": "https://lusojornal.com/feed/",
+        "checkedAt": "2026-12-01T14:35:51.636Z"
+      },
+      "site:https://www.scmp.com/news/world/europe": {
+        "feed": "https://www.scmp.com/rss/322263/feed",
+        "checkedAt": "2026-12-01T14:35:54.395Z"
+      },
+      "site:https://www.investmentweek.co.uk/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:51.973Z"
+      },
+      "site:https://www.globalcustodian.com/": {
+        "feed": "https://www.globalcustodian.com/feed",
+        "checkedAt": "2026-12-01T14:35:53.013Z"
+      },
+      "site:https://france3-regions.francetvinfo.fr/grand-est/": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:35:50.486Z"
+      },
+      "fr.euronews.com": {
+        "feed": "https://fr.euronews.com/rss",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "informat.ro": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "aboutamazon.eu": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "info-lux.com": {
+        "feed": "https://www.info-lux.com/feed/",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "invest.cnyes.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "fupa.net": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "yeeyi.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "actu.fr": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "alphanews.live": {
+        "feed": "https://www.alphanews.live/feed",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "vietnam.vn": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "republicain-lorrain.fr": {
+        "feed": "https://www.republicain-lorrain.fr/rss",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "bomdia.eu": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "news.ro": {
+        "feed": "https://www.news.ro/rss",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "qiumiwu.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "lorfm.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "ansa.it": {
+        "feed": "https://www.ansa.it/rss.xml",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "letemps.ch": {
+        "feed": "https://www.letemps.ch/feed",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "m.dongqiudi.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "m.sohu.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "volksfreund.de": {
+        "feed": "https://www.volksfreund.de/feed.rss",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "twaslnews1.twaslnews.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "logos-pres.md": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "trumedia.ro": {
+        "feed": "https://trumedia.ro/feed/",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "ant1live.com": {
+        "feed": "https://www.ant1live.com/rss.xml",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "hao.cnyes.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "foro3d.com": {
+        "feed": "https://foro3d.com/rss.xml",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "table.media": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "lavenir.net": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "cugetliber.ro": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "abc7ny.com": {
+        "feed": "https://abc7ny.com/feed/",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "sport.interia.pl": {
+        "feed": "https://sport.interia.pl/feed",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "kerkida.net": {
+        "feed": "https://www.kerkida.net/rss.xml",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "tuttocampo.it": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "podkarpackizpn.pl": {
+        "feed": "https://podkarpackizpn.pl/feed/",
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "futbolme.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "feng.ifeng.com": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      },
+      "finance.sina.cn": {
+        "feed": null,
+        "checkedAt": "2026-12-01T14:36:20.633Z"
+      }
+    }
+  },
   "items": [
     {
       "id": "50f76ca2a1ddcb9a29340b045cc34ba3b8eaf441",
@@ -159,19 +382,20 @@
     {
       "id": "5f403ba96c364eec813ccf110c630adc10cae3b7",
       "title": "Clean Something For Nothing : l’appli née au Luxembourg qui compte chaque sac de déchets ramassé",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV1d1MHdvdXl2LWg4azJvbndURzdwRlF1MTlVREIwN0gyeHlKNEJsT252ODB1TnhheEozLVZYd2VXVDk4bk0teE9OaUdRZjIzNWxMVlZjbHpQQVZFNXBwbEJvaE5NcHlPaGVhdkIyU3VRLVI2aWtJSzk0OHpHU0dETDlnb3BJR01zTmJDdnIxQ1IwX2lMSVVpRGJqZzVRUnE0VE0yX0o1czBJeVVpQmhxVS1oSWs1UC0xR3dVWlVPY0pYTERCa3BZYW56ZTBBYUkxc1A0VTJjTE4?oc=5",
+      "url": "https://www.info-lux.com/csfn-clean-something-for-nothing-application-luxembourg/pays/luxembourg-belgique/canton-luxembourg/luxembourg-ville/",
       "source": "Info-lux.com",
       "sourceCountry": "",
       "sourceDomain": "info-lux.com",
       "type": "article",
       "lang": "fr",
       "publishedAt": "2026-12-01T12:45:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Contenue > Info-lux.com > CSFN, née au Luxembourg en 2018, a lancé une appli gratuite qui enregistre chaque nettoyage de la nature : 9 127 nettoyages, 86 pays et un programme Pick N’ Plant. L’article Clean Something For Nothing : l’appli née au Luxembourg qui compte chaque sac de déchets ramassé es…",
+      "imageUrl": "https://www.info-lux.com/wp-content/uploads/2026/11/csfn-cleanup-day-luxembourg-benevoles.webp",
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {},
+      "enrichedAt": "2026-12-01T14:37:21.584Z"
     },
     {
       "id": "bf0553a5ca2dc7abf70ee5b22e3c758ba0eaa2aa",
@@ -1092,6 +1316,23 @@
       "translations": {}
     },
     {
+      "id": "1b2a94adaf79559418824997d19a900a855d2cf7",
+      "title": "tabela wszech czasó luksemburg",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5IcEpQaUJneWhXQ0pkeG5ySlprQzk2Y2xZRFhreDctUjlxRVUzSHppOTladE5lZU1TQzdSTU9tZVA?oc=5",
+      "source": "Retro Futbol",
+      "sourceCountry": "",
+      "sourceDomain": "rfbl.pl",
+      "type": "article",
+      "lang": "pl",
+      "publishedAt": "2026-11-30T21:46:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "f5d3b8001cc12fac867ab3aaa314606fd078b0fd",
       "title": "Türkiye , Lüksemburgda DSRB kuruluş anlaşması ile finans diyalog muhtırasını imzaladı",
       "url": "https://www.haberler.com/ekonomi/turkiye-luksemburg-da-dsrb-kurulus-anlasmasi-ile-20478019-haberi/",
@@ -1409,6 +1650,23 @@
         }
       },
       "sourceDomain": "retailnews.asia"
+    },
+    {
+      "id": "bcd5a86ab6fbb0fab2728e610327091fc91ec6fa",
+      "title": "Τράπεζα Άμυνας, Ασφάλειας και Ανθεκτικότητας: Ελλάδα και Τουρκία ανάμεσα στα εννέα ιδρυτικά μέλη – Υπογραφή στο Λουξεμβούργο",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVAwUHE3ejlGamp2cWpEYzJlalhfZlFQVkhOLVVIX3dNOW1COVBuVWlQN015OVI1TGl2RjJFZXlsbkRabDNZOERBbVJyaEg3WW4yMUlfc2t2VW5QRWJNc05LVnJIT1JrV3ppZDNwTFZhdmdmaVN6UU5HRW04WlBpbkFDRmY3NzNUN2hsa3N6bV8welBKSnBVMlMwRUVVdTNPcGxTUFFqY2RQc2tMcjNEMGZLelo?oc=5",
+      "source": "Nemesis HD",
+      "sourceCountry": "",
+      "sourceDomain": "nemesishd.gr",
+      "type": "article",
+      "lang": "el",
+      "publishedAt": "2026-11-30T18:20:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "23f5be759a5c39d8ca0b5a506c149b2e71ce126c",
@@ -1868,31 +2126,18 @@
     {
       "id": "4ff4db8332de997cdfe75279f0c1940730a235ae",
       "title": "Germany, Luxembourg condemn attack on journalists in West Bank",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjA0eGtrcTdCcGs3TFNYNE5mcjRHb2RXNWZhMzRYcEFMdTZFRUJpU3NNZm5nWVgzUnJPVWFLR01OOFRUSC1GUWtwUVd6ZWc1Ry1BbWw4eVNkSzRPT1ZwQXMyT0JhVmNYRjRrbFlNcnJYZFJvemh1bXNjOUdZclFEZ3hKUXdQenpKT25MblpzVDdvTUI3Z3M4SWo0aURvQlp0OTlnY3pXN0w3VWV5MGlJcmR4VUkteUluYnhiQ3Nn?oc=5",
+      "url": "https://www.thehindu.com/news/international/germany-luxembourg-condemn-attack-on-journalists-in-west-bank/article71762289.ece",
       "source": "Free Malaysia Today",
       "sourceCountry": "",
       "type": "article",
       "lang": "en",
       "publishedAt": "2026-11-30T14:43:04.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "The incident took attack place as the journalists visited a school northwest of Jericho, Der Spiegel reported",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/2efcob/article71762413.ece/alternates/LANDSCAPE_1200/YE_Global_Best_of_2_26_Photo_Gallery__3257.jpg",
       "topics": [
         "finance"
       ],
-      "translations": {
-        "lb": {
-          "title": "Däitschland, Lëtzebuerg veruerteelen Attack op Journalisten op der Westbank",
-          "summary": ""
-        },
-        "de": {
-          "title": "Deutschland und Luxemburg verurteilen Angriff auf Journalisten im Westjordanland",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'Allemagne et le Luxembourg condamnent l'attaque contre des journalistes en Cisjordanie",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "thehindu.com"
     },
     {
@@ -1930,6 +2175,40 @@
       "sourceDomain": "trumedia.ro"
     },
     {
+      "id": "e86b29089b0029c6071d329b75c82c93fdee8f53",
+      "title": "Plus-value immobilière au Luxembourg : la règle des cinq ans",
+      "url": "https://www.youtube.com/watch?v=0QODfTIwYCs",
+      "source": "Ayrton B. SIlva",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "fr",
+      "publishedAt": "2026-11-30T14:35:55.650Z",
+      "summary": "Le guide et le calcul : https://estimation-luxembourg.lu/actualites/plus-value-immobiliere-luxembourg-regle-des-cinq-ans/ ...",
+      "imageUrl": "https://i.ytimg.com/vi/0QODfTIwYCs/hq2.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "98f6d8886fb65a64b33c540b3b43e3f60986e360",
+      "title": "Vendre un bien loué au Luxembourg : ce que devient le bail",
+      "url": "https://www.youtube.com/watch?v=I4f-a9IEYbs",
+      "source": "Ayrton B. SIlva",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "fr",
+      "publishedAt": "2026-11-30T14:35:55.650Z",
+      "summary": "Le guide complet : https://estimation-luxembourg.lu/actualites/vendre-bien-loue-luxembourg-locataire/ La vente ne met pas fin au ...",
+      "imageUrl": "https://i.ytimg.com/vi/I4f-a9IEYbs/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgB3gOAAtYGigIMCAAQARhZIGEoZTAP&rs=AOn4CLBDjcTYJEwrY38fn4AW838sNUM5EQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "1693e4a24ee68fbb6ddc1471e61b89078c2cc50c",
       "title": "Le marché de Noël d'une ville allemande fermé temporairement après une possible menace : un homme arrêté",
       "url": "https://www.lalibre.be/international/europe/2026/11/30/le-marche-de-noel-dune-ville-allemande-ferme-apres-une-possible-menace-les-autorites-deployees-sur-place-FB4FX2XZYRG2XIWC6KJ6PCO7CU/",
@@ -1941,6 +2220,23 @@
       "publishedAt": "2026-11-30T14:29:06.000Z",
       "summary": "Le marché de Noël de la ville allemande de Trèves, à la frontière avec le Luxembourg, a été fermé ce lundi. Déployée en nombre, la police a finalement arrêté un homme. ...",
       "imageUrl": "https://www.lalibre.be/resizer/v2/4TV7BDQUYZFB5NLVEBNXJWGBBE.jpg?auth=19c33a3ac397c782748e3307c2d25a8cfa2161e5e21ae192cbd4c0a5c7658dcc&smart=true&width=1200&height=800",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "c7947a19ceb91d89b546fb307650241962eb5364",
+      "title": "Εννέα χώρες στο Λουξεμβούργο στήνουν ταμείο 100 δισ. για αμυντικά έργα, με ελληνική μετοχική συμμετοχή",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1ZnajBEcFFaMnFNTHpVUEdtS0kxcDA5SVQ2MGhKcFBmMUZZbTZ4OTc3X190VElMcWZPSkhNcVZQWVprNG8wOE9DbUVlVktPb3NuM3dKbU9LWnlDVzhWRUdxSndhQnZVVkVSaDNVYjFjcVRQUDEtbGZPdHNWSWFoRV9waTg3UHdjcHZub291bUhnUFVLVnlZUmlpeDB4a2h2ZFQzOHBhVkZHcGhvZmkzQ0YtbVBTVEhBX0VZeTY2azVIN1I3ZnRIX1l0MlBPbDVN?oc=5",
+      "source": "Fpress.gr",
+      "sourceCountry": "",
+      "sourceDomain": "fpress.gr",
+      "type": "article",
+      "lang": "el",
+      "publishedAt": "2026-11-30T14:04:55.000Z",
+      "summary": "",
+      "imageUrl": null,
       "topics": [
         "other"
       ],
@@ -2213,35 +2509,18 @@
     {
       "id": "ea0952cc6d4bd5ae0d55ec7ebc0ea2f26e420c02",
       "title": "Polak w reprezentacji Luksemburga na turnieju na Podkarpaciu. Krzysztof Szcześniak: Pierwszy raz śpiewałem dwa hymny",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbldoTFZKVEkzSlJxZEdndDI1NHM5clU4VDZfZmZ4UnRSQk1lSVRjYWRLWGx6UEI2dW0tVEZ4Y01IQkdUb2pMVmYxNk8waGNMVkpOTWxzTWlnazBXS1F3Sl9FaEozNnhtSFBoYm9NdWdULWpaQXBHOGpwRjV3TU9ocFhuNnJ1S0MyRnNDQ0diWEg3M19fWHFHcjJkdWNQYkhXejJQeVZvdU53c19PQnVPMXUxWVozeGt1b2tsWmd3SXROQ2k5VXZxSmpkaktpTExsTmpzQUprTWk?oc=5",
+      "url": "https://podkarpackizpn.pl/polak-w-reprezentacji-luksemburga-na-turnieju-na-podkarpaciu-krzysztof-szczesniak-pierwszy-raz-spiewalem-dwa-hymny/?utm_source=rss&utm_medium=rss&utm_campaign=polak-w-reprezentacji-luksemburga-na-turnieju-na-podkarpaciu-krzysztof-szczesniak-pierwszy-raz-spiewalem-dwa-hymny",
       "source": "Podkarpacki Związek Piłki Nożnej",
       "sourceCountry": "",
       "type": "article",
       "lang": "pl",
       "publishedAt": "2026-11-30T13:20:56.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Ponad 35 lat temu wyjechał z Polski w poszukiwaniu lepszego życia. Dziś pracuje jako trener bramkarzy reprezentacji Luksemburga U-19. Do Polski przyjechał na turniej kwalifikacyjny Mistrzostw Europy, gdzie zagrała m.in. kadra Luksemburga i Polski. Krzysztof Szcześniak opowiada o piłkarskich początk…",
+      "imageUrl": "https://podkarpackizpn.pl/wp-content/uploads/2026/11/910232952_1470897078539497_8818960790811952587_n-1024x1024.jpeg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "E Pol an der Lëtzebuerger Nationalequipe um Tournoi zu Podkarpacie. Krzysztof Szcześniak: Ech hunn fir d'éischte Kéier zwee Hymne gesongen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Un Polonais dans l'équipe nationale luxembourgeoise au tournoi de Podkarpacie. Krzysztof Szcześniak : J'ai chanté deux hymnes pour la première fois",
-          "summary": ""
-        },
-        "en": {
-          "title": "A Pole in the Luxembourg national team at the tournament in Podkarpacie. Krzysztof Szcześniak: I sang two hymns for the first time",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ein Pole in der luxemburgischen Nationalmannschaft beim Turnier in Podkarpacie. Krzysztof Szcześniak: Ich habe zum ersten Mal zwei Kirchenlieder gesungen",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "podkarpackizpn.pl"
     },
     {
@@ -2454,6 +2733,23 @@
       "sourceDomain": "news.am"
     },
     {
+      "id": "7c8632eab5a35746a8541da61bac686565fc85c4",
+      "title": "ÖPNV in Luxemburg: Vom verspotteten „Stummelstück“ zum Massenverkehrsmittel - Luxtram soll auf 44 Kilometer wachsen",
+      "url": "https://www.volksfreund.de/region/luxemburg/luxemburgs-tram-steht-ein-weiterer-rasanter-ausbau-bevor_aid-159057371",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-30T11:56:00.000Z",
+      "summary": "Die Bestellliste im EU-Amtsblatt lässt einiges erahnen: Luxemburgs Prestige-Objekt Luxtram steht ein massiver Ausbau bevor. Wie die kostenfreie Straßenbahn weiter wachsen soll.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/9/6/9/5/6/7/tok_559a5e0e3f70a2af7549263c41f5a990/w950_h950_x1234_y1415_IMG_3819-0b91ae5aaafe130d.jpeg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "7155169cba9e5edc26b869f3b08cd608ae27abc8",
       "title": "Εθνική Γυναικών: Νίκησε με 3-2 το Λουξεμβούργο στο δεύτερο φιλικό",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdm9RWlFvYjVuQkpXRmFyTV9ldU5YaURMNGVtcTB5NWZ4aFZ5R1EwX1M4eUR3NmNuVG1rRkZWVEx2YXJqM1lmTFJsd0RlWnRQcHpVLVJ5dm9fNnR0b2hoaldHU0N2YXpVbW01ZmtlaHVYbm9pUWZGaEY1VUM0ZlZGa0RkUjlLM1dzTTNmdWRyT20wNWxhMmFqNWlQdFQ4MjhVX3FkUlBiMFMxY0ZK?oc=5",
@@ -2516,6 +2812,23 @@
         }
       },
       "sourceDomain": "laprovence.com"
+    },
+    {
+      "id": "dd0bb4edfda9c16f5e5d583b3a4b43210f486579",
+      "title": "Τρία δισ. ευρώ για αντιαεροπορική και αντιβαλλιστική άμυνα υλοποιεί το Λουξεμβούργο – Υποψήφιο το SAMP/T NG",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcnRLMjViWmYzVS1KcWJRVXNWWGZmMl9ac0RubTlERnVVRGJ1cEZwVnBicUFhT21IV2Z4aHZpWDQzOGlRVFhJMk1yT1M4allrY2d4NEFhdlkxb1Q5Z1FjQWxGbVNHZWhZT0FaRGhaUEI4aGdxLTVGQ210cVNub2c0Q1gzTlh3UUhpc1ZKZ3RaTTdfNjZQQkpCQU8zTHV1Zm0yaGdGSEdvRkdjNHNOdkhNYWtYNnhsX2tkTWtyY3VhZThyWW9pSm9jcg?oc=5",
+      "source": "ΠΤΗΣΗ",
+      "sourceCountry": "",
+      "sourceDomain": "flight.com.gr",
+      "type": "article",
+      "lang": "el",
+      "publishedAt": "2026-11-30T11:33:27.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "05cea63d600875212a6951e6bc245f2d7d90429d",
@@ -2613,6 +2926,23 @@
         }
       },
       "sourceDomain": "qiumiwu.com"
+    },
+    {
+      "id": "1a0f33f15592411b789b40af14be1b291cb6ea56",
+      "title": "Musikszene trauert: Bekannt aus „The Voice of Germany“: Sänger Isaac Roosevelt ist tot",
+      "url": "https://www.volksfreund.de/region/kultur/bekannt-aus-the-voice-isaac-roosevelt-ist-tot_aid-159235585",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "summary": "Wie seine ehemalige Band mitteilt, starb der Sänger der luxemburgischen Formation Funky P kürzlich.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/0/2/8/1/8/5/3/tok_96b6949224bf86c988fff5e8ef4cf111/w950_h950_x1796_y1197_gr33uph8q_gr33uph8q.1-97c3ee37ec887269.jpg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "1316010a5073734d7b98f16bb3ee269096563ac7",
@@ -2747,32 +3077,20 @@
     {
       "id": "ad6ee037e837b2bed94fb161d0e16e22454cb309",
       "title": "Luxembourg-Ville s’illumine pour Noël : les Winterlights en 88 photos",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeW9TcEF4dXZ3YmFBN1hhU2lpRkU2RzZkSXdpNWZiM290aURzYkRVUUdXVGVlUGpVWTU2OVc1SXZYNkw2RzBRYm9zTXA1TnF0dlZHTUhfTlpTOGprNjNmZ01FWWZneWpOMk44ajZtN3d0Nm12QWNZVHhrVjdZZ3huMWozNmJqdzE3eWhMRmpIM0o5TWltNEE3NHoyX0w2ZVRwTWs3S3RNd2ZnbzRYSE1Bb3dyTEM3UVJxcG03QnZQSFVIcThNejZ6YXRPZWgxZlN6bHBld0JhTFYtZw?oc=5",
+      "url": "https://www.info-lux.com/winterlights-luxembourg-ville-noel-2026-reportage-photos/pays/luxembourg-belgique/canton-luxembourg/luxembourg-ville/",
       "source": "Info-lux.com",
       "sourceCountry": "",
       "type": "article",
       "lang": "fr",
       "publishedAt": "2026-11-30T09:26:41.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Contenue > Info-lux.com > Reportage en 88 photos aux Winterlights de Luxembourg-Ville, le 26 novembre 2026 : grande roue, carrousel, sapin, chalets, gaufres et douceurs. L’article Luxembourg-Ville s’illumine pour Noël : les Winterlights en 88 photos est apparu en premier sur info-lux.com.",
+      "imageUrl": "https://www.info-lux.com/wp-content/uploads/2026/11/winterlights-luxembourg-ville-grande-roue-sapin-banniere.webp",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "D'Stad Lëtzebuerg beliicht fir Chrëschtdag: Winterlights an 88 Fotoen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg City lights up for Christmas: Winterlights in 88 photos",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg-Stadt erstrahlt zu Weihnachten: Winterlichter in 88 Fotos",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "info-lux.com"
+      "translations": {},
+      "sourceDomain": "info-lux.com",
+      "enrichedAt": "2026-12-01T14:37:21.584Z"
     },
     {
       "id": "851d681233894bc632117b4291b6d14923186d21",
@@ -4000,6 +4318,23 @@
       "translations": {}
     },
     {
+      "id": "bbec0fcf5056a8962aa589344db441603d788d8e",
+      "title": "Interview avec Stacey Feinberg, Ambassadrice des États-Unis au Luxembourg",
+      "url": "https://www.youtube.com/watch?v=7_UA9ZYvrcg",
+      "source": "360Crossmedia",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-11-29T14:35:57.022Z",
+      "summary": "Interview avec Stacey Feinberg, Ambassadrice des États-Unis au Luxembourg L'Ambassadrice aborde les menaces liées à la ...",
+      "imageUrl": "https://i.ytimg.com/vi/7_UA9ZYvrcg/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIFIoRTAP&rs=AOn4CLAayEte5-o2vjnlIymn2X96ewxKcQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "b31c3762c4328368f7623866937ba56a35f250f0",
       "title": "L'ES Chatillon se balade en provinciale 3 série A (Luxembourg) face à la R Ecl Sp Signeulx 5 à 0",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQm5QdXBEeWJBamVZZVRxaWc0YkFoLVU0ejczWGNEcGRISGtWT3B6UmZYYWlYT0l4bVc3bHVES0xfTFlGampyR3FENlFydDd2R3EzdXVlUnQwZkx3MDFkTUptc0RBVVI2UndJcGZ3THJwQld3MDFnd2dVTl9xa0NQV1A2QUJia1cxdEJTRnctSXdZVHRVMGhjZGJ3a2Zjb2x5VUUza2N6T0MxQ1RLNlZGOEdmckIyd19RN3ZKNmI1Z2FWT2xm?oc=5",
@@ -4168,7 +4503,8 @@
           "title": "Des timbres que vous pouvez décorer de vos propres mains sont sortis pour la première fois au Luxembourg.",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "zib.com.ua"
     },
     {
       "id": "266f6606a5a4143d94b3b230a0566b6697660620",
@@ -4354,7 +4690,8 @@
           "title": "(K15) Chypre - Luxembourg 1-0 (Arrêt - Photo)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "kerkida.net"
     },
     {
       "id": "776f0564c159ee9bd8f5f0773caf135b4b23654f",
@@ -4809,31 +5146,18 @@
     {
       "id": "09cad6e7edd058a6700fd9fa7e2b283ab1e165e8",
       "title": "Spritpreise gestiegen: Diesel in Luxemburg um 36,6 Prozent teurer – trotz staatlich gedeckeltem Preis",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUVnQ1dyb3hhVk9nM0lFdDlqZm9wWkVZWFVlTkNWZ3R5amNCOU5wZWM5aXZhQmpkYVo5eUpQV1NqTVhnTlAtMTVCLTA4NTVZdHBqblRaUmp3cktQd0VPcWR5RWRSdnBXNjN5bDJxQW5tOW1zSFhaUFB5djk3cG1FN1ZSQlV5bnB3OFhMQkhmeFZBa09NaEN6MTNra21QREc1dzFjUXFSNWJlZw?oc=5",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/diesel-in-luxemburg-um-36-6-prozent-teurer_aid-159040831",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-29T11:15:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Im Nachbarland kostet Sprit an jeder Tankstelle nahezu gleich viel. Trotzdem stiegen die Preise binnen eines Jahres deutlich an. Warum das Luxemburger Modell Schwächen hat.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/9/2/5/0/4/7/tok_c20614460d59fdb95412fc78b717fb17/w950_h950_x1500_y972_DPA_bfunk_dpa_5FA33C001CBC9533-58ac8ca072368200.jpg",
       "topics": [
         "travel"
       ],
-      "translations": {
-        "lb": {
-          "title": "D'Präisser sinn an d'Luucht gaangen: Den Diesel gëtt zu Lëtzebuerg 36,6 Prozent méi deier - obwuel de Präis vun der Regierung agespaart gëtt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Fuel prices have risen: diesel in Luxembourg is 36.6 percent more expensive – despite the price being capped by the government",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Les prix des carburants ont augmenté : le diesel est 36,6 pour cent plus cher au Luxembourg – malgré un prix plafonné par le gouvernement",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -5338,7 +5662,8 @@
           "title": "Luxemburg U18 - Mazedonien U18",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sport.interia.pl"
     },
     {
       "id": "8bd313b47200fdb9aee6b9cb2f116baa443ecc12",
@@ -5671,6 +5996,23 @@
       }
     },
     {
+      "id": "ce8a6cac762ff236c2f4963b5e05aa20a2a1880a",
+      "title": "France and seven other countries call for Palestinian elections in early 2027",
+      "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+      "source": "France 24 – Luxembourg tag (EN)",
+      "sourceCountry": "FR",
+      "sourceDomain": "france24.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:04:16.000Z",
+      "summary": "France and seven other countries including the UK and Canada on Saturday urged the Palestinian Authority to hold its delayed parliamentary and presidential votes by the end of March 2027. They criticised ⁠⁠Palestinian president Mahmoud Abbas's move to push both back to September and made their cont…",
+      "imageUrl": "https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg",
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
       "id": "c64494c9c598de5a432d54bf616e81cc65123cdf",
       "title": "Люксембург до 19 (Ж) — Эстония до 19: прогнозы 29 ноября 2026",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFVGT2J6dmJpbmdaWnBRSi00dElod3ZBRHdvT3FCVU1qaTdjaHR2c1NxWkNQU21VMEJBWWN1NkJDTkNKcFNUc2xDc0tNczI5YWd5b3JZOTY4OUE5R0dPNFhuY2FfYTlFUldhMHZ1cUtVODR3UGhRXzVmU2MwTERYQQ?oc=5",
@@ -6001,6 +6343,41 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "351dc27b0c9d4a011c227e25072850d889d0199a",
+      "title": "ルクセンブルクは昔4倍の大きさだった！？🤯かつて国はどれほど広大だったのか パート15",
+      "url": "https://www.youtube.com/watch?v=hBEbWlCyz5c",
+      "source": "Tiny History",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-11-28T14:35:57.022Z",
+      "summary": "スーダンは、2011年に南スーダンが分離する前は現在の1.3倍の広さでした。ハイチはかつてイスパニョーラ島全体を支配していました。そしてルクセンブルクは ...",
+      "imageUrl": "https://i.ytimg.com/vi/hBEbWlCyz5c/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhQIGUoHDAP&rs=AOn4CLA7KDjSJD4Q34HT-YvE-FcGQS-IGw",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "4863cf6aa05f1df0e1200b8172877b684191764c",
+      "title": "Why do the French invest their savings in Luxembourg?",
+      "url": "https://www.youtube.com/watch?v=9dFCseAL0c0",
+      "source": "Meilleurtaux Placement",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-11-28T14:35:57.022Z",
+      "summary": "What happens if your insurer goes bankrupt? The sales director of La Mondiale Europartner compares France and Luxembourg: off ...",
+      "imageUrl": "https://i.ytimg.com/vi/9dFCseAL0c0/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIFQoPjAP&rs=AOn4CLAQcnm608U3A7z0mYuIiRGi2bQ6hw",
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "7d658449e857216297dd69c3f4ec079ef5c04067",
@@ -6424,7 +6801,8 @@
           "title": "Prix et données commerciales du fromage cottage luxembourgeois | Aperçu du marché 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "6e61ae3880c65e25f7f49b2e19e9628acaa4f71a",
@@ -6487,6 +6865,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "b3b252ecf8e83993b6bc7b0286554297a5518df7",
+      "title": "Tankrabatt endet: Silvester-Schock an der Zapfsäule? Was Trierer Autofahrer ab Neujahr erwartet",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/trier-was-autofahrer-ab-neujahr-erwartet_aid-159100011",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-28T09:12:20.000Z",
+      "summary": "Ab Januar droht ein Aufschlag von mindestens 17 Cent je Liter. Warum ausgerechnet die Mittagsstunde zur Falle wird und was der geplante Spritpreisdeckel nach Luxemburger Vorbild bringt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/0/0/3/5/6/4/5/tok_11a872fcc81711ec7706ff429ebdb312/w950_h950_x1791_y1085_q4vbryxpkd-v4-ax-ms6144-c19cc0f42f2f1a28.jpeg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "6ac624875e57dcb6b2d7a58da2fbcede20a1e56e",
@@ -7234,7 +7629,8 @@
           "title": "Eugène Debs sur l'assassinat de Luxemburg et de Liebknecht et l'exemple des bolcheviks",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "wsws.org"
     },
     {
       "id": "3f8c9c92259214cff91a7d3190a9d853864d3430",
@@ -7359,6 +7755,23 @@
         }
       },
       "sourceDomain": "aboutamazon.eu"
+    },
+    {
+      "id": "33d3305e126702fa2feb2b9603710885c97e3b8c",
+      "title": "Tanken im Nachbarland: Spritpreise in Luxemburg – Diesel wird teurer",
+      "url": "https://www.volksfreund.de/region/luxemburg/spritpreise-in-luxemburg-diesel-wird-teurer_aid-78116137",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-27T17:01:00.000Z",
+      "summary": "Welche Spritpreise gelten an den Tankstellen in Luxemburg? Hier finden Sie die aktuelle Übersicht für Super 95, Super 98 und Diesel. Die Maximalpreise werden staatlich festgelegt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/1/4/5/4/1/5/6/8/3/tok_3a81e75be9f9eec575d3f2a2ca174d78/w950_h950_x1064_y1246_x3gnbislua-v7-ax-ms6144-9a31a742c2d14875.jpeg",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
     },
     {
       "id": "25148496d46e0cf145760dc8453f2daa90360226",
@@ -7875,7 +8288,8 @@
           "title": "Equipe nationale féminine/Nul avec le Luxembourg (instantanés)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "kerkida.net"
     },
     {
       "id": "6fcfced7a8a7ee6dfd604ebe843d70d3a10f8386",
@@ -7908,7 +8322,8 @@
           "title": "Le match amical entre notre équipe nationale et le Luxembourg était à égalité 2-2",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "protathlima.cyprustimes.com"
     },
     {
       "id": "967defb04286c3e8dff031d7b883e507dfdb6286",
@@ -8948,7 +9363,8 @@
           "title": "L'équipe nationale féminine contre le Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "protathlima.cyprustimes.com"
     },
     {
       "id": "46ed8883142f7c1996f8450bb5c9ea4dee53fdaf",
@@ -9174,6 +9590,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "00a52208ea8e83115b862a0c0176611a70663d5c",
+      "title": "Von Parkplätzen bis Standorten: Weststrecke Trier: Die wichtigsten Fragen und Antworten",
+      "url": "https://www.volksfreund.de/region/trier-trierer-land/haltestellen-der-weststrecke-trier-wo-wie-erreichbar-welche-parkplaetze_aid-123799169",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-27T05:00:00.000Z",
+      "summary": "Seit März 2025 können Zugreisende die reaktivierte Bahnlinie im Westen Triers nutzen. Hier gibt es die Übersicht für Pendler mit den wichtigsten Infos zur Strecke.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/2/3/2/2/6/9/1/9/tok_55ec5efc8dc302c63a19a192e73749fb/w950_h950_x1796_y1347_IMG_0408-c7913b846651b4f7.JPG",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
     },
     {
       "id": "fa4cf332aa236c7a0254a5495d01cfa0620780b9",
@@ -9471,6 +9904,23 @@
       "sourceDomain": "ansa.it"
     },
     {
+      "id": "a2f31ba4a12d8302af8818561e96e7608dff8d91",
+      "title": "Grecja - luksemburg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmZ4YlQ2Z1BPXzRIR3dnUktqdTdZS1U0aHhFSEh2eHcwNlY5OTdLRHBvTlc5LXZyVVQySkR2eTdPb0ZrRndGRTBuVm9VU1RsVjJmdWUxNjhoeFFseWlZN19fYk5HLXVUQThpVWpGaUJWZTBTNmFrSWN3emFqd3dZT2hUUnNBWkpnckdSMi1EMkIzZHAtSFVrcWlwM2cydw?oc=5",
+      "source": "Interia Sport",
+      "sourceCountry": "",
+      "sourceDomain": "sport.interia.pl",
+      "type": "article",
+      "lang": "pl",
+      "publishedAt": "2026-11-26T23:05:20.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "f56fa9d10c6ffe65ed658b04ed9da68f6166dd92",
       "title": "Chipre vs Luxemburgo de S80-SELECCIONES NACIONALES FEMENINAS ABSOLUTAS",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZGdtUktrZGQ5ZjdPZXRrMkxuMDVGb2xORkZqRVY3SU9ZUURaRV9XUGtMQWtWNXpxb01EQkFDQVNyZzk0bXE5b3VWNS1lRUN2U3lCMVFvLUpRcUY1UG4tLUVzYlp2R2o3S0RRbkJqTms5a01xaHBQZTd0cWJqUQ?oc=5",
@@ -9671,7 +10121,8 @@
           "title": "Au Luxembourg, une voiture de course du circuit de Vercelli 1947",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "eventivalsesia.info"
     },
     {
       "id": "876216076b308d994b6093cff543162f3eb3c363",
@@ -9803,7 +10254,8 @@
           "title": "E Puppelchen um Dësch vun der Europäescher Unioun... Eng schwedesch Minister hëlt hiert Kand op eng Versammlung zu Lëtzebuerg (Video)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "aawsat.com"
     },
     {
       "id": "f11fac86bf05c08423a8453088832fd1d9b358d3",
@@ -10314,31 +10766,18 @@
     {
       "id": "e48b8d7fba4ae1c864dec13d5e219385a69073a3",
       "title": "Arbeitsmarkt für Grenzgänger: EU-Spitzenreiter Luxemburg: So stark sind die Löhne gestiegen",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZhNmRWeTl5VVdrZ0c4dVFGSy0yM19qSmthMFppcjRpV01nS3FweUFTVWcwS25FTGRhOWNXcXF1bWQ2VG1lc3Rmd25QZFRES0kzR25jNzVqNGtqX0hxempic1dFNHQtYVJWMUE2dFpockhqTXhUYnUzQ1ExdDNkNGhRemlRd1lrUGFQREJwZ3Z0RHpSUFliQkRhaVlaWXl4VW85N1NTSjZ0N3ZDTG5LTUpscjRqdFhwNzJEWA?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-arbeitsmarkt-fuer-grenzgaenger-gehaelter-ziehen-an_aid-158656825",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-26T15:41:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Nicht neu ist: Luxemburg zahlt EU-weit die höchsten Löhne. Neu ist allerdings: Im vergangenen Jahr gab’s eine kräftige Lohnerhöhung. Wie hoch die ausgefallen ist und wer am meisten davon profitiert.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/1/8/4/5/8/3/tok_65046699127ce8eb5f4ba6478f7545ce/w950_h950_x1493_y1021_DPA_tmnbd_dpa_5FB2D600D8763907-3e34cba2d737ed25.jpg",
       "topics": [
         "economy"
       ],
-      "translations": {
-        "lb": {
-          "title": "Aarbechtsmaart fir Grenzpendler: EU-Leader Lëtzebuerg: D’Léin sinn esou vill an d’Luucht gaangen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Labor market for cross-border commuters: EU leader Luxembourg: Wages have risen so much",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Marché du travail pour les frontaliers : leader européen Luxembourg : les salaires ont tellement augmenté",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -11744,6 +12183,23 @@
       "sourceDomain": "newsdream.kr"
     },
     {
+      "id": "db4018e36bc41f82264c008899a57d8a2b068749",
+      "title": "Signal aus Berlin: Eifelstrecke: Kommt das zweite Gleis doch noch? Ein Brief sorgt für Hoffnung",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/eifelstrecke-kommt-das-zweite-gleis-doch-noch_aid-158522027",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-26T05:43:14.000Z",
+      "summary": "Zehn Kilometer Bahnstrecke zwischen Trier und Gerolstein sollen zweigleisig werden. Das Bundesverkehrsministerium signalisiert Unterstützung. Wer die Rechnung übernimmt, bleibt offen.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/8/9/1/5/7/3/5/tok_4f1fe8ba7c521fd4340f824a964f43b9/w950_h950_x600_y607_bahn_juenkerath_3003-94fd7dc840a34bbd.jpg",
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
       "id": "39a7a3337ff886260a9e93c0ff29cffd6d21e740",
       "title": "Od 2028 roku Luksemburg będzie stosować jednolitą stawkę podatku dochodowego od osób fizycznych.",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcl9ZWENtZjFnV3JrTDh5bXBETFRLSzlFQUVvZUJNeFRCZUgxZEppajZuRzN6Ti13REdKV1E0aExJLVVYRXlTRlRxWEZvcE91RzdTU3pGeDVlcVhxRU5hQ1hiaTRxZS1xbGZmTTdJX2xTNFFyRkoxVjFwMnU4b3lRb1Fta183bkdnLXBiY3JuQnNfb3dXRUt1UkhkMU4?oc=5",
@@ -12325,7 +12781,8 @@
           "title": "Le Luxembourg poursuit Volkswagen",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "rd.nl"
     },
     {
       "id": "3cdbbe0fd9051a93ee62c5a97193482cacac7bb3",
@@ -12848,39 +13305,6 @@
       }
     },
     {
-      "id": "7bef2692e48f12e5053595e822a757378aa5af56",
-      "title": "Maral Turismo, Europamundo y Air Europa realizaron un fam tour por Países Bajos, Luxemburgo y Alemania",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMi1HSDZNeXRmeFd6U1NSZHJxV2xodVpnUzJVZVp3NnR4XzE4NDA2dDd3enhMcGxPbzlUNzEzUktPd21ZMENhRGhZR3U4NkhWYlU1TGdPenlCZnhXYU96R1A1QUk0Y1FydWUzT3Z2cFRBbTU3Rk9IMWhybDhHWVdqM1VMQzA2WTJxeVo5WGplOXVnUWlDSFNyYVQwVWFlenZycEpKcVZDcDFRb1FYSDhYWDhETFBLSjNLeFlfN3hzSGo0clR0SDU0OC02RnZEazhF?oc=5",
-      "source": "Contacto News",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-25T18:54:29.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Maral Turismo, Europamundo an Air Europa hunn e Familljetour duerch Holland, Lëtzebuerg an Däitschland gemaach",
-          "summary": ""
-        },
-        "de": {
-          "title": "Maral Turismo, Europamundo und Air Europa führten eine Familienreise durch die Niederlande, Luxemburg und Deutschland durch",
-          "summary": ""
-        },
-        "en": {
-          "title": "Maral Turismo, Europamundo and Air Europa carried out a family tour through the Netherlands, Luxembourg and Germany",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Maral Turismo, Europamundo et Air Europa ont réalisé une tournée familiale à travers les Pays-Bas, le Luxembourg et l'Allemagne",
-          "summary": ""
-        }
-      }
-    },
-    {
       "id": "67e4d3ee9486aa5e3ad2f0d659a6f9c9345d7e46",
       "title": "FCA announces Quantum Experimentation Group | Luxembourg | Global law firm",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXRxR2Y2TDhYbkUxaC13MkNJTXhZOUpBNWwtZ3J4QlByVWQyQnFWVGhsVXVUSlZ4WmxiWXBfV2lNNXRSdGx2a1p2Vmo5NE90eWtJZU1kR29ReWJ2M1ZheXBwUUtpbjdpTjhLWDBMUWF5YzduY09wNXEzOWdpVjRST19pLXh4Sm1waDk4U25PVXJEbFJ2TWpLLWpfV0JLSS1sYWNzcTJkU3piV0taME1WSGhjbDEwaXpqYzF2VUdUR3Y3bWZ6R3NKQ3VvQnEyb0Q3SFZF?oc=5",
@@ -13071,7 +13495,8 @@
           "title": "\"European Nations League\": D'Slowakei schléit Kasachstan...an Island klappt Lëtzebuerg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "aawsat.com"
     },
     {
       "id": "aeb2e4528710ff562ef4cce3337b5eb84610d207",
@@ -13330,6 +13755,23 @@
       "sourceDomain": "bizbrasov.ro"
     },
     {
+      "id": "0d45949e85f62408734fe57bd0b8806605d4385f",
+      "title": "The lecture “The Role of the Ukrainian Diaspora in Luxembourg and Belgium”",
+      "url": "https://www.youtube.com/watch?v=kPlIv6_xIdU",
+      "source": "LUkraine Association",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-11-25T14:35:57.022Z",
+      "summary": "Looking back at another meaningful event from the Advocacy Coalition! On 23 September 2026, the lecture “The Role of the ...",
+      "imageUrl": "https://i.ytimg.com/vi/kPlIv6_xIdU/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEgoQzAP&rs=AOn4CLACa5BSEN-l7FJaDbtw8oFV-NCb_Q",
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
       "id": "504e6add266d6103b02f47c32b29ec823510927e",
       "title": "Luxembourg School of Business Is First Luxembourgish School to Earn AACSB Accreditation",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2xaVlFSOU5MMTVGb2FOci1DdGx4R1F2OVktX0o3UzhlRlFkbElKY2NyRGxITEoyNEEyWUFINlNHXy1qUURUQ3ZhX3Bmai1OREFpeTdfa0Z6V2JKa2lzQmUxZEp3blgzcm1rQUM4aUc1d1lDX3NVOTVwOExma1Z6aWZEQjlPQzl1VjR0d21fTnZsSWtiT1V1UnVSVzdfOURNWHpiMURjb3drQU9yc1F2WUFPM3hRNDVrNy1vc0wwTEZaMUpEX0wwU3pYdUlSSHc?oc=5",
@@ -13412,31 +13854,18 @@
     {
       "id": "0d3896c8f91f48717bf04acd51939d020ef00e9b",
       "title": "Klage eines Jura-Professors: Kontrollen an Luxemburger Grenze vor dem Aus? Koblenzer Richter verhandeln",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPXzdwQ2NpZlJhWjJ5VHBGSnk4QVczRnNPZ3Z0NmxsTDZJaXJkYjl1ZWh5V3NQUVBxcXdxOFQ5ZHpmMW1uSWZiMkxKNG1YS1c5UkVkeHNGOXNGalhvdzllY3p0NHVwTFZnQ3VGelkyYXhFQlpiZDRORG55OVNOTFVxWTc4VE9kZHFxVHhRNXdBSEJ2MFh2ZDE3NmFKbjNCQXdBSUdVcENmdi1YZUFtcl9FYXRZckt4aXBuRmktaC1zcXpCLTBkOG9fTnRYdUNMQ3daSVpF?oc=5",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/kontrollen-an-luxemburger-grenze-vor-dem-aus-koblenzer-richter-verhandeln_aid-158936217",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-25T13:38:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Ein Jura-Professor klagte gegen die Kontrollen bei der Einreise aus Luxemburg und bekam recht. Der Bund zieht nun vor das Oberverwaltungsgericht in Koblenz. Gibt es dort am Donnerstag schon ein Urteil?",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/7/3/1/5/1/3/tok_c6f1dc43dab5cdb1e3855d2a70c21847/w950_h950_x369_y813_DPA_dpa_urn_newsml_dpa.com_20090101_260427-935-1305186-v1-s2048-2c9659292feb85bc.jpeg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "Prozess vun engem Rechtsprofesser: Kontrollen op der Lëtzebuerger Grenz sinn op en Enn? Koblenz Riichter verhandelen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Lawsuit from a law professor: controls at the Luxembourg border about to end? Koblenz judges negotiate",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Procès d'un professeur de droit : les contrôles à la frontière luxembourgeoise sur le point de prendre fin ? Les juges de Coblence négocient",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -14194,35 +14623,18 @@
     {
       "id": "944b9e6e3d4fdf8c24808acd299d5ab01a4d9dc4",
       "title": "Kibice dali czadu! Polska – Luksemburg w Leżajsku. Co ty był za mecz…",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmV1d3R4emtId1VuMUpBdFpKU3VPejhTdlpScTRJNU1UYVd2VDR0MUoxUHl4Wm5wOXhGQ1dGNEI3aHVuVXM3UXFZNDZRY2RRYlVaeno3enNjMUZBTE5lRGZZNlNrYld3ekFKQ2Y3Y2k2d2V1aDFKSE9VQzNFLTYwUTN3cjlCWGZrQmdEWUg1cEkwSTBzanc?oc=5",
+      "url": "https://podkarpackizpn.pl/kibice-dali-czadu-polska-luksemburg-w-lezajsku-co-ty-byl-za-mecz/?utm_source=rss&utm_medium=rss&utm_campaign=kibice-dali-czadu-polska-luksemburg-w-lezajsku-co-ty-byl-za-mecz",
       "source": "Podkarpacki Związek Piłki Nożnej",
       "sourceCountry": "",
       "type": "article",
       "lang": "pl",
       "publishedAt": "2026-11-25T10:50:15.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Na trybunach stadionu w Leżajsku nie dało się wbić szpilki. Mimo deszczu i nietypowej godziny na mecz reprezentacji Polski do lat 19 z Luksemburgiem przyszedł komplet widzów, a chętnych było o wiele więcej. Dla miejscowych kibiców, to było wydarzenie, największe w historii. – Kiedyś nasi grali tu m…",
+      "imageUrl": "https://podkarpackizpn.pl/wp-content/uploads/2026/11/913024557_4699601293654827_3530624359706673500_n.jpeg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "D'Fans hunn geruff! Polen – Luxemburg in Leżajsk. Wat e Match hues du...",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Les fans ont craqué ! Pologne – Luxembourg à Leżajsk. Quel match tu as fait…",
-          "summary": ""
-        },
-        "en": {
-          "title": "The fans rocked! Poland – Luxembourg in Leżajsk. What a match you had…",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Fans haben gerockt! Polen – Luxemburg in Leżajsk. Was für ein Match du hattest ...",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "podkarpackizpn.pl"
     },
     {
@@ -14748,31 +15160,18 @@
     {
       "id": "f452644c3c69001b6acc84b4f484f7d8c1a0d401",
       "title": "Achtung, Kontrolle: Hier stehen Blitzer in der Region Trier und Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFMxTDNWYXUzd3lLSUFVTDFWQnk4bElGWVhsSTB3ZkFuMGdPWHlJYWpsQ3J0Szd5b2VvWklscFhQdWprSlFMeWFjOHpDM2lSenVMRkJlT0EtQjhXb0JuRmZGZmFZNlZQU2tBbERUV0pfUEk3OW5IeEFnME1WaEM5MURjTVIxekt3WU1YcUFCNXMycHJBdzRyMDlkZjI5SUpYSjkyel8tWQ?oc=5",
+      "url": "https://www.volksfreund.de/blaulicht/trier-luxemburg-eifel-mosel-hier-wird-aktuell-geblitzt_aid-59106153",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-25T07:39:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Immer wieder gibt es neue Standorte für Blitzer im Raum Trier, Wittlich, Bitburg und Daun, aber auch in Luxemburg. An diesen Orten sind Geschwindigkeitsmessungen angekündigt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/1/0/7/1/4/1/2/8/3/tok_89102e17cdb2e621d1cb3f069fa2d183/w950_h950_x1576_y812_DPA_bfunk_dpa_5FB11E000443CAA5-36118739f7ee8b36.jpg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "Opgepasst, kontrolléiert: An der Regioun Tréier a Lëtzebuerg ginn et Vitessekameraen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Attention, check: There are speed cameras in the Trier and Luxembourg region",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Attention, vérifiez : Il y a des radars dans la région de Trèves et du Luxembourg",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -15096,7 +15495,8 @@
           "title": "Course de Groupes Hommes, Étape 5, Mersch - Luxembourg 21/09/2025",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "eurosport.nl"
     },
     {
       "id": "a4764eea758ca6a61f30adf0cdc7c7612bda36b8",
@@ -15891,6 +16291,23 @@
       }
     },
     {
+      "id": "d6bb009b93a3be174867472ca84e8f623d91472e",
+      "title": "Laurent Mosar on Luxembourg's housing crisis and economic future.",
+      "url": "https://www.youtube.com/watch?v=CxPzwzVDLuw",
+      "source": "360Crossmedia",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-11-24T14:35:57.022Z",
+      "summary": "Interview with Top 150 political panel (Laurent Mosar, Liz Braz & Patrick Goldschmidt) Laurent Mosar (CSV) addresses the critical ...",
+      "imageUrl": "https://i.ytimg.com/vi/CxPzwzVDLuw/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhJIFQoZTAP&rs=AOn4CLAVTINrDqinUVkezU5MaOy6sM7NlA",
+      "topics": [
+        "economy"
+      ],
+      "translations": {}
+    },
+    {
       "id": "e3d9084dcd7923be34614a7f3ce282b468b84196",
       "title": "Why Europe’s sovereignty debate is heading to Luxembourg this March",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSaEJXbzFvOGYyRUtYWEdRN203WDhzTHdyREk4V1JmVTZZWGxKWkNKY3pYWWtubVpLS2RaY1Z2eTVzekRsOHR4SDdIOUF1a3lBOHdDYUdkODRqbnVuNzNwNEYzcU1FVy0wak1fNnBHWFVnbUp0S2NWQw?oc=5",
@@ -16281,7 +16698,8 @@
           "title": "Luxair wird im Frühjahr Luxemburg mit Riga verbinden",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "rynek-lotniczy.pl"
     },
     {
       "id": "c63668049d5c31cd4aec90af87721dff68e7d241",
@@ -16377,7 +16795,8 @@
           "title": "Global Jet Luxembourg Airbus A319 LX-MCO Aéroport international Chubu Centrair Aviation Photo | par Nagoyan Photographié le 19 novembre 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "flyteam.jp"
     },
     {
       "id": "28cd534ff70bef686743e982808374ceedc9aba1",
@@ -16473,7 +16892,8 @@
           "title": "De Bernie Sanders huet dem Rosa Luxemburg säi politescht Ierfschaft gefälscht",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "wsws.org"
     },
     {
       "id": "26d6bb58f9f029d393e52a1996447f7fc58112f3",
@@ -16506,7 +16926,8 @@
           "title": "Der Präsident des Sejm traf sich mit dem Präsidenten der Abgeordnetenkammer des Großherzogtums Luxemburg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sejm.gov.pl"
     },
     {
       "id": "c5aa2bc868eaaf0a7898f919556ffc352f32aa98",
@@ -16731,7 +17152,8 @@
           "title": "Trafic ferroviaire interrompu entre Bruxelles-Luxembourg et Bordet : 150 voyageurs évacués",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "vrt.be"
     },
     {
       "id": "4fc0f24f6fdcb43a904cc61d64df7adceac27a67",
@@ -16766,6 +17188,24 @@
         }
       },
       "sourceDomain": "canligaste.com"
+    },
+    {
+      "id": "4e0e525f06b1d92cc2e699b25400df9571faca78",
+      "title": "Comic Convention: Star Wars, Harry Potter, Twilight – diese Stars kommen zum Fanevent in die Region",
+      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-comic-con-bringt-stars-aus-star-wars-und-twilight-in-saar-naehe_aid-158896873",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-24T08:36:39.000Z",
+      "summary": "Fans von Serien und Filmen aufgepasst: Am zweiten Dezemberwochenende kommen zahlreiche Schauspieler zu einem Fanevent in die Region – nur einen Katzensprung von Trier entfernt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/6/3/8/3/0/9/tok_88ff21ede086c17e0a2af4d607549dfa/w950_h682_x528_y300_ComicCon-9062_websize-1024x682-1-61289f40ef2844da.jpg",
+      "topics": [
+        "sport",
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "fc2011027477dcd70548bcf9260246b130593ffc",
@@ -16997,7 +17437,8 @@
           "title": "Luxembourg (F) vs Bosnie-Herzégovine (F) - scores en direct, compositions probables et statistiques FàF",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "746d3d2f04facd5f1e15df68702fdc18340cdd00",
@@ -17247,7 +17688,8 @@
           "title": "Bernie Sanders verfälscht das politische Erbe von Rosa Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "wsws.org"
     },
     {
       "id": "4b44158c015d296818c179b60fca12e8355eb423",
@@ -17503,7 +17945,8 @@
           "title": "L’arme pour se développer à l’étranger, c’est le « sushi » ! ? De Yokosuka au Luxembourg, un diplômé d'académie de 23 ans relève le défi d'ouvrir un restaurant Michelin (DYM Co., Ltd.)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "news.yahoo.co.jp"
     },
     {
       "id": "1518ce51972afa5987db2c09029696a6a2901697",
@@ -17565,7 +18008,8 @@
           "title": "Le prince Noah du Luxembourg, aujourd'hui âgé de 19 ans, est qualifié de \"trop beau\" ! (Figaro Japon)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "news.yahoo.co.jp"
     },
     {
       "id": "f7a47765dc64ce3d0c16744236531b87c1c66cf7",
@@ -18861,7 +19305,8 @@
           "title": "\"European Nations League\": Lëtzebuerg klappt Bulgarien doheem... a Finnland klappt San Marino \"vu siwen\"",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "aawsat.com"
     },
     {
       "id": "b6743c1d038c39310a1aea95be48e5f0cb804b92",
@@ -19399,7 +19844,8 @@
           "title": "Luxembourg 0-1 Bosnie-Herzégovine (10 septembre 2003) Résultat",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "espn.nl"
     },
     {
       "id": "c1130ae8b7841b352f8fe29e056216b2051e2da7",
@@ -19993,31 +20439,18 @@
     {
       "id": "d32c9d596366c5582bbe305cb9add16a9496b302",
       "title": "Gastromesse Expogast: Zum Reinbeißen: In Luxemburg gibt’s leckere Kunstwerke auf den Teller",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRkpQYnBzNHhadTFZeng4dmlqYmptQlVIajJOXzU3TDl3TnhQNW9HS3hyZEphWXB3M05peUM4eC04ZGlJM00zaE83T0N6N1c4Rm11WVd4MU1fanpWVV9BS1ByM3Bnbk9BSVhkbzFVc2s5SFBKemNjYkdxVkJyaHNpUUtUcWc3VG5CVS1zYzZ0bjZkd1lCMEc0Nmw3MXBmR2Z6Rkxmd0dONWRJLXZpaEJocWtuMTRxOUZBZXFZ?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-gastromesse-expogast-zeigt-kulinarik-auf-dem-teller_aid-158780745",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-22T12:23:46.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Koch-WM, Spitzen-Gastronomie und Street-Food: Was derzeit in den Luxemburger Messehallen kulinarisch aufgebaut ist, lässt einem das Wasser im Mund zusammenlaufen. Doch Gäste müssen nicht nur zusehen.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/4/1/5/4/4/9/tok_8fcbcf4c06e0cea395ba71bad66ccd54/w950_h950_x1796_y1347_IMG_6993-8da129781b65cd87.jpeg",
       "topics": [
         "culture"
       ],
-      "translations": {
-        "lb": {
-          "title": "Gastrofair Expogast: Fir ze bäissen: Zu Lëtzebuerg stinn lecker Konschtwierker um Teller",
-          "summary": ""
-        },
-        "en": {
-          "title": "Gastrofair Expogast: To bite into: In Luxembourg there are delicious works of art on the plate",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Gastrofair Expogast : A croquer : Au Luxembourg, il y a de délicieuses œuvres d'art dans l'assiette",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -20153,35 +20586,6 @@
         }
       },
       "sourceDomain": "neakriti.gr"
-    },
-    {
-      "id": "1d11deb6633b3d96aa41f1633be5fb2bbd4ae4e3",
-      "title": "Une dame en fauteuil roulant perd la vie dans un incendie dans la province du Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTk3RkNHdVZOSHFKakxFVlFjTFlMUC11eUw5Y1lBbUh0VXZZeTUtTHBYX3ZqS2wtcVU3ZVAwV1FRa2o0M0VVYk9lRE9RWlFTVFdsdGpWbHpPRWZ4aERyU1ZHa1UtXzAzeW4xb1hlSjZFTTZjZjYyRmsxd0pnaW8za2tRZG45SEhYUUpOSkIzbmtHcC13NjMtVTZJVThEaERESFU2YXhqUUg5Xy12YVBmcTJBWEJDV1VKN2dDZmhLNEJqTFk?oc=5",
-      "source": "Le Soir",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-22T09:27:56.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Eng Dame am Rollstull stierft bei engem Brand an der Provënz Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bei einem Brand in der Provinz Luxemburg kommt eine Frau im Rollstuhl ums Leben",
-          "summary": ""
-        },
-        "en": {
-          "title": "A lady in a wheelchair dies in a fire in the province of Luxembourg",
-          "summary": ""
-        }
-      }
     },
     {
       "id": "e314b0ace1e1d4dbeabef37d48b697edca086e58",
@@ -20501,7 +20905,8 @@
           "title": "San Marino (W) vs Luxembourg (W) - résultats en direct, compositions attendues et statistiques H2H",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "5c388166ecf75bc98c9c358badf046763bafe82f",
@@ -20630,7 +21035,8 @@
           "title": "Luxembourg (W) vs Bosnia and Herzegovina (W) – live score, probable line-ups and H2H stats",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "028d5de57a7f3cdc7b782323227bed6a77fc9b13",
@@ -20763,7 +21169,8 @@
           "title": "Luxemburg (F) gegen Bosnien und Herzegowina (F) – Live-Ergebnisse, voraussichtliche Startaufstellungen und H2H-Statistiken",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "697a7d4ef9865db90120a106bfc889ca639de2e5",
@@ -20896,7 +21303,8 @@
           "title": "Luxembourg (F) vs Bosnie-Herzégovine (F) - score en direct, compositions prévues et statistiques F2H",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "7b11682da7ebc7b69c8abc8a32a0bc366446ed6b",
@@ -21596,7 +22004,8 @@
           "title": "Allianztabelle - Fußball, Luxemburg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "igol.pl"
     },
     {
       "id": "51c845bce9ae9532c829aa620ee34c4dbb2bbb97",
@@ -21659,7 +22068,8 @@
           "title": "San Marino (W) gegen Luxemburg (W) – Live-Score, vorhergesagte Aufstellungen und H2H-Statistiken",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "adec453b634d7a24319e3ab4f92f5d171545d62a",
@@ -21692,7 +22102,8 @@
           "title": "San Marino (W) vs Luxembourg (W) - score en direct, compositions prévues et statistiques FàF",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "f6a43bae3c63590c25be184df3dc8ef447d13803",
@@ -21791,7 +22202,8 @@
           "title": "San Marino (W) vs Luxembourg (W) - score en direct, 11 premiers prévus et statistiques H2H",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "7f7bef172ae3b22a2c3d01190d645925aa33b151",
@@ -21824,7 +22236,8 @@
           "title": "Score en direct de San Marino (W) - Luxembourg (W), 11 de départ prévus et statistiques de face-à-face",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "28092ddd3894954ef8ca075a54e284a4912ab6fb",
@@ -22353,7 +22766,8 @@
           "title": "Esou kann een zu Lëtzebuerg bëlleg tanken ouni Bensin ze kaschten: 'Vun absurder Iddi bis eeschte Plang'",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "autoweek.nl"
     },
     {
       "id": "14448615f745b025163a42f73dcad108f6cd161f",
@@ -22387,31 +22801,18 @@
     {
       "id": "d686ff9f901583a254b066e57ff44281e1921ce3",
       "title": "Für die Kälte: Winterreifen in Luxemburg – Welche Regeln hat das Nachbarland?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDhlZHVVUlpuV09tNTJIYUdfVDhUakFuWjlNVmlYY2RJY3V6NFpkMXI4a21Vb1hDbzc4NEpwcThPQ09aQ2VRakluV3pXYW9Mb3RQeTVaUVJIazAtYUp4c25EV0ktMC05Zlp5cTdoQ1ZpR3ZIX3pqTDA4LWlzSWQ5YVAyRkZKb2Y2MTdObGZJemZXRlhEemItNkduMldsb2Z4dTgweS1QMnJZZEJEblE?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/winterreifen-in-luxemburg-welche-regeln-gelten-dort_aid-158272731",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-20T14:44:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Wer in Luxemburg mit den falschen Reifen im Auto unterwegs ist, riskiert Strafen oder ein Verbot der Weiterfahrt. Das müssen Autofahrer in den kalten Monaten beachten.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/8/4/3/4/9/9/1/tok_a0909f40b4fc64e7fe94e054e7580b11/w950_h950_x1622_y1291_DPA_bfunk_dpa_5FB25E0036272BD2-317bccb897a8a1d3.jpg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "Fir déi Keelt: Wanterpneuen zu Lëtzebuerg - wéi eng Regelen huet d'Nopeschland?",
-          "summary": ""
-        },
-        "en": {
-          "title": "For the cold: Winter tires in Luxembourg – what rules does the neighboring country have?",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Pour le froid : Pneus hiver au Luxembourg – quelles sont les règles du pays voisin ?",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -22572,31 +22973,18 @@
     {
       "id": "5952ae4b6fa317164fb06a5ca6300dd4569910f1",
       "title": "Koch-WM in Luxemburg: Jungköche zaubern ein Festmahl für 70 Gäste: „Am Ende fließen schon mal die Tränen",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWwyUFhqSks5dFBxZndxdEJDbkhlYjVZMEphQm1sS1htdEh3Q2l1cVV3NmgtSU9MaEw5MkdsUnlFQ2d3ZGo2NDYwS1QwWGh4NGd3QkdJX0JmNTlPS0xza1VvZFlvenZCRzgxU05IMVZMMHRhS054RUxhNk5Od0VybUU4aGdrZ05XOElaTC1rcE83eVdTRHJyc1RSdmU4V1IxZjN1RERSS2kzV0RUeHN2MVpJZUFrN2s4?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/koch-wm-in-luxemburg-am-ende-fliessen-schon-mal-die-traenen_aid-158525163",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-20T11:32:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Ein Drei-Gänge-Menü für 70 Gäste: Das ist die Aufgabe des deutschen Jungkoch-Teams bei der WM in Luxemburg. Spitzenkoch Joachim Elflein aus Saarburg unterstützt die Junioren an diesem Wochenende.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/8/9/2/3/7/7/9/tok_f952813a86a8fc41773e27c22cea2d68/w950_h950_x1396_y1025_Elflein-77941b286e7dfc1a.jpeg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "en": {
-          "title": "Cooking World Cup in Luxembourg: Young chefs conjure up a feast for 70 guests: “At the end there are tears",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Kachen Weltmeeschterschaft zu Lëtzebuerg: Jonk Kichecheffe zauberen e Fest fir 70 Gäscht: „Um Enn ginn et Tréinen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coupe du monde de cuisine au Luxembourg : de jeunes chefs préparent un festin pour 70 convives : « À la fin, il y a des larmes",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -22979,7 +23367,8 @@
           "title": "Luxembourg Canned Whole Corn Kernel Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "3a87f08a43461c7cac8548ef3f1021cbff5a5c9d",
@@ -23012,7 +23401,8 @@
           "title": "Luxembourg Washed Robusta Coffee Green Beans (AA (Size Grade)) Pricing and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "05d637563b5a34c4d3c2a778d3ea47f4dcc30b5f",
@@ -23045,7 +23435,8 @@
           "title": "Luxembourg Dried Snails Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "3639e4e6a99c88f5abe4f8e32baa912efde51193",
@@ -23112,7 +23503,8 @@
           "title": "Luxembourg Fried Amaranth Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "ad36a9f899703f146c8375fef73e5913e04482e5",
@@ -23145,7 +23537,8 @@
           "title": "Luxembourg Stuffed Mint Candy Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "4e575b8e4395ad0067ad1e10217b92a3cb3f8679",
@@ -23178,7 +23571,8 @@
           "title": "Luxembourg Gluten Free Baking Mix Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "feea9613bf2da5f039f9fd60e4f2516a2db65fe6",
@@ -23211,7 +23605,8 @@
           "title": "Luxembourg Malbec Red Wine Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "e0ae4cd79cf9709049b3e3ed708c3f87ee5eaccd",
@@ -23278,7 +23673,8 @@
           "title": "Luxembourg Frozen Common Shrimp Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "c062a4e98a9de5b1b56c37383a6a3fc259180731",
@@ -23311,7 +23707,8 @@
           "title": "Luxembourg dried albacore tuna prices and trade data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "a02715aa4a970dbd32b7ee23ddad2ff897bf736e",
@@ -23344,7 +23741,8 @@
           "title": "Luxembourg Flour Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "86af996a0935ada059e1abcfa0c42d8dd91f5691",
@@ -23377,7 +23775,8 @@
           "title": "Luxembourg Chocolate Cheesecake Prices and Trade Data | Market Overview 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tridge.com"
     },
     {
       "id": "70782308604b80706ed970f93ad62e52c234155a",
@@ -23443,7 +23842,8 @@
           "title": "Suivez l’Islande contre le Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tod.tv"
     },
     {
       "id": "dc1b254bd831f7de49514c7f269bfc74cdf44f6e",
@@ -23694,7 +24094,8 @@
           "title": "Luxembourg U21 - Classement de l'équipe, buts par match, tirs au but et autres statistiques",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "4a468ce6f1d83c784960ee85a7ddf18416f8883e",
@@ -24551,31 +24952,18 @@
     {
       "id": "59d97b619093fba5fe33b56c57ed7b5e73db33ed",
       "title": "Mit überragender Stimme: Joe Jackson bringt im Luxemburger Atelier die alte Emotion zurück",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYjlYTFVuOWdqTDZ0dTgyczlINXByVllzZTZsUWQ3U0xyX0NGLVlONlA1djBPajAxUTV5Uk5OUnNrdzc5NFFnYkd6cXpUTExZcERYSHdQZ0FaLTJqd05wZ0tGUjFSam1XYThrTWptZVphYUpkWVpIOV84dUx1Sk55UFYtMmpCNUota29fb3BLYTlqOFFsV1l1UWhkUjYxSGplVWNDMXMtZGM0Q1lZSGRpSw?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/joe-jackson-in-luxemburg-ein-konzert-voller-emotionen_aid-158469431",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-19T14:15:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Joe Jackson hat in seiner Karriere fast jeden Stil ausprobiert. In Luxemburg spielt er vor vollem Haus frühe Klassiker, zunächst allein am E-Piano. Und doch ist der Abend mehr als reine Nostalgie.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/8/8/1/3/7/2/9/tok_c07e3e755d0d7872bc5c148409360676/w950_h950_x1764_y1109_Joe_Jackson-3df89e9a707c7d74.JPG",
       "topics": [
         "other"
       ],
-      "translations": {
-        "en": {
-          "title": "With an outstanding voice: Joe Jackson brings back the old emotion in the Luxembourg studio",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Mat enger aussergewéinlecher Stëmm: De Joe Jackson bréngt déi al Emotioun am Lëtzebuerger Studio zréck",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Avec une voix exceptionnelle : Joe Jackson fait revivre l'émotion d'antan dans le studio luxembourgeois",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -26619,7 +27007,8 @@
           "title": "Luxembourg.. L'Ambassade du Maroc célèbre le 71ème anniversaire de l'Indépendance",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "maroc24.com"
     },
     {
       "id": "4a719d8dc1cc1b33acda60ca59c84d28a9c1821d",
@@ -26747,7 +27136,8 @@
           "title": "Luxembourg - Lituanie : scores en direct, compositions probables et confrontations",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "242135d9a1fca29a437c5968a53683a4a213eeca",
@@ -26999,7 +27389,8 @@
           "title": "La Pologne U-19 a battu le Luxembourg 2:1 à Leżajsk. Promotion de la première place • Sports",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "radio.rzeszow.pl"
     },
     {
       "id": "0fa2ea0c28f2e43ae19fbfbebac4c3219aa0f522",
@@ -27766,31 +28157,18 @@
     {
       "id": "514dd8cc2662ee10f03bde8dbfd058c194be6a32",
       "title": "Tourismus in Luxemburg: Auf den Hund gekommen: Wie Luxemburg jetzt Besitzer von Vierbeinern umwirbt",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1Z6OWtpWkpweXlwNVV1MXM3a2FKZ3dwa1lNVGdPOFVGa1YtbnpjQjlJYWJoM2Q5dUxzalM3Q1R5RkZZOFpoSXdVdHNsdXZNVVhYd2VZZU5sT1N0SEFwNW1yZWtxRXZoZ2UwVVJteVhoT0RfSFhiN1lmRmttUnFqeEtTMk9pMGJLX2JWVnhwbF9YX29SMGNnLURaaDR4YjU4MnRMVDVfZHREWHdkSVNwSHBDMWFBQk0?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/auf-den-hund-gekommen-wie-luxemburg-jetzt-herrchen-umwirbt_aid-158406843",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-18T13:22:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Luxemburg ist jetzt auf den Hund gekommen – zumindest touristisch gesehen. Denn in einem spezialisierten Online-Portal für Herrchen gibt es Tipps für hundefreundliches Reisen. Ob die hilfreich sind?",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/8/6/9/3/8/0/1/tok_f03aa757db76ec24e444f34418fe973e/w950_h950_x1151_y685_f1200508-6996f7c0499af561.jpg",
       "topics": [
         "travel"
       ],
-      "translations": {
-        "lb": {
-          "title": "Tourismus zu Lëtzebuerg: Huet den Hond: Wéi Lëtzebuerg elo Proprietairen vu véierbeenege Frënn freet",
-          "summary": ""
-        },
-        "en": {
-          "title": "Tourism in Luxembourg: Got the dog: How Luxembourg is now wooing owners of four-legged friends",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Tourisme au Luxembourg : Got the dog : Comment le Luxembourg séduit désormais les propriétaires d'amis à quatre pattes",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -27913,7 +28291,8 @@
           "title": "Triumph der rot-weißen Mannschaft in Leżajsk. Polen U-19 besiegt Luxemburg und spielt weiter",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "naszlezajsk.pl"
     },
     {
       "id": "36be47f2b72080954c6c2164d92fb498242921d7",
@@ -27946,7 +28325,8 @@
           "title": "Eurovision 2027 : On connaît les finalistes de la présélection au Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "eurowizja.org"
     },
     {
       "id": "c703bb78472298091c895ae5a8366bc36346f4e8",
@@ -28013,31 +28393,18 @@
     {
       "id": "0db01d68da31ca34bf470c77070e12ecd405dbd3",
       "title": "Luxemburger Royals: Großherzog Guillaume besucht König Charles: Was Luxemburg mit England verbindet",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0Mya3JjLUVOTnIwMXRiMUpDV2lWMTQtVDF4ME1mVV8tcDlMUEpFTm9QQlVBV1RjVmkwb1JCZ1hfbmR5N21Eck5hemJkOVFlYVg1WDVOSXNoeUthdllvNVVPTkVUQ1MtRmlsRlVkd09kb0J4RFhnWS15SXZUWlJoMXYzdWhGR1pRakJYdUJsQ3BWNF9pVU9LLTZ4Z0ZBei1GdFdvYl9MRU9RNFRyU3Vj?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/grossherzog-besucht-koenig-guillaume-bei-charles-iii_aid-158577363",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-18T12:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Zu Besuch im Buckingham Palace: Luxemburg Großherzog Guillaume ist nach London gereist. Dort trifft er auf König Charles III. Warum gerade dieser Besuch eine Herzensangelegenheit ist.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/0/1/9/3/3/7/tok_8ea0e52985031641f5b3106914a2322d/w950_h950_x1024_y700_DPA_dpa_urn_newsml_dpa.com_20090101_250929-935-860928-v1-s2048-9167b7191b242af5.jpeg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "Luxembourg Royals: De Grand-Duc Guillaume besicht de Kinnek Charles: Wat verbënnt Lëtzebuerg mat England",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Royals: Grand Duke Guillaume visits King Charles: What connects Luxembourg with England",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Royals luxembourgeois : le Grand-Duc Guillaume rend visite au roi Charles : ce qui relie le Luxembourg à l'Angleterre",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -28234,7 +28601,8 @@
           "title": "L'Ouzbékistan délivre un permis à un transporteur aérien de fret du Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "trans.ru"
     },
     {
       "id": "3118d8c920652c79f982e2296c10eb59cbc9f910",
@@ -28459,7 +28827,8 @@
           "title": "EU institutions in Luxembourg face staff exodus due to cost of living",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "belta.by"
     },
     {
       "id": "5442d16be4715b48c9f68fb55e9f22d077644b35",
@@ -28613,7 +28982,8 @@
           "title": "Global Jet Luxembourg Airbus A319 LX-MCO Aéroport international Chubu Centrair Aviation Photo | par yabyan Photographié le 18 novembre 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "flyteam.jp"
     },
     {
       "id": "fca8b86944473d1c20c33ca8cd68c40980f817f9",
@@ -29072,7 +29442,8 @@
           "title": "En collaboration avec des écrivaines japonaises d’après-guerre, nous réexaminerons le contexte du modernisme centré sur l’Occident. Exposition \"Kaihō (Libération)\" (MUDAM, Luxembourg) Reportage (Tokyo Art Beat)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "news.yahoo.co.jp"
     },
     {
       "id": "2df7d571560fed778fcdfa63ba420b04e643837e",
@@ -30316,7 +30687,8 @@
           "title": "L'équipe nationale polonaise U19 a battu le Luxembourg 2-1 à Leżajsk",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "rzeszow.tvp.pl"
     },
     {
       "id": "29de26e8bb69722bc3ef11d7fb06bd3d0d0a8fc9",
@@ -30409,6 +30781,23 @@
         }
       },
       "sourceDomain": "republicain-lorrain.fr"
+    },
+    {
+      "id": "452ea92ea58dd189a253f753e6ee6e624687bf37",
+      "title": "Исландия - Люксембург 3:0. Лучшие моменты",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaVJjbjgwTEdMYVhZTWxaQ3A3TG5SVGp0UnYyYjBZcHRzU0NNQ1U2b0RlV1RrMDNBWVUyc1AxeUo5THVzNTdpUUg3MFE5VEZHVmVoM3YxQzg0VS1Wc2V5OFB1cVNPa1BzQktuc0VQOFdETUc5bnJqQ1BQSUJLcmZoaXNJZWd1Tm04bHhYcU40R0JHek9LZ0RaMTY2bWNISFg5MlRIRk9FWndRb0ktcGNoaFloRG1JSVFKWDcyYWdKbEU2enRRNXBaOUx2U0RzTy1UQ3RwMFNPeGg?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "ru.uefa.com",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-11-17T16:52:21.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "da113fc17ef47f0bf95a8b0f41d08c210b335d8e",
@@ -30528,7 +30917,8 @@
           "title": "Deutsche Bank a transféré de riches clients russes en Suisse et au Luxembourg avant la guerre à grande échelle, contribuant ainsi à protéger leurs dossiers financiers du ministère de la Justice.",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "meduza.io"
     },
     {
       "id": "36cb0cfaa9dd38aaf3a210c6562abd5b62cc4f00",
@@ -30719,7 +31109,42 @@
           "title": "Polen (19) – Luxemburg (19), 17. November 2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "metaratings.ru"
+    },
+    {
+      "id": "f83b947832ff8a9b384f31a08b5d88b39eeb31c5",
+      "title": "Luxembourg Made Public Transport Free. Did the Traffic Disappear?",
+      "url": "https://www.youtube.com/watch?v=v8EIyUnz6UY",
+      "source": "Tiny Country, Big History",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-11-17T14:35:57.022Z",
+      "summary": "On 1 March 2020, Luxembourg made buses, trams and trains free. Drivers in Luxembourg City still lost 75 hours to rush-hour jams ...",
+      "imageUrl": "https://i.ytimg.com/vi/v8EIyUnz6UY/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARguIEMofzAP&rs=AOn4CLDQ4bMd_R9eoO0cILPpKtQmKsV5cA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "810bbd19ebc24d76af37026654b66b29479269ac",
+      "title": "[TRAVEL] Luxembourg: free buses, trams, and trains!",
+      "url": "https://www.youtube.com/watch?v=2cNbhtX3bVQ",
+      "source": "Contromano di Gianpaolo Izzo",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-11-17T14:35:56.314Z",
+      "summary": "Just arrived at Luxembourg Airport and here's the first good news: public transport is completely free! Buses, trams and ...",
+      "imageUrl": "https://i.ytimg.com/vi/2cNbhtX3bVQ/hq720_2.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhYIFwoZTAPuALzGA==&rs=AOn4CLCQiWYOKlOeeX5NnBn4JEFPIRqDuw",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
     },
     {
       "id": "8495c0c53bdd9bd24ddf365f3d1e09b554e378b7",
@@ -30883,7 +31308,8 @@
           "title": "Die jordanische Handelskammer möchte die Handels- und Investitionspartnerschaften mit Belgien und Luxemburg stärken",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "petra.gov.jo"
     },
     {
       "id": "28750cad572cd9967bb93b492923904fb254a8b2",
@@ -30916,7 +31342,8 @@
           "title": "D'U-19 Nationalequipe huet Lëtzebuerg an engem EM-Qualifikatiounsmatch geschloen",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "igol.pl"
     },
     {
       "id": "d15ff0ca48618cb7883a495c87608be4bb0dcffd",
@@ -30982,7 +31409,8 @@
           "title": "Leżajsk unterstützte das weiß-rote Team! Die polnische U-19-Nationalmannschaft traf auf Luxemburg [FOTOS]",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "nowiny24.pl"
     },
     {
       "id": "2c05cd44a2e60cd50a9196b34dcef457a1ae3562",
@@ -31015,7 +31443,8 @@
           "title": "Deutsche Bank a transféré des oligarques russes pour des services en Suisse et au Luxembourg, qui protègent fortement le secret bancaire",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "currenttime.tv"
     },
     {
       "id": "8e0b8d6c7b4bd2fbdae3fe6dfc0099b947cb2215",
@@ -31439,7 +31868,8 @@
           "title": "U-19 : Pologne 2-1 Luxembourg. Lauryn a donné la victoire",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "legionisci.com"
     },
     {
       "id": "5cc8d19f16216d8af6bd3b72b4f78acc63ee2ca8",
@@ -31472,7 +31902,8 @@
           "title": "Polen U-19 huet Lëtzebuerg zu Leżajsk geklappt. Déi polnesch Nationalequipe goung op • Sport",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "radio.rzeszow.pl"
     },
     {
       "id": "47c4b669560117d110b36d3b80158f5acc34ea11",
@@ -31700,7 +32131,8 @@
           "title": "Promotion de l'équipe de jeunes polonaise. Problèmes inattendus avec le Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "meczyki.pl"
     },
     {
       "id": "4b35a731e898740b18289aa0ce6c8c6870d46fac",
@@ -31733,7 +32165,8 @@
           "title": "Die Fans in Leżajsk sorgten für eine einzigartige Atmosphäre und Polen erreichte sein Ziel. Aufstieg nach Sieg gegen Luxemburg [FOTOS]",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "nowiny24.pl"
     },
     {
       "id": "808a595c6f40c59a07028f36820a4e62154b49dd",
@@ -31766,7 +32199,8 @@
           "title": "Avec près d'un millier de supporters, la Pologne a atteint son objectif à Leżajsk. Promotion après la victoire contre le Luxembourg [PHOTOS]",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "nowiny24.pl"
     },
     {
       "id": "76b27a57f1dc132c44e5487d78af17a71a812bb4",
@@ -31799,7 +32233,8 @@
           "title": "D'Deutsche Bank huet russesch Milliardäre fir Servicer an d'Schwäiz a Lëtzebuerg transferéiert, wat hinnen erlaabt huet e puer vun hiren Donnéeën net un d'US Autoritéiten ze verëffentlechen",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "zona.media"
     },
     {
       "id": "ff7634cdb246c369d5035fedb67006a099a4fb7c",
@@ -31832,7 +32267,8 @@
           "title": "El. Euro U19. Les Polonais ont vaincu le Luxembourg. Ils se qualifient pour le troisième tour",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sport.tvp.pl"
     },
     {
       "id": "292316d3728718fdc505a17351cb9147bff39779",
@@ -31865,7 +32301,8 @@
           "title": "Après 2014, Deutsche Bank a commencé à transférer de riches clients russes vers la Suisse et le Luxembourg, où...",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tvrain.tv"
     },
     {
       "id": "7a432417b83880c8e944d292fee9dba2fd61fea7",
@@ -32302,7 +32739,8 @@
           "title": "Polens U19 spielt in Leżajsk um den Sieg. Rivale Luxemburg • Sport",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "radio.rzeszow.pl"
     },
     {
       "id": "eea75799e9a05f2632b4162cc1103e22f727aead",
@@ -32335,7 +32773,8 @@
           "title": "Pologne – Luxembourg aujourd'hui ! Match pour la promotion. Où regarder l'émission gratuitement ?",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "hdtvpolska.com"
     },
     {
       "id": "15266968a7c0aae73f9c986fbec82938bed6bafc",
@@ -32368,7 +32807,8 @@
           "title": "Équipes de match Pologne U19 - Luxembourg U19 - 17/11/2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "meczyki.pl"
     },
     {
       "id": "773fa3206bf84ab84ee234a972c02915b80b2fc0",
@@ -32589,7 +33029,8 @@
           "title": "Videorückblick auf Islands überwältigenden Sieg im Nations-League-Spiel gegen Luxemburg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "championat.ru"
     },
     {
       "id": "c8e2848dbdfe02314eb6760f2af9fc1914c04391",
@@ -32720,7 +33161,8 @@
           "title": "Schon vor dem Krieg übertrug die Deutsche Bank vermögende russische Kunden in die Schweiz und nach Luxemburg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "meduza.io"
     },
     {
       "id": "b6ce64340d3f40b4d60b2a3e6a14f5d6c4d3a16d",
@@ -32813,7 +33255,8 @@
           "title": "Poland U-19 - Luxembourg U-19 live broadcast. Where to watch the match and what time? (17/11/2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "podkarpacielive.pl"
     },
     {
       "id": "da04c7329cdce8a69b94b59119ac759a160f39ae",
@@ -33149,7 +33592,8 @@
           "title": "Islande vs Luxembourg : Ligue C Groupe 4 Journée 6 [UEFA Nations League]",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "dazn.com"
     },
     {
       "id": "a0b8d56cc0ce2a6d8b4a8b1ce9545debd3c9ad7b",
@@ -33182,7 +33626,8 @@
           "title": "Armenien u17 - Luxemburg u17",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sport.interia.pl"
     },
     {
       "id": "62ef34bdf4cb7d9151c43911ef6f8fc98e886802",
@@ -33550,7 +33995,8 @@
           "title": "Interceptions par match - Luxembourg - Qualifications Coupe du Monde UEFA 2025/2026 statistiques",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "8cf6bc7c7359ea78d1b51fd98fa8f6e8261b80a7",
@@ -33643,7 +34089,8 @@
           "title": "Island besiegt Luxemburg mit drei Siegen und sichert sich den Aufstieg in die European Nations League",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "elsiyasa.com"
     },
     {
       "id": "fde45e4c7bdfb9a23162efe64588920a7ed5b5cf",
@@ -34259,7 +34706,8 @@
           "title": "Kosovo U21 - Luxembourg U21 scores en direct, compositions du match, statistiques, buteurs [16.11]",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "mecze24.pl"
     },
     {
       "id": "c7945be7d52194650f830ed1ed0ccf08e6591caa",
@@ -34947,7 +35395,8 @@
           "title": "Island – Luxemburg – Spielzusammenfassung: Tore, Video 16.11.2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "meczyki.pl"
     },
     {
       "id": "6ce77ca7a5c87df693a6dd94184e1180393c8fe9",
@@ -35010,7 +35459,8 @@
           "title": "Regardez l’Islande contre le Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tod.tv"
     },
     {
       "id": "2ddde67a98bd9e885f121cc87c4dbf2f62627efd",
@@ -35174,7 +35624,8 @@
           "title": "Ligue européenne des nations : l'Islande atteint le deuxième niveau avec un triplé au Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "aawsat.com"
     },
     {
       "id": "da7ede124db56bf22ae1a971ff71b9c666092ea4",
@@ -35309,7 +35760,8 @@
           "title": "Kasachstan besiegte die Slowakei, Island besiegte Luxemburg: Ergebnisse der ersten Spiele der Nations League",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sport5.by"
     },
     {
       "id": "7886b853016e84c458863d52d0080fede956fa3d",
@@ -35604,7 +36056,8 @@
           "title": "Iceland - Luxembourg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "ziggosport.nl"
     },
     {
       "id": "0a70a6d2f81f47341212d2c3ca1e383fc65763f5",
@@ -36541,7 +36994,8 @@
           "title": "Iceland defeated Luxembourg in the Nations League match",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "bookmaker-ratings.ru"
     },
     {
       "id": "24fd2102ab4cc45b1aff5fa2ec8cfb7a7ee42c4b",
@@ -36707,7 +37161,8 @@
           "title": "Das isländische Team besiegte Luxemburg und qualifizierte sich für die Nations League B, Estland spielt in den Play-offs",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sport24.ru"
     },
     {
       "id": "4c9e4715c448c65b100ad11c1b1fda665160e0f0",
@@ -37030,7 +37485,8 @@
           "title": "Zusammenfassung des Spiels Island - Luxemburg (16.11.2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "mecze24.pl"
     },
     {
       "id": "312036285887f0e0b22c7d14ae6237db8987e63b",
@@ -37436,7 +37892,8 @@
           "title": "Luxembourg U21 - Joueurs les mieux notés, buts, passes décisives et autres statistiques",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "99d9c67c1ea283da59018096422b0671e0219ddc",
@@ -37536,7 +37993,8 @@
           "title": "Islande 3-0 Luxembourg (16 nov. 2026) Statistiques équipe",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "espn.nl"
     },
     {
       "id": "4c586fad33ed13a56ae91a13672716214aef7d4f",
@@ -38264,7 +38722,8 @@
           "title": "Islande vs Luxembourg - en direct, composition prévue et statistiques H2H",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "05bc97f96393114281d06a5dd9ffdd1234747f61",
@@ -38297,7 +38756,8 @@
           "title": "Iceland vs Luxembourg - Live Scores, Predicted Starting Lineups and H2H Stats",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "23aa6ed29f93325f78984f8beacba4e49b508f92",
@@ -38330,7 +38790,8 @@
           "title": "Islande - Luxembourg : scores en direct, compositions probables et confrontations",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "fotmob.com"
     },
     {
       "id": "5bad0577053bb462e45da8a9f98a4d17a4d47cae",
@@ -39574,7 +40035,8 @@
           "title": "Island – Luxemburg. Wir kennen die offiziellen Aufstellungen (16.11.2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "podkarpacielive.pl"
     },
     {
       "id": "589d23721f3c8eb4ea4eee1b7dbeb3941eef24aa",
@@ -40496,7 +40958,8 @@
           "title": "Match Opstellung Island - Lëtzebuerg - 16/11/2026",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "meczyki.pl"
     },
     {
       "id": "cf9429060d9ae98add30010adc528167eb80e1f4",
@@ -42155,7 +42618,8 @@
           "title": "Iceland - Luxembourg live broadcast. Where to watch the match and what time? (16/11/2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "podkarpacielive.pl"
     },
     {
       "id": "f1f2ed51a36313b45fb34a03fd5558b7a862c9a9",
@@ -42918,7 +43382,8 @@
           "title": "Islande - Luxembourg en direct. Résultat et rapport LIVE (16/11/2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "podkarpacielive.pl"
     },
     {
       "id": "2259e0bbba45b987acc8849e2cd50e62d5acce8f",
@@ -43078,7 +43543,8 @@
           "title": "Pologne – Luxembourg. Tournoi de qualification du Championnat d'Europe des moins de 19 ans de l'UEFA 2027, Leżajsk. Diffusion sur tvpsport.pl (17/11/2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "sport.tvp.pl"
     },
     {
       "id": "efa68ea5762d3def916ca1194bfe630e797c4716",
@@ -43111,7 +43577,8 @@
           "title": "Suivez le Luxembourg contre l’Estonie",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "tod.tv"
     },
     {
       "id": "734d690f178efacfe82a82067da849062c020511",
@@ -43462,7 +43929,8 @@
           "title": "Island Luxemburg",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "wyniki.sport.pl"
     },
     {
       "id": "5f027f20520e7dc4ed103a636379a82d539e8eb0",
@@ -44324,61 +44792,35 @@
     {
       "id": "31bffeb28c72ca3bee52739f9faeef38ba0165cd",
       "title": "Advent, Advent: Wo die schönen Weihnachtsmärkte in Luxemburg zu finden sind",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3hlZWNJNy1CZVI3WG9ROEh6bDExWGROb1lraU5DOS1QQXVoZS13UFdmSzFSU29VNDNweTVoN2k0Qkc2TENlMF9kTFk2Qk1IRmV4NWZ1Z3l2X3BhWDFpUXJLa3EyUlBjVnBuVHlhcTc0Mi1oV3lHTTJtV01sSlM3M01hS2NNc25yRFpuNHBtQmpYTXh5cW1nYWlYY1ZtSmVTZV9xY2hVUUZneklUQ0w1WE5hbkhwcU5uVkZ6YQ?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-termine-fuer-die-schoensten-weihnachtsmaerkte-2026-v1_aid-138410827",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-16T09:02:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Von großer Beleuchtung bis hin zu mittelalterlichem Flair: Das alles gibt es zur Adventszeit im Großherzogtum. Hier finden Sie eine Auswahl an Märkten, die teils nicht alltäglich sind.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/4/8/5/7/1/8/1/9/tok_a23080468762693dc9980be8f813d3c3/w950_h950_x1582_y1404_marche-noel_032-b227dacf89dfb2a1.jpg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "en": {
-          "title": "Advent, Advent: Where the beautiful Christmas markets in Luxembourg can be found",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Avent, Avent : Où se trouvent les beaux marchés de Noël au Luxembourg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Advent, Advent: Wou déi schéin Chrëschtmäert zu Lëtzebuerg ze fannen sinn",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
       "id": "3dd5c43008ab1e14d659d441ecb4da6e536ef99e",
       "title": "Winterlights-Festival: Diese leuchtenden Weihnachtsmärkte hat Luxemburg-Stadt zu bieten",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGZKbV9FYnp0UnBGS051ZzA0Q1lHbnNhVUxwVU90aWpPMnR5Z2t3VGt1S3R6ejMyYjRlelljX1dLVG15TFRWVFZ1TlZnNHFFWTBldnZMbWRROEd4V2ZPM2ZzNHRzckhYUnZ1Q2RVTGVjdEI5N3VsdWdsXzR5LW1kcnFGTGU3bHM4OU51V0NUSXlSUU1NNkROWmQ4c1NjUVYzZVlzTHM1ZHppN3hUN0tsbmg3ZVNIVV9NV2c?oc=5",
+      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-stadt-weihnachtsmarkt-2026-beim-winterlights-festival-v2_aid-138417779",
       "source": "Volksfreund",
       "sourceCountry": "",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-11-16T09:02:00.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "In Luxemburg-Stadt gibt es mehrere Weihnachtsmärkte an ganz unterschiedlichen Orten. Auch für Familien mit Kindern ist 2026 etwas dabei. Ein Überblick für Besucher.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/4/8/5/8/5/1/6/9/tok_e1bf7a58c25721940d68b7a2f357b203/w950_h950_x2248_y1925_IMG_0491-03bf86b7c506c67e.jpg",
       "topics": [
         "culture"
       ],
-      "translations": {
-        "en": {
-          "title": "Winterlights Festival: Luxembourg City has these bright Christmas markets to offer",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Winterlights Festival: D'Stad Lëtzebuerg huet dës helle Chrëschtmäert ze bidden",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Winterlights Festival : la ville de Luxembourg a ses marchés de Noël lumineux à offrir",
-          "summary": ""
-        }
-      },
+      "translations": {},
       "sourceDomain": "volksfreund.de"
     },
     {
@@ -44446,7 +44888,8 @@
           "title": "The winners of the Luxembourg Liquor Challenge 2026, an international liquor competition judged by sake sommeliers, have been announced!",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "jp.sake-times.com"
     },
     {
       "id": "44c6610871ced1fa6b68149c39640abd2c7c6822",
@@ -44672,7 +45115,8 @@
           "title": "Islande - Luxembourg où regarder ? Diffusion en ligne, streaming gratuit (16/11/2026)",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "mecze24.pl"
     },
     {
       "id": "c9f276c21116bed26b2b8239fb18b14be0273b98",
@@ -44705,7 +45149,8 @@
           "title": "Island - Lëtzebuerg 3-0",
           "summary": ""
         }
-      }
+      },
+      "sourceDomain": "igol.pl"
     },
     {
       "id": "05feffcec3e94e6d47a5d317005990da78a10ca4",
@@ -45241,657 +45686,6 @@
         }
       },
       "sourceDomain": "uefa.com"
-    },
-    {
-      "id": "5a8d0ab572b71d810def6e072f7948b6d69da047",
-      "title": "Косово U21 мовчить, Люксембург U21 виграє товариський матч.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWQ1SDNrWlVFNDVFak1MbWZHYmExVEZPY2ZSQ1dRanhfWTYzR1BnTlo3UGZ1UnBsUEpVczViaThsVzNNOVgwRmJCVmdIZ28yYTVNMHJSMFc0aVhtNXhZNlNnVFc0VV9TSXlGb0VWU1lLSTNIcVJZU19udXBGRDN4OTJFc0Y2MTN4eVVtakYzeGg?oc=5",
-      "source": "Vietnam.vn",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Kosovo U21 schweigt, Luxemburg U21 gewinnt das Freundschaftsspiel.",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Kosovo U21 ass roueg, d'Lëtzebuerger U21 gewënnt de Frëndschaftsmatch.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Kosovo U21 is silent, Luxembourg U21 wins the friendly match.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Kosovo U21 se tait, le Luxembourg U21 remporte le match amical.",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "vietnam.vn"
-    },
-    {
-      "id": "c0b996634afa081fd69125562d35c6462607a47d",
-      "title": "Kosowo U21 - Luksemburg U21 wynik na żywo, H2H i składy",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbjI0TzduSkFObGxtSTVub1I1R2NPbUZfYmR6aFpMTlZHckFxcXhfRzBGT09RWWs4ZWVuZkh6STJlclN1U2l6MURLRllDMEtiZFVlNjlUWmd1c0JCcGlBcXJSa2pEbTd2eDE0OExkMXdnS2d4bDlJeDl1emhzNlktNUc4dmk?oc=5",
-      "source": "Sofascore",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "pl",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kosovo U21 - Lëtzebuerg U21 Live Score, H2H a Formatiounen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Kosovo U21 - Luxembourg U21 scores en direct, H2H et compositions",
-          "summary": ""
-        },
-        "en": {
-          "title": "Kosovo U21 - Luxembourg U21 live score, H2H and lineups",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kosovo U21 - Luxemburg U21 Live-Score, H2H und Aufstellungen",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "sofascore.com"
-    },
-    {
-      "id": "5609a15ea77e9ce73190363065512baa62dfd7e2",
-      "title": "Kosova U21 sessizliğini korurken, Lüksemburg U21 hazırlık maçını kazandı.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3d3VlQtSTA3Ri1DTkpMd2N1czNMWlhOUUhZM3g3ZkpxbTc1WXc2bUJRUHVZUUdEXzlWQjlHeTdNdGFpNTdSYlo5TWtrdTJ3aGNmb2tlblBZenMtRld5bmIyV1YyZHVwTnIzcG1UekZPd2NpTnNjNl9aTGtVeXZFRUltRXFxRndZNWVVcXRmQ24?oc=5",
-      "source": "Vietnam.vn",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Während de Kosovo U21 roueg bliwwen ass, huet d'Lëtzebuerger U21 de Frëndschaftsmatch gewonnen.",
-          "summary": ""
-        },
-        "de": {
-          "title": "Während die kosovarische U21 schwieg, gewann die luxemburgische U21 das Freundschaftsspiel.",
-          "summary": ""
-        },
-        "en": {
-          "title": "While Kosovo U21 remained silent, Luxembourg U21 won the friendly match.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Alors que le Kosovo U21 est resté silencieux, le Luxembourg U21 a remporté le match amical.",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "vietnam.vn"
-    },
-    {
-      "id": "0ebddea6ed321980585efd99c8b4932610735133",
-      "title": "Paraguay’dan Lüksemburg’a bankalar, fonlar, seçkinler - Ertan Erol",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQy1LRDJDWVJMWmR2bGMyaW5PU2dHZXFHbUJIYk02OUlTSU5tSk5CUjMtSW12VUs5czJFV2dCNlFhU2NYTUl3NHpDMUhhRW9UQ09CcURIeGJJaDlodkh1TnBEV0M4STNkSGM0cUlUN283VDBNTlMwdHJ0UHFYVFZKMEltUzRTaUhTTkZMRjZSR2d6Zw?oc=5",
-      "source": "Evrensel",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Banken, Fongen, Elite vu Paraguay op Lëtzebuerg - Ertan Erol",
-          "summary": ""
-        },
-        "de": {
-          "title": "Banken, Fonds, Eliten von Paraguay bis Luxemburg – Ertan Erol",
-          "summary": ""
-        },
-        "en": {
-          "title": "Banks, funds, elites from Paraguay to Luxembourg - Ertan Erol",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Banques, fonds, élites du Paraguay au Luxembourg - Ertan Erol",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "evrensel.net"
-    },
-    {
-      "id": "af541da248acc1f9c2fdce26d1af86b1c86a95ee",
-      "title": "Islanda-Lussemburgo | Formazioni | UEFA Nations League 2027",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV19xNTJZVmxBOWVueGJnVmdWaU90WDRhNHhnRnViRXZCNHh0WDVpVzNnREVmUHJpakRneVVONnFLcnI3UkxLWkVDX3VVM3RUd1BtSzBHWnMzSmJkMUJWSzNfNDJCc3FFNFplckdzMFo3eXB0S0tTMnBJSTU0UkdCcjdFMURNMkp1YVVF?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Island-Luxemburg | Formationen | UEFA Nations League 2027",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Island-Lëtzebuerg | Formatiounen | UEFA Nations League 2027",
-          "summary": ""
-        },
-        "en": {
-          "title": "Iceland-Luxembourg | Formations | UEFA Nations League 2027",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Islande-Luxembourg | Formations | Ligue des Nations de l'UEFA 2027",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "uefa.com"
-    },
-    {
-      "id": "513ffe4ce085f7c97c58633b29fea4afd697238b",
-      "title": "Marcador en directo, H2H y alineaciones del Kosovo U21 – Luxemburgo U21",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeE53WGhDdUVobzVVZF9qYUpmZ1V5cVdLaEpTd3FRa3RPVFhkYW5LQ09tX0F4eHVYc19fS2ZmOFY1WDhXYXhrcVRpU3FIc3EzNUxlQTJOY0N5b1N5bEhIcDg4LXNzVThXVGRVeG9hYUlBa1AyVFY3SklaLVNtd1FvYWNScGo?oc=5",
-      "source": "Sofascore",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Live Score, H2H an Opstellung fir Kosovo U21 - Lëtzebuerg U21",
-          "summary": ""
-        },
-        "de": {
-          "title": "Livescore, H2H und Aufstellungen für Kosovo U21 – Luxemburg U21",
-          "summary": ""
-        },
-        "en": {
-          "title": "Live score, H2H and lineups for Kosovo U21 – Luxembourg U21",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Score en direct, face-à-face et compositions pour Kosovo U21 – Luxembourg U21",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "sofascore.com"
-    },
-    {
-      "id": "4d3c9d8479636cf8cb6e4dec30e9dbd556e0182f",
-      "title": "ЛН. Четверта поразка поспіль. Збірна Естонії на виїзді обіграла Люксембург",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOalFVVVZENDZKWHdtTFFVaGRBaE1LQVJOZEZ4N0FnY3p5ZDRpVl8wdW0xeGNIOTllMS12dlJHalRqa0RBWTMwMHF3bWp6WGdIdjBWcnpiWWlWb2FVbjRKYmNtWkZPMy1wSjlkc1M1cnJyNGkwQ21qT2lzTzNMaE9GUHBnRm9OYVAyR1YzRzl3enUybjl4eXJTeTJwS041YjcxX3VGVmJpZEdXT2FKNUJVWnpHd1NrY2NzWTJ3LUh2YWlnVUxONWxNQk9XWGdUSmNjdUV1dl81ck4xb2wwN2fSAeMBQVVfeXFMUFRISDB5QWhLUm8xNG4wZzRSaHdVc2Exd294SENMbWR0Mkh4a3BmQVF3bWpfaGVLZXo3cmNsRDRPTUpLQmR5ZDFIRzNLSFBhZHdNS3dhaHZfSXd4UEFfbW1FdEZFaEJrS1Qycjh2a3hKTm5MTjliNTZ2aFhDZFJKR2dnZDBmZ2xCZm1MLU9xYzlwSGx1NC1ST1NONFFOb0RDQTd2Zk9WUHBweUJERXoybkhpQWlWZEV2Y3R0SnU2cmx2LXMwVHNmN1p1OG1ZMk5ERk9xRlQyejdNZ3UyWmhvSFpPNVE?oc=5",
-      "source": "UA-Football",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "LN. Vierte Niederlage in Folge. Die Nationalmannschaft Estlands besiegte Luxemburg auswärts",
-          "summary": ""
-        },
-        "lb": {
-          "title": "LN. Véiert Néierlag hannerteneen. D'Nationalequipe vun Estland klappt Lëtzebuerg op der Strooss",
-          "summary": ""
-        },
-        "en": {
-          "title": "LN. Fourth defeat in a row. The national team of Estonia beat Luxembourg on the road",
-          "summary": ""
-        },
-        "fr": {
-          "title": "LN. Quatrième défaite consécutive. L'équipe nationale d'Estonie a battu le Luxembourg sur la route",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "ua-football.com"
-    },
-    {
-      "id": "a05fde34fd9f059137ec41b9c28c8acac7370fc9",
-      "title": "Kosovo U21 vs. Luxemburgo U21 – resultado em direto, confrontos diretos e equipas iniciais",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbmlFRVNkRHkwb21ISVcyUUkyYkhfYXZZbFFtNVhEWm1tazFJYnZMb19LMjNCejZVM3FNanVNdU85aGM5N0ZsQUVBTzJ0WlBCdE9xbE9SWllndGQ5ZlEwLUdoUEE0YWhMaXRtYlVMR3ZXRG94WmNTaDZYTUZKS0tYZjNfckUydmFx?oc=5",
-      "source": "Sofascore",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kosovo U21 géint Lëtzebuerg U21 - Live Resultater, Kapp-zu-Kopp Matcher a Startopstellungen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kosovo U21 vs. Luxemburg U21 – Live-Ergebnisse, Direktspiele und Startaufstellungen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Kosovo U21 vs. Luxembourg U21 – live results, head-to-head matches and starting lineups",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Kosovo U21 contre Luxembourg U21 – résultats en direct, face-à-face et compositions de départ",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "sofascore.com"
-    },
-    {
-      "id": "21a8a555b1f14a868180f603c3c2fa1358660660",
-      "title": "Islandia-Luxemburgo | Grupos | UEFA Nations League 2027",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZi1iYzRaal9LbFZXQ0ROLWtDa3VUbTFQYUxrTVRtTVltamp5Y1lPWHNtUGlPeURVa2NwaVhyZG84VzRDbHE2NGpSSWJzZ2FmSHBQdHZCcE92b19JaHRDaDB2UHJuWnRTeFhacnl4U2JreG1hdjlWN2tidmdPdTRGcGk0UGJRTkVBcHliY0RR?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Island-Lëtzebuerg | Gruppen | UEFA Nations League 2027",
-          "summary": ""
-        },
-        "de": {
-          "title": "Island-Luxemburg | Gruppen | UEFA Nations League 2027",
-          "summary": ""
-        },
-        "en": {
-          "title": "Iceland-Luxembourg | Groups | UEFA Nations League 2027",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Islande-Luxembourg | Groupes | Ligue des Nations de l'UEFA 2027",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "es.uefa.com"
-    },
-    {
-      "id": "7889e9ed2e67d803e532058c2c4d96da9d1071c4",
-      "title": "Kosovo U21 vs. Luxemburgo U21 resultados en vivo, H2H y alineaciones",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREd5Z2VtMVd2WXkzUUtraURiNUVicE4wUHlndUhBblpoZTdiSnN5d3hmVlktZjgyRmtrb2VVbFozY21FczlxYUNUOXRZMHB6ZmFsdUtUQVlGYUtDYTJIZW5jNEMtV3hQMlFPZzRDcnpVRkN2YzJMRlFLTTlNTzNUVkZDaXFwejJt?oc=5",
-      "source": "Sofascore",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kosovo U21 géint Lëtzebuerg U21 Live Resultater, H2H an Opstellung",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kosovo U21 vs. Luxemburg U21 Live-Ergebnisse, H2H und Aufstellungen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Kosovo U21 vs. Luxembourg U21 live results, H2H and lineups",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultats en direct de Kosovo U21 vs. Luxembourg U21, face-à-face et compositions",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "sofascore.com"
-    },
-    {
-      "id": "c95339367be1d28a8ce343943dbaea3c06852211",
-      "title": "Islandia - Luksemburg typy, kursy i zapowiedź meczu (16.11.2026)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWRF9XUDR2aUROT2Z6Ql9UOWZWQ3UycDJuTzl0MW12cFhDX2Y2YWlXVWJkWFp2RFlUWEx4aGZiUHEyenp5bzZCS0NfdTFrTWRvZDFUWDdXYlVyRVpzRl9HTmlIejlYZkNLUTYteHFzbzRsR3V2N3lybA?oc=5",
-      "source": "Mecze24.pl",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "pl",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Island - Lëtzebuerg Tipps, Chance a Match Virschau (16/11/2026)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Islande - Luxembourg pronostics, cotes et aperçu du match (16/11/2026)",
-          "summary": ""
-        },
-        "en": {
-          "title": "Iceland - Luxembourg tips, odds and match preview (16/11/2026)",
-          "summary": ""
-        },
-        "de": {
-          "title": "Island - Luxemburg Tipps, Quoten und Spielvorschau (16.11.2026)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "5b7b08396552fde3a63fe84ab460caac31743e6e",
-      "title": "冰岛 - 卢森堡比分直播和交战记录和首发阵容",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GdTIzSUlxTm5jeVdKNExubmRXNEVHbFd5X1d3M1dCNklNNlVkT3VyRUNCRTRHRXNRYjdORzhMSkcyNDk1NGpSeHJheVlVOGF0Ump2bmtwWlQ1YnlpN1ZWUjE5VllESDg4SUtkaG9nQ0JJZVN3WTBFeDZB?oc=5",
-      "source": "Sofascore",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Island - Luxemburg Live-Ergebnis und Head-to-Head-Bilanz und Startaufstellung",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Island - Lëtzebuerg Live Score a Kapp zu Kapp Rekord an Startopstellung",
-          "summary": ""
-        },
-        "en": {
-          "title": "Iceland - Luxembourg live score and head to head record and starting lineup",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Islande - Luxembourg score en direct et record des tête-à-tête et alignement de départ",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "sofascore.com"
-    },
-    {
-      "id": "39f52335b895681c6cc26be7998b67261509b324",
-      "title": "Ісландія - Люксембург – огляд матчу та ключові моменти",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qVU1QZnZEQ2xTMG92VXcwTUpVc29iSTh1bnotUWpyX2ZDMXRidWhCNU5WU0luaGNQWXdOS2RpcEZfZ0VFZEdydVcza1ZtLXZQTFoxTnMya2dXUUNKeTJiSUh1eVFOYUU?oc=5",
-      "source": "Футбол 24",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Island – Luxemburg – Spielrückblick und Höhepunkte",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Island - Lëtzebuerg - Match review an Highlights",
-          "summary": ""
-        },
-        "en": {
-          "title": "Iceland - Luxembourg - match review and highlights",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Islande - Luxembourg - bilan du match et moments forts",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "football24.ua"
-    },
-    {
-      "id": "7da885b026ec62fb7a9ae20b07a72ee71c5bc9b4",
-      "title": "Iceland vs Luxembourg: UEFA Nations League stats & head-to-head",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWlJSejFEN0hIUHJ5Uk5iU0g2bkRwNUltS21sZHlWQnlucFh3YUFJVTRDdWREMlVCbmpfQWpfcjBHSEhDUS1ZaTRJTlJqYmxxUHhibmtSLUtlUFNCZllzU20xdF9jUQ?oc=5",
-      "source": "BBC",
-      "sourceCountry": "",
-      "sourceDomain": "bbc.co.uk",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {}
-    },
-    {
-      "id": "383d6e976560fd01e30c105121066ca1d20af82b",
-      "title": "Islanda-Lussemburgo | Gironi | UEFA Nations League 2027",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1N5bVZoN2hkald4UHpNYUtrbXIxRUFsWU90UEc0V21tME1XNmwyVlNmcWFnZkR6NGg4RFhPSXZYdUZ4UFJhRUVWdVpKSElsamJGS3pxN0MybmdaNlhob2pVdWVkWlo4NlFEZ0FGT1NDOE5wM19HR0g5WVVBSWdOQjJrY0luTi1oazV4dkln?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "sourceDomain": "it.uefa.com",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {}
-    },
-    {
-      "id": "865465bc37618c3cd7b8e43d018cfe4a8fb0d811",
-      "title": "[小炮APP]竞彩情报：卢森堡近期4连败状态低迷",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JN1l0R3FQRlZxaE1od0J0YkFqb3NFQzhyWkpQdFE1Z3cxa1FNZDhxbUJFLWFIS3Z3akV2bUpIZ0Zqa1BpdHNMM3FtZVRZQkVYWnYxcTl5Q20zWTRZRXdnbElPc2UzY21LdWZ4SmMydDFNTlpnclE?oc=5",
-      "source": "新浪彩票",
-      "sourceCountry": "",
-      "sourceDomain": "lotto.sina.cn",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {}
-    },
-    {
-      "id": "16fad283f3dbc35bff8037d758c6712f53ce4ba4",
-      "title": "Fourthline enters Luxembourg with 170-year-old bank BIL as first client",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnlqQVlLTWxQY2JIMnFybGpXNjVBYVF5MHI4MW5MeTRFaFo5enVnQ3Y3UWFBNlF2QUptMTNvblpESlF6RXJXbENjSTJWa0hmeU5tMHVIN0Y0VVg0LUZ5eW1aSWJhRm5zY2s1ZHNmT1BpSDVjOW9LSWRCV2tCRlRhRkxTTWJKOEs0NGllNTIyaEZkREt1ZEZpeHlrQkJpWnlpUU93RHN6ckI?oc=5",
-      "source": "Dealroom",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-16T07:59:09.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Fourthline betritt Luxemburg mit der 170 Jahre alten Bank BIL als erstem Kunden",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Fourthline geet op Lëtzebuerg mat der 170 Joer aler Bank BIL als éischte Client",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Fourthline entre au Luxembourg avec la banque BIL, vieille de 170 ans, comme premier client",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9109908dddf5891eb572b3853b71bb611d50314d",
-      "title": "Λουξεμβούργο: 194 προσλήψεις στο Δικαστήριο της Ευρωπαϊκής Ένωσης",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2JoSFdJQVpGcEVCRVg5MHFodl93VjhhSkNQRzJLOTNjVEJySmt1NWJjYzY1WXZiZjduVElsZEl2cGQxQkdyTDREZzEyUURBRkNOMTVtUkRsQVpadEFHcGNyVmQ0dHN4UjJaREF6LU56YjdLeWl2TGN2ZUhCcWRuMGJXY2Zxem1WVDExR1dfWmtkOFRBZVNxWFAwVkdZVnZuZk1sUjhmdw?oc=5",
-      "source": "AlfaVita",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-16T07:58:38.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg: 194 Einstellungen beim Gerichtshof der Europäischen Union",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg: 194 recruitments at the Court of Justice of the European Union",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg : 194 recrutements à la Cour de Justice de l'Union européenne",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg: 194 Recrutementer beim Geriichtshaff vun der Europäescher Unioun",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "alfavita.gr"
-    },
-    {
-      "id": "0e2b030074b1ffe075cf6aed0f46575b7e39e9ec",
-      "title": "Luxembourg's OwlO Cloud exits stealth with orbital data centre by 2030",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajdwTlY4cXRkcG9sc25iZ2FNNEN6eXZhQTVsWHBhLUtxOEcyWnRUc0M1d1NBZXNOUmhSenNicnozQlJWRndKd2hLc0JTeEJTV1VpNlJmbDZhal9xRTVWYldiS19kMFd1blgxV2xlUTRTMzdVNHpBZU9TRldSVEV6eU5iYjNGc01tNXNXZ29RY1REUC0yTXFmUDV5YTRQUjNlX0JycVRnOA?oc=5",
-      "source": "Dealroom",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-16T07:58:19.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Lëtzebuerger OwlO Cloud verléisst d'Stealth mam Orbital-Datenzentrum bis 2030",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die luxemburgische OwlO Cloud verlässt bis 2030 ihre Tarnung mit einem orbitalen Rechenzentrum",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le luxembourgeois OwlO Cloud abandonne le mode furtif avec un centre de données orbital d'ici 2030",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c32a66f43d40d059a62242a7524af9b9c5be65c0",
-      "title": "香港财库局局长许正宇出访德国、卢森堡和比利时",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDA2alhzNUFmXzN3cDFiQXNHS3NlWG8zU2MwajN3OVEyYnJPTUxCc3pEWHFvSk1veHJfVFNOcHFEN0g0QmRVV1V4blZXMXdZNUtyc241RE52N3o4blMtejJpTjdNMzNhcWRoVV9BalQ5V01KR2V2QTVSQnpWTmFobzBxbzRIWFpIUTZJMzg0N0hSQQ?oc=5",
-      "source": "m.capwhale.com",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-11-16T07:52:29.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Sekretär vum Schatzminister Hui Ching-yu vun Hong Kong huet Däitschland, Lëtzebuerg an d'Belsch besicht",
-          "summary": ""
-        },
-        "de": {
-          "title": "Finanzminister Hui Ching-yu aus Hongkong besuchte Deutschland, Luxemburg und Belgien",
-          "summary": ""
-        },
-        "en": {
-          "title": "Secretary for the Treasury Secretary Hui Ching-yu of Hong Kong visited Germany, Luxembourg and Belgium",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le secrétaire au Trésor Hui Ching-yu de Hong Kong s'est rendu en Allemagne, au Luxembourg et en Belgique",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "m.capwhale.com"
-    },
-    {
-      "id": "466c4d9988d060806e7f5ea6c3c09e174fd7ba7b",
-      "title": "柬埔寨与卢森堡签署双边协议 推进柬东北部两省医疗卫生体系建设",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43WmRTWWsxMFRFQTNRQTZ6NmV4M2c4NkphMXFwUGp2VzZ4amZZUGFOMDRSdXNGTHJVaV9ubFlWcXVnaEdMUEhNblFFZw?oc=5",
-      "source": "东盟头条",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-11-16T07:36:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kambodscha a Lëtzebuerg hunn e bilateralen Accord ënnerschriwwen fir de Bau vu medizinesche a Gesondheetssystemer an den zwou nordëstleche Provënze vu Kambodscha ze förderen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Cambodge et le Luxembourg ont signé un accord bilatéral pour promouvoir la construction de systèmes médicaux et de santé dans les deux provinces du nord-est du Cambodge",
-          "summary": ""
-        },
-        "en": {
-          "title": "Cambodia and Luxembourg signed a bilateral agreement to promote the construction of medical and health systems in the two northeastern provinces of Cambodia",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kambodscha und Luxemburg unterzeichneten ein bilaterales Abkommen zur Förderung des Aufbaus von Medizin- und Gesundheitssystemen in den beiden nordöstlichen Provinzen Kambodschas",
-          "summary": ""
-        }
-      }
     },
     {
       "id": "e672b4a4b04633f0cea7135cf582fe5881293c4d",
