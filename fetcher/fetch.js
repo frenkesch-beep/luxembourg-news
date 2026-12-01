@@ -127,7 +127,24 @@ async function main() {
   await writeFile(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n', 'utf8');
   await writeFeeds(items, PUBLIC_DIR, generatedAt);
 
-  printSummary(results, items, { tstats, estats, filteredOut, repaired, seconds: (Date.now() - t0) / 1000 });
+  // Where did this run's fresh videos go? (fetch → filters → dedupe → window/cap)
+  const freshVideoIds = new Set(fresh.filter((it) => it.type === 'video').map((it) => it.id));
+  const countIn = (list) => list.filter((it) => freshVideoIds.has(it.id)).length;
+  const ytReasons = {};
+  for (const r of results) {
+    for (const [k, v] of Object.entries(r.dropReasons || {})) ytReasons[k] = (ytReasons[k] || 0) + v;
+  }
+  const videoFunnel = {
+    fetched: freshVideoIds.size,
+    afterFilters: countIn(clean),
+    afterDedupe: countIn(deduped),
+    inOutput: countIn(items),
+    fetchDropReasons: ytReasons,
+  };
+
+  printSummary(results, items, {
+    tstats, estats, filteredOut, repaired, videoFunnel, seconds: (Date.now() - t0) / 1000,
+  });
 }
 
 // Per-run fixes applied to fresh AND history items:
@@ -164,7 +181,7 @@ async function loadPrior() {
   }
 }
 
-function printSummary(results, items, { tstats, estats, filteredOut, repaired, seconds }) {
+function printSummary(results, items, { tstats, estats, filteredOut, repaired, videoFunnel, seconds }) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
   console.log(`${pad('SOURCE', 26)} ${pad('KEPT', 6)} ${pad('DROPPED', 8)} ERROR`);
@@ -191,6 +208,11 @@ function printSummary(results, items, { tstats, estats, filteredOut, repaired, s
     `summary ${pct(recent.filter((i) => i.summary).length, recent.length)}, ` +
     `sourceDomain ${pct(recent.filter((i) => i.sourceDomain).length, recent.length)}`);
   console.log(`Feeds with errors: ${totalErrors}/${results.length}`);
+  if (videoFunnel) {
+    console.log(`Videos: fetched ${videoFunnel.fetched} → after filters ${videoFunnel.afterFilters} → ` +
+      `after dedupe ${videoFunnel.afterDedupe} → in output ${videoFunnel.inOutput}; ` +
+      `dropped at fetch by reason ${JSON.stringify(videoFunnel.fetchDropReasons)}`);
+  }
   if (repaired) {
     console.log(`Repairs: ${repaired.relabeled} TikTok language labels fixed, ${repaired.expired} expired signed image URLs dropped`);
   }

@@ -224,3 +224,19 @@ test('isExpiredSignedUrl detects dead TikTok CDN URLs', () => {
   assert.equal(isExpiredSignedUrl(live, now), false);
   assert.equal(isExpiredSignedUrl('https://www.bing.com/th?id=X', now), false);
 });
+
+test('parseOutletFeed: images from media:content / content:encoded / media:thumbnail, summaries', async () => {
+  const { parseOutletFeed } = await import('../lib/rss.js');
+  const r = await parseOutletFeed(fixture('outlet.xml'),
+    { name: 'Example', lang: 'en', country: 'GB', keywordFilter: true }, keywords, excludeDomains);
+  assert.equal(r.error, null);
+  assert.equal(r.kept, 3);
+  assert.equal(r.dropped, 1);
+  assert.deepEqual(r.items.map((i) => i.imageUrl), [
+    'https://img.example-news.com/a.jpg',
+    'https://www.example-news.com/images/space.webp',
+    'https://img.example-news.com/pod.png',
+  ]);
+  assert.equal(r.items[0].summary, 'Ministers meet in Luxembourg next week.');
+  assert.equal(r.items[0].sourceDomain, 'example-news.com');
+});

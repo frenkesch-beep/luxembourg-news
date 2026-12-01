@@ -2,7 +2,7 @@
 import Parser from 'rss-parser';
 import {
   sha1, stripHtml, domainOf, isExcludedDomain, passesKeyword, isFalsePositive,
-  detectTopics, stripSourceSuffix, withTimeout, matchesExcludedSource,
+  detectTopics, stripSourceSuffix, withTimeout, matchesExcludedSource, forceHttps,
 } from './util.js';
 
 const UA = 'Mozilla/5.0 (compatible; LuxembourgNewsBot/1.0; +https://github.com/luxembourg-news)';
@@ -16,6 +16,7 @@ const parser = new Parser({
       ['media:content', 'mediaContent', { keepArray: true }],
       ['media:thumbnail', 'mediaThumbnail'],
       ['media:group', 'mediaGroup'],
+      ['image', 'itemImage'],
     ],
   },
 });
@@ -28,28 +29,45 @@ function attrUrl(node) {
   return null;
 }
 
+const IMG_EXT = /\.(jpe?g|png|webp|gif|avif)(\?|#|$)/i;
+
+function firstImgInHtml(html) {
+  if (!html || typeof html !== 'string') return null;
+  const m = html.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i);
+  return m ? m[1] : null;
+}
+
+// Image for an RSS item: enclosure (image), media:content / media:thumbnail
+// (also inside media:group), <image>, or the first <img> in the HTML content.
+// Relative/protocol-relative URLs are resolved against the item link; http is
+// upgraded to https.
 function pickImage(item) {
-  // enclosure (native)
-  if (item.enclosure && item.enclosure.url && /^https?:/.test(item.enclosure.url)) {
-    return item.enclosure.url;
-  }
+  const candidates = [];
+  const enc = item.enclosure;
+  if (enc && enc.url && (!enc.type || /^image\//i.test(enc.type) || IMG_EXT.test(enc.url))) candidates.push(enc.url);
   const mc = item.mediaContent;
-  if (Array.isArray(mc)) {
-    for (const m of mc) {
-      const u = attrUrl(m);
-      if (u && /^https?:/.test(u)) return u;
+  for (const m of Array.isArray(mc) ? mc : mc ? [mc] : []) {
+    const type = m?.$?.type || '';
+    const medium = m?.$?.medium || '';
+    const u = attrUrl(m);
+    if (u && (/^image\//i.test(type) || medium === 'image' || (!type && !medium) || IMG_EXT.test(u))) candidates.push(u);
+  }
+  if (item.mediaThumbnail) candidates.push(attrUrl(Array.isArray(item.mediaThumbnail) ? item.mediaThumbnail[0] : item.mediaThumbnail));
+  const g = item.mediaGroup;
+  if (g) {
+    for (const key of ['media:thumbnail', 'media:content']) {
+      const v = g[key];
+      for (const m of Array.isArray(v) ? v : v ? [v] : []) candidates.push(attrUrl(m));
     }
-  } else if (mc) {
-    const u = attrUrl(mc);
-    if (u) return u;
   }
-  if (item.mediaThumbnail) {
-    const u = attrUrl(item.mediaThumbnail);
-    if (u) return u;
-  }
-  if (item.mediaGroup && item.mediaGroup['media:thumbnail']) {
-    const u = attrUrl(item.mediaGroup['media:thumbnail']);
-    if (u) return u;
+  if (item.itemImage) candidates.push(attrUrl(item.itemImage) || item.itemImage?.url?.[0]);
+  candidates.push(firstImgInHtml(item['content:encoded']), firstImgInHtml(item.content));
+  for (const c of candidates) {
+    if (!c || typeof c !== 'string' || /^data:/i.test(c)) continue;
+    try {
+      const abs = forceHttps(new URL(c.trim(), item.link || undefined).href);
+      if (abs) return abs;
+    } catch { /* try next */ }
   }
   return null;
 }
@@ -139,10 +157,19 @@ export async function fetchGoogleNews(cfg, keywords, excludeDomains, excludeSour
 
 // Fetch one outlet feed. Returns { source, kept, dropped, error, items }.
 export async function fetchOutlet(cfg, keywords, excludeDomains) {
+  try {
+    return await parseOutletFeed(await fetchRaw(cfg.feedUrl), cfg, keywords, excludeDomains);
+  } catch (e) {
+    return { source: cfg.name, kept: 0, dropped: 0, error: e.message, items: [] };
+  }
+}
+
+// Parse one outlet feed's XML (pure apart from the XML parser).
+export async function parseOutletFeed(xml, cfg, keywords, excludeDomains) {
   const label = `${cfg.name}`;
   const result = { source: label, kept: 0, dropped: 0, error: null, items: [] };
   try {
-    const feed = await withTimeout(parser.parseURL(cfg.feedUrl), FEED_TIMEOUT_MS, cfg.feedUrl);
+    const feed = await parser.parseString(String(xml).replace(/^\uFEFF/, ''));
     const langKeywords = keywords[cfg.lang] || [];
     for (const item of feed.items) {
       const link = item.link || '';

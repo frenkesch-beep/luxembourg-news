@@ -86,10 +86,15 @@ function collectVideos(node, acc = []) {
 
 // Fetch + parse one YouTube query. Returns { source, kept, dropped, error, items }.
 export async function fetchYouTube(cfg, keywords, excludeSources = []) {
-  const label = `YouTube[${cfg.lang}]`;
-  const result = { source: label, kept: 0, dropped: 0, error: null, items: [] };
-  // sp=CAI%253D -> sort by upload date (newest first). hl/gl=en for parseable dates.
-  const url = `https://www.youtube.com/results?search_query=${encodeURIComponent(cfg.query)}&sp=CAI%253D&hl=en&gl=US`;
+  const label = `YouTube[${cfg.lang}${cfg.label ? '/' + cfg.label : ''}]`;
+  const result = { source: label, kept: 0, dropped: 0, error: null, items: [], dropReasons: {} };
+  const drop = (reason) => { result.dropped++; result.dropReasons[reason] = (result.dropReasons[reason] || 0) + 1; };
+  // YouTube's own search filter: sp=EgIIBA%253D%253D = "Upload date: This month"
+  // (the old "sort by upload date" CAI%253D is no longer honoured, so results
+  // came back by relevance — mostly years old — and fell out of the 30-day
+  // window). Overridable per query via cfg.sp. hl/gl=en for parseable dates.
+  const sp = cfg.sp || 'EgIIBA%253D%253D';
+  const url = `https://www.youtube.com/results?search_query=${encodeURIComponent(cfg.query)}&sp=${sp}&hl=en&gl=US`;
   try {
     const res = await withTimeout(
       fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9' } }),
@@ -107,15 +112,16 @@ export async function fetchYouTube(cfg, keywords, excludeSources = []) {
       if (!v.id || seen.has(v.id)) continue;
       seen.add(v.id);
       const haystack = `${v.title} ${v.channel} ${v.description}`;
-      if (!passesKeyword(`${v.title} ${v.description}`, langKeywords)) { result.dropped++; continue; }
-      if (isFalsePositive(haystack)) { result.dropped++; continue; }
+      if (!passesKeyword(`${v.title} ${v.description}`, langKeywords)) { drop('keyword'); continue; }
+      if (isFalsePositive(haystack)) { drop('falsePositive'); continue; }
       // Luxembourgish channels (RTL Luxembourg, Radio Latina, …): by name,
       // and by "luxembourg/lëtzebuerg" in the @handle (e.g. @rtl.luxembourg).
-      if (matchesExcludedSource(`${v.channel} ${v.handle}`, excludeSources)) { result.dropped++; continue; }
-      if (/luxembourg|luxemburg|l[ëe]tzebuerg/i.test(v.handle)) { result.dropped++; continue; }
+      if (matchesExcludedSource(`${v.channel} ${v.handle}`, excludeSources)) { drop('excludedChannel'); continue; }
+      if (/luxembourg|luxemburg|l[ëe]tzebuerg/i.test(v.handle)) { drop('luxHandle'); continue; }
       // No parseable upload date — drop rather than fabricate a fetch-time date.
       const date = parseRelativeDate(v.published, now);
-      if (!date) { result.dropped++; continue; }
+      if (!date) { drop('noDate'); continue; }
+      if (now - date > 30 * 86400000) { drop('olderThan30d'); continue; }
       const videoUrl = `https://www.youtube.com/watch?v=${v.id}`;
       result.items.push({
         id: sha1(videoUrl),

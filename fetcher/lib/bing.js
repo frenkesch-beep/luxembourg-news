@@ -131,25 +131,55 @@ export function parseBingRss(xml, cfg, keywords = {}, excludeDomains = [], exclu
   return { items, dropped };
 }
 
-// Fetch one Bing News market feed. Returns { source, kept, dropped, error, items }.
+// Fetch one Bing News market feed. Returns { source, kept, dropped, error, items, diag }.
+// Tries the documented RSS route (format=rss, then format=RSS). Logs per attempt:
+// HTTP status, final URL host/path, content-type, byte length, raw <item> count,
+// and the start of the body when no items were found — so a consent page / bot
+// wall / empty channel served to CI runner IPs is visible in the job log. Such
+// pages are never bypassed: the market just yields 0 items.
 export async function fetchBing(cfg, keywords, excludeDomains, excludeSources = []) {
   const label = `BingNews[${cfg.lang}/${cfg.mkt}]`;
-  const result = { source: label, kept: 0, dropped: 0, error: null, items: [] };
-  try {
-    const res = await withTimeout(
-      fetch(bingFeedUrl(cfg), {
-        headers: { 'User-Agent': UA, Accept: 'application/rss+xml, application/xml, text/xml, */*' },
-        signal: AbortSignal.timeout(TIMEOUT_MS),
-      }),
-      TIMEOUT_MS, label);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const xml = await res.text();
-    const { items, dropped } = parseBingRss(xml, cfg, keywords, excludeDomains, excludeSources);
-    result.items = items;
-    result.kept = items.length;
-    result.dropped = dropped;
-  } catch (e) {
-    result.error = e.cause?.message ? `${e.message} (${e.cause.message})` : e.message;
+  const result = { source: label, kept: 0, dropped: 0, error: null, items: [], diag: [] };
+  const base = bingFeedUrl(cfg);
+  const attempts = [base, base.replace('format=rss', 'format=RSS')];
+  for (const url of attempts) {
+    try {
+      const res = await withTimeout(
+        fetch(url, {
+          redirect: 'follow',
+          headers: {
+            'User-Agent': UA,
+            Accept: 'application/rss+xml, application/xml;q=0.9, */*;q=0.8',
+            'Accept-Language': `${cfg.mkt},${cfg.lang};q=0.9`,
+          },
+          signal: AbortSignal.timeout(TIMEOUT_MS),
+        }),
+        TIMEOUT_MS, label);
+      // fetch() transparently decodes gzip/br; strip a UTF-8 BOM if present.
+      const body = (await res.text()).replace(/^﻿/, '');
+      const blocks = (body.match(/<item\b/gi) || []).length;
+      let final = '';
+      try { const u = new URL(res.url || url); final = u.host + u.pathname; } catch { /* ignore */ }
+      const line = `${label} HTTP ${res.status} ${final} type=${res.headers.get('content-type') || '?'} ` +
+        `bytes=${body.length} rawItems=${blocks}` +
+        (blocks === 0 ? ` body0=${JSON.stringify(body.replace(/\s+/g, ' ').slice(0, 300))}` : '');
+      result.diag.push(line);
+      console.log(`  [bing] ${line}`);
+      if (!res.ok) { result.error = `HTTP ${res.status}`; continue; }
+      if (blocks === 0) {
+        result.error = /<html/i.test(body) ? 'HTML page instead of RSS (0 items)' : 'RSS with 0 items';
+        continue;
+      }
+      const { items, dropped } = parseBingRss(body, cfg, keywords, excludeDomains, excludeSources);
+      result.items = items;
+      result.kept = items.length;
+      result.dropped = dropped;
+      result.error = null;
+      return result;
+    } catch (e) {
+      result.error = e.cause?.message ? `${e.message} (${e.cause.message})` : e.message;
+      result.diag.push(`${label} ${result.error}`);
+    }
   }
   return result;
 }

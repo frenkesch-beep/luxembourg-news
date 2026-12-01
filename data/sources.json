@@ -235,6 +235,46 @@
       "lang": "zh",
       "mkt": "zh-TW",
       "query": "盧森堡"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-IN",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-AU",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-CA",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "de",
+      "mkt": "de-AT",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "de",
+      "mkt": "de-CH",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "fr",
+      "mkt": "fr-BE",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "es",
+      "mkt": "es-MX",
+      "query": "Luxemburgo"
+    },
+    {
+      "lang": "nl",
+      "mkt": "nl-BE",
+      "query": "Luxemburg"
     }
   ],
   "outlets": [
@@ -423,6 +463,38 @@
     {
       "lang": "ja",
       "query": "ルクセンブルク ニュース"
+    },
+    {
+      "lang": "en",
+      "query": "Luxembourg",
+      "label": "plain"
+    },
+    {
+      "lang": "en",
+      "query": "Luxembourg travel",
+      "label": "travel"
+    },
+    {
+      "lang": "de",
+      "query": "Luxemburg",
+      "label": "plain"
+    },
+    {
+      "lang": "es",
+      "query": "Luxemburgo",
+      "label": "plain"
+    },
+    {
+      "lang": "pl",
+      "query": "Luksemburg"
+    },
+    {
+      "lang": "tr",
+      "query": "Lüksemburg"
+    },
+    {
+      "lang": "ko",
+      "query": "룩셈부르크"
     }
   ],
   "excludeDomains": [
