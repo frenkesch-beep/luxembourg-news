@@ -52,3 +52,13 @@ Measured on real runner data (preview run 46666793339, committed as a209546).
 | 10 | CONTRACT.md documents the new fields | ✅ PASS | GDELT, outlets, the TikTok schedule and backoff, Claude removal and the Bing flag are documented |
 
 Feeds to prune: 15 of 111 outlets returned errors (Guardian tag 403, Zeit and tagesschau topic 404, Euronews tag 406, …).
+
+## Round 6 (Google News matching via publisher feeds and GDELT; 44 new international feeds)
+
+Measured on preview run 46669137959: `exit=0 elapsed=111s`, `npm test` 28/28.
+
+- **Last 7 days:** 559 items, image 10 % (was 7 %), summary 10 % (was 6 %).
+- **Videos:** 72, all with images.
+- **Outlets:** 140 feeds, 255 items kept. 20 errored (to prune): Guardian 403, Euronews 406, Euractiv 403, and "no feed discovered" for several fund-industry and regional sites.
+- **Google News matching:** 332 candidates, 4 matched via publisher feeds out of 40 domains probed (15 feeds found). GDELT was rate-limited (429) this run, so no GDELT matches. Coverage grows as the per-domain feed cache fills over hourly runs.
+- **C2 and C3 (≥40 %) still FAIL.** All other criteria are unchanged from round 5.
