@@ -33,3 +33,22 @@ C1–C4 and C9 are measured on a real GitHub runner (`v2-preview.yml` run 466381
 | 8 | Hero top story with a real image | ❌ FAIL | The data has no non-expired imageUrl, so the hero renders the text-on-gradient variant. |
 | 9 | Bing items carry real publisher URLs | ❌ FAIL | On runner IPs Bing ignores `format=rss` and returns HTML (`HTTP 200 type=text/html bytes≈140000 rawItems=0`) in all markets. Parsing Bing's HTML would be scraping, which the boundaries rule out. The parser is unit-tested on a fixture. |
 | 10 | CONTRACT.md documents the new fields | ✅ PASS | sourceDomain, enrichedAt, meta.lastTikTokAt, feeds, bingNews, translation env vars |
+
+## Round 5 (free sources only: GDELT + 111 outlet feeds; Claude removed; TikTok weekly)
+
+Measured on real runner data (preview run 46666793339, committed as a209546).
+
+| # | Criterion | Result | Evidence |
+|---|---|---|---|
+| 1 | `npm run fetch` exits 0 in < 15 min | ✅ PASS | `exit=0 elapsed=28s`; `npm test` passes 23/23 |
+| 2 | ≥40 % of 7-day items have an image; 100 % of videos | ❌ FAIL (videos ✅) | 36/543 (7 %). Videos: 63/63 have images. Every non-Google-News item has an image (36/36), but 507/543 are Google News redirect items that can never get one. |
+| 3 | ≥40 % of 7-day items have a summary | ❌ FAIL | 34/543 (6 %), same cause as C2 |
+| 4 | ≥25 YouTube videos | ✅ PASS | 63 |
+| 5 | No excluded sources or false positives | ✅ PASS | `isExcludedItem` / `isFalsePositiveItem`: 0; Vanderlei: 0 |
+| 6 | ≥95 % of the first 60 cards in the UI language | ✅ PASS | 60/60 in each language (round-3 browser run; translation now uses only the free gtx endpoint and the in-browser fallback) |
+| 7 | No console errors, no 375 px horizontal scroll | ✅ PASS | Round-3 browser run: 0 errors, scrollWidth 375 |
+| 8 | Hero shows a real image | ⚠️ Likely, unverified | Real https images now exist from outlet, GDELT and YouTube items. The hero prefers them, but the sandbox can't load external images to confirm. |
+| 9 | Real publisher URLs (Bing replaced by GDELT and outlets) | ✅ PASS (substitute) | Bing is disabled because runner IPs get HTML. All GDELT and outlet items carry real publisher URLs: 36/36 non-Google-News 7-day items are on publisher domains. |
+| 10 | CONTRACT.md documents the new fields | ✅ PASS | GDELT, outlets, the TikTok schedule and backoff, Claude removal and the Bing flag are documented |
+
+Feeds to prune: 15 of 111 outlets returned errors (Guardian tag 403, Zeit and tagesschau topic 404, Euronews tag 406, …).
