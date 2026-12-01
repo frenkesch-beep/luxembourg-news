@@ -3,17 +3,9 @@
 > node fetcher/fetch.js
 
 Bing News: disabled (bingNewsEnabled=false) — 0 requests.
-Fetching 61 feeds (concurrency 8) + GDELT queries (sequential)…
-  [gdelt] "(luxembourg OR luxemburg) sourcelang:english" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
-  [gdelt] "(luxembourg OR luxemburg) sourcelang:french" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
-  [gdelt] "(luxembourg OR luxemburg) sourcelang:german" → HTTP 200 articles=49 kept=1 new=1
-  [gdelt] "(luxembourg OR luxemburg OR luxemburgo) sourcelang:spanish" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
-  [gdelt] "(luxembourg OR luxemburg OR luxemburgo) sourcelang:portuguese" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
-  [gdelt] "(luxembourg OR luxemburg OR lussemburgo) sourcelang:italian" → HTTP 429 non-JSON: "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
-  [gdelt] "(luxembourg OR luxemburg) sourcelang:dutch" → fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))
-  [gdelt] "(luxembourg OR luxemburg OR luksemburg) sourcelang:polish" → fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))
-  [gdelt] "(luxembourg OR luxemburg OR люксембург) sourcelang:russian" → fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))
-  [gdelt] unreachable (3 network failures in a row) — stopped
+Fetching 152 feeds (concurrency 10) + GDELT (1–2 queries)…
+  [gdelt] "(luxembourg OR luxemburg OR luxemburgo OR lussemburgo OR luksemburg OR lucembursko)" → HTTP 200 articles=162 kept=7 dropped={"keyword":143,"excludedDomain":12}
+  [gdelt] "(lüksemburg OR люксембург OR λουξεμβούργο OR لوكسمبورغ OR 卢森堡 OR ルクセンブルク OR 룩셈부르크)" → socket hang up — giving up for this run
 
 Enriching link previews…
 
@@ -23,27 +15,27 @@ Translating into site languages (lb, de, fr, en)…
 
 === Feed summary ===
 SOURCE                     KEPT   DROPPED  ERROR
-GoogleNews[en/US]          42     58       
+GoogleNews[en/US]          41     59       
 GoogleNews[en/GB]          40     60       
-GoogleNews[fr/FR]          27     73       
-GoogleNews[de/DE]          12     88       
-GoogleNews[es/ES]          87     13       
-GoogleNews[pt/PT]          37     63       
-GoogleNews[it/IT]          48     1        
-GoogleNews[nl/NL]          46     5        
+GoogleNews[fr/FR]          19     81       
+GoogleNews[de/DE]          24     76       
+GoogleNews[es/ES]          42     10       
+GoogleNews[pt/PT]          22     78       
+GoogleNews[it/IT]          97     3        
+GoogleNews[nl/NL]          45     5        
 GoogleNews[pl/PL]          32     11       
 GoogleNews[ru/RU]          42     34       
-GoogleNews[uk/UA]          88     12       
-GoogleNews[tr/TR]          86     9        
+GoogleNews[uk/UA]          55     14       
+GoogleNews[tr/TR]          50     22       
 GoogleNews[ar/EG]          23     6        
-GoogleNews[zh/CN]          37     6        
-GoogleNews[zh/TW]          92     8        
-GoogleNews[ja/JP]          39     2        
-GoogleNews[ko/KR]          64     4        
-GoogleNews[hi/IN]          26     25       
+GoogleNews[zh/CN]          95     5        
+GoogleNews[zh/TW]          10     11       
+GoogleNews[ja/JP]          38     2        
+GoogleNews[ko/KR]          65     5        
+GoogleNews[hi/IN]          28     40       
 GoogleNews[el/GR]          88     12       
-GoogleNews[sv/SE]          24     9        
-GoogleNews[ro/RO]          69     20       
+GoogleNews[sv/SE]          25     9        
+GoogleNews[ro/RO]          86     14       
 GoogleNews[cs/CZ]          70     30       
 Politico Europe            0      10       
 Euronews                   0      50       
@@ -51,8 +43,8 @@ EUobserver                 0      20
 BBC News Europe            0      23       
 Al Jazeera English         0      25       
 France 24 English          0      24       
-Deutsche Welle (German)    0      79       
-Deutsche Welle (Arabic)    0      50       
+Deutsche Welle (German)    0      78       
+Deutsche Welle (Arabic)    0      48       
 Deutsche Welle (Russian)   0      75       
 Deutsche Welle (Chinese)   0      61       
 Deutsche Welle (Turkish)   0      15       
@@ -61,40 +53,144 @@ Deutsche Welle (Ukrainian) 0      40
 Al Jazeera Arabic          0      25       
 RFI (French)               0      30       
 Le Monde International     0      20       
-ANSA                       0      29       
+ANSA                       0      28       
 NOS                        0      20       
-El País                    0      154      
+El País                    0      153      
 Yonhap News Agency         0      120      
+The Guardian – Luxembourg  0      0        ERR: HTTP 403
+Der Spiegel – Luxemburg    50     0        
+Die Zeit – Luxemburg       0      0        ERR: HTTP 404
+tagesschau – Luxemburg     0      0        ERR: HTTP 404
+Euronews – Luxembourg tag  0      0        ERR: HTTP 406
+Euronews FR – Luxembourg tag 0      0        ERR: HTTP 406
+Euronews DE – Luxemburg tag 0      0        ERR: HTTP 406
+Brussels Times – Luxembourg tag 0      0        ERR: Unexpected close tag
+Line: 58
+Column: 3399
+Char: >
+The Guardian – Europe      0      19       
+The Guardian – Business    0      19       
+Financial Times – Europe   0      25       
+Financial Times – Companies 0      25       
+Bloomberg – Markets        0      20       
+Bloomberg – Politics       0      20       
+Euractiv                   1      99       
+CNBC – Europe              0      30       
+The Economist – Europe     0      300      
+The New York Times – Europe 0      20       
+The Independent – Europe   0      10       
+Sky News – World           0      7        
+Deutsche Welle (English)   0      146      
+RTÉ – World                0      50       
+Brussels Times             0      0        ERR: Unexpected close tag
+Line: 58
+Column: 3592
+Char: >
+WSJ – World                0      20       
+Le Monde – Europe          0      20       
+Le Figaro – International  0      20       
+Le Figaro – Économie       0      20       
+Libération                 0      50       
+France 24 – Europe         0      30       
+Franceinfo – Europe        0      20       
+Les Echos – Monde          0      0        ERR: HTTP 403
+Le Républicain Lorrain     1      19       
+RTBF Info                  0      20       
+Le Soir                    0      0        ERR: HTTP 403
+La Libre Belgique          1      99       
+RTS Info                   0      25       
+Euronews FR                0      50       
+tagesschau                 0      40       
+Der Spiegel – Ausland      0      20       
+FAZ – Ausland              0      41       
+Süddeutsche Zeitung – Politik 0      15       
+Die Welt – Ausland         0      30       
+n-tv – Politik             0      30       
+Trierischer Volksfreund – Region 0      20       
+Saarbrücker Zeitung – Saarland 1      19       
+NZZ – International        0      68       
+SRF News – International   0      60       
+Der Standard – International 0      53       
+ORF News                   0      23       
+Euronews DE                0      0        ERR: HTTP 406
+El Mundo – Internacional   0      54       
+ABC – Internacional        0      25       
+La Vanguardia – Internacional 0      100      
+Europa Press – Internacional 0      10       
+BBC Mundo                  0      34       
+Euronews ES                0      50       
+Público                    0      10       
+RTP Notícias – Mundo       0      50       
+Observador                 0      51       
+Notícias ao Minuto – Mundo 0      490      
+Jornal de Notícias – Mundo 0      0        ERR: ECONNRESET
+g1 – Mundo                 0      100      
+BBC News Brasil            1      30       
+Euronews PT                0      0        ERR: HTTP 406
+Corriere della Sera – Esteri 0      49       
+la Repubblica – Esteri     0      25       
+Il Sole 24 Ore – Mondo     0      9        
+ANSA – Mondo               0      51       
+Euronews IT                0      0        ERR: HTTP 406
+NU.nl – Buitenland         0      30       
+VRT NWS                    0      50       
+TVN24 – Świat              0      30       
+RMF24 – Świat              0      50       
+ČT24 – Svět                0      30       
+Digi24                     1      236      
+SVT Nyheter – Utrikes      0      100      
+Euronews GR                0      0        ERR: HTTP 406
+Anadolu Ajansı – Dünya     0      30       
+TRT Haber – Dünya          0      60       
+BBC Türkçe                 0      16       
+TASS                       0      99       
+BBC Russian                0      37       
+Ukrinform                  0      30       
+BBC Ukrainian              0      16       
+BBC Arabic                 0      24       
+NHK – International        0      98       
+BBC Japanese               0      38       
+BBC Korean                 0      14       
+BBC Chinese                0      42       
+China News – World         0      30       
+BBC Hindi                  0      35       
 YouTube[en]                11     9        
-YouTube[fr]                7      13       
-YouTube[de]                7      13       
-YouTube[es]                8      12       
-YouTube[pt]                0      20       
-YouTube[it]                7      13       
+YouTube[fr]                6      14       
+YouTube[de]                6      14       
+YouTube[es]                7      13       
+YouTube[pt]                1      19       
+YouTube[it]                8      12       
 YouTube[nl]                8      15       
-YouTube[ru]                13     7        
+YouTube[ru]                12     8        
 YouTube[ar]                8      12       
-YouTube[zh]                4      16       
-YouTube[ja]                9      11       
+YouTube[zh]                5      15       
+YouTube[ja]                10     10       
 YouTube[en/plain]          15     0        
-YouTube[en/travel]         6      0        
-YouTube[de/plain]          15     0        
+YouTube[en/travel]         11     0        
+YouTube[de/plain]          15     1        
 YouTube[es/plain]          15     0        
 YouTube[pl]                15     0        
 YouTube[tr]                15     0        
 YouTube[ko]                15     0        
 QuoDB movies               118    82       
-GDELT                      1      48       ERR: 8/20 queries failed (unreachable — stopped)
+GDELT                      7      155      ERR: network: socket hang up
 
 === Output ===
 Total items: 1618  (history items removed by exclusion/false-positive filters: 0)
-Languages (20): {"ru":90,"ko":51,"de":119,"fr":161,"el":68,"tr":47,"es":122,"ar":42,"nl":31,"pt":46,"ro":77,"zh":130,"en":400,"it":72,"ja":24,"pl":69,"cs":13,"sv":10,"uk":38,"hi":8}
-Types: {"article":1447,"video":53,"movie":118}
-Last 7 days: 523 items — image 4%, summary 4%, sourceDomain 59%
-Feeds with errors: 1/62
-GDELT: 49 fetched, kept 1, with image 1 (in output 1, with summary 1; 123 s)
-Videos: fetched 85 → after filters 178 → after dedupe 85 → in output 53; dropped at fetch by reason {"excludedChannel":123,"luxHandle":8,"keyword":10}
+Languages (20): {"es":122,"fr":165,"tr":52,"ru":90,"de":119,"ko":51,"en":398,"el":67,"it":74,"ar":42,"nl":32,"pt":46,"ro":79,"zh":121,"ja":26,"pl":65,"cs":13,"sv":10,"uk":38,"hi":8}
+Types: {"article":1437,"video":63,"movie":118}
+Last 7 days: 543 items — image 7%, summary 6%, sourceDomain 65%
+Feeds with errors: 16/153
+GDELT: 162 fetched, kept 7, with image 7 (in output 3, with summary 2; 14 s) — dropped by reason {"keyword":143,"excludedDomain":12} — network: socket hang up
+Outlets: 111 feeds, 56 items kept, 15 with errors — The Guardian – Luxembourg (HTTP 403); Die Zeit – Luxemburg (HTTP 404); tagesschau – Luxemburg (HTTP 404); Euronews – Luxembourg tag (HTTP 406); Euronews FR – Luxembourg tag (HTTP 406); Euronews DE – Luxemburg tag (HTTP 406); Brussels Times – Luxembourg tag (Unexpected close tag
+Line: 58
+Column: 3399
+Char: >); Brussels Times (Unexpected close tag
+Line: 58
+Column: 3592
+Char: >); Les Echos – Monde (HTTP 403); Le Soir (HTTP 403); Euronews DE (HTTP 406); Jornal de Notícias – Mundo (ECONNRESET); Euronews PT (HTTP 406); Euronews IT (HTTP 406); Euronews GR (HTTP 406)
+Videos: fetched 84 → after filters 218 → after dedupe 84 → in output 45; dropped at fetch by reason {"excludedChannel":120,"luxHandle":10,"keyword":11,"falsePositive":1}
 Repairs: 0 TikTok language labels fixed, 0 expired signed image URLs dropped
-Link previews: 2/2 candidates fetched — +1 images, +1 summaries, 0 failed
-Translations [gtx]: 0 new (gtx 0; 6 requests, 0 failed, gtx rate-limited, 400 deferred) — 1508/1618 items fully translated
-Done in 134.4 s.
+Link previews: 7/7 candidates fetched — +1 images, +5 summaries, 0 failed
+Translations [gtx]: 0 new (gtx 0; 6 requests, 0 failed, gtx rate-limited, 528 deferred) — 1473/1618 items fully translated
+Done in 27.3 s.
