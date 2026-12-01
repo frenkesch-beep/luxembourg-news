@@ -196,16 +196,25 @@ export function stripSourceSuffix(title, sourceName) {
 // Parse relative time strings like "3 days ago" -> ISO date (English youtube UI).
 export function parseRelativeDate(text, now = new Date()) {
   if (!text) return null;
-  const m = text.toLowerCase().match(/(\d+)\s*(second|minute|hour|day|week|month|year)s?\s*ago/);
+  // Long ("3 months ago") and YouTube's compact ("3mo ago", "19h ago") forms.
+  // Alternation is longest-first so "mo" wins over "m" and "min" over "m".
+  const m = text.toLowerCase().match(
+    /(\d+)\s*(seconds?|secs?|minutes?|mins?|hours?|hrs?|days?|weeks?|wks?|months?|mo|years?|yrs?|s|m|h|d|w|y)\s*ago/);
   if (!m) return null;
   const n = parseInt(m[1], 10);
-  const unit = m[2];
-  const d = new Date(now.getTime());
+  const u = m[2];
+  const unit =
+    /^mo|^month/.test(u) ? 'month' :
+    /^s/.test(u) ? 'second' :
+    /^m/.test(u) ? 'minute' :
+    /^h/.test(u) ? 'hour' :
+    /^d/.test(u) ? 'day' :
+    /^w/.test(u) ? 'week' : 'year';
   const ms = {
     second: 1000, minute: 60000, hour: 3600000, day: 86400000,
     week: 604800000, month: 2592000000, year: 31536000000,
   }[unit];
-  return new Date(d.getTime() - n * ms);
+  return new Date(now.getTime() - n * ms);
 }
 
 // A concurrency-limited task runner. `tasks` is an array of () => Promise.

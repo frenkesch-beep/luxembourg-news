@@ -1,16 +1,17 @@
 // Best-effort YouTube search scraping (newest-first). Fails soft per query.
+// Handles both result formats YouTube serves: the classic `videoRenderer`
+// and the newer `lockupViewModel` (contentType LOCKUP_CONTENT_TYPE_VIDEO).
 import {
   sha1, passesKeyword, isFalsePositive, detectTopics, parseRelativeDate, withTimeout,
-  matchesExcludedSource,
+  matchesExcludedSource, stripHtml,
 } from './util.js';
 
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36';
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const TIMEOUT_MS = 15000;
 const MAX_PER_QUERY = 15;
 
 // Extract the ytInitialData JSON blob from a YouTube results page.
 function extractInitialData(html) {
-  // Common forms: `var ytInitialData = {...};` or `window["ytInitialData"] = {...};`
   const patterns = [
     /var ytInitialData\s*=\s*(\{.*?\})\s*;\s*<\/script>/s,
     /ytInitialData"?\]?\s*=\s*(\{.*?\})\s*;\s*<\/script>/s,
@@ -25,26 +26,62 @@ function extractInitialData(html) {
   return null;
 }
 
-// Recursively collect all videoRenderer objects from the parsed data.
-function collectVideoRenderers(node, acc = []) {
-  if (!node || typeof node !== 'object') return acc;
-  if (Array.isArray(node)) {
-    for (const el of node) collectVideoRenderers(el, acc);
-    return acc;
-  }
-  if (node.videoRenderer && node.videoRenderer.videoId) acc.push(node.videoRenderer);
-  for (const key of Object.keys(node)) {
-    if (key === 'videoRenderer') continue;
-    collectVideoRenderers(node[key], acc);
-  }
-  return acc;
-}
-
 function runsText(field) {
   if (!field) return '';
   if (field.simpleText) return field.simpleText;
   if (Array.isArray(field.runs)) return field.runs.map((r) => r.text).join('');
   return '';
+}
+
+// Normalize either renderer shape into one video record.
+function fromVideoRenderer(vr) {
+  const thumbs = (vr.thumbnail && vr.thumbnail.thumbnails) || [];
+  const handle = vr.ownerText?.runs?.[0]?.navigationEndpoint?.browseEndpoint?.canonicalBaseUrl || '';
+  return {
+    id: vr.videoId,
+    title: runsText(vr.title),
+    channel: runsText(vr.ownerText) || runsText(vr.longBylineText),
+    handle: handle.replace(/^\//, ''),
+    published: runsText(vr.publishedTimeText),
+    description: runsText(vr.detailedMetadataSnippets?.[0]?.snippetText) || runsText(vr.descriptionSnippet),
+    image: thumbs.length ? thumbs[thumbs.length - 1].url : null,
+  };
+}
+
+function fromLockup(l) {
+  const md = l.metadata?.lockupMetadataViewModel;
+  const rows = (md?.metadata?.contentMetadataViewModel?.metadataRows || [])
+    .map((r) => (r.metadataParts || []).map((p) => p.text?.content).filter(Boolean));
+  const flat = rows.flat();
+  const json = JSON.stringify(l);
+  const channel = (json.match(/"Go to channel ([^"]+)"/) || [])[1] || '';
+  const handle = ((json.match(/"canonicalBaseUrl":"\/(@[^"]+)"/) || [])[1]) || '';
+  const sources = l.contentImage?.thumbnailViewModel?.image?.sources || [];
+  return {
+    id: l.contentId,
+    title: md?.title?.content || '',
+    channel,
+    handle,
+    published: flat.find((t) => /\bago\b/i.test(t)) || '',
+    // The description row is the longest free-text part.
+    description: flat.filter((t) => !/\bago\b/i.test(t)).sort((a, b) => b.length - a.length)[0] || '',
+    image: sources.length ? sources[sources.length - 1].url : null,
+  };
+}
+
+function collectVideos(node, acc = []) {
+  if (!node || typeof node !== 'object') return acc;
+  if (Array.isArray(node)) {
+    for (const el of node) collectVideos(el, acc);
+    return acc;
+  }
+  if (node.videoRenderer?.videoId) { acc.push(fromVideoRenderer(node.videoRenderer)); return acc; }
+  if (node.lockupViewModel?.contentType === 'LOCKUP_CONTENT_TYPE_VIDEO' && node.lockupViewModel.contentId) {
+    acc.push(fromLockup(node.lockupViewModel));
+    return acc;
+  }
+  for (const key of Object.keys(node)) collectVideos(node[key], acc);
+  return acc;
 }
 
 // Fetch + parse one YouTube query. Returns { source, kept, dropped, error, items }.
@@ -61,43 +98,40 @@ export async function fetchYouTube(cfg, keywords, excludeSources = []) {
     const html = await res.text();
     const data = extractInitialData(html);
     if (!data) throw new Error('ytInitialData not found');
-    const renderers = collectVideoRenderers(data);
+    const videos = collectVideos(data);
     const langKeywords = keywords[cfg.lang] || [];
     const now = new Date();
-    let count = 0;
-    for (const vr of renderers) {
-      if (count >= MAX_PER_QUERY) break;
-      const title = runsText(vr.title);
-      const owner = runsText(vr.ownerText) || runsText(vr.longBylineText);
-      const publishedText = runsText(vr.publishedTimeText);
-      const haystack = `${title} ${owner}`;
-      // Keyword relevance check.
-      if (!passesKeyword(haystack, langKeywords)) { result.dropped++; continue; }
+    const seen = new Set();
+    for (const v of videos) {
+      if (result.kept >= MAX_PER_QUERY) break;
+      if (!v.id || seen.has(v.id)) continue;
+      seen.add(v.id);
+      const haystack = `${v.title} ${v.channel} ${v.description}`;
+      if (!passesKeyword(`${v.title} ${v.description}`, langKeywords)) { result.dropped++; continue; }
       if (isFalsePositive(haystack)) { result.dropped++; continue; }
-      // Luxembourgish channels (RTL Luxembourg, Radio Latina, …) are excluded by name.
-      if (matchesExcludedSource(owner, excludeSources)) { result.dropped++; continue; }
-      // No parseable upload date (live streams, premieres, shelf entries) —
-      // drop rather than fabricate a fetch-time date.
-      const date = parseRelativeDate(publishedText, now);
+      // Luxembourgish channels (RTL Luxembourg, Radio Latina, …): by name,
+      // and by "luxembourg/lëtzebuerg" in the @handle (e.g. @rtl.luxembourg).
+      if (matchesExcludedSource(`${v.channel} ${v.handle}`, excludeSources)) { result.dropped++; continue; }
+      if (/luxembourg|luxemburg|l[ëe]tzebuerg/i.test(v.handle)) { result.dropped++; continue; }
+      // No parseable upload date — drop rather than fabricate a fetch-time date.
+      const date = parseRelativeDate(v.published, now);
       if (!date) { result.dropped++; continue; }
-      const thumbs = (vr.thumbnail && vr.thumbnail.thumbnails) || [];
-      const imageUrl = thumbs.length ? thumbs[thumbs.length - 1].url : null;
-      const videoUrl = `https://www.youtube.com/watch?v=${vr.videoId}`;
+      const videoUrl = `https://www.youtube.com/watch?v=${v.id}`;
       result.items.push({
         id: sha1(videoUrl),
-        title,
+        title: v.title,
         url: videoUrl,
-        source: owner || 'YouTube',
+        source: v.channel || v.handle || 'YouTube',
         sourceCountry: '',
+        sourceDomain: 'youtube.com',
         type: 'video',
         lang: cfg.lang,
         publishedAt: date.toISOString(),
-        summary: '',
-        imageUrl,
+        summary: stripHtml(v.description, 300),
+        imageUrl: v.image || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
         topics: detectTopics(haystack),
       });
       result.kept++;
-      count++;
     }
   } catch (e) {
     result.error = e.message;
