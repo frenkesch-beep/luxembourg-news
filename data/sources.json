@@ -155,6 +155,88 @@
       "query": "Lucembursko"
     }
   ],
+  "bingNews": [
+    {
+      "lang": "en",
+      "mkt": "en-US",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "en",
+      "mkt": "en-GB",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "fr",
+      "mkt": "fr-FR",
+      "query": "Luxembourg"
+    },
+    {
+      "lang": "de",
+      "mkt": "de-DE",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "es",
+      "mkt": "es-ES",
+      "query": "Luxemburgo"
+    },
+    {
+      "lang": "pt",
+      "mkt": "pt-BR",
+      "query": "Luxemburgo"
+    },
+    {
+      "lang": "it",
+      "mkt": "it-IT",
+      "query": "Lussemburgo"
+    },
+    {
+      "lang": "nl",
+      "mkt": "nl-NL",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "pl",
+      "mkt": "pl-PL",
+      "query": "Luksemburg"
+    },
+    {
+      "lang": "ja",
+      "mkt": "ja-JP",
+      "query": "ルクセンブルク"
+    },
+    {
+      "lang": "ko",
+      "mkt": "ko-KR",
+      "query": "룩셈부르크"
+    },
+    {
+      "lang": "ar",
+      "mkt": "ar-SA",
+      "query": "لوكسمبورغ"
+    },
+    {
+      "lang": "tr",
+      "mkt": "tr-TR",
+      "query": "Lüksemburg"
+    },
+    {
+      "lang": "sv",
+      "mkt": "sv-SE",
+      "query": "Luxemburg"
+    },
+    {
+      "lang": "ru",
+      "mkt": "ru-RU",
+      "query": "Люксембург"
+    },
+    {
+      "lang": "zh",
+      "mkt": "zh-TW",
+      "query": "盧森堡"
+    }
+  ],
   "outlets": [
     {
       "name": "Politico Europe",
@@ -470,6 +552,6 @@
       "luxembourg",
       "luxemburg"
     ],
-    "resultsPerQuery": 25
+    "resultsPerQuery": 15
   }
 }

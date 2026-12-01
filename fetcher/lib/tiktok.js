@@ -31,7 +31,7 @@ export async function fetchTikTok(cfg, keywords, excludeSources = []) {
   }
   const input = {
     searchQueries: (cfg && cfg.queries) || ['luxembourg'],
-    resultsPerPage: (cfg && cfg.resultsPerQuery) || 25,
+    resultsPerPage: (cfg && cfg.resultsPerQuery) || 15,
     searchSection: '/video',
     shouldDownloadVideos: false,
     shouldDownloadCovers: false,
@@ -45,6 +45,12 @@ export async function fetchTikTok(cfg, keywords, excludeSources = []) {
         body: JSON.stringify(input),
       }),
       TIMEOUT_MS, 'apify tiktok');
+    if (res.status === 402) {
+      // Monthly Apify credit exhausted — not a failure of the run; the owner
+      // tops up the account. Skip quietly until the next 24 h slot.
+      result.error = 'Apify HTTP 402 (credit exhausted) — skipped';
+      return result;
+    }
     if (!res.ok) throw new Error(`Apify HTTP ${res.status}`);
     const videos = await res.json();
     if (!Array.isArray(videos)) throw new Error('unexpected Apify response');
@@ -73,6 +79,7 @@ export async function fetchTikTok(cfg, keywords, excludeSources = []) {
         url,
         source: authorName ? `@${author.name || authorName}` : 'TikTok',
         sourceCountry: (author.region || '').length === 2 ? author.region.toUpperCase() : '',
+        sourceDomain: 'tiktok.com',
         type: 'tiktok',
         lang: detectLang(caption, keywords),
         publishedAt,

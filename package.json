@@ -7,9 +7,12 @@
     "node": ">=20"
   },
   "scripts": {
-    "fetch": "node fetcher/fetch.js"
+    "fetch": "node fetcher/fetch.js",
+    "test": "node --test fetcher/test/*.test.js"
   },
   "dependencies": {
-    "rss-parser": "^3.13.0"
+    "@anthropic-ai/sdk": "^1.15.0",
+    "rss-parser": "^3.13.0",
+    "zod": "^4.6.7"
   }
 }

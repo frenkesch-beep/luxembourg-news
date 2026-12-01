@@ -88,7 +88,10 @@ const FP_REGEXES = [
   /jard[ií][mn]s?\s+d[eo]l?\s+luxemburgo/i, // Paris garden (es "jardín del", pt "jardim do")
   /pal[áa]cio\s+d[eo]l?\s+luxemburgo/i,     // Paris palace (es/pt)
   /rue\s+de\s+luxembourg/i,            // street name (Paris/Brussels)
-  /rosa\s+(de\s+)?luxemburgo?/i,       // the German revolutionary (+ places named after her)
+  /rosa[\s-]+(de\s+)?luxemburgo?/i,       // the German revolutionary (+ places named after her)
+  /роз[аыеуо]\w*\s+люксембург/i,       // Rosa Luxemburg (ru/uk) — streets named after her
+  /r[óo][żz][aeyę]?\s+luksemburg/i,      // Rosa Luxemburg (pl "Róża/Róży Luksemburg")
+  /盧森堡公園|卢森堡公园|盧森堡宮|卢森堡宫/,    // Paris garden / palace (zh)
   /vanderlei\s+luxemburgo/i,           // Brazilian football coach
   /luxemburgo['’]s\b/i,                // English possessive of "Luxemburgo" = the coach
   /\b(dr|mr|mrs|ms|miss|prof(essor)?)\.?\s+(\w+\s+)?luxembourg\b/i, // person named Luxembourg
@@ -240,4 +243,41 @@ export function withTimeout(promise, ms, label) {
     timer = setTimeout(() => reject(new Error(`timeout after ${ms}ms: ${label}`)), ms);
   });
   return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
+// True for aggregator/redirect URLs that are not the publisher's own article
+// (Google News opaque redirects, Bing click-tracking links).
+export function isAggregatorUrl(url) {
+  const d = domainOf(url);
+  return d === 'news.google.com' || d === 'bing.com' || d.endsWith('.bing.com');
+}
+
+// Upgrade http:// image URLs to https:// (the site is served over https, so
+// mixed-content images would be blocked). Returns null for non-http(s) input.
+export function forceHttps(url) {
+  if (!url || typeof url !== 'string') return null;
+  const u = url.trim();
+  if (/^\/\//.test(u)) return 'https:' + u;
+  if (/^http:\/\//i.test(u)) return 'https://' + u.slice(7);
+  if (/^https:\/\//i.test(u)) return u;
+  return null;
+}
+
+// Exclusion rule 1 applied to a finished item (used to re-filter history):
+// excluded by article URL domain, by stored sourceDomain, or by source name.
+export function isExcludedItem(item, excludeDomains = [], excludeSources = []) {
+  if (!item) return true;
+  if (isExcludedDomain(domainOf(item.url), excludeDomains)) return true;
+  if (item.sourceDomain && isExcludedDomain(item.sourceDomain, excludeDomains)) return true;
+  if (matchesExcludedSource(item.source, excludeSources)) return true;
+  return false;
+}
+
+// False-positive guard applied to a finished item (title + summary; videos
+// also include the channel name, matching the YouTube fetch-time check).
+export function isFalsePositiveItem(item) {
+  if (!item) return false;
+  const parts = [item.title, item.summary];
+  if (item.type === 'video') parts.push(item.source);
+  return isFalsePositive(parts.filter(Boolean).join(' '));
 }

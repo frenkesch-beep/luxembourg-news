@@ -1,12 +1,18 @@
 #!/usr/bin/env node
 // Luxembourg News Aggregator — fetcher entry point.
-// Fetches Google News locale feeds, outlet RSS feeds, and YouTube search results,
-// filters per CONTRACT.md, merges with prior history, and writes public/data/items.json.
+// Fetches Google News + Bing News locale feeds, outlet RSS feeds, YouTube search
+// results, QuoDB movies and (daily) TikTok, filters per CONTRACT.md, merges with
+// prior history, enriches link previews, translates, and writes
+// public/data/items.json plus public/feed-{lb,de,fr,en}.xml.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
-import { normalizeTitle, runPool } from './lib/util.js';
+import { runPool, isExcludedItem, isFalsePositiveItem } from './lib/util.js';
+import { dedupe, backfillSourceDomains } from './lib/merge.js';
 import { fetchGoogleNews, fetchOutlet } from './lib/rss.js';
+import { fetchBing } from './lib/bing.js';
+import { enrichItems } from './lib/enrich.js';
+import { writeFeeds } from './lib/feeds.js';
 import { fetchYouTube } from './lib/youtube.js';
 import { fetchMovies } from './lib/movies.js';
 import { fetchTikTok } from './lib/tiktok.js';
@@ -15,29 +21,54 @@ import { translateItems, SITE_LANGS } from './lib/translate.js';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const SOURCES_PATH = resolve(ROOT, 'data/sources.json');
-const OUTPUT_PATH = resolve(ROOT, 'public/data/items.json');
+const PUBLIC_DIR = resolve(ROOT, 'public');
+const OUTPUT_PATH = resolve(PUBLIC_DIR, 'data/items.json');
 
 const CONCURRENCY = 8;
 const WINDOW_DAYS = 30;
 const MAX_ITEMS = 1500;
+const TIKTOK_INTERVAL_MS = 24 * 3600000;
 
 async function main() {
+  const t0 = Date.now();
   const sources = JSON.parse(await readFile(SOURCES_PATH, 'utf8'));
   const {
-    googleNews = [], outlets = [], youtube = [], excludeDomains = [], keywords = {},
+    googleNews = [], bingNews = [], outlets = [], youtube = [], excludeDomains = [], keywords = {},
     excludeSources = [], movies = null, tiktok = null,
   } = sources;
+
+  const { items: prior, meta: priorMeta } = await loadPrior();
+  const meta = { ...priorMeta };
+
+  // TikTok (Apify, paid credit): at most once per 24 h, tracked in meta.
+  const lastTikTok = Date.parse(meta.lastTikTokAt || '') || 0;
+  const tiktokDue = Date.now() - lastTikTok >= TIKTOK_INTERVAL_MS;
+  const runTikTok = !!(tiktok && process.env.APIFY_TOKEN && tiktokDue);
 
   // Build all feed tasks (RSS first, then YouTube, then movies).
   const tasks = [];
   for (const cfg of googleNews) tasks.push(() => fetchGoogleNews(cfg, keywords, excludeDomains, excludeSources));
+  for (const cfg of bingNews) tasks.push(() => fetchBing(cfg, keywords, excludeDomains, excludeSources));
   for (const cfg of outlets) tasks.push(() => fetchOutlet(cfg, keywords, excludeDomains));
   for (const cfg of youtube) tasks.push(() => fetchYouTube(cfg, keywords, excludeSources));
   if (movies) tasks.push(() => fetchMovies(movies));
-  if (tiktok) tasks.push(() => fetchTikTok(tiktok, keywords, excludeSources));
+  if (runTikTok) tasks.push(() => fetchTikTok(tiktok, keywords, excludeSources));
+  if (tiktok && !runTikTok) {
+    console.log(!process.env.APIFY_TOKEN
+      ? 'TikTok: APIFY_TOKEN not set — skipped.'
+      : `TikTok: last run ${meta.lastTikTokAt} (< 24 h ago) — skipped.`);
+  }
 
   console.log(`Fetching ${tasks.length} feeds (concurrency ${CONCURRENCY})…`);
   const results = await runPool(tasks, CONCURRENCY);
+
+  if (runTikTok) {
+    const r = results.find((x) => x.source.startsWith('TikTok'));
+    // Stamp every attempt (also 402 "credit exhausted") so the paid actor is
+    // never called more than once per 24 h.
+    meta.lastTikTokAt = new Date().toISOString();
+    meta.lastTikTokResult = r?.error ? `error: ${r.error}` : `ok: ${r?.kept ?? 0} kept`;
+  }
 
   // Collect fresh items.
   const fresh = [];
@@ -47,22 +78,23 @@ async function main() {
   // keeps the first occurrence, and the earliest-fetched copy must win (contract
   // rule 3) — Google News re-issues new redirect URLs for the same story, so a
   // fresh copy winning the title-dedupe would discard the cached translations.
-  const prior = await loadPrior();
   const merged = [...prior, ...fresh];
 
-  // Rule 3: dedupe by id, then by normalized title (keep first seen = freshest listed first).
-  const byId = new Map();
-  const seenTitles = new Set();
-  const deduped = [];
-  for (const it of merged) {
-    if (!it || !it.id || !it.url) continue;
-    if (byId.has(it.id)) continue;
-    const tnorm = normalizeTitle(it.title);
-    if (tnorm && seenTitles.has(tnorm)) continue;
-    byId.set(it.id, it);
-    if (tnorm) seenTitles.add(tnorm);
-    deduped.push(it);
-  }
+  // Re-apply exclusion + false-positive rules to the WHOLE merged set, so
+  // history written by older fetcher versions (or before a pattern was added
+  // to sources.json) is cleaned up too.
+  let filteredOut = 0;
+  const clean = merged.filter((it) => {
+    if (!it || !it.id || !it.url) return false;
+    if (isExcludedItem(it, excludeDomains, excludeSources) || isFalsePositiveItem(it)) {
+      filteredOut++;
+      return false;
+    }
+    return true;
+  });
+
+  const deduped = dedupe(clean);
+  backfillSourceDomains(deduped);
 
   // Rule 5: 30-day window, sort desc, cap. Movies are timeless (publishedAt is
   // the film's release year) — exempt from the window and the cap.
@@ -79,32 +111,39 @@ async function main() {
   movieItems.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
   items = [...items, ...movieItems];
 
+  // Link previews (og:image / og:description) for real-URL items lacking them.
+  console.log('\nEnriching link previews…');
+  const estats = await enrichItems(items);
+
   // Translate titles/summaries into the site UI languages (cached per item).
   console.log(`\nTranslating into site languages (${SITE_LANGS.join(', ')})…`);
   const tstats = await translateItems(items);
 
-  const output = { generatedAt: new Date().toISOString(), items };
+  const generatedAt = new Date().toISOString();
+  const output = { generatedAt, meta, items };
   await writeFile(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n', 'utf8');
+  await writeFeeds(items, PUBLIC_DIR, generatedAt);
 
-  printSummary(results, items, tstats);
+  printSummary(results, items, { tstats, estats, filteredOut, seconds: (Date.now() - t0) / 1000 });
 }
 
 async function loadPrior() {
   try {
     const raw = JSON.parse(await readFile(OUTPUT_PATH, 'utf8'));
     const items = Array.isArray(raw.items) ? raw.items : [];
+    const meta = raw.meta && typeof raw.meta === 'object' && !Array.isArray(raw.meta) ? raw.meta : {};
     // Discard sample seed data (ids start with "sample").
     const real = items.filter((it) => it && typeof it.id === 'string' && !it.id.startsWith('sample'));
     if (real.length !== items.length) {
       console.log(`Discarded ${items.length - real.length} sample items from prior output.`);
     }
-    return real;
+    return { items: real, meta };
   } catch {
-    return [];
+    return { items: [], meta: {} };
   }
 }
 
-function printSummary(results, items, tstats) {
+function printSummary(results, items, { tstats, estats, filteredOut, seconds }) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
   console.log(`${pad('SOURCE', 26)} ${pad('KEPT', 6)} ${pad('DROPPED', 8)} ERROR`);
@@ -120,21 +159,34 @@ function printSummary(results, items, tstats) {
     byLang[it.lang] = (byLang[it.lang] || 0) + 1;
     byType[it.type] = (byType[it.type] || 0) + 1;
   }
+  const weekAgo = Date.now() - 7 * 86400000;
+  const recent = items.filter((it) => it.type !== 'movie' && Date.parse(it.publishedAt) >= weekAgo);
+  const pct = (n, d) => (d ? `${Math.round((n / d) * 100)}%` : 'n/a');
   console.log('\n=== Output ===');
-  console.log(`Total items: ${items.length}`);
+  console.log(`Total items: ${items.length}  (history items removed by exclusion/false-positive filters: ${filteredOut})`);
   console.log(`Languages (${Object.keys(byLang).length}):`, JSON.stringify(byLang));
   console.log('Types:', JSON.stringify(byType));
+  console.log(`Last 7 days: ${recent.length} items — image ${pct(recent.filter((i) => i.imageUrl).length, recent.length)}, ` +
+    `summary ${pct(recent.filter((i) => i.summary).length, recent.length)}, ` +
+    `sourceDomain ${pct(recent.filter((i) => i.sourceDomain).length, recent.length)}`);
   console.log(`Feeds with errors: ${totalErrors}/${results.length}`);
+  if (estats) {
+    console.log(`Link previews: ${estats.attempted}/${estats.candidates} candidates fetched — ` +
+      `+${estats.images} images, +${estats.summaries} summaries, ${estats.failed} failed` +
+      (estats.attempted && !estats.stamped ? ' (no host reachable — not stamped, will retry)' : ''));
+  }
   if (tstats) {
     const fully = items.filter((it) =>
       SITE_LANGS.every((l) => l === it.lang || it.translations?.[l]?.title)
     ).length;
     console.log(
-      `Translations: ${tstats.translated} new (${tstats.requests} requests, ` +
-        `${tstats.failures} failed, ${tstats.skipped} deferred) — ` +
+      `Translations [${tstats.engines.join(' → ') || 'none needed'}]: ${tstats.translated} new ` +
+        `(claude ${tstats.byEngine.claude}, gtx ${tstats.byEngine.gtx}; ${tstats.requests} requests, ` +
+        `${tstats.failures} failed${tstats.gtxBlocked ? ', gtx rate-limited' : ''}, ${tstats.skipped} deferred) — ` +
         `${fully}/${items.length} items fully translated`
     );
   }
+  console.log(`Done in ${seconds.toFixed(1)} s.`);
 }
 
 main()

@@ -37,6 +37,7 @@ export async function fetchMovies(cfg) {
             url: `https://www.imdb.com/find/?q=${encodeURIComponent(doc.title + (year ? ' ' + year : ''))}&s=tt`,
             source: 'QuoDB',
             sourceCountry: '',
+            sourceDomain: 'quodb.com',
             type: 'movie',
             lang: 'en',
             publishedAt: year

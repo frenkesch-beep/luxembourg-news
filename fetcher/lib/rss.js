@@ -118,6 +118,10 @@ export async function fetchGoogleNews(cfg, keywords, excludeDomains, excludeSour
         url: link,
         source: sourceName || 'Google News',
         sourceCountry: '',
+        // Publisher domain from <source url> — the article URL itself is an
+        // opaque news.google.com redirect (deliberately NOT decoded). The
+        // frontend uses it for the favicon fallback.
+        sourceDomain,
         type: 'article',
         lang: cfg.lang,
         publishedAt,
@@ -159,6 +163,7 @@ export async function fetchOutlet(cfg, keywords, excludeDomains) {
         url: link,
         source: cfg.name,
         sourceCountry: cfg.country || '',
+        sourceDomain: domain,
         type: 'article',
         lang: cfg.lang,
         publishedAt,
