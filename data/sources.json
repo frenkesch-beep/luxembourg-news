@@ -446,20 +446,6 @@
       "keywordFilter": false
     },
     {
-      "name": "The Guardian – Europe",
-      "country": "GB",
-      "lang": "en",
-      "feedUrl": "https://www.theguardian.com/world/europe-news/rss",
-      "keywordFilter": true
-    },
-    {
-      "name": "The Guardian – Business",
-      "country": "GB",
-      "lang": "en",
-      "feedUrl": "https://www.theguardian.com/business/rss",
-      "keywordFilter": true
-    },
-    {
       "name": "Financial Times – Europe",
       "country": "GB",
       "lang": "en",
@@ -621,13 +607,6 @@
       "keywordFilter": true
     },
     {
-      "name": "Euronews FR",
-      "country": "FR",
-      "lang": "fr",
-      "feedUrl": "https://fr.euronews.com/rss?level=theme&name=news",
-      "keywordFilter": true
-    },
-    {
       "name": "tagesschau",
       "country": "DE",
       "lang": "de",
@@ -744,13 +723,6 @@
       "country": "GB",
       "lang": "es",
       "feedUrl": "https://feeds.bbci.co.uk/mundo/rss.xml",
-      "keywordFilter": true
-    },
-    {
-      "name": "Euronews ES",
-      "country": "FR",
-      "lang": "es",
-      "feedUrl": "https://es.euronews.com/rss?level=theme&name=news",
       "keywordFilter": true
     },
     {
@@ -999,13 +971,6 @@
       "keywordFilter": false
     },
     {
-      "name": "Euractiv – Luxembourg topic",
-      "country": "BE",
-      "lang": "en",
-      "feedUrl": "https://www.euractiv.com/topics/luxembourg/feed/",
-      "keywordFilter": false
-    },
-    {
       "name": "Le Monde – Luxembourg",
       "country": "FR",
       "lang": "fr",
@@ -1034,13 +999,6 @@
       "keywordFilter": false
     },
     {
-      "name": "Die Welt – Luxemburg",
-      "country": "DE",
-      "lang": "de",
-      "siteUrl": "https://www.welt.de/themen/luxemburg/",
-      "keywordFilter": false
-    },
-    {
       "name": "Blick – Luxemburg",
       "country": "CH",
       "lang": "de",
@@ -1062,20 +1020,6 @@
       "keywordFilter": false
     },
     {
-      "name": "Observador – Luxemburgo",
-      "country": "PT",
-      "lang": "pt",
-      "feedUrl": "https://observador.pt/palavras/luxemburgo/feed/",
-      "keywordFilter": false
-    },
-    {
-      "name": "Mundo Português – Luxemburgo",
-      "country": "PT",
-      "lang": "pt",
-      "feedUrl": "https://www.mundoportugues.pt/tag/luxemburgo/feed/",
-      "keywordFilter": false
-    },
-    {
       "name": "L'Est Républicain",
       "country": "FR",
       "lang": "fr",
@@ -1090,31 +1034,10 @@
       "keywordFilter": true
     },
     {
-      "name": "France 3 Grand Est",
-      "country": "FR",
-      "lang": "fr",
-      "siteUrl": "https://france3-regions.francetvinfo.fr/grand-est/",
-      "keywordFilter": true
-    },
-    {
       "name": "L'Avenir – Monde",
       "country": "BE",
       "lang": "fr",
       "feedUrl": "https://www.lavenir.net/arc/outboundfeeds/rss/section/actu/monde/?outputType=xml",
-      "keywordFilter": true
-    },
-    {
-      "name": "Sudinfo",
-      "country": "BE",
-      "lang": "fr",
-      "siteUrl": "https://www.sudinfo.be/",
-      "keywordFilter": true
-    },
-    {
-      "name": "SR – Saarländischer Rundfunk",
-      "country": "DE",
-      "lang": "de",
-      "siteUrl": "https://www.sr.de/sr/home/nachrichten/index.html",
       "keywordFilter": true
     },
     {
@@ -1125,13 +1048,6 @@
       "keywordFilter": true
     },
     {
-      "name": "Lokalo (Trier)",
-      "country": "DE",
-      "lang": "de",
-      "siteUrl": "https://www.lokalo.de/",
-      "keywordFilter": true
-    },
-    {
       "name": "LusoJornal",
       "country": "FR",
       "lang": "pt",
@@ -1139,45 +1055,10 @@
       "keywordFilter": true
     },
     {
-      "name": "Funds Europe",
-      "country": "GB",
-      "lang": "en",
-      "siteUrl": "https://funds-europe.com/",
-      "keywordFilter": true
-    },
-    {
       "name": "IPE",
       "country": "GB",
       "lang": "en",
       "siteUrl": "https://www.ipe.com/",
-      "keywordFilter": true
-    },
-    {
-      "name": "Investment Week",
-      "country": "GB",
-      "lang": "en",
-      "siteUrl": "https://www.investmentweek.co.uk/",
-      "keywordFilter": true
-    },
-    {
-      "name": "Citywire Selector",
-      "country": "GB",
-      "lang": "en",
-      "siteUrl": "https://citywire.com/selector",
-      "keywordFilter": true
-    },
-    {
-      "name": "Private Equity International",
-      "country": "GB",
-      "lang": "en",
-      "siteUrl": "https://www.privateequityinternational.com/",
-      "keywordFilter": true
-    },
-    {
-      "name": "Financial News",
-      "country": "GB",
-      "lang": "en",
-      "siteUrl": "https://www.fnlondon.com/",
       "keywordFilter": true
     },
     {
@@ -1206,13 +1087,6 @@
       "country": "NL",
       "lang": "en",
       "siteUrl": "https://europeanspaceflight.com/",
-      "keywordFilter": true
-    },
-    {
-      "name": "UEFA – News",
-      "country": "CH",
-      "lang": "en",
-      "feedUrl": "https://www.uefa.com/rssfeed/news/rss.xml",
       "keywordFilter": true
     },
     {
@@ -1251,24 +1125,10 @@
       "keywordFilter": true
     },
     {
-      "name": "Arab News",
-      "country": "SA",
-      "lang": "en",
-      "feedUrl": "https://www.arabnews.com/rss.xml",
-      "keywordFilter": true
-    },
-    {
       "name": "Yonhap (English)",
       "country": "KR",
       "lang": "en",
       "feedUrl": "https://en.yna.co.kr/RSS/news.xml",
-      "keywordFilter": true
-    },
-    {
-      "name": "China Daily – World",
-      "country": "CN",
-      "lang": "en",
-      "feedUrl": "https://www.chinadaily.com.cn/rss/world_rss.xml",
       "keywordFilter": true
     },
     {

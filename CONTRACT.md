@@ -209,7 +209,7 @@ language), else the original text. `<link>` = item `url`, `<guid isPermaLink="fa
     { "lang": "en", "mkt": "en-US", "query": "Luxembourg" },
     { "lang": "zh", "mkt": "zh-TW", "query": "盧森堡" }   // zh-CN returns nothing (Bing China)
   ],
-  "outlets": [                        // ~110 direct RSS/Atom feeds of foreign outlets
+  "outlets": [                        // ~120 direct RSS/Atom feeds of foreign outlets
     { "name": "Politico Europe", "country": "BE", "lang": "en",
       "feedUrl": "https://...", "keywordFilter": true },   // generic feed → keyword-filtered
     { "name": "Der Spiegel – Luxemburg", "country": "DE", "lang": "de",
@@ -296,6 +296,13 @@ dropped); `<News:Image>` → `imageUrl` (entity-decoded, https, sized up to the 
    **Cross-enrichment**: when a dropped duplicate has an `imageUrl`, `summary` or real
    publisher URL (+`sourceDomain`) the kept copy lacks, they are copied onto the kept
    copy (its `id` never changes).
+   **Google News duplicates** (`removeGoogleNewsDuplicates` in `merge.js`, after Google News
+   matching, on fresh + history items every run): a Google News item (news.google.com
+   URL) whose title fuzzy-matches an article with a real URL — same normalization and
+   token overlap as gnmatch.js (character bigrams for CJK), ≥ 0.8 on the same site or
+   ≥ 0.9 across different outlets, same `lang`, published ≤ 7 days apart — is dropped.
+   The real-URL item is kept and gains the translations it lacks (title-only ones only
+   if it has no summary) and the topics it lacks. Log: `GN duplicates removed: N`.
 4. **Topic tagging**: keyword-based heuristic on title+summary (multi-language keyword
    lists live in the fetcher). Default `["other"]`.
 5. Merge with previous `items.json` (accumulate history), **re-apply rules 1 and the

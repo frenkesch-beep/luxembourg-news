@@ -531,3 +531,38 @@ test('resolveSiteFeed: tag page → <link rel=alternate> or <page>/feed/, cached
   assert.ok(isFalsePositive('Inondations dans la province du Luxembourg'));
   assert.ok(isFalsePositive('Arlon, en Luxembourg belge, sous la neige'));
 });
+
+test('removeGoogleNewsDuplicates drops GN copies of stories we have from a real source', async () => {
+  const { removeGoogleNewsDuplicates } = await import('../lib/merge.js');
+  const art = (id, title, url, extra = {}) => ({
+    id, title, url, type: 'article', lang: 'en', publishedAt: '2026-11-30T10:00:00Z', source: 'X',
+    summary: '', imageUrl: null, topics: ['other'], translations: {}, ...extra,
+  });
+  const g = (id, title, domain, extra = {}) => art(id, title, `https://news.google.com/rss/articles/${id}`, { sourceDomain: domain, ...extra });
+  const items = [
+    art('r1', 'Luxembourg PM visits Kyiv, pledges more aid', 'https://www.reuters.com/a', { sourceDomain: 'reuters.com', summary: 'S' }),
+    art('r2', '卢森堡首相会见中国代表团', 'https://www.xinhuanet.com/b', { sourceDomain: 'xinhuanet.com', lang: 'zh' }),
+    art('r3', 'Luxembourg fund industry hits a new record in October', 'https://www.ft.com/c', { sourceDomain: 'ft.com' }),
+    // same site, 0.8 ≤ overlap: dropped; translations with summary + topics carried over
+    g('g1', 'Luxembourg PM visits Kyiv and pledges more aid - Reuters', 'reuters.com', {
+      source: 'Reuters', topics: ['politics'],
+      translations: { de: { title: 'Luxemburgs Premier in Kiew', summary: 'Z' }, fr: { title: 'Titre seul', summary: '' } } }),
+    // CJK, exact match on another site (similarity 1 ≥ 0.9): dropped
+    g('g2', '卢森堡首相会见中国代表团', 'chinanews.com.cn', { lang: 'zh' }),
+    // different outlet, similarity between 0.8 and 0.9: kept
+    g('g3', 'Luxembourg fund industry hits a new record in September', 'bloomberg.com'),
+    // different language: kept
+    g('g4', 'Luxembourg PM visits Kyiv, pledges more aid', 'reuters.com', { lang: 'fr' }),
+    // far apart in time: kept
+    g('g5', 'Luxembourg PM visits Kyiv, pledges more aid', 'reuters.com', { publishedAt: '2026-10-01T00:00:00Z' }),
+    // unrelated: kept
+    g('g6', 'Luxembourg wins Eurovision comeback vote', 'bbc.com'),
+  ];
+  const { items: out, removed } = removeGoogleNewsDuplicates(items);
+  assert.equal(removed, 2);
+  assert.deepEqual(out.map((i) => i.id), ['r1', 'r2', 'r3', 'g3', 'g4', 'g5', 'g6']);
+  const r1 = out[0];
+  assert.deepEqual(r1.translations, { de: { title: 'Luxemburgs Premier in Kiew', summary: 'Z' } },
+    'title-only translations are not carried onto an item with a summary');
+  assert.deepEqual(r1.topics, ['politics']);
+});

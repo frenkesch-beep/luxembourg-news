@@ -70,19 +70,28 @@ export function titleTokens(norm) {
   return grams;
 }
 
-// Similarity in [0,1]: 1 for equal normalized titles, else token overlap
-// |A∩B| / max(|A|,|B|) (strict: both titles must share ≥ 80 % of tokens).
-export function titleSimilarity(a, b) {
-  const na = normalizeForMatch(a);
-  const nb = normalizeForMatch(b);
-  if (!na || !nb) return 0;
-  if (na === nb || na.replace(/ /g, '') === nb.replace(/ /g, '')) return 1;
-  const A = titleTokens(na);
-  const B = titleTokens(nb);
-  if (A.size < 3 || B.size < 3) return 0; // too short to match fuzzily
+// Precomputed comparison key for a title (normalized form + token set).
+export function titleKey(title) {
+  const norm = normalizeForMatch(title);
+  return { norm, compact: norm.replace(/ /g, ''), tokens: titleTokens(norm) };
+}
+
+// Similarity in [0,1] of two title keys: 1 for equal normalized titles, else
+// token overlap |A∩B| / max(|A|,|B|) (titles with < 3 tokens never fuzzy-match).
+export function keySimilarity(ka, kb) {
+  if (!ka.norm || !kb.norm) return 0;
+  if (ka.norm === kb.norm || ka.compact === kb.compact) return 1;
+  const A = ka.tokens;
+  const B = kb.tokens;
+  if (A.size < 3 || B.size < 3) return 0;
   let common = 0;
   for (const t of A) if (B.has(t)) common++;
   return common / Math.max(A.size, B.size);
+}
+
+// Similarity in [0,1] of two titles (strict: ≥ 0.8 means ≥ 80 % shared tokens).
+export function titleSimilarity(a, b) {
+  return keySimilarity(titleKey(a), titleKey(b));
 }
 
 // Same outlet: equal hosts or one a subdomain of the other (www./edition.).

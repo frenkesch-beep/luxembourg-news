@@ -11,7 +11,7 @@ import { dirname, resolve } from 'node:path';
 import {
   runPool, isExcludedItem, isFalsePositiveItem, detectTextLang, isExpiredSignedUrl,
 } from './lib/util.js';
-import { dedupe, backfillSourceDomains } from './lib/merge.js';
+import { dedupe, backfillSourceDomains, removeGoogleNewsDuplicates } from './lib/merge.js';
 import { fetchGoogleNews, fetchOutlet } from './lib/rss.js';
 import { fetchBing } from './lib/bing.js';
 import { fetchGdelt } from './lib/gdelt.js';
@@ -148,6 +148,12 @@ async function main() {
   console.log('\nMatching Google News items to publisher articles…');
   const gstats = await matchGoogleNewsItems(items, meta, gdeltResult?.allArticles || [], { excludeDomains });
   items = dropUrlDuplicates(items);
+  // Hide Google News copies of stories we already have from a real source
+  // (fresh + history, every run).
+  const gnDup = removeGoogleNewsDuplicates(items);
+  items = gnDup.items;
+  const gnDupLine = `GN duplicates removed: ${gnDup.removed}`;
+  console.log(gnDupLine);
   const gnLine = `GN matching: ${gstats.candidates} candidates, ${gstats.viaFeeds} matched via publisher feeds, ` +
     `${gstats.viaGdelt} via GDELT, domains probed ${gstats.domainsProbed} (feeds found ${gstats.feedsFound})`;
   console.log(gnLine);
@@ -197,7 +203,7 @@ async function main() {
   }
 
   printSummary(results, items, {
-    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs: outlets, gnLine,
+    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs: outlets, gnLine, gnDupLine,
     seconds: (Date.now() - t0) / 1000,
   });
 }
@@ -257,7 +263,7 @@ async function loadPrior() {
 }
 
 function printSummary(results, items, {
-  tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs = [], gnLine = '', seconds,
+  tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs = [], gnLine = '', gnDupLine = '', seconds,
 }) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
@@ -292,6 +298,7 @@ function printSummary(results, items, {
       ` — dropped by reason ${JSON.stringify(gdeltStats.reasons)}${gdeltStats.error ? ` — ${gdeltStats.error}` : ''}`);
   }
   if (gnLine) console.log(gnLine);
+  if (gnDupLine) console.log(gnDupLine);
   const outletNames = new Set(outletCfgs.map((o) => o.name));
   const outletResults = results.filter((r) => outletNames.has(r.source));
   const outletErrors = outletResults.filter((r) => r.error);
