@@ -1,6 +1,7 @@
 // TikTok videos mentioning Luxembourg, via the Apify TikTok scraper actor
 // (clockworks/tiktok-scraper). Requires APIFY_TOKEN in the environment — the
-// stage is skipped (not failed) when it's absent. Luxembourgish creators are
+// stage is skipped (not failed) when it's absent. Sporadic by design (see
+// tiktokPlan): the owner's free Apify credit is never topped up. Luxembourgish creators are
 // excluded by account region (LU) and by the excludeSources name patterns.
 import {
   sha1, passesKeyword, isFalsePositive, detectTopics, withTimeout, matchesExcludedSource,
@@ -8,11 +9,32 @@ import {
 } from './util.js';
 
 const ACTOR = 'clockworks~tiktok-scraper';
+const DEFAULT_RESULTS = 10;
 const TIMEOUT_MS = 240000; // actor run-sync can take a couple of minutes
 
 // Distinctly Luxembourgish words — a caption using them means a local creator
 // (de uses "ich/schön", nl "ik/mooi", so these don't collide).
 const LB_CAPTION = /\b(ech|mäin?|sch[éè]in|moien|gutt|hunn|l[ëe]tzebuerg\w*)\b/i;
+
+// TikTok (Apify — the owner's free monthly credit, never topped up): run at
+// most once every `intervalDays` (default 7), never while an HTTP 402 backoff
+// (`meta.tiktokBackoffUntil`, default 30 days) is active, and silently skip
+// without APIFY_TOKEN. Returns { run, reason, backoffDays }.
+export function tiktokPlan(cfg, meta = {}, hasToken = false, now = Date.now()) {
+  const intervalDays = Number(cfg?.intervalDays) > 0 ? Number(cfg.intervalDays) : 7;
+  const backoffDays = Number(cfg?.backoffDaysOn402) > 0 ? Number(cfg.backoffDaysOn402) : 30;
+  if (!cfg) return { run: false, reason: '', backoffDays };
+  if (!hasToken) return { run: false, reason: '', backoffDays }; // silent
+  const backoff = Date.parse(meta.tiktokBackoffUntil || '') || 0;
+  if (backoff > now) {
+    return { run: false, reason: `Apify credit backoff until ${meta.tiktokBackoffUntil}`, backoffDays };
+  }
+  const last = Date.parse(meta.lastTikTokAt || '') || 0;
+  if (now - last < intervalDays * 86400000) {
+    return { run: false, reason: `last run ${meta.lastTikTokAt} (< ${intervalDays} days ago)`, backoffDays };
+  }
+  return { run: true, reason: '', backoffDays };
+}
 
 export async function fetchTikTok(cfg, keywords, excludeSources = []) {
   const result = { source: 'TikTok (Apify)', kept: 0, dropped: 0, error: null, items: [] };
@@ -22,8 +44,8 @@ export async function fetchTikTok(cfg, keywords, excludeSources = []) {
     return result;
   }
   const input = {
-    searchQueries: (cfg && cfg.queries) || ['luxembourg'],
-    resultsPerPage: (cfg && cfg.resultsPerQuery) || 15,
+    searchQueries: (cfg && Array.isArray(cfg.queries) && cfg.queries.length) ? cfg.queries : ['luxembourg'],
+    resultsPerPage: (cfg && Number(cfg.resultsPerQuery) > 0) ? Number(cfg.resultsPerQuery) : DEFAULT_RESULTS,
     searchSection: '/video',
     shouldDownloadVideos: false,
     shouldDownloadCovers: false,
@@ -38,8 +60,9 @@ export async function fetchTikTok(cfg, keywords, excludeSources = []) {
       }),
       TIMEOUT_MS, 'apify tiktok');
     if (res.status === 402) {
-      // Monthly Apify credit exhausted — not a failure of the run; the owner
-      // tops up the account. Skip quietly until the next 24 h slot.
+      // Free Apify credit exhausted — not a failure of the run. fetch.js sets
+      // meta.tiktokBackoffUntil (default +30 days) so we stop asking until it renews.
+      result.status = 402;
       result.error = 'Apify HTTP 402 (credit exhausted) — skipped';
       return result;
     }

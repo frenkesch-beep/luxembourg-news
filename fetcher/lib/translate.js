@@ -1,19 +1,13 @@
 // Translates item titles + summaries into the site UI languages (lb, de, fr, en).
 //
-// Engine chain (first available wins; whatever it leaves untranslated falls
-// through to the next):
-//   1. Claude — only when ANTHROPIC_API_KEY is set. Official @anthropic-ai/sdk,
-//      client.messages.parse + zodOutputFormat (structured output). Model from
-//      env TRANSLATE_MODEL (default claude-opus-5-5; claude-haiku-5-5 is ~40x
-//      cheaper). One request translates a batch of same-language items into all
-//      four site languages at once.
-//   2. Google gtx (unofficial, keyless, supports Luxembourgish) — batched:
-//      items are grouped by item.lang and sent with an explicit `sl=` (with
-//      sl=auto Google detects ONE language per request and leaves lines in
-//      other languages untouched). Each request carries ~20 newline-joined
-//      lines (inner newlines normalized away); the returned line count is
-//      verified and a mismatching batch is split in half and retried. gtx is
-//      abandoned for the run after 5 consecutive HTTP 429s.
+// Engine: Google gtx only (unofficial, keyless, free, supports Luxembourgish) —
+// batched: items are grouped by item.lang and sent with an explicit `sl=` (with
+// sl=auto Google detects ONE language per request and leaves lines in other
+// languages untouched). Each request carries ~20 newline-joined lines (inner
+// newlines normalized away); the returned line count is verified and a
+// mismatching batch is split in half and retried. gtx is abandoned for the run
+// after 5 consecutive HTTP 429s (it is rate-limited on GitHub runners); the
+// frontend then translates the visible cards client-side (gtx from the browser).
 //
 // Results are cached on each item (`translations[lang] = {title, summary}`)
 // and persist through the items.json history merge, so only new items cost
@@ -30,13 +24,7 @@ const GTX_CONCURRENCY = 2;
 const GTX_GAP_MS = 250;           // per-worker pause between requests
 const GTX_MAX_CONSECUTIVE_429 = 5;
 const GTX_MAX_REQUESTS = 1500;
-const CLAUDE_BATCH_ITEMS = 20;
-const CLAUDE_MAX_REQUESTS = Number(process.env.TRANSLATE_MAX_CLAUDE_REQUESTS || 60);
 const TIME_BUDGET_MS = Number(process.env.TRANSLATE_BUDGET_MS || 10 * 60000);
-
-const LANG_NAMES = {
-  lb: 'Luxembourgish (Lëtzebuergesch)', de: 'German', fr: 'French', en: 'English',
-};
 
 // gtx uses a few non-ISO-639-1 codes.
 const GTX_CODES = { zh: 'zh-CN', he: 'iw', jv: 'jw', fil: 'tl', nb: 'no' };
@@ -66,111 +54,6 @@ function missingLangs(item) {
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-// ---------------------------------------------------------------- Claude --
-
-let claudeDeps = null;
-async function loadClaude() {
-  if (claudeDeps) return claudeDeps;
-  const [{ default: Anthropic }, { zodOutputFormat }, { z }] = await Promise.all([
-    import('@anthropic-ai/sdk'),
-    import('@anthropic-ai/sdk/helpers/zod'),
-    import('zod'),
-  ]);
-  // A fresh object per field keeps the JSON schema flat (no $defs/$ref).
-  const pair = () => z.object({ title: z.string(), summary: z.string() });
-  const Schema = z.object({
-    items: z.array(z.object({ i: z.number().int(), lb: pair(), de: pair(), fr: pair(), en: pair() })),
-  });
-  claudeDeps = { Anthropic, format: zodOutputFormat(Schema) };
-  return claudeDeps;
-}
-
-const CLAUDE_SYSTEM =
-  'You translate news headlines and short news snippets about Luxembourg for a ' +
-  'multilingual news aggregator. Translate every input item into Luxembourgish ' +
-  '(lb, standard Lëtzebuergesch orthography — never German), German (de), French (fr) ' +
-  'and English (en). Keep the meaning, tone and all proper names; output plain text ' +
-  'only, one line per field. If an item\'s summary is empty, return an empty summary. ' +
-  'When the source is already in a target language, copy it unchanged for that language. ' +
-  'Return exactly one result per input item, using the same "i" index.';
-
-async function translateWithClaude(items, deadline, stats) {
-  const model = process.env.TRANSLATE_MODEL || 'claude-opus-5-5';
-  let deps;
-  try {
-    deps = await loadClaude();
-  } catch (e) {
-    console.log(`  Claude engine unavailable (${e.message}) — using gtx only.`);
-    return;
-  }
-  const { Anthropic, format } = deps;
-  const client = new Anthropic({ maxRetries: 2, timeout: 120000 });
-
-  // Same-language batches, newest items first.
-  const byLang = new Map();
-  for (const it of items) {
-    if (!missingLangs(it).length) continue;
-    if (!byLang.has(it.lang)) byLang.set(it.lang, []);
-    byLang.get(it.lang).push(it);
-  }
-  const batches = [];
-  for (const [lang, list] of byLang) {
-    for (let i = 0; i < list.length; i += CLAUDE_BATCH_ITEMS) {
-      batches.push({ lang, items: list.slice(i, i + CLAUDE_BATCH_ITEMS) });
-    }
-  }
-  batches.sort((a, b) => Date.parse(b.items[0].publishedAt) - Date.parse(a.items[0].publishedAt));
-
-  let consecutiveErrors = 0;
-  for (const batch of batches) {
-    if (stats.claudeRequests >= CLAUDE_MAX_REQUESTS || Date.now() > deadline) break;
-    const input = batch.items.map((it, i) => ({ i, ...sourceTexts(it) }));
-    stats.claudeRequests++;
-    try {
-      const response = await client.messages.parse({
-        model,
-        max_tokens: 16000,
-        output_config: { effort: 'low', format },
-        system: CLAUDE_SYSTEM,
-        messages: [{
-          role: 'user',
-          content: `Source language (ISO 639-1): ${batch.lang}\n` +
-            `Items (JSON):\n${JSON.stringify(input)}`,
-        }],
-      });
-      if (response.stop_reason === 'refusal' || !response.parsed_output) {
-        stats.claudeFailures++;
-        continue; // these items fall through to gtx
-      }
-      consecutiveErrors = 0;
-      for (const out of response.parsed_output.items) {
-        const it = batch.items[out.i];
-        if (!it) continue;
-        const src = input[out.i];
-        for (const lang of missingLangs(it)) {
-          const t = out[lang];
-          const title = normalizeLine(t?.title);
-          const summary = src.summary ? normalizeLine(t?.summary) : '';
-          if (!title || (src.summary && !summary)) continue; // left for gtx
-          it.translations[lang] = { title, summary };
-          stats.translated++;
-          stats.byEngine.claude++;
-        }
-      }
-    } catch (e) {
-      stats.claudeFailures++;
-      consecutiveErrors++;
-      const status = e?.status;
-      // Bad key / no access / unknown model / out of credit: stop using Claude this run.
-      if ([400, 401, 403, 404].includes(status) || e instanceof Anthropic.RateLimitError ||
-          consecutiveErrors >= 3) {
-        console.log(`  Claude engine stopped (${status || ''} ${e.message}) — falling back to gtx.`);
-        return;
-      }
-    }
-  }
-}
 
 // ------------------------------------------------------------------- gtx --
 
@@ -295,19 +178,12 @@ export async function translateItems(items) {
   const pending = items.reduce((n, it) => n + missingLangs(it).length, 0);
   const stats = {
     pending, translated: 0, requests: 0, failures: 0, skipped: 0,
-    claudeRequests: 0, claudeFailures: 0, gtxBlocked: false,
-    byEngine: { claude: 0, gtx: 0 },
+    gtxBlocked: false,
+    byEngine: { gtx: 0 },
     engines: [],
   };
   if (pending === 0) return stats;
 
-  if (process.env.ANTHROPIC_API_KEY) {
-    stats.engines.push(`claude(${process.env.TRANSLATE_MODEL || 'claude-opus-5-5'})`);
-    // Leave at least a third of the budget for the gtx fallback.
-    await translateWithClaude(items, Date.now() + TIME_BUDGET_MS * 0.66, stats);
-    stats.requests += stats.claudeRequests;
-    stats.failures += stats.claudeFailures;
-  }
   if (process.env.TRANSLATE_GTX !== '0') {
     stats.engines.push('gtx');
     await translateWithGtx(items, deadline, stats);

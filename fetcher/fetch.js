@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Luxembourg News Aggregator — fetcher entry point.
-// Fetches Google News + Bing News locale feeds, outlet RSS feeds, YouTube search
-// results, QuoDB movies and (daily) TikTok, filters per CONTRACT.md, merges with
+// Fetches Google News locale feeds, GDELT DOC 2.0 (real publisher URLs), outlet
+// RSS feeds, YouTube search results, QuoDB movies and (weekly, if credit allows)
+// TikTok; Bing News is off by default (bingNewsEnabled). Filters per CONTRACT.md, merges with
 // prior history, enriches link previews, translates, and writes
 // public/data/items.json plus public/feed-{lb,de,fr,en}.xml.
 import { readFile, writeFile } from 'node:fs/promises';
@@ -13,11 +14,12 @@ import {
 import { dedupe, backfillSourceDomains } from './lib/merge.js';
 import { fetchGoogleNews, fetchOutlet } from './lib/rss.js';
 import { fetchBing } from './lib/bing.js';
+import { fetchGdelt } from './lib/gdelt.js';
 import { enrichItems } from './lib/enrich.js';
 import { writeFeeds } from './lib/feeds.js';
 import { fetchYouTube } from './lib/youtube.js';
 import { fetchMovies } from './lib/movies.js';
-import { fetchTikTok } from './lib/tiktok.js';
+import { fetchTikTok, tiktokPlan } from './lib/tiktok.js';
 import { translateItems, SITE_LANGS } from './lib/translate.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -29,47 +31,62 @@ const OUTPUT_PATH = resolve(PUBLIC_DIR, 'data/items.json');
 const CONCURRENCY = 8;
 const WINDOW_DAYS = 30;
 const MAX_ITEMS = 1500;
-const TIKTOK_INTERVAL_MS = 24 * 3600000;
+const DAY_MS = 86400000;
 
 async function main() {
   const t0 = Date.now();
   const sources = JSON.parse(await readFile(SOURCES_PATH, 'utf8'));
   const {
     googleNews = [], bingNews = [], outlets = [], youtube = [], excludeDomains = [], keywords = {},
-    excludeSources = [], movies = null, tiktok = null,
+    excludeSources = [], movies = null, tiktok = null, gdelt = null,
   } = sources;
+  // Bing News serves an HTML page (0 RSS items) to GitHub runner IPs in every
+  // market, so it is off unless explicitly enabled (config or env BING=1).
+  const bingEnabled = sources.bingNewsEnabled === true || process.env.BING === '1';
 
   const { items: prior, meta: priorMeta } = await loadPrior();
   const meta = { ...priorMeta };
 
-  // TikTok (Apify, paid credit): at most once per 24 h, tracked in meta.
-  const lastTikTok = Date.parse(meta.lastTikTokAt || '') || 0;
-  const tiktokDue = Date.now() - lastTikTok >= TIKTOK_INTERVAL_MS;
-  const runTikTok = !!(tiktok && process.env.APIFY_TOKEN && tiktokDue);
+  const tk = tiktokPlan(tiktok, meta, !!process.env.APIFY_TOKEN, Date.now());
+  const runTikTok = tk.run;
 
   // Build all feed tasks (RSS first, then YouTube, then movies).
   const tasks = [];
   for (const cfg of googleNews) tasks.push(() => fetchGoogleNews(cfg, keywords, excludeDomains, excludeSources));
-  for (const cfg of bingNews) tasks.push(() => fetchBing(cfg, keywords, excludeDomains, excludeSources));
+  if (bingEnabled) {
+    for (const cfg of bingNews) tasks.push(() => fetchBing(cfg, keywords, excludeDomains, excludeSources));
+  } else if (bingNews.length) {
+    console.log('Bing News: disabled (bingNewsEnabled=false) — 0 requests.');
+  }
   for (const cfg of outlets) tasks.push(() => fetchOutlet(cfg, keywords, excludeDomains));
   for (const cfg of youtube) tasks.push(() => fetchYouTube(cfg, keywords, excludeSources));
   if (movies) tasks.push(() => fetchMovies(movies));
   if (runTikTok) tasks.push(() => fetchTikTok(tiktok, keywords, excludeSources));
-  if (tiktok && !runTikTok) {
-    console.log(!process.env.APIFY_TOKEN
-      ? 'TikTok: APIFY_TOKEN not set — skipped.'
-      : `TikTok: last run ${meta.lastTikTokAt} (< 24 h ago) — skipped.`);
-  }
+  if (tiktok && !runTikTok && tk.reason) console.log(`TikTok: ${tk.reason} — skipped.`);
 
-  console.log(`Fetching ${tasks.length} feeds (concurrency ${CONCURRENCY})…`);
+  // GDELT runs sequentially (≥ 5 s between requests) alongside the feed pool.
+  const gdeltPromise = gdelt
+    ? fetchGdelt(gdelt, keywords, excludeDomains, excludeSources).catch((e) => ({
+      source: 'GDELT', kept: 0, dropped: 0, error: e.message, items: [], fetched: 0,
+    }))
+    : Promise.resolve(null);
+
+  console.log(`Fetching ${tasks.length} feeds (concurrency ${CONCURRENCY})${gdelt ? ' + GDELT queries (sequential)' : ''}…`);
   const results = await runPool(tasks, CONCURRENCY);
+  const gdeltResult = await gdeltPromise;
+  if (gdeltResult) results.push(gdeltResult);
 
   if (runTikTok) {
     const r = results.find((x) => x.source.startsWith('TikTok'));
     // Stamp every attempt (also 402 "credit exhausted") so the paid actor is
-    // never called more than once per 24 h.
-    meta.lastTikTokAt = new Date().toISOString();
+    // never called more often than tiktok.intervalDays.
+    const nowIso = new Date().toISOString();
+    meta.lastTikTokAt = nowIso;
     meta.lastTikTokResult = r?.error ? `error: ${r.error}` : `ok: ${r?.kept ?? 0} kept`;
+    if (r?.status === 402) {
+      meta.tiktokBackoffUntil = new Date(Date.now() + tk.backoffDays * DAY_MS).toISOString();
+      console.log(`TikTok: Apify HTTP 402 — backing off until ${meta.tiktokBackoffUntil}.`);
+    }
   }
 
   // Collect fresh items.
@@ -142,8 +159,22 @@ async function main() {
     fetchDropReasons: ytReasons,
   };
 
+  let gdeltStats = null;
+  if (gdeltResult) {
+    const gIds = new Set(gdeltResult.items.map((it) => it.id));
+    const gOut = items.filter((it) => gIds.has(it.id));
+    gdeltStats = {
+      fetched: gdeltResult.fetched || 0,
+      kept: gdeltResult.kept || 0,
+      withImage: gdeltResult.items.filter((it) => it.imageUrl).length,
+      inOutput: gOut.length,
+      outWithSummary: gOut.filter((it) => it.summary).length,
+      seconds: gdeltResult.seconds,
+    };
+  }
+
   printSummary(results, items, {
-    tstats, estats, filteredOut, repaired, videoFunnel, seconds: (Date.now() - t0) / 1000,
+    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, seconds: (Date.now() - t0) / 1000,
   });
 }
 
@@ -181,7 +212,7 @@ async function loadPrior() {
   }
 }
 
-function printSummary(results, items, { tstats, estats, filteredOut, repaired, videoFunnel, seconds }) {
+function printSummary(results, items, { tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, seconds }) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
   console.log(`${pad('SOURCE', 26)} ${pad('KEPT', 6)} ${pad('DROPPED', 8)} ERROR`);
@@ -208,6 +239,11 @@ function printSummary(results, items, { tstats, estats, filteredOut, repaired, v
     `summary ${pct(recent.filter((i) => i.summary).length, recent.length)}, ` +
     `sourceDomain ${pct(recent.filter((i) => i.sourceDomain).length, recent.length)}`);
   console.log(`Feeds with errors: ${totalErrors}/${results.length}`);
+  if (gdeltStats) {
+    console.log(`GDELT: ${gdeltStats.fetched} fetched, kept ${gdeltStats.kept}, with image ${gdeltStats.withImage}` +
+      ` (in output ${gdeltStats.inOutput}, with summary ${gdeltStats.outWithSummary}` +
+      `${gdeltStats.seconds != null ? `; ${gdeltStats.seconds.toFixed(0)} s` : ''})`);
+  }
   if (videoFunnel) {
     console.log(`Videos: fetched ${videoFunnel.fetched} → after filters ${videoFunnel.afterFilters} → ` +
       `after dedupe ${videoFunnel.afterDedupe} → in output ${videoFunnel.inOutput}; ` +
@@ -227,7 +263,7 @@ function printSummary(results, items, { tstats, estats, filteredOut, repaired, v
     ).length;
     console.log(
       `Translations [${tstats.engines.join(' → ') || 'none needed'}]: ${tstats.translated} new ` +
-        `(claude ${tstats.byEngine.claude}, gtx ${tstats.byEngine.gtx}; ${tstats.requests} requests, ` +
+        `(gtx ${tstats.byEngine.gtx}; ${tstats.requests} requests, ` +
         `${tstats.failures} failed${tstats.gtxBlocked ? ', gtx rate-limited' : ''}, ${tstats.skipped} deferred) — ` +
         `${fully}/${items.length} items fully translated`
     );

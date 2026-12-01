@@ -155,6 +155,96 @@
       "query": "Lucembursko"
     }
   ],
+  "gdelt": {
+    "enabled": true,
+    "timespan": "3d",
+    "maxrecords": 250,
+    "gapMs": 5500,
+    "budgetMs": 175000,
+    "queries": [
+      {
+        "lang": "en",
+        "query": "(luxembourg OR luxemburg) sourcelang:english"
+      },
+      {
+        "lang": "fr",
+        "query": "(luxembourg OR luxemburg) sourcelang:french"
+      },
+      {
+        "lang": "de",
+        "query": "(luxembourg OR luxemburg) sourcelang:german"
+      },
+      {
+        "lang": "es",
+        "query": "(luxembourg OR luxemburg OR luxemburgo) sourcelang:spanish"
+      },
+      {
+        "lang": "pt",
+        "query": "(luxembourg OR luxemburg OR luxemburgo) sourcelang:portuguese"
+      },
+      {
+        "lang": "it",
+        "query": "(luxembourg OR luxemburg OR lussemburgo) sourcelang:italian"
+      },
+      {
+        "lang": "nl",
+        "query": "(luxembourg OR luxemburg) sourcelang:dutch"
+      },
+      {
+        "lang": "pl",
+        "query": "(luxembourg OR luxemburg OR luksemburg) sourcelang:polish"
+      },
+      {
+        "lang": "ru",
+        "query": "(luxembourg OR luxemburg OR люксембург) sourcelang:russian"
+      },
+      {
+        "lang": "uk",
+        "query": "(luxembourg OR luxemburg OR люксембург) sourcelang:ukrainian"
+      },
+      {
+        "lang": "tr",
+        "query": "(luxembourg OR luxemburg OR lüksemburg OR luksemburg) sourcelang:turkish"
+      },
+      {
+        "lang": "ar",
+        "query": "(luxembourg OR luxemburg OR لوكسمبورغ) sourcelang:arabic"
+      },
+      {
+        "lang": "zh",
+        "query": "(luxembourg OR luxemburg OR 卢森堡 OR 盧森堡) sourcelang:chinese"
+      },
+      {
+        "lang": "ja",
+        "query": "(luxembourg OR luxemburg OR ルクセンブルク) sourcelang:japanese"
+      },
+      {
+        "lang": "ko",
+        "query": "(luxembourg OR luxemburg OR 룩셈부르크) sourcelang:korean"
+      },
+      {
+        "lang": "hi",
+        "query": "(luxembourg OR luxemburg OR लक्ज़मबर्ग) sourcelang:hindi"
+      },
+      {
+        "lang": "el",
+        "query": "(luxembourg OR luxemburg OR λουξεμβούργο) sourcelang:greek"
+      },
+      {
+        "lang": "sv",
+        "query": "(luxembourg OR luxemburg) sourcelang:swedish"
+      },
+      {
+        "lang": "ro",
+        "query": "(luxembourg OR luxemburg) sourcelang:romanian"
+      },
+      {
+        "lang": "cs",
+        "query": "(luxembourg OR luxemburg OR lucembursko) sourcelang:czech"
+      }
+    ]
+  },
+  "bingNewsEnabled": false,
   "bingNews": [
     {
       "lang": "en",
@@ -621,9 +711,10 @@
   },
   "tiktok": {
     "queries": [
-      "luxembourg",
-      "luxemburg"
+      "luxembourg"
     ],
-    "resultsPerQuery": 15
+    "resultsPerQuery": 10,
+    "intervalDays": 7,
+    "backoffDaysOn402": 30
   }
 }

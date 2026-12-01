@@ -30,11 +30,8 @@ jobs:
       - name: Fetch news
         run: npm run fetch
         env:
+          # Optional (free Apify credit): TikTok runs at most weekly, backs off 30 days on HTTP 402.
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          # Optional: enables the Claude translation engine (gtx is the fallback).
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          # Optional repo variable, e.g. claude-haiku-5-5 (default claude-opus-5-5).
-          TRANSLATE_MODEL: ${{ vars.TRANSLATE_MODEL }}
       - name: Commit updated data
         run: |
           git config user.name "letz-world-bot"

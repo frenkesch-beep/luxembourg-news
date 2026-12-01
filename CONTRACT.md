@@ -20,7 +20,7 @@ luxembourg-news/
 │   └── sources.json         ← source config (written by research agent)
 ├── fetcher/
 │   ├── fetch.js             ← entry point, run via `npm run fetch` (pipeline agent)
-│   ├── lib/                 ← rss, bing, youtube, movies, tiktok, enrich, merge, translate, feeds, util
+│   ├── lib/                 ← rss, gdelt, bing (off), youtube, movies, tiktok, enrich, merge, translate, feeds, util
 │   └── test/                ← offline unit tests + fixtures, run via `npm test`
 ├── public/                  ← the ENTIRE website; served as-is, this dir is the site root
 │   ├── index.html
@@ -33,8 +33,13 @@ luxembourg-news/
 │   └── data/
 │       └── items.json       ← fetcher OUTPUT (committed; sample data during development)
 └── .github/workflows/
-    └── update.yml           ← hourly fetch + Pages deploy (pipeline agent)
+    ├── update.yml           ← hourly fetch + Pages deploy (pipeline agent)
+    └── v2-preview.yml       ← v2-redesign only: fetch on a runner, commit outputs + preview/ logs back
 ```
+
+**Everything is free.** No paid APIs, no API keys required: Google News RSS, GDELT
+DOC 2.0, outlet RSS, YouTube search pages, QuoDB and gtx are keyless. TikTok uses the
+owner's *free* Apify credit (optional `APIFY_TOKEN`) and is throttled to protect it.
 
 Rules of engagement:
 - **Frontend agent**: writes only inside `public/`, never touches `public/data/items.json`.
@@ -49,8 +54,12 @@ Rules of engagement:
   "meta": {                                  // pipeline bookkeeping, persisted run to run
     "lastTikTokAt": "2026-07-08T03:17:00Z",  // ISO time of the last TikTok/Apify attempt
                                              // (stamped on every attempt, incl. HTTP 402) —
-                                             // the TikTok stage runs at most once per 24 h
-    "lastTikTokResult": "ok: 12 kept"        // or "error: Apify HTTP 402 (credit exhausted) — skipped"
+                                             // the TikTok stage runs at most once per
+                                             // tiktok.intervalDays (default 7 days)
+    "lastTikTokResult": "ok: 12 kept",       // or "error: Apify HTTP 402 (credit exhausted) — skipped"
+    "tiktokBackoffUntil": "2026-08-07T03:17:00Z" // optional; set to now + tiktok.backoffDaysOn402
+                                             // (default 30 days) after an Apify HTTP 402 —
+                                             // TikTok is skipped until then
   },
   "items": [ Item, ... ]   // sorted by publishedAt desc, rolling 30-day window, max ~1500 items
                            // (movies appended after the news items, exempt from window/cap)
@@ -69,12 +78,13 @@ must not depend on it. Unknown keys inside `meta` must be preserved by the fetch
   "url": "https://... (final article/video url). Google News items keep the opaque
           news.google.com/rss/articles/… redirect (we do NOT decode it); when a
           title-duplicate from another source (e.g. Bing) has the real publisher URL,
-          dedupe copies it onto the kept item. Bing items always carry the real
-          publisher URL — never a bing.com or news.google.com URL.",
+          dedupe copies it onto the kept item. GDELT (and Bing, when enabled) items
+          always carry the real publisher URL — never a bing.com or news.google.com URL.",
   "source": "outlet name, e.g. \"BBC News\"",
-  "sourceCountry": "ISO 3166-1 alpha-2 or \"\" if unknown",
+  "sourceCountry": "ISO 3166-1 alpha-2 or \"\" if unknown (GDELT: mapped from its English
+          sourcecountry name, best effort)",
   "sourceDomain": "publisher hostname without www., e.g. \"reuters.com\" — optional/may be absent
-          or \"\" when unknown. Google News: from the feed's <source url>; Bing / outlets:
+          or \"\" when unknown. Google News: from the feed's <source url>; GDELT / Bing / outlets:
           from the real article URL; YouTube \"youtube.com\", TikTok \"tiktok.com\",
           movies \"quodb.com\"; history items are backfilled from their URL or from
           another item of the same outlet name. Frontend uses it for the favicon
@@ -83,14 +93,18 @@ must not depend on it. Unknown keys inside `meta` must be preserved by the fetch
       // movie = film whose script mentions Luxembourg (QuoDB); publishedAt is the
       //         release year, exempt from the 30-day window/cap
       // tiktok = via Apify TikTok scraper; requires APIFY_TOKEN env (GitHub secret),
-      //          stage skipped when absent; LU-region creators excluded
+      //          stage skipped silently when absent; LU-region creators excluded.
+      //          Sporadic to protect the owner's FREE Apify credit (never topped up):
+      //          ≤ once per tiktok.intervalDays (7), one query × resultsPerQuery (10),
+      //          after HTTP 402 skipped until meta.tiktokBackoffUntil (+30 days)
   "lang": "ISO 639-1 code of the item's language (TikTok: detected from the caption text with
           hashtags/emoji stripped — script + stopword heuristic; hashtag-only captions fall back
           to tiktok.lang, default \"en\"; re-detected for history items every run)",
   "publishedAt": "ISO-8601 UTC",
   "summary": "plain-text snippet, may be \"\" — strip HTML (feed snippet, else og:description
-          from link-preview enrichment)",
-  "imageUrl": "https://... or null (feed image / Bing <News:Image> thumbnail / og:image or
+          from link-preview enrichment; GDELT items start with \"\" and get it from enrichment)",
+  "imageUrl": "https://... or null (feed image / GDELT socialimage (https only) / Bing
+          <News:Image> thumbnail / og:image or
           twitter:image from link-preview enrichment; http upgraded to https)",
   // Signed CDN image URLs (TikTok `x-expires=<unix s>`) are set to null once expired,
   // on every run, so the frontend never receives a dead image.
@@ -111,22 +125,16 @@ site UI languages **lb, de, fr, en** (`fetcher/lib/translate.js`). Cached per it
 `translations` and persisted through the history merge — only new items (or items
 whose summary was newly filled by enrichment) cost requests. Best-effort.
 
-Engine chain — each engine only handles what the previous one left untranslated:
+Engine: **Google gtx only** (`translate.googleapis.com/translate_a/single?client=gtx`,
+keyless, free) — grouped by `item.lang` with an explicit `sl=` (never `sl=auto` for a
+mixed batch), ~20 newline-joined lines per POST (inner newlines normalized), the
+returned line count is verified and a mismatching batch is split in half. Stops for
+the run after 5 consecutive HTTP 429s (gtx is rate-limited on GitHub runner IPs).
+Disable with `TRANSLATE_GTX=0`. There is no paid/LLM engine (the former Claude path,
+`ANTHROPIC_API_KEY` / `TRANSLATE_MODEL`, was removed: everything must be free).
 
-1. **Claude** — only when env `ANTHROPIC_API_KEY` is set (GitHub secret). Official
-   `@anthropic-ai/sdk`, `client.messages.parse` + `zodOutputFormat` (structured output),
-   model from env `TRANSLATE_MODEL` (GitHub repo variable; default `claude-opus-5-5`,
-   `claude-haiku-5-5` is much cheaper). Same-language batches of 20 items → all four
-   languages per request. Stops for the run on auth/permission/model/rate-limit errors
-   or 3 consecutive failures; caps: `TRANSLATE_MAX_CLAUDE_REQUESTS` (default 60).
-2. **Google gtx** (`translate.googleapis.com/translate_a/single?client=gtx`, keyless) —
-   grouped by `item.lang` with an explicit `sl=` (never `sl=auto` for a mixed batch),
-   ~20 newline-joined lines per POST (inner newlines normalized), the returned line
-   count is verified and a mismatching batch is split in half. Stops for the run
-   after 5 consecutive HTTP 429s. Disable with `TRANSLATE_GTX=0`.
-
-Total translation time budget per run: `TRANSLATE_BUDGET_MS` (default 10 min). With no
-key the pipeline runs on gtx alone. On failure the frontend translates client-side
+Total translation time budget per run: `TRANSLATE_BUDGET_MS` (default 10 min). Whatever
+the runner leaves untranslated, the frontend translates client-side
 (gtx from the browser) or falls back to the original text plus an external translate
 link. The frontend (`localStorage: letzworld-lang`, default `lb`) renders titles/summaries
 in the chosen language and localizes all UI chrome from its `UI_STRINGS` dictionary.
@@ -134,9 +142,10 @@ in the chosen language and localizes all UI chrome from its `UI_STRINGS` diction
 ### Link-preview enrichment (`fetcher/lib/enrich.js`)
 
 For `type: "article"` items with a real publisher URL (not news.google.com / bing.com)
-that lack `imageUrl` or `summary` and have no `enrichedAt`: GET the page once and read
+that lack `imageUrl` or `summary` and have no `enrichedAt` — mainly GDELT items, which
+have real URLs but no snippet: GET the page once and read
 `og:image` / `twitter:image` / `og:description` / `twitter:description` / `description`
-meta tags. ≤150 items per run (newest first), concurrency 6, 8 s per page, ≤3 min
+meta tags. ≤250 items per run (newest first), concurrency 8, 8 s per page, ≤3 min
 total; honest User-Agent (`LetzWorldBot/2.0 (link preview; +repo URL)`), no cookies, no
 consent or bot-wall handling. Every attempted item gets `enrichedAt` (unless no host at
 all answered, i.e. the runner is offline). Disable with `ENRICH=0`.
@@ -157,6 +166,12 @@ language), else the original text. `<link>` = item `url`, `<guid isPermaLink="fa
   "googleNews": [
     { "lang": "zh", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans", "query": "卢森堡" }
   ],
+  "gdelt": {                          // GDELT DOC 2.0 API (free, keyless) — see below
+    "enabled": true, "timespan": "3d", "maxrecords": 250, "gapMs": 5500, "budgetMs": 175000,
+    "queries": [ { "lang": "en", "query": "(luxembourg OR luxemburg) sourcelang:english" },
+                 { "lang": "zh", "query": "(luxembourg OR luxemburg OR 卢森堡 OR 盧森堡) sourcelang:chinese" } ]
+  },
+  "bingNewsEnabled": false,           // Bing is OFF: 0 requests unless true (or env BING=1)
   "bingNews": [                       // Bing News RSS, one entry per market (~16)
     { "lang": "en", "mkt": "en-US", "query": "Luxembourg" },
     { "lang": "zh", "mkt": "zh-TW", "query": "盧森堡" }   // zh-CN returns nothing (Bing China)
@@ -174,7 +189,8 @@ language), else the original text. `<link>` = item `url`, `<guid isPermaLink="fa
                      // regexes matched against source/channel NAMES (YouTube channels,
                      // Google News source names) — catches Luxembourgish media with no .lu URL
   "movies": { "queries": ["luxembourg"] },  // QuoDB subtitle search for type:"movie" items
-  "tiktok": { "queries": ["luxembourg"], "resultsPerQuery": 15 },  // Apify; ≤ once per 24 h
+  "tiktok": { "queries": ["luxembourg"], "resultsPerQuery": 10,     // Apify (free credit):
+              "intervalDays": 7, "backoffDaysOn402": 30 },           // ≤ once per 7 days
   "keywords": {
     "en": ["luxembourg"], "de": ["luxemburg"], "zh": ["卢森堡"], "ar": ["لوكسمبورغ"], "...": []
   }
@@ -183,6 +199,26 @@ language), else the original text. `<link>` = item `url`, `<guid isPermaLink="fa
 
 Google News RSS URL pattern:
 `https://news.google.com/rss/search?q=<query>&hl=<hl>&gl=<gl>&ceid=<ceid>`
+
+GDELT DOC 2.0 URL pattern (`fetcher/lib/gdelt.js`):
+`https://api.gdeltproject.org/api/v2/doc/doc?query=<q>&mode=artlist&format=json&maxrecords=250&timespan=3d&sort=datedesc`
+— one query per language (`(luxembourg OR luxemburg OR <native>) sourcelang:<name>`,
+~20 languages), run **sequentially, ≥5 s apart** (GDELT's published limit), whole
+stage ≤ `budgetMs` (~3 min; it runs in parallel with the other feeds). Mapping:
+`url` → `url` (real publisher URL), `socialimage` → `imageUrl` (https only, empty
+skipped), `domain` → `sourceDomain`, readable `source` name derived from the domain,
+`seendate` (`YYYYMMDDTHHMMSSZ`) → `publishedAt`, `language` (English name) → ISO 639-1
+`lang`, `sourcecountry` → `sourceCountry` (best effort), `summary` = "" (filled by
+link-preview enrichment), `id` = sha1(url). Same exclusion / keyword (title) /
+false-positive rules; items whose `sourcecountry` is Luxembourg are dropped too.
+Plain-text answers (rate-limit / syntax messages) are logged and the next query runs;
+a query with native-script terms that GDELT rejects is retried once ASCII-only.
+Disable with `"enabled": false` or env `GDELT=0`.
+
+**Bing News is disabled by default** (`bingNewsEnabled: false` → zero requests): from
+GitHub Actions runner IPs Bing answers every market with an HTML page instead of RSS
+(`HTTP 200 type=text/html bytes≈140000 rawItems=0`), so it only cost time. The code is
+kept for local / future use (`bingNewsEnabled: true` or env `BING=1`).
 
 Bing News RSS URL pattern (`fetcher/lib/bing.js`):
 `https://www.bing.com/news/search?q=<query>&format=rss&mkt=<mkt>&setlang=<lang part of mkt>`
@@ -233,15 +269,19 @@ dropped); `<News:Image>` → `imageUrl` (entity-decoded, https, sized up to the 
 
 ## GitHub Actions (`update.yml`, `v2-preview.yml`)
 
-`v2-preview.yml` (branch `v2-redesign` only, `contents: read`, no secrets, no push/deploy):
-`npm ci` → `npm test` → timed `npm run fetch` → artifact `v2-data` with `items.json`,
-`feed-*.xml`, `fetch.log`, `fetch-status.txt` (`exit=<code> elapsed=<s>s …`).
+`v2-preview.yml` (branch `v2-redesign` only, `contents: write`, no secrets, no Pages deploy):
+`npm ci` → `npm test` → timed `npm run fetch` → copy `fetch.log` + `fetch-status.txt`
+(`exit=<code> elapsed=<s>s …`) into `preview/` → artifact `v2-data` → commit
+`public/data/items.json`, `public/feed-*.xml`, `preview/` as "Preview data …" and
+`git push origin HEAD:v2-redesign` (with `git pull --rebase` retries). The push step is
+guarded by `if: github.ref == 'refs/heads/v2-redesign'` and never pushes to `main`;
+the push trigger's `paths` exclude `public/**` and `preview/**` (no loop).
 
 `update.yml`:
 
 - Triggers: `schedule` (hourly cron), `workflow_dispatch`, `push` to `main`.
-- Job 1: checkout → setup Node 20 → `npm ci` → `npm run fetch` (env: `APIFY_TOKEN`,
-  `ANTHROPIC_API_KEY` secrets, `TRANSLATE_MODEL` repo variable — all optional) → commit
+- Job 1: checkout → setup Node 20 → `npm ci` → `npm run fetch` (env: optional `APIFY_TOKEN`
+  secret — no other keys) → commit
   `public/data/items.json` and `public/feed-{lb,de,fr,en}.xml` if changed (skip
   gracefully when no diff).
 - Job 2 (needs job 1): upload `public/` via `actions/upload-pages-artifact` →

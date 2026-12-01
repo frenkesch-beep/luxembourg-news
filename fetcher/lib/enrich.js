@@ -7,12 +7,13 @@
 // Politeness: honest User-Agent, no cookies, no consent/bot-wall handling (a
 // page that does not serve metadata to a plain GET is simply skipped), small
 // per-run budget. Every attempted item gets `enrichedAt` so failures are not
-// retried every hour.
+// retried every hour. GDELT items (real URL, social image, no snippet) are the
+// main customers; the queue is newest-first so the last-7-day items win.
 import { domainOf, isAggregatorUrl, stripHtml, decodeEntities, forceHttps } from './util.js';
 
 export const ENRICH_DEFAULTS = {
-  maxItems: 150,          // per run
-  concurrency: 6,
+  maxItems: 250,          // per run (GDELT items all arrive without a summary)
+  concurrency: 8,
   timeoutMs: 8000,        // per page
   totalBudgetMs: 180000,  // whole stage (3 min)
   maxBytes: 600 * 1024,   // stop reading the body after this (metadata lives in <head>)

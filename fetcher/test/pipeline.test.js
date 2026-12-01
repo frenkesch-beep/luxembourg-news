@@ -2,6 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
@@ -10,6 +11,11 @@ import { parseLinkPreview, needsEnrichment } from '../lib/enrich.js';
 import { dedupe, backfillSourceDomains } from '../lib/merge.js';
 import { buildFeed, xmlEscape } from '../lib/feeds.js';
 import { gtxLang, normalizeLine } from '../lib/translate.js';
+import {
+  parseGdeltArticles, parseGdeltBody, parseSeenDate, gdeltLang, gdeltCountry, outletNameFromDomain,
+  gdeltUrl, asciiOnlyQuery, fetchGdelt,
+} from '../lib/gdelt.js';
+import { tiktokPlan } from '../lib/tiktok.js';
 import {
   isExcludedItem, isFalsePositiveItem, isAggregatorUrl, forceHttps, domainOf,
   isFalsePositive, matchesExcludedSource, detectTextLang, isExpiredSignedUrl,
@@ -28,7 +34,125 @@ test('sources.json has ~16 Bing markets with lang/mkt/query', () => {
     assert.ok(m.query);
     assert.ok(keywords[m.lang], `keywords for ${m.lang}`);
   }
-  assert.equal(sources.tiktok.resultsPerQuery, 15);
+  assert.equal(sources.bingNewsEnabled, false, 'Bing is off by default (HTML on runner IPs)');
+});
+
+test('sources.json: sporadic TikTok + GDELT queries for every keyword language', () => {
+  assert.deepEqual(sources.tiktok.queries, ['luxembourg']);
+  assert.equal(sources.tiktok.resultsPerQuery, 10);
+  assert.equal(sources.tiktok.intervalDays, 7);
+  assert.equal(sources.tiktok.backoffDaysOn402, 30);
+  const g = sources.gdelt;
+  assert.equal(g.enabled, true);
+  const langs = new Set(g.queries.map((q) => q.lang));
+  for (const l of Object.keys(keywords)) assert.ok(langs.has(l), `GDELT query for ${l}`);
+  for (const q of g.queries) assert.match(q.query, /^\(.+ OR .+\) sourcelang:[a-z]+$/);
+  // ≥ 5 s apart, sequential, whole stage ≤ ~3 min
+  assert.ok(g.gapMs >= 5000);
+  assert.ok(g.budgetMs <= 180000);
+  assert.ok(g.queries.length * g.gapMs < g.budgetMs, 'all queries fit the budget');
+});
+
+test('parseGdeltArticles: real URLs, https images, lang/country mapping, filters', () => {
+  const json = parseGdeltBody(fixture('gdelt-artlist.json'));
+  assert.ok(json, 'repairs invalid escapes in GDELT JSON');
+  const { items, dropped, raw } = parseGdeltArticles(json, { lang: 'en' }, keywords, excludeDomains, excludeSources);
+  assert.equal(raw, 11);
+  assert.deepEqual(items.map((i) => i.sourceDomain),
+    ['reuters.com', 'lemonde.fr', 'xinhuanet.com', 'example-news.co.uk']);
+  // dropped: wort.lu, RTL Today (name), LU source country, Jardin du Luxembourg,
+  // off-topic, bad seendate, news.google.com
+  assert.equal(dropped, 7);
+  const [reuters, lemonde, xinhua, ex] = items;
+  assert.equal(reuters.url, 'https://www.reuters.com/world/europe/luxembourg-pm-visits-kyiv-2026-11-30/');
+  assert.equal(reuters.id, createHash('sha1').update(reuters.url).digest('hex'));
+  assert.equal(reuters.source, 'Reuters');
+  assert.equal(reuters.sourceCountry, 'GB');
+  assert.equal(reuters.lang, 'en');
+  assert.equal(reuters.publishedAt, '2026-11-30T14:15:00.000Z');
+  assert.equal(reuters.imageUrl, 'https://www.reuters.com/resizer/abc.jpg');
+  assert.equal(reuters.summary, '');
+  assert.equal(reuters.type, 'article');
+  assert.equal(lemonde.title, 'Le Luxembourg et la fiscalité des fonds');
+  assert.equal(lemonde.lang, 'fr');
+  assert.equal(lemonde.source, 'Le Monde');
+  assert.equal(lemonde.sourceCountry, 'FR');
+  assert.equal(lemonde.imageUrl, null, 'http images are skipped');
+  assert.equal(xinhua.lang, 'zh');
+  assert.equal(xinhua.imageUrl, null);
+  assert.equal(xinhua.source, 'Xinhua');
+  assert.equal(ex.source, 'Example News');
+  for (const it of items) {
+    assert.ok(!isAggregatorUrl(it.url));
+    assert.ok(!isExcludedItem(it, excludeDomains, excludeSources));
+    assert.ok(!isFalsePositiveItem(it));
+    assert.ok(it.topics.length >= 1);
+  }
+});
+
+test('GDELT helpers', () => {
+  assert.equal(parseSeenDate('20261130T141500Z'), '2026-11-30T14:15:00.000Z');
+  assert.equal(parseSeenDate('2026-11-30'), null);
+  assert.equal(gdeltLang('Portuguese'), 'pt');
+  assert.equal(gdeltLang('Klingon', 'en'), 'en');
+  assert.equal(gdeltCountry('United States'), 'US');
+  assert.equal(gdeltCountry('Atlantis'), '');
+  assert.equal(outletNameFromDomain('www.theguardian.com'), 'The Guardian');
+  assert.equal(outletNameFromDomain('abc.net.au'), 'ABC');
+  assert.equal(outletNameFromDomain('irish-times.ie'), 'Irish Times');
+  assert.equal(parseGdeltBody('Please limit requests to one every 5 seconds'), null);
+  assert.equal(parseGdeltBody('{}').articles, undefined);
+  assert.equal(gdeltUrl('(luxembourg OR luxemburg) sourcelang:french', { timespan: '3d' }),
+    'https://api.gdeltproject.org/api/v2/doc/doc?query=(luxembourg%20OR%20luxemburg)%20sourcelang%3Afrench' +
+    '&mode=artlist&format=json&maxrecords=250&timespan=3d&sort=datedesc');
+  assert.equal(asciiOnlyQuery('(luxembourg OR luxemburg OR 卢森堡) sourcelang:chinese'),
+    '(luxembourg OR luxemburg) sourcelang:chinese');
+});
+
+test('fetchGdelt: sequential, logs plain-text errors and continues, dedupes across queries', async () => {
+  const calls = [];
+  const bodies = [
+    fixture('gdelt-artlist.json'),
+    'Please limit requests to one every 5 seconds or contact us for larger queries.',
+    fixture('gdelt-artlist.json'),
+  ];
+  const fakeFetch = async (url) => {
+    calls.push(url);
+    const body = bodies[calls.length - 1];
+    return { ok: true, status: 200, text: async () => body };
+  };
+  const waits = [];
+  const r = await fetchGdelt(
+    { queries: [{ lang: 'en', query: 'a OR b' }, { lang: 'fr', query: 'c' }, { lang: 'de', query: 'd' }], gapMs: 5000 },
+    keywords, excludeDomains, excludeSources,
+    { fetch: fakeFetch, sleep: async (ms) => { waits.push(ms); } });
+  assert.equal(calls.length, 3);
+  assert.equal(r.fetched, 22);
+  assert.equal(r.kept, 4, 'second copy of the same URLs is deduped');
+  assert.match(r.error, /1\/3 queries failed/);
+  assert.ok(r.diag.some((l) => /non-JSON: "Please limit requests/.test(l)));
+  assert.ok(waits.length >= 2 && waits.every((ms) => ms > 0 && ms <= 5000), 'waits between requests');
+  const off = await fetchGdelt({ enabled: false, queries: [{ query: 'x' }] }, keywords, [], [],
+    { fetch: async () => { throw new Error('must not be called'); } });
+  assert.equal(off.items.length, 0);
+});
+
+test('tiktokPlan: weekly at most, 402 backoff, silent without token', () => {
+  const now = Date.parse('2026-12-01T00:00:00Z');
+  const cfg = sources.tiktok;
+  assert.deepEqual(tiktokPlan(cfg, {}, false, now), { run: false, reason: '', backoffDays: 30 });
+  assert.equal(tiktokPlan(cfg, {}, true, now).run, true);
+  assert.equal(tiktokPlan(cfg, { lastTikTokAt: '2026-11-26T00:00:00Z' }, true, now).run, false);
+  assert.equal(tiktokPlan(cfg, { lastTikTokAt: '2026-11-23T00:00:00Z' }, true, now).run, true);
+  const bo = tiktokPlan(cfg, { lastTikTokAt: '2026-10-01T00:00:00Z', tiktokBackoffUntil: '2026-12-20T00:00:00Z' }, true, now);
+  assert.equal(bo.run, false);
+  assert.match(bo.reason, /backoff/);
+  assert.equal(tiktokPlan(cfg, { tiktokBackoffUntil: '2026-11-30T00:00:00Z' }, true, now).run, true);
+  assert.equal(tiktokPlan(null, {}, true, now).run, false);
+});
+
+test('enrichment picks up GDELT items (real URL, image, no summary)', () => {
+  assert.equal(needsEnrichment({ type: 'article', url: 'https://www.reuters.com/x', imageUrl: 'https://i/x.jpg', summary: '' }), true);
 });
 
 test('bingFeedUrl builds the documented URL', () => {
