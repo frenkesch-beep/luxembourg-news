@@ -62,3 +62,15 @@ Measured on preview run 46669137959: `exit=0 elapsed=111s`, `npm test` 28/28.
 - **Outlets:** 140 feeds, 255 items kept. 20 errored (to prune): Guardian 403, Euronews 406, Euractiv 403, and "no feed discovered" for several fund-industry and regional sites.
 - **Google News matching:** 332 candidates, 4 matched via publisher feeds out of 40 domains probed (15 feeds found). GDELT was rate-limited (429) this run, so no GDELT matches. Coverage grows as the per-domain feed cache fills over hourly runs.
 - **C2 and C3 (≥40 %) still FAIL.** All other criteria are unchanged from round 5.
+
+## Round 7 (Google News duplicate removal, 20 dead feeds pruned, picture stories first in the UI)
+
+Measured on preview run 46710669635: `exit=0 elapsed=110s`, `npm test` 29/29.
+
+- **Last 7 days:** 565 items, image 12 %, summary 12 %.
+- **Videos:** 76, all with images.
+- **Outlets:** 120 feeds, 254 items kept, 3 errors (RTS, SRF, SVT, all HTTP 403).
+- **Google News matching:** 6 matched via publisher feeds; 27 publisher feeds found so far.
+- **Google News duplicates removed:** 0. The fuzzy check found no near-identical story pairs yet.
+- **Frontend:** within each date group, stories with images come first. C6 is still 60/60 in every language.
+- **C2 and C3 (≥40 %) still FAIL.**
