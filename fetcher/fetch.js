@@ -16,6 +16,7 @@ import { fetchGoogleNews, fetchOutlet } from './lib/rss.js';
 import { fetchBing } from './lib/bing.js';
 import { fetchGdelt } from './lib/gdelt.js';
 import { enrichItems } from './lib/enrich.js';
+import { matchGoogleNewsItems, resolveSiteFeed } from './lib/gnmatch.js';
 import { writeFeeds } from './lib/feeds.js';
 import { fetchYouTube } from './lib/youtube.js';
 import { fetchMovies } from './lib/movies.js';
@@ -58,7 +59,18 @@ async function main() {
   } else if (bingNews.length) {
     console.log('Bing News: disabled (bingNewsEnabled=false) — 0 requests.');
   }
-  for (const cfg of outlets) tasks.push(() => fetchOutlet(cfg, keywords, excludeDomains));
+  for (const cfg of outlets) {
+    tasks.push(async () => {
+      // `siteUrl` outlets: feed autodiscovered from the page, cached in meta.
+      if (!cfg.feedUrl && cfg.siteUrl) {
+        let feedUrl = null;
+        try { feedUrl = await resolveSiteFeed(cfg.siteUrl, meta); } catch { /* none */ }
+        if (!feedUrl) return { source: cfg.name, kept: 0, dropped: 0, error: 'no feed discovered', items: [] };
+        return fetchOutlet({ ...cfg, feedUrl }, keywords, excludeDomains);
+      }
+      return fetchOutlet(cfg, keywords, excludeDomains);
+    });
+  }
   for (const cfg of youtube) tasks.push(() => fetchYouTube(cfg, keywords, excludeSources));
   if (movies) tasks.push(() => fetchMovies(movies));
   if (runTikTok) tasks.push(() => fetchTikTok(tiktok, keywords, excludeSources));
@@ -131,6 +143,15 @@ async function main() {
   movieItems.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
   items = [...items, ...movieItems];
 
+  // Real URLs for Google News items, legitimately: GDELT cross-match + the
+  // publishers' own RSS feeds (never decoding news.google.com redirects).
+  console.log('\nMatching Google News items to publisher articles…');
+  const gstats = await matchGoogleNewsItems(items, meta, gdeltResult?.allArticles || [], { excludeDomains });
+  items = dropUrlDuplicates(items);
+  const gnLine = `GN matching: ${gstats.candidates} candidates, ${gstats.viaFeeds} matched via publisher feeds, ` +
+    `${gstats.viaGdelt} via GDELT, domains probed ${gstats.domainsProbed} (feeds found ${gstats.feedsFound})`;
+  console.log(gnLine);
+
   // Link previews (og:image / og:description) for real-URL items lacking them.
   console.log('\nEnriching link previews…');
   const estats = await enrichItems(items);
@@ -176,7 +197,7 @@ async function main() {
   }
 
   printSummary(results, items, {
-    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs: outlets,
+    tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs: outlets, gnLine,
     seconds: (Date.now() - t0) / 1000,
   });
 }
@@ -199,6 +220,26 @@ function repairItems(items, tiktokCfg) {
   return { relabeled, expired };
 }
 
+// After Google News matching an item may now share its real URL with another
+// item (e.g. a GDELT copy whose title differed slightly). Keep the first,
+// copying over an image / summary it lacks.
+function dropUrlDuplicates(items) {
+  const seen = new Map();
+  const out = [];
+  for (const it of items) {
+    const key = it.type === 'movie' ? `movie:${it.id}` : it.url;
+    const kept = seen.get(key);
+    if (kept) {
+      if (!kept.imageUrl && it.imageUrl) kept.imageUrl = it.imageUrl;
+      if (!kept.summary && it.summary) { kept.summary = it.summary; kept.translations = { ...(it.translations || {}) }; }
+      continue;
+    }
+    seen.set(key, it);
+    out.push(it);
+  }
+  return out;
+}
+
 async function loadPrior() {
   try {
     const raw = JSON.parse(await readFile(OUTPUT_PATH, 'utf8'));
@@ -216,7 +257,7 @@ async function loadPrior() {
 }
 
 function printSummary(results, items, {
-  tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs = [], seconds,
+  tstats, estats, filteredOut, repaired, videoFunnel, gdeltStats, outletCfgs = [], gnLine = '', seconds,
 }) {
   console.log('\n=== Feed summary ===');
   const pad = (s, n) => String(s).padEnd(n);
@@ -250,6 +291,7 @@ function printSummary(results, items, {
       `${gdeltStats.seconds != null ? `; ${gdeltStats.seconds.toFixed(0)} s` : ''})` +
       ` — dropped by reason ${JSON.stringify(gdeltStats.reasons)}${gdeltStats.error ? ` — ${gdeltStats.error}` : ''}`);
   }
+  if (gnLine) console.log(gnLine);
   const outletNames = new Set(outletCfgs.map((o) => o.name));
   const outletResults = results.filter((r) => outletNames.has(r.source));
   const outletErrors = outletResults.filter((r) => r.error);

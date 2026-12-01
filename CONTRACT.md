@@ -20,7 +20,7 @@ luxembourg-news/
 │   └── sources.json         ← source config (written by research agent)
 ├── fetcher/
 │   ├── fetch.js             ← entry point, run via `npm run fetch` (pipeline agent)
-│   ├── lib/                 ← rss, gdelt, bing (off), youtube, movies, tiktok, enrich, merge, translate, feeds, util
+│   ├── lib/                 ← rss, gdelt, gnmatch, bing (off), youtube, movies, tiktok, enrich, merge, translate, feeds, util
 │   └── test/                ← offline unit tests + fixtures, run via `npm test`
 ├── public/                  ← the ENTIRE website; served as-is, this dir is the site root
 │   ├── index.html
@@ -57,9 +57,14 @@ Rules of engagement:
                                              // the TikTok stage runs at most once per
                                              // tiktok.intervalDays (default 7 days)
     "lastTikTokResult": "ok: 12 kept",       // or "error: Apify HTTP 402 (credit exhausted) — skipped"
-    "tiktokBackoffUntil": "2026-08-07T03:17:00Z" // optional; set to now + tiktok.backoffDaysOn402
+    "tiktokBackoffUntil": "2026-08-07T03:17:00Z", // optional; set to now + tiktok.backoffDaysOn402
                                              // (default 30 days) after an Apify HTTP 402 —
                                              // TikTok is skipped until then
+    "publisherFeeds": {                      // feed-discovery cache (gnmatch.js), bounded to ~3000 keys
+      "lemonde.fr": { "feed": "https://www.lemonde.fr/rss/une.xml", "checkedAt": "…" },
+      "nofeed.example": { "feed": null, "checkedAt": "…" },   // "none": re-checked after 14 days
+      "site:https://www.welt.de/themen/luxemburg/": { "feed": "…", "checkedAt": "…" } // siteUrl outlets
+    }
   },
   "items": [ Item, ... ]   // sorted by publishedAt desc, rolling 30-day window, max ~1500 items
                            // (movies appended after the news items, exempt from window/cap)
@@ -76,9 +81,10 @@ must not depend on it. Unknown keys inside `meta` must be preserved by the fetch
   "id": "sha1 hex of canonical url",
   "title": "string, original language, plain text",
   "url": "https://... (final article/video url). Google News items keep the opaque
-          news.google.com/rss/articles/… redirect (we do NOT decode it); when a
-          title-duplicate from another source (e.g. Bing) has the real publisher URL,
-          dedupe copies it onto the kept item. GDELT (and Bing, when enabled) items
+          news.google.com/rss/articles/… redirect (we do NOT decode it) unless the real
+          article is found legitimately: a title-duplicate from another source (dedupe
+          copies its URL), or Google News matching (gnmatch.js, below) against GDELT
+          articles / the publisher's own RSS feed. The item's id never changes. GDELT (and Bing, when enabled) items
           always carry the real publisher URL — never a bing.com or news.google.com URL.",
   "source": "outlet name, e.g. \"BBC News\"",
   "sourceCountry": "ISO 3166-1 alpha-2 or \"\" if unknown (GDELT: mapped from its English
@@ -139,6 +145,32 @@ the runner leaves untranslated, the frontend translates client-side
 link. The frontend (`localStorage: letzworld-lang`, default `lb`) renders titles/summaries
 in the chosen language and localizes all UI chrome from its `UI_STRINGS` dictionary.
 
+### Google News matching (`fetcher/lib/gnmatch.js`)
+
+Runs after merge/window, before link-preview enrichment. Candidates: `type:"article"`
+items of the last 7 days whose `url` is still a news.google.com redirect and which have
+a `sourceDomain`. Google News redirect URLs are **never requested or decoded**.
+
+1. **GDELT cross-match** (no network): against every article GDELT returned this run,
+   including those dropped by the keyword rule — same site (equal host or subdomain)
+   + fuzzy title.
+2. **Publisher feeds**: the remaining candidates' domains, most candidates first, ≤ 40
+   per run, concurrency 6, 8 s per request, ≤ 2 min: feed URL from
+   `meta.publisherFeeds[domain]`, else discovered from the homepage's
+   `<link rel="alternate" type="application/rss+xml|atom+xml">` (comment feeds skipped),
+   else `/feed`, `/rss`, `/rss.xml`, `/feed.xml`, `/atom.xml`, `/index.xml`. "none" is cached
+   and re-checked after 14 days; unreachable hosts are not cached; a cached feed that
+   fails is forgotten (rediscovered next run). Honest User-Agent, no cookies.
+
+Title matching: strip the " - Source" / " | Brand" suffix, lowercase, strip diacritics
+and punctuation, collapse whitespace; match on equal normalized titles or token overlap
+|A∩B| / max(|A|,|B|) ≥ 0.8 (word tokens; character bigrams for CJK/Thai; < 3 tokens
+never fuzzy-match), and the article link must be on the item's own site. On a match:
+`url` = real article URL, missing `imageUrl` (https) / `summary` copied (translations
+reset when a summary is added); `id` unchanged. Items that end up sharing a URL are
+merged (first kept). Log: `GN matching: X candidates, Y matched via publisher feeds, Z via
+GDELT, domains probed D (feeds found F)`. Disable with `GNMATCH=0`.
+
 ### Link-preview enrichment (`fetcher/lib/enrich.js`)
 
 For `type: "article"` items with a real publisher URL (not news.google.com / bing.com)
@@ -180,9 +212,11 @@ language), else the original text. `<link>` = item `url`, `<guid isPermaLink="fa
   "outlets": [                        // ~110 direct RSS/Atom feeds of foreign outlets
     { "name": "Politico Europe", "country": "BE", "lang": "en",
       "feedUrl": "https://...", "keywordFilter": true },   // generic feed → keyword-filtered
-    { "name": "The Guardian – Luxembourg", "country": "GB", "lang": "en",
-      "feedUrl": "https://www.theguardian.com/world/luxembourg/rss", "keywordFilter": false }
+    { "name": "Der Spiegel – Luxemburg", "country": "DE", "lang": "de",
+      "feedUrl": "https://www.spiegel.de/thema/luxemburg/index.rss", "keywordFilter": false },
                                        // Luxembourg topic/tag feed → every item kept (FP guard still applies)
+    { "name": "Funds Europe", "country": "GB", "lang": "en",
+      "siteUrl": "https://funds-europe.com/", "keywordFilter": true }   // feed autodiscovered
   ],
   "youtube": [
     { "lang": "en", "query": "Luxembourg news" }
@@ -228,7 +262,10 @@ Outlet feeds (`fetcher/lib/rss.js`): 10 s timeout per feed; a dead feed logs its
 and the run continues (the summary prints one `Outlets: … with errors — name (error); …`
 line for pruning). `imageUrl` from enclosure / `media:content` / `media:thumbnail` /
 `media:group` / `<image>` / first `<img>` in the content; `summary` from the item
-snippet. `keywordFilter: false` marks a Luxembourg topic/tag feed: all items are kept,
+snippet. An outlet may give `siteUrl` (a homepage or section/tag page) instead of
+`feedUrl`: its feed is autodiscovered (`<link rel="alternate">`, else `<page>/feed/`, else
+the common paths) and cached in `meta.publisherFeeds["site:<siteUrl>"]`; no feed →
+error `no feed discovered`. `keywordFilter: false` marks a Luxembourg topic/tag feed: all items are kept,
 unless fewer than 15 % of the feed's items name Luxembourg (dead tag URL redirected to a
 generic feed), in which case it is keyword-filtered and flagged in the log.
 

@@ -45,7 +45,7 @@ function firstImgInHtml(html) {
 // (also inside media:group), <image>, or the first <img> in the HTML content.
 // Relative/protocol-relative URLs are resolved against the item link; http is
 // upgraded to https.
-function pickImage(item) {
+export function pickImage(item) {
   const candidates = [];
   const enc = item.enclosure;
   if (enc && enc.url && (!enc.type || /^image\//i.test(enc.type) || IMG_EXT.test(enc.url))) candidates.push(enc.url);
@@ -99,7 +99,7 @@ function extractSourceUrls(xml) {
   return out;
 }
 
-function summarize(item, isGoogle) {
+export function summarize(item, isGoogle) {
   if (isGoogle) return ''; // Google News "content" is just an <a> link to the article.
   const raw = item.contentSnippet || item.content || item.summary || item['content:encoded'] || '';
   const s = stripHtml(raw, 300);
@@ -223,6 +223,18 @@ export async function parseOutletFeed(xml, cfg, keywords, excludeDomains) {
     result.error = e.message;
   }
   return result;
+}
+
+// Parse any RSS/Atom document into plain entries (pure apart from the XML parser).
+export async function parseFeedEntries(xml) {
+  const feed = await parser.parseString(String(xml).replace(/^\uFEFF/, ''));
+  return (feed.items || []).map((it) => ({
+    title: (it.title || '').trim(),
+    link: (it.link || '').trim(),
+    summary: summarize(it, false),
+    imageUrl: pickImage(it),
+    publishedAt: isoDate(it),
+  }));
 }
 
 function isoDate(item) {

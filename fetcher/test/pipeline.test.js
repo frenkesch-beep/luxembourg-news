@@ -52,9 +52,12 @@ test('sources.json: sporadic TikTok, one combined GDELT query, many outlet feeds
   const o = sources.outlets;
   assert.ok(o.length >= 60, `outlets: ${o.length}`);
   assert.equal(new Set(o.map((x) => x.name)).size, o.length);
-  assert.equal(new Set(o.map((x) => x.feedUrl)).size, o.length);
+  assert.equal(new Set(o.map((x) => x.feedUrl || x.siteUrl)).size, o.length);
   for (const x of o) {
-    assert.ok(!isExcludedDomain(domainOf(x.feedUrl), excludeDomains), x.feedUrl);
+    const url = x.feedUrl || x.siteUrl;
+    assert.match(url, /^https:\/\//, `${x.name}: feedUrl or siteUrl`);
+    assert.ok(!isExcludedDomain(domainOf(url), excludeDomains), url);
+    assert.ok(!matchesExcludedSource(x.name, excludeSources), `${x.name} matches excludeSources`);
     assert.ok(keywords[x.lang], `keywords for ${x.lang}`);
     assert.equal(typeof x.keywordFilter, 'boolean');
   }
@@ -404,4 +407,127 @@ test('parseOutletFeed: images from media:content / content:encoded / media:thumb
   ]);
   assert.equal(r.items[0].summary, 'Ministers meet in Luxembourg next week.');
   assert.equal(r.items[0].sourceDomain, 'example-news.com');
+});
+
+// ---- Google News → publisher article matching (gnmatch.js) ----
+import {
+  discoverFeedLinks, stripTitleSuffix, normalizeForMatch, titleSimilarity, findMatch, matchGoogleNewsItems,
+} from '../lib/gnmatch.js';
+
+test('discoverFeedLinks: <link rel=alternate> RSS/Atom from <head>, resolved, comments skipped, RSS first', () => {
+  const links = discoverFeedLinks(fixture('publisher-home.html'), 'https://www.journal-exemple.fr/');
+  assert.deepEqual(links, [
+    'https://www.journal-exemple.fr/rss/une.xml?x=1&y=2',
+    'https://www.journal-exemple.fr/atom.xml',
+  ]);
+  assert.deepEqual(discoverFeedLinks('<html><head></head></html>', 'https://x.com/'), []);
+});
+
+test('title normalization and fuzzy matching', () => {
+  assert.equal(stripTitleSuffix('Luxembourg PM visits Kyiv - Reuters', 'Reuters'), 'Luxembourg PM visits Kyiv');
+  assert.equal(stripTitleSuffix('Frontaliers : nouvelles règles pour le télétravail | Le Journal Exemple'),
+    'Frontaliers : nouvelles règles pour le télétravail');
+  assert.equal(stripTitleSuffix('A - B'), 'A - B', 'short titles are left alone');
+  assert.equal(normalizeForMatch("L'économie  du Luxembourg — +1,2 % !"), 'l economie du luxembourg 1 2');
+  assert.equal(titleSimilarity('Le Luxembourg veut attirer plus de fonds d’investissement',
+    "LE LUXEMBOURG veut attirer plus de fonds d'investissement"), 1);
+  assert.ok(titleSimilarity('Luxembourg PM visits Kyiv and pledges more aid',
+    'Luxembourg PM visits Kyiv, pledges more aid') >= 0.8);
+  assert.ok(titleSimilarity('Luxembourg PM visits Kyiv', 'Luxembourg PM visits Paris') < 0.8);
+  assert.equal(titleSimilarity('卢森堡首相会见中国代表团', '卢森堡首相会见中国代表团'), 1);
+  assert.ok(titleSimilarity('卢森堡首相会见中国代表团成员', '卢森堡首相会见美国代表团') < 0.8);
+  assert.equal(titleSimilarity('Luxembourg', 'Luxembourg news'), 0, 'too short to fuzzy-match');
+});
+
+test('findMatch requires the same site and a close title', () => {
+  const item = { title: 'Luxembourg PM visits Kyiv, pledges more aid - Reuters', source: 'Reuters', sourceDomain: 'reuters.com' };
+  const entries = [
+    { title: 'Luxembourg PM visits Kyiv, pledges more aid', link: 'https://www.other.com/x' },
+    { title: 'Luxembourg PM visits Kyiv , pledges more aid', link: 'https://www.reuters.com/world/x/' },
+    { title: 'Luxembourg PM visits Kyiv, pledges more aid', link: 'https://news.google.com/rss/articles/X' },
+  ];
+  assert.equal(findMatch(item, entries).link, 'https://www.reuters.com/world/x/');
+  assert.equal(findMatch({ ...item, sourceDomain: 'bbc.com' }, entries), null);
+});
+
+test('matchGoogleNewsItems: GDELT cross-match, then feed discovery + matching, cache in meta', async () => {
+  const now = Date.parse('2026-12-01T12:00:00Z');
+  const gn = (id, title, source, domain, extra = {}) => ({
+    id, title, source, sourceDomain: domain, url: `https://news.google.com/rss/articles/${id}`, type: 'article',
+    lang: 'fr', publishedAt: '2026-11-30T10:00:00Z', summary: '', imageUrl: null, translations: { en: { title: 't', summary: '' } }, ...extra,
+  });
+  const items = [
+    gn('a', 'Le Luxembourg veut attirer plus de fonds d’investissement', 'Le Journal Exemple', 'journal-exemple.fr'),
+    gn('b', 'Frontaliers : nouvelles règles pour le télétravail avec le Luxembourg - Le Journal Exemple', 'Le Journal Exemple', 'journal-exemple.fr'),
+    gn('c', 'Luxembourg PM visits Kyiv, pledges more aid', 'Reuters', 'reuters.com'),
+    gn('d', 'Luxembourg story with no feed anywhere', 'Nofeed', 'nofeed.example'),
+    gn('old', 'Le Luxembourg veut attirer plus de fonds', 'Le Journal Exemple', 'journal-exemple.fr', { publishedAt: '2026-10-01T00:00:00Z' }),
+  ];
+  const gdelt = [{ url: 'https://www.reuters.com/world/europe/lux-pm-kyiv/', title: 'Luxembourg PM visits Kyiv , pledges more aid',
+    domain: 'reuters.com', imageUrl: 'https://www.reuters.com/i.jpg' }];
+  const requested = [];
+  const fakeFetch = async (url) => {
+    requested.push(url);
+    const ok = (body, finalUrl = url) => ({ ok: true, status: 200, url: finalUrl, text: async () => body });
+    if (url === 'https://journal-exemple.fr/') return ok(fixture('publisher-home.html'), 'https://www.journal-exemple.fr/');
+    if (url === 'https://www.journal-exemple.fr/rss/une.xml?x=1&y=2') return ok(fixture('publisher-feed.xml'));
+    if (url.startsWith('https://nofeed.example')) return { ok: false, status: 404, url, text: async () => '' };
+    throw new Error(`unexpected ${url}`);
+  };
+  const meta = {};
+  const stats = await matchGoogleNewsItems(items, meta, gdelt, { fetch: fakeFetch, now, excludeDomains });
+  assert.equal(stats.candidates, 4);
+  assert.equal(stats.viaGdelt, 1);
+  assert.equal(stats.viaFeeds, 2);
+  assert.equal(stats.domainsProbed, 2);
+  assert.equal(stats.feedsFound, 1);
+  const [a, b, c, d, old] = items;
+  assert.equal(a.id, 'a', 'id stays stable');
+  assert.equal(a.url, 'https://www.journal-exemple.fr/economie/le-luxembourg-veut-attirer-plus-de-fonds-123.html');
+  assert.equal(a.imageUrl, 'https://img.journal-exemple.fr/fonds.jpg');
+  assert.equal(a.summary, 'Le Grand-Duché mise sur la finance durable.');
+  assert.deepEqual(a.translations, {}, 'retranslated with the new summary');
+  assert.equal(b.url, 'https://www.journal-exemple.fr/frontaliers/teletravail-456.html');
+  assert.equal(c.url, 'https://www.reuters.com/world/europe/lux-pm-kyiv/');
+  assert.equal(c.imageUrl, 'https://www.reuters.com/i.jpg');
+  assert.match(d.url, /news\.google\.com/);
+  assert.match(old.url, /news\.google\.com/, 'only recent items are candidates');
+  assert.equal(meta.publisherFeeds['journal-exemple.fr'].feed, 'https://www.journal-exemple.fr/rss/une.xml?x=1&y=2');
+  assert.equal(meta.publisherFeeds['nofeed.example'].feed, null);
+  assert.ok(requested.every((u) => !u.includes('news.google.com')), 'never requests Google News redirects');
+
+  // Next run: cached feed fetched directly; cached "none" not re-probed within 14 days.
+  requested.length = 0;
+  const more = [gn('e', 'Météo : la neige arrive sur la Lorraine', 'Le Journal Exemple', 'journal-exemple.fr'),
+    gn('f', 'Another Luxembourg story here today', 'Nofeed', 'nofeed.example')];
+  const s2 = await matchGoogleNewsItems(more, meta, [], { fetch: fakeFetch, now, excludeDomains });
+  assert.deepEqual(requested, ['https://www.journal-exemple.fr/rss/une.xml?x=1&y=2']);
+  assert.equal(s2.viaFeeds, 1);
+  // Unreachable hosts are not cached as "none".
+  const m3 = {};
+  await matchGoogleNewsItems([gn('g', 'Some Luxembourg headline for testing', 'X', 'down.example')], m3, [],
+    { fetch: async () => { throw new Error('ENOTFOUND'); }, now, excludeDomains });
+  assert.equal(m3.publisherFeeds['down.example'], undefined);
+});
+
+test('resolveSiteFeed: tag page → <link rel=alternate> or <page>/feed/, cached in meta', async () => {
+  const { resolveSiteFeed } = await import('../lib/gnmatch.js');
+  const feed = fixture('publisher-feed.xml');
+  const calls = [];
+  const fakeFetch = async (url) => {
+    calls.push(url);
+    const ok = (body) => ({ ok: true, status: 200, url, text: async () => body });
+    if (url === 'https://blog.example/tag/luxembourg/') return ok('<html><head><title>x</title></head></html>');
+    if (url === 'https://blog.example/tag/luxembourg/feed/') return ok(feed);
+    return { ok: false, status: 404, url, text: async () => '' };
+  };
+  const meta = {};
+  assert.equal(await resolveSiteFeed('https://blog.example/tag/luxembourg/', meta, { fetch: fakeFetch }),
+    'https://blog.example/tag/luxembourg/feed/');
+  calls.length = 0;
+  assert.equal(await resolveSiteFeed('https://blog.example/tag/luxembourg/', meta, { fetch: fakeFetch }),
+    'https://blog.example/tag/luxembourg/feed/');
+  assert.equal(calls.length, 0, 'cached');
+  assert.ok(isFalsePositive('Inondations dans la province du Luxembourg'));
+  assert.ok(isFalsePositive('Arlon, en Luxembourg belge, sous la neige'));
 });

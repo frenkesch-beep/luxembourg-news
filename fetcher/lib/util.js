@@ -82,6 +82,8 @@ const FP_REGEXES = [
   /palais\s+du\s+luxembourg/i,
   /luxembourg\s+palace/i,
   /province\s+de\s+luxembourg/i,       // Belgian province (fr)
+  /province\s+du\s+luxembourg/i,       // Belgian province (fr, "du")
+  /luxembourg\s+belge/i,               // Belgian province ("en Luxembourg belge")
   /provincie\s+luxemburg/i,            // Belgian province (nl)
   /provinz\s+luxemburg/i,              // Belgian province (de)
   /provincia\s+di\s+lussemburgo/i,     // Belgian province (it)

@@ -162,6 +162,7 @@ function cleanTitle(t) {
 export function parseGdeltArticles(json, cfg = {}, keywords = {}, excludeDomains = [], excludeSources = []) {
   const articles = Array.isArray(json?.articles) ? json.articles : [];
   const items = [];
+  const all = []; // every valid article (incl. dropped ones) — for Google News cross-matching
   const reasons = {};
   const drop = (why) => { reasons[why] = (reasons[why] || 0) + 1; };
   for (const a of articles) {
@@ -175,6 +176,8 @@ export function parseGdeltArticles(json, cfg = {}, keywords = {}, excludeDomains
     if (!title || !url || !publishedAt) { drop('invalid'); continue; }
     if (isAggregatorUrl(url)) { drop('aggregator'); continue; }
     const sourceDomain = domainOf(url) || String(a?.domain || '').toLowerCase().replace(/^www\./, '');
+    const rawImg = String(a?.socialimage || '').trim();
+    all.push({ url, title, domain: sourceDomain, imageUrl: /^https:\/\//i.test(rawImg) ? rawImg : null });
     const source = outletNameFromDomain(a?.domain || sourceDomain) || sourceDomain;
     const sourceCountry = gdeltCountry(a?.sourcecountry);
     // Rule 1: Luxembourgish media — real domain, GDELT's domain, outlet name, LU country.
@@ -205,7 +208,7 @@ export function parseGdeltArticles(json, cfg = {}, keywords = {}, excludeDomains
     });
   }
   const dropped = Object.values(reasons).reduce((n, v) => n + v, 0);
-  return { items, dropped, raw: articles.length, reasons };
+  return { items, dropped, raw: articles.length, reasons, all };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -232,7 +235,7 @@ const redact = (s) => String(s).replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g, '<email>');
 // (drops by category) and `diag` lines.
 export async function fetchGdelt(cfg, keywords = {}, excludeDomains = [], excludeSources = [], deps = {}) {
   const result = {
-    source: 'GDELT', kept: 0, dropped: 0, error: null, items: [], fetched: 0, reasons: {}, diag: [],
+    source: 'GDELT', kept: 0, dropped: 0, error: null, items: [], fetched: 0, reasons: {}, diag: [], allArticles: [],
   };
   if (!cfg || cfg.enabled === false || process.env.GDELT === '0') {
     result.error = 'disabled';
@@ -289,8 +292,9 @@ export async function fetchGdelt(cfg, keywords = {}, excludeDomains = [], exclud
       result.error = r.status === 429 ? 'HTTP 429 (rate-limited) — skipped' : `HTTP ${r.status} non-JSON`;
       break; // a further query would only hit the same limit / error
     }
-    const { items, raw, reasons } = parseGdeltArticles(r.json, qcfg, keywords, excludeDomains, excludeSources);
+    const { items, raw, reasons, all } = parseGdeltArticles(r.json, qcfg, keywords, excludeDomains, excludeSources);
     result.fetched += raw;
+    result.allArticles.push(...all);
     let added = 0;
     for (const it of items) {
       if (seen.has(it.id)) { reasons.duplicate = (reasons.duplicate || 0) + 1; continue; }
