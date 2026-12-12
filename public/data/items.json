@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:57:32.607Z",
+  "generatedAt": "2026-12-12T11:11:15.578Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -1569,6 +1569,34 @@
       "lagazettefrance.fr": {
         "feed": null,
         "checkedAt": "2026-12-11T20:56:12.338Z"
+      },
+      "azertag.az": {
+        "feed": null,
+        "checkedAt": "2026-12-12T11:10:02.281Z"
+      },
+      "jechange.fr": {
+        "feed": "https://www.jechange.fr/news/rss.xml",
+        "checkedAt": "2026-12-12T11:10:02.281Z"
+      },
+      "hk.sports.yahoo.com": {
+        "feed": "https://sports.yahoo.com/rss/",
+        "checkedAt": "2026-12-12T11:10:02.281Z"
+      },
+      "resmusica.com": {
+        "feed": "https://www.resmusica.com/feed/",
+        "checkedAt": "2026-12-12T11:10:02.281Z"
+      },
+      "ardennesactus.fr": {
+        "feed": "https://ardennesactus.fr/rss",
+        "checkedAt": "2026-12-12T11:10:02.281Z"
+      },
+      "sueddeutsche.de": {
+        "feed": null,
+        "checkedAt": "2026-12-12T11:10:02.281Z"
+      },
+      "rnz.de": {
+        "feed": null,
+        "checkedAt": "2026-12-12T11:10:02.281Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -1576,6 +1604,196 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "8b0df7eab2927551d24a700c63b59e48ea39800a",
+      "title": "Work in Luxembourg? New Permit Rules: 90-Day Decisions 🇱🇺 2-Year First Permit #Shorts",
+      "url": "https://www.youtube.com/watch?v=OldB_Eu1m8k",
+      "source": "Study Abroad Pulse",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-12T11:08:32.624Z",
+      "summary": "Source: Luxembourg Law of 18 November 2026 (Legilux, in force Dec 5, 2026) ...",
+      "imageUrl": "https://i.ytimg.com/vi/OldB_Eu1m8k/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhSIEMofzAP&rs=AOn4CLC2AgWCi5Ot82TRiOseHWvtijhTGA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2bdc354aa5e64996db0c64dc0a7f5397cf6f44e7",
+      "title": "Le Scharoun Ensemble, l’excellence berlinoise de la musique de chambre à Luxembourg",
+      "url": "https://www.resmusica.com/2026/12/12/le-scharoun-ensemble-lexcellence-berlinoise-de-la-musique-de-chambre-a-luxembourg/",
+      "source": "ResMusica",
+      "sourceCountry": "",
+      "sourceDomain": "resmusica.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-12T08:58:38.000Z",
+      "summary": "Luxembourg. Philharmonie. Salle de musique de chambre. 8-XII-2026. Wolfgang Amadeus Mozart (1756-1791) : concerto pour cor n° 3 KV 447, version pour cor et quatuor à cordes de Roland Horvath ; Hans Werner Henze (1926-2012) : Quattro Fantasie ; Franz Schubert (1797-1828) : octuor pour clarinette, ba…",
+      "imageUrl": "https://www.resmusica.com/wp-content/uploads/2026/12/csm_Scharoun-Ensemble-2025_mit_horak_c_PeterAdamik_4655ed_6494bb7592-380x163.jpg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {},
+      "enrichedAt": "2026-12-12T11:11:05.041Z"
+    },
+    {
+      "id": "da02dd00ed6a83af61b214beed645e89389f21bf",
+      "title": "Tanken in Luxemburg aktuell: Was Benzin und Diesel am heutigen Samstag kosten",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2VmaFhuRWdvNW85Y244U0VzZk44REZod0JIT2FOT0xDcDFoMnhVbmVVcFFtNDdRc19ZTHJXUWp2enF6RDNCYm5kV1o3bGdVVnRXVFh0TjlOMVkzYWg2aDN5Z3lYWUhTY1FlQUZVRFQyQnZoSjhEVFpMa2pNNXhvWXZzemdGZktzRW5WemhjS0RCMjY4Q2VaSDJodUpyZjlPTGoyRFBWMVM2Q3dDbmF2TE85SVhPSVVZV3Rz?oc=5",
+      "source": "SOL.DE",
+      "sourceCountry": "",
+      "sourceDomain": "sol.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-12T07:17:35.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "4dfaa98414e3874d477e171d4fc89f12a9c30211",
+      "title": "Football - National 2. Luxembourg, Albanie, Moldavie… Mathieu Leroux, un globe-trotter européen à l'US Alençon",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzRMRmxOMTB6N3pPNFR1MjY5Ukw5bm1jUzZwM1V2Q2VMZ01YYlQ0N0UyTVNRT2MxUjQ5ZnhWT05HRlJtNUJMNl94TW1rU0haajNoUHZHaGgtQ3Y2aDBwNlA0TVI3QmRoQnMwTEw5UHRSZU56d2E1cEZ0czdUYkZGLXQ0eHR6X2dZLWZTZDVHenJBVUUwOU94NXdwMUlkZVpzZkkxQTZzQ1MySEtRWk90MjhhRUF6T1gtV1RpZ3hfOFFXU05VTkxoQU9tX1I4UGoyVkpCd1ctdk8wMW5kY1ZadXBldTJCU1V6ZDl6Ug?oc=5",
+      "source": "Actu.fr",
+      "sourceCountry": "",
+      "sourceDomain": "actu.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-12T07:14:02.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "1f999df3bc63a0a58d4cd78cfb419f52df64bb4a",
+      "title": "Chômage des frontaliers : le pays d'emploi paiera à partir du 2 novembre 2028, mais pas le Luxembourg avant 2031",
+      "url": "https://www.jechange.fr/banques/news/chomage-frontaliers-pays-emploi-paiera-2-novembre-2028-luxembourg-2031",
+      "source": "JeChange",
+      "sourceCountry": "",
+      "sourceDomain": "jechange.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-12T05:45:00.000Z",
+      "summary": "Frontaliers vivant en France : dès le 2 novembre 2028, le pays d'emploi versera le chômage après 22 semaines de travail. Pour le Luxembourg, pas avant 2031.",
+      "imageUrl": "https://images.jechange.fr/www.jechange.fr/news/v2/chomage-frontaliers-pays-emploi-paiera-2-novembre-2028-luxembourg-2031.webp",
+      "topics": [
+        "economy",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "7d50688a7a3f6cf059c7810f055d39cbe6dbe160",
+      "title": "L’enquête. Succès, échecs retentissants, procès... Plongée dans la vie rocambolesque de Gérard Lopez",
+      "url": "https://www.republicain-lorrain.fr/economie/2026/12/12/succes-echecs-retentissants-proces-plongee-dans-la-vie-rocambolesque-de-gerard-lopez",
+      "source": "Le Républicain Lorrain",
+      "sourceCountry": "FR",
+      "sourceDomain": "republicain-lorrain.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-12T05:30:00.000Z",
+      "summary": "Il a fait fortune en misant sur de bons chevaux. Mais l’homme d’affaires luxembourgeois Gérard Lopez, 54 ans, a aussi mis à mal tous les projets sportifs qu’il a portés. Alors que s’ouvre ce lundi son procès sur trois jours au Grand-Duché, nous avons voulu savoir qui se cache derrière cet affairist…",
+      "imageUrl": "https://cdn-s-www.vosgesmatin.fr/images/FD7E5E83-9385-4E35-836B-25FD2C8238A7/NW_listB/succes-echecs-retentissants-proces-plongee-dans-la-vie-rocambolesque-de-gerard-lopez-1797003600.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "ba3cdefd7aa6e0eac3c2e493d009bfc23a5b85a8",
+      "title": "Direct Luxembourg to Düsseldorf Train Is Back on the Dec. 14 Timetable",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXlUVzBYLXZxa3NtVEtkZHN0SUI1ZVQ0SVRVQjUxNzlJWms4MC1uTDE0My1kbk9GdnBUdl9EMlZvS2djRWxKakZ2VTZzQ29XUkdQRXFyeWV1WFFfZlZQTHJNUkkxRWx3Wk15N0duUUItYlJ6OFRQcXVwMEZLcUZPREpIWjE5ZEpQYy1JVHFpQ01qSGs?oc=5",
+      "source": "deeparrival.com",
+      "sourceCountry": "",
+      "sourceDomain": "deeparrival.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-12T04:36:33.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "d5a64ab6cbfbe2a068603745ccd86001bf41626b",
+      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6NL2) Bond Price and Quote",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEVzbWRCQWlTYzEtd1hGZFIyVHRMclVvQk9qSXR3UlBEdkh4QlpaRmpaUXhLWjVuLTNMRVNQaVBQYVV1Vmhpb0F6UEY3QU9obFpHMkJOOFdxYXVsS3M5WGI2U0IyNUowbUVIa0pzZmNubmFIN00tNjhjTkhRYWI5d2VCQ1czSmZJaFNOZ1BBalZYQzIzSWhXaUxEUExfNnp5c19heElhOFM?oc=5",
+      "source": "London Stock Exchange",
+      "sourceCountry": "",
+      "sourceDomain": "londonstockexchange.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-12T03:09:18.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "909448e972ac95a66583c926fab09003af25d38b",
+      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6MP9) Bond Price and Quote",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUE9aWFFLTUZ0NHllLUJjU0lCTEF2SVBfOVQzVmtYTEkzb3FqT1ItbUxQNGJael9WUnAtZzBNQld3OGNnZlZ5c0xjOUZGNkE1eHRZNmsxVFlkMUZ3aUgwbW5XaUVQMnZ4MUcyVnpZOWEyOV9XelpUUTZ1QTRGN0lqbWxmZkRVRU9vMl9EZUxLelRTaWtOZFNNVEhzWllpNFNrQW83UVdVelY?oc=5",
+      "source": "London Stock Exchange",
+      "sourceCountry": "",
+      "sourceDomain": "londonstockexchange.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-12T03:08:59.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "b91cf69c96112b4abf03b055574d34fb908eeb09",
+      "title": "Brussels Airport Adds a 5:23 A.M. Train From Brussels-Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEtXbFZ2dENpSXdZSkp4NEctVjlyNFdlSm0yanlvY2V3M0M0Tll1QXlzV0twQlgwalRleG9TZDZvUmVNTmhpMnBDWjBpd3lVYVNGOWhFcFNaSWY5RXNNa1AybmlCcjJlSndtZFg1MmNjcktTUUNWZExxRnJ4Z1JvT3hQeGtKUDRVWk9XQmVPZVlnRlE?oc=5",
+      "source": "deeparrival.com",
+      "sourceCountry": "",
+      "sourceDomain": "deeparrival.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-12T02:43:52.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "eu",
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "df4dd44a9250f222d64b3440ff7ca81952902150",
+      "title": "Tabac : bientôt une seule cartouche autorisée depuis la Belgique ou le Luxembourg ?",
+      "url": "https://ardennesactus.fr/article/tabac-bientot-une-seule-cartouche-autorisee-depuis-la-belgique-ou-le-luxembourg",
+      "source": "ardennesactus.fr",
+      "sourceCountry": "",
+      "sourceDomain": "ardennesactus.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-11T21:41:20.000Z",
+      "summary": "Une seule cartouche autorisée, l’étau se resserre pour les fumeurs",
+      "imageUrl": "https://ardennesactus.fr/storage/2237/IMG_6192.jpeg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
     {
       "id": "53f8e652edb4fc9bb4601c027f5888a7309d98a1",
       "title": "Polígrafo. Aumento do salário mínimo no Luxemburgo é mais do dobro do que em Portugal?",
@@ -1588,6 +1806,40 @@
       "publishedAt": "2026-12-11T20:27:06.000Z",
       "summary": "",
       "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "61d9b150ac60f55a79ef738c034286ea7f9e6c6e",
+      "title": "盧森堡 對 Northern Ireland：即時賽事更新、數據、逐球紀錄",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNzdWSXRtZWtzTkg0WWhweWVsMVNFdFYyclNobFUzb0c2RTNsRVZ2MmtuYk52VXVIcFpFbVpya3pMTnRGQU56Y25pRmdYWW1SbWdTcVZzbkc3SF9HR2lrNmdSeXpKNnFlM1ZmVXVrY05TN2NjZnJBRFU0czVhek95NUthTjRiNVJVX1BsRWp2LW5wWmRBbEkxRkhVNXpWSWV0V2c2WFRHU25WMnRUamViaWJpaUF4RF9pcWM2NjZsWQ?oc=5",
+      "source": "Yahoo體育：新聞",
+      "sourceCountry": "",
+      "sourceDomain": "hk.sports.yahoo.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T19:24:08.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "4f11d310fb7731e6e84dd1538b53d917838080e1",
+      "title": "Cool Winter Morning Walk in Luxembourg City 🇱🇺 4K 60fps Historic Streets",
+      "url": "https://www.youtube.com/watch?v=czH_2onhGsU",
+      "source": "Riccardo Wanderlust  and Riccardo Wanderlust Unscripted",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "de",
+      "publishedAt": "2026-12-11T19:09:33.534Z",
+      "summary": "Cool winter morning here in Luxembourg City this December. The sun shines for moments and gives the historic streets of the city ...",
+      "imageUrl": "https://i.ytimg.com/vi_lc/czH_2onhGsU/hq720_en-US.jpg?sqp=CNzU9NgG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9jekhfMm9uaEdzVS9ocWRlZmF1bHQuanBn&rs=AOn4CLCvTj8xD0l2dZK9bz3xMVKtNsJVWA",
       "topics": [
         "other"
       ],
@@ -1675,6 +1927,23 @@
       "imageUrl": null,
       "topics": [
         "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "cd3b145ba9358a776b8735ff6e9b38bf85e31277",
+      "title": "Результат Грузия U21 vs Люксембург U21 (0-3) – UEFA U21 Championship: составы и статистика | All Football",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54WjRmcFlpNEdWMUgtUUtaQUJiRk9OMkxBS0NpX3kxNnN4UkYxVXRqbDJib2c1QThGWVZaLWF5TEdONGtMM1hUQTlxbWVGeFVIRlc0?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-11T15:39:29.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
       ],
       "translations": {}
     },
@@ -1800,6 +2069,23 @@
       "translations": {}
     },
     {
+      "id": "45e87898b4c76441e75a26e99dc67ecd2982c3ef",
+      "title": "F91 Dudelange vs Progres Niedercorn का नतीजा (1-0) – लक्ज़मबर्ग नेशनल डिवीज़न: लाइनअप और आंकड़े | All Football",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QdkRwalpaU0NncldpYzBHWkFQZ05Ea1dUbkp4NUpaV1c5UHY3SmI0T0RIU3RaaURsajg1WFhHbUIxT3YtQ2lZTVQzTEk0aV93a2Nr?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "hi",
+      "publishedAt": "2026-12-11T12:56:33.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {}
+    },
+    {
       "id": "3c4627a8a4b4b200b824c84fb36520107ddd6ced",
       "title": "Lucembursko - Litva | ONLINE | 26.3.2027 20:45 | Kvalifikace na ME 2026/2027 | ŽIVĚ",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1M1WTN1UGgzRG9yandqcFpaQzM2aTRqZnR1Ui1TZDJMakd4NkZrTmZNOVBSczEzSGl1cnd6V2hSdVlwRmZDYnVHaGxoSG1FakVENENPd1VCWEFCQjA0MWhONkxtWlRoZ1FzNVJTdDhrZmZWVU9hZWFzaGRsZ3Y5MlhXMm1iU2ZQTGtpWEEweTVwVEsyQlVfM081UTFmZ2c0T2U3T2VB?oc=5",
@@ -1851,6 +2137,40 @@
       "translations": {}
     },
     {
+      "id": "5cc918d2eb37ad9ff617a6dd756f9c282d586f30",
+      "title": "47% of Luxembourg's Workers Live in Another Country",
+      "url": "https://www.youtube.com/watch?v=SIb_mVPiTws",
+      "source": "Where Money Lives",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-11T11:09:32.624Z",
+      "summary": "Almost half the people who work in Luxembourg do not live there: about 230000 of 489000 employees crossed a border to get to ...",
+      "imageUrl": "https://i.ytimg.com/vi/SIb_mVPiTws/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBzgWAAoAKigIMCAAQARhHIFgocjAP&rs=AOn4CLA1mwV1ZjxNpVQ92L-PX0nYJNdNog",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "7f860d1f2f52aa6538902de8700bc756d8b91738",
+      "title": "Luxembourg Can Afford America's Patriot - It Is Leaning Toward a French-Italian Shield",
+      "url": "https://www.youtube.com/watch?v=y_KenSJ5la8",
+      "source": "Euro Contract Watch",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-11T11:09:32.624Z",
+      "summary": "Luxembourg needs a long range air defence system, and it could afford almost anything, including America's Patriot. According to ...",
+      "imageUrl": "https://i.ytimg.com/vi/y_KenSJ5la8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA86Xs2930F0cx1kprZdualrBZSUQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "8e9ae39569b22d8cd39cd425c431c125465ccb79",
       "title": "Quarantäneschädling: Kein weiterer Nachweis auf Feuerbakterium in Luxemburg",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTQ3OGZGa0E3ejlpMlBZMGhQNlRJZk5ObC12RzZPUUpzNWVWMkI2V3F1SzRHR0I1MldDTE13VzlxTlJUeGJvVk9VZEpoWlVfc3JsVC1mYXJlaW5QVTdjQk1JZDZPUWRQNTV6b0pkSXh5em5Ja2pHQWRnOHZLZU1XdER4N3VqZTlHNldiQlZVa1p6UXY5?oc=5",
@@ -1864,6 +2184,23 @@
       "imageUrl": null,
       "topics": [
         "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "3382f447dcfadfee0e817c0a844e5197741c8cf3",
+      "title": "Quarantäneschädling - Kein weiterer Nachweis auf Feuerbakterium in Luxemburg - Wirtschaft - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV29pcE82UkxQLWUzM1RuWXp4eFNRS1VTY21HcGNyOWxNN1dXbFk3ZVRWVTNDNWVNM2JwU05kdy1PaC04OGQ3VzA1TWhiYjZ6eUI1LW9WejUzNTB4djBGZ094UlItM1FkWHpyUWpJa2FQVndCLTdaa2ZVT3llckhkOFA0SUZiclg1cUJlZHRtUFVickFYWG4wY1pMOTRFT3hxMjZYS2Z5dG5PQzJ6TVE5ZFJhZUdNUVpTRF9RTG9RM1dkckpUVHFmZ1E5YU1JR2g1bTdvbE1VUjhTMlhEdGxydUUxU3liYlQ5dHB2U2dITnp5azdMbUkxbg?oc=5",
+      "source": "SZ.de",
+      "sourceCountry": "",
+      "sourceDomain": "sueddeutsche.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-11T10:28:47.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "economy"
       ],
       "translations": {}
     },
@@ -1932,6 +2269,23 @@
       "imageUrl": "https://i.ytimg.com/vi/Z-9wKoY_Fv4/hq720_custom_1.jpg?sqp=CKTG8dgG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_coAb4JhHI3lpJpGF7JKc0mTw8w",
       "topics": [
         "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "fe1c9e4065475ba9e4dd6b44123e266a37dce383",
+      "title": "Bettembourg vs FC Victoria Rosport का नतीजा (1-2) – लक्ज़मबर्ग नेशनल डिवीज़न: लाइनअप और आंकड़े | All Football",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sek1zXzY2T29iaFVpalpPMXg3S2lLY05kNmFjVjZnc01IT3FjSlVqZEg3STRnX1YxbDdmNmcxUG5WMkZzSTF4WUlmdHRHM0gwWTlV?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "hi",
+      "publishedAt": "2026-12-11T07:04:48.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
       ],
       "translations": {}
     },
@@ -2005,6 +2359,23 @@
       "translations": {}
     },
     {
+      "id": "0786e179a1ec5bf1597e25cf0baec7c0bb07e33f",
+      "title": "US Hostert कॉर्नर और कार्ड आंकड़े 2024/25 (लक्ज़मबर्ग नेशनल डिवीज़न): प्रति मैच कॉर्नर, पीले कार्ड, शॉट्स | All Football",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LeDZJcWhyYnRTSmxjajhIZHFJZFdZay1NTnVzYzBSMzRwdEdBaWtXekFzZXgxMHc5R3dQTlJ6X2RGcnpFWnh2ckpmQS1GUEpqQWdsbkNIbUhhckVPYnZrLW1PRXJPZw?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "hi",
+      "publishedAt": "2026-12-11T04:15:20.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {}
+    },
+    {
       "id": "d85385c851d71fb8aa57e3aeeff21d7a6745123e",
       "title": "동두천시, 룩셈부르크 참전 75주년 특별전으로 공공외교 우수기관 선정",
       "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285563",
@@ -2016,6 +2387,23 @@
       "publishedAt": "2026-12-11T03:56:13.000Z",
       "summary": "ⓒ동두천시 경기 동두천시(시장 박형덕)가 6·25전쟁 참전국과의 국제교류를 통해 보훈과 평화의 가치를 확산한 성과를 인정받았다. 동두천시는 자유수호평화박물관에서 개최한 룩셈부르크 6·25전쟁 참전 75주년 기념 특별전이 외교부의 ‘2026년 공공외교 우수사례’에 선정됐다고 밝혔다. 외교부는 중앙행정기관, 지방자치단체, 재외공관을 대상으로 국내외 기관과의 협력을 통해 공공외교 성과를 거둔 사례를 공모하고 심사를 거쳐 지난 9일 우수사례 10건을 발표했다. 동두천시 자유수호평화박물관은 주한 룩셈부르크 대사관, 룩셈부르크 국립군사역사박…",
       "imageUrl": "https://cdn.womennews.co.kr/news/photo/202612/285563_459473_423.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "c2ecd03765f5d3db5ddd4ee36c4a25a48f6124f1",
+      "title": "Wenn die Zunge lächelt: Luxemburg eine Gourmet-Adresse?",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZk9OMUJLMWJSWnhiLVVoR2JXdjZiWFRVdkNMRnVZcVFRVkRNZmhsR3E0UnlaQWVDM3RHSV9JOE5aS3ZTZndVbVd0d0JRN1A2RnVRM3BDY2ltdjNsS3JDa3pueHExamJRM0xiMGxfX3hNZ1pXb0t6Q1d0c0hta05Pdzg4REJkS3BWcTYzUjBwRzZPeF84dUx5OUdTeVNLeWk1ei1FLWNNMTVzSDE0b0wwSXZWeU9kbjQ?oc=5",
+      "source": "Rhein-Neckar-Zeitung",
+      "sourceCountry": "",
+      "sourceDomain": "rnz.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
       "topics": [
         "other"
       ],
@@ -2253,6 +2641,23 @@
       "type": "article",
       "lang": "sv",
       "publishedAt": "2026-12-10T17:56:48.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "db8ce95dd3a9502dfe4e6ca2ca4c159ccb6a8cab",
+      "title": "Racing Union Luxemburg vs Etzella Ettelbruck – Live, Avspark & Resultat",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamZYN25ZR2xXczRqMUw4M09DVjJHM1hLdFVXR1REbTVhYWowdzFRdkRKbWRXZ0NtcTVpUnJ6S3VvMXRod3cxd0ZBak5tT1pkVzdSQ3BSYU8tLTdsZmZNWUVsQXRJSGE3SG5nU2ZHbWRqWUpJZExOeUZXMzVMMzRfMktGRVlZNnBLYUREXzdMZ0o1MVRNb1ZzdW1B?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "sv",
+      "publishedAt": "2026-12-10T17:06:07.000Z",
       "summary": "",
       "imageUrl": null,
       "topics": [
@@ -2614,6 +3019,23 @@
       "publishedAt": "2026-12-10T11:22:50.000Z",
       "summary": "",
       "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "189da6a923523b579bc3ac39e32625548e721093",
+      "title": "LUXEMBOURG EASES WORK PERMIT RULES: 90-DAY PROCESSING & UP TO 4-YEAR RENEWALS",
+      "url": "https://www.youtube.com/watch?v=NkXb7p9i3QI",
+      "source": "Mansory Consultants",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-10T11:09:32.624Z",
+      "summary": "LUXEMBOURG EASES WORK PERMIT RULES: 90-DAY PROCESSING & UP TO 4-YEAR RENEWALS! Big European ...",
+      "imageUrl": "https://i.ytimg.com/vi/NkXb7p9i3QI/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAsYKigIMCAAQARh_IBMoGTAP&rs=AOn4CLDZUHEqlG2y_hBlTExNe37lZjLUaA",
       "topics": [
         "other"
       ],
@@ -9033,6 +9455,23 @@
       }
     },
     {
+      "id": "754c353b121754bc2edd862a22a57fd2ce8ca6e6",
+      "title": "中国とルクセンブルクの金融分野での協力が前進、ユーロおよび元建て債券が現地で上場｜Infoseekニュース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LYTlrRmtucmtRM3ZDbnNfV25kZU1vbEM4UnlPMTU2dFIxM0htR0Q2S21oZGZONEdHdFFQYjU0Ym40eDNfeVJRR2RlZjByMkQwX3I5R1I0UGtuODJxYkZZZlZfWV9rRWV6cnNV?oc=5",
+      "source": "Infoseek",
+      "sourceCountry": "",
+      "sourceDomain": "news.infoseek.co.jp",
+      "type": "article",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T09:20:01.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "73767b7ea6ed2851e745df2c8a5e2c461bc37df8",
       "title": "Люксембург Next Match: When Do They Play Боснія і Герцеговина? Time, Countdown & TV | All Football",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55czdBZE56Q1YybzE1bk9aTUdXZC1RUlBBYVVWTG9kS3JWbmtVRDdaOFhGUVRuUmRYX3J2OUdfQ1E3a3lDcGdfQTlvU2N5ZXFTSzhNSElhN3dNdw?oc=5",
@@ -10408,6 +10847,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "fbedbde11050106fc5410f7c96657bbcb0499738",
+      "title": "مباراة لوكسمبورغ ضد الجبل الاسود : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNUW5hakNwbVhGc2NZNnl6LU1DX3Nvbk5nbmQ4Y1B1RkowOTJXUFZSM3drUnBvNDVPd2tlQnlNd29Ya2txWGluNXdZYk1SZy12bHdUUjVGd0ZLUjhjdFpUdE9YbDgzNDNkSE42MmpiQUtkdnNSSktfOEcwdGxiZmNWd09DOEhRdUtoeU5hWnpFNUZWeUZGVGViVjBDNjlkMUVPQllweXVQVmdHWk1oOTNkemxnREZ3UF9hRS1CTEp6WnBTWGJ0d01NODB1bU8yUEl4VnB2azNZcUJBWThNU0U2b180Z1J5TElYdUhpclhzLWcyUWczSG93cXgxcVljUkhINS1mMDdETmFlSkkwS0JxNDFxNWRwV3ZqYUYwanJKY3RvMVFOc0FKaUF3amZQdEdfR1RXUVVGSFNPVnF0ZE9sN21hMDhPU01RZldBRVdzUW1MajFrMjdBTXJCRVpTUHFVOVE?oc=5",
+      "source": "winwin.com",
+      "sourceCountry": "",
+      "sourceDomain": "winwin.com",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-07T23:36:54.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "994185bdd2ff06b44844df9f3f8be09ce541e000",
@@ -12998,6 +13454,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "0c55af8d759dfada93afef012b2d977426e10685",
+      "title": "The truth about getting a job in Luxembourg without a degree 💼 #luxembourg #workvisa #shorts",
+      "url": "https://www.youtube.com/watch?v=waHsxWyD75k",
+      "source": "The Abroad Lens",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-07T11:09:32.624Z",
+      "summary": "Are you looking for unskilled jobs in Luxembourg? This video breaks down how the local market functions and the reality of ...",
+      "imageUrl": "https://i.ytimg.com/vi/waHsxWyD75k/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIFsoUDAP&rs=AOn4CLAZ80NSDplUuRvDVjYB1IvrEybYdg",
+      "topics": [
+        "economy"
+      ],
+      "translations": {}
     },
     {
       "id": "2bec571e3c89d2c33ebff6ebcac9f95c5ed4d5f7",
@@ -15887,6 +16360,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "83855e0ac55de73407367c784af60a9f3a51579f",
+      "title": "霍斯特尔特vs卢森堡竞赛联欧赔：平均4.66/4.20/1.50，8家初盘即时盘｜卢森甲",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IQ0xMVm5NZDFHbDRpV2ROM0JIejMzWDFISW1ueXZxaFZ4dC1kNDl6Q0E2Q3o2eUYxZXhwTllid2VyTmRfT2tPS1F5Ty1KVDA?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "03d2b5740d2f4897cd6ec1aad9a6407519c80f4f",
@@ -21729,6 +22219,23 @@
       "enrichedAt": "2026-12-04T19:06:34.081Z"
     },
     {
+      "id": "a26dfaa0b069f47cf3c56993ac7e87ab805074c8",
+      "title": "霍斯特尔特vs卢森堡竞赛联亚盘预测：卢森堡竞赛联让半一看霍斯特尔特，比分1-1_足球新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBETktnTlhrMUZEbXpJOUpKZlgzYWFzQnNWRlYyamhhMjhlVWFVUXhLaFJBYW5QNEpXeVlPR3hBSlBRbnZqQWE4Wl9fRmdpdw?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-04T13:50:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "d62a5a8578a2b45168616b775efb221933c805dc",
       "title": "Luxemburg: Mutmaßlich obdachlose Person stirbt trotz Reanimationsmaßnahmen",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTnIyWFVNd3ZPQnJQVFk2cWMtOGZOUUdZOXVCOEdzbWhISnlqSHEyNHc3UVpTVFY2dExpN3hHM2lELWVETjBTa3pTNFZrY2RFOU5idUIyeW5OaG9kam5aQ0dkT2tIRUQxWTRyWDFjYWJNbUoxNnl4c3lXYjdqNWdubTg4SDFfSXY1RmpPdXBVYlJKU241YlMtM3M3Z0pIMmdFeGl3NHo2WXRLRUZyTFE?oc=5",
@@ -22187,6 +22694,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "de51c8cbe3b4567a5d83d57ba14083b3ea77f910",
+      "title": "Pietro Orlandi and the trip to Luxembourg: \"We went to get her. She wasn't there\"",
+      "url": "https://www.youtube.com/watch?v=SPnsdxFzzjc",
+      "source": "Sette Vite, il podcast di Hoara Borselli",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-12-04T11:09:33.069Z",
+      "summary": "",
+      "imageUrl": "https://i.ytimg.com/vi/SPnsdxFzzjc/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhoIGgoaDAP&rs=AOn4CLBrhz_aLRBf6zpEFBKziGQx1P0JEw",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "3102dcde1d97fad4cdafbf93283a823d7ca49a47",
@@ -35600,6 +36124,23 @@
       }
     },
     {
+      "id": "8887346f532281fc3746ac570cef86cc094eeb75",
+      "title": "لوكسمبورغ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzMxOEZ4ZHNQTXQzeTdWcFlidzBJM2ZoZGI0VDlDUFZCQmdHUGlzWmVNU1kyekE0OFhmeXNfZjMxcHRwZnBObHFwbVExV0haSmFKUFBxT25jOHdEU3IzZlBzOENUNEJfSmtzczVyZ1haY1RobWQtbGlDTGdLTUhoWWZneWRXZHh3ejBOOEdLaGQ2bWFpczhFcg?oc=5",
+      "source": "أخبار دزاير",
+      "sourceCountry": "",
+      "sourceDomain": "akhbardzair.dz",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-01T04:08:41.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "38031979a0ec2622c8e3781b4696bcb042512db3",
       "title": "Lüksemburg 7 kat harcıyor Türkiye daha iyi sonuç alıyor",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdl9iajRMOEo2ZmZmYVpqTHNZSnRTT2MtQ1d3ZUdqYXhhQVVQRWs5YnVVSzZnbDNoOUhUZ2pON3JVSzM4a3pRWUJyVTZEaWpXWlBlMHE5WFJYbmluRE05Rk9ubTVZUkh6YldOWmR0SVFSb2dFRlZVekxfcXlsN3p2aUZzSGVVT1lGUE9lZUNrdUFxZEFCTVJ0ZG91Z9IBngFBVV95cUxOMkpPa200dDBVVkhJeWxnWVRyMDV6RXdwMmwxc0RuaGhLWHgxVW1CM1NUaWpXUFhvY1RNZThHeENYTVpXbHBzcDlZMHFYNjd4amdidThKN1JTV0gtQWRQY3VLSTFvWWkzblZaVU5iclZJUy1iY1lFQkFpMWRIMlBGenNNSG80ZDJIM0drZ1BEQjJXdXA4Tm5RTVNhejVpZw?oc=5",
@@ -43214,6 +43755,40 @@
       "sourceDomain": "lokalo.de"
     },
     {
+      "id": "bbd65c7a7cb21bd8866feaf3ffa163d74336ba0e",
+      "title": "Люксембург объявил войну Франции. Сколько он продержится?",
+      "url": "https://www.youtube.com/watch?v=54SuuVgmmaE",
+      "source": "World Politics",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ru",
+      "publishedAt": "2026-11-28T11:09:33.183Z",
+      "summary": "Первые 200 участников нашего Discord получат игру бесплатно в день выхода в Steam. Там же голосуем за следующую ...",
+      "imageUrl": "https://i.ytimg.com/vi/54SuuVgmmaE/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhXIF4oZTAP&rs=AOn4CLCZCPGtcKgCSa0YM4lrXUvegNxmhg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "d6bb009b93a3be174867472ca84e8f623d91472e",
+      "title": "Laurent Mosar on Luxembourg's housing crisis and economic future.",
+      "url": "https://www.youtube.com/watch?v=CxPzwzVDLuw",
+      "source": "360Crossmedia",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "fr",
+      "publishedAt": "2026-11-28T11:09:32.644Z",
+      "summary": "Interview with Top 150 political panel (Laurent Mosar, Liz Braz & Patrick Goldschmidt) Laurent Mosar (CSV) addresses the critical ...",
+      "imageUrl": "https://i.ytimg.com/vi/CxPzwzVDLuw/hq720_2.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhJIFQoZTAPuAL3GA==&rs=AOn4CLADdABfh9Z_dZ39ReGRQXvEerVOvQ",
+      "topics": [
+        "economy"
+      ],
+      "translations": {}
+    },
+    {
       "id": "8f82da0a8626f7b9b230f5a1fda4df0dd6b24371",
       "title": "Maria Teresa von Luxemburg feiert ihren Enkel mit privaten Fotos",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT3BkLWE3Wl9sN0E2TUFtNGx6S0xhUTBZUkw4a1M0cU5Cbnk4bEU5Y0t1UHEwQlU0YzFjQ0FHS0dEWDVJQ1pjM2Vod2RqU3JQaUFLQWU2SktiQWp4dW1EOFNiMm5aSmRFcnQtQ1NkQ1ZrM2FqbEFQMHVNM2NPWlFNVmNScW9TNEdjUEF5MkVTN1ZtOHFSel92d3RjWllrY2E3S0YxLW1kOXdjS3ZIY1htNzAzdzg0YzBKMnNXV0EyRGJrQzJYT2hrSDczVDlHV19NV2VoZmlsbFgwS19qLVFON3lROGk?oc=5",
@@ -46022,6 +46597,23 @@
       }
     },
     {
+      "id": "077afc4c921d2cb0084e3a35520140088779c480",
+      "title": "Neue Spritpreise in Luxemburg: Das kosten Benzin und Diesel jetzt",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYWdoNnU4dmVqRnFPYmUtWk1hR1Bnc2JBdkRseWRCekhDYi13Vk9kWTFJQXJ6Ym9Ia3M4X0lEZ296YjhZVVhvM2dIc3lScmNCbnJLTVFSeXhhREVqeEdHcmZGeXlwR2t6TnJ0NnVQWmhkWFc5T0JCdWZxQ1JQVjlWZUtjSmpZZjNkT29GckN3cDRkcEMwWHJ5Q2llZFU4U291UndmcDlTYUY2Y3ZsZlFIcG1iM1JRc0hMN2FxRnNoWkU?oc=5",
+      "source": "SOL.DE",
+      "sourceCountry": "",
+      "sourceDomain": "sol.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
       "id": "5f4e075dfe41557b1932564570b412c9606c7bf5",
       "title": "강원랜드, 룩셈부르크 요리 월드컵서 금3·은1 획득 쾌거",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DeWtJYXlPZXh0dndvaW1FbzZrU0I1Q1NGQmtzbVBicVJLRGhsaFo1eU9Ub1VJemt2d0V5UXJ0U21wZDdyU1Z5dXVzMUQ3NDhGeGtwSWMweUhkb03SAWBBVV95cUxPQ1RsaFVNQWJoWDN0ajlRbEYyd2xqUUM4X1hZT1NCREcxVTVUeDZKZlo2UTk4QXI2WkpCbE9KZkNmdkE5UVFVdl8tSVZ2c0dfQmpGTkRRU3l5ZnFFU2VCaXk?oc=5",
@@ -47838,1052 +48430,6 @@
         }
       },
       "sourceDomain": "forbes.es"
-    },
-    {
-      "id": "9a80bbb285a1b90464586bf24a6a38824a22cf99",
-      "title": "UENO CASE | Green funds from Luxembourg, use of the U.S. financial system, and possible extradition",
-      "url": "https://www.youtube.com/watch?v=YwnLuCihfeI",
-      "source": "ABC TV Paraguay",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "es",
-      "publishedAt": "2026-11-26T17:54:15.679Z",
-      "summary": "Subscribe to our channel → https://bit.ly/3wrAixq Stay informed about the news on our website → https://www.abc.com.py You ...",
-      "imageUrl": "https://i.ytimg.com/vi/YwnLuCihfeI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj646DYBhjg6gQg4KgB&rs=AOn4CLA3v89c7nmzlZNrf-GVNAce_o5Gvw&usqp=CBU",
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "UENO FALL | Gréng Fongen vu Lëtzebuerg, Notzung vum US Finanzsystem a méiglech Ausliwwerung",
-          "summary": "Abonnéiert Iech op eise Kanal → https://bit.ly/3wrAixq Bleift informéiert iwwer d'Neiegkeeten op eiser Websäit → https://www.abc.com.py Dir ..."
-        },
-        "de": {
-          "title": "UENO-FALL | Grüne Gelder aus Luxemburg, Nutzung des US-Finanzsystems und mögliche Auslieferung",
-          "summary": "Abonnieren Sie unseren Kanal → https://bit.ly/3wrAixq Bleiben Sie über Neuigkeiten auf unserer Website informiert → https://www.abc.com.py Sie ..."
-        },
-        "en": {
-          "title": "UENO CASE | Green funds from Luxembourg, use of the U.S. financial system, and possible extradition",
-          "summary": "Subscribe to our channel → https://bit.ly/3wrAixq Stay informed about the news on our website → https://www.abc.com.py You ..."
-        },
-        "fr": {
-          "title": "CAS UENO | Fonds verts luxembourgeois, recours au système financier américain et possible extradition",
-          "summary": "Abonnez-vous à notre chaîne → https://bit.ly/3wrAixq Restez informé de l'actualité sur notre site → https://www.abc.com.py Vous..."
-        }
-      }
-    },
-    {
-      "id": "83cbbe17c45873c103ebcf111bcba8eee60739e2",
-      "title": "Meet the Amazon finance analyst taking Luxembourg to the Excel World Championship in Las Vegas",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVA4djdQdEhOTVBJa1k3MnJFMnZSZXBxcjVKNy05UFBJbFZzaXZQZUQtWnhRTW1SVkZBWVNVUF82SFhRMXNFZ2dLZUxjZWZOc05rcmxNekxsQ2I3ZDZzUzZmQlIwQ3lLampYOTY3dzVwSmxOZW4tZ2xVQ1RJeTFxVmhQLVhXLUo2Z3NVYUVLVkdQWWdXdVZJOC1nNkNmNkRLY1otb2lyUXUzVnFPYkNIZHFHY2RJWlRyYWdDSldRTGNYdWxodWVQaWRmLXZWdjNVNFE5Ti1n?oc=5",
-      "source": "About Amazon Europe",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T17:21:37.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Trefft den Amazon Finanzanalytiker, deen Lëtzebuerg op d'Excel Weltmeeschterschaft zu Las Vegas hëlt",
-          "summary": ""
-        },
-        "de": {
-          "title": "Treffen Sie den Finanzanalysten von Amazon, der Luxemburg zur Excel-Weltmeisterschaft in Las Vegas mitnimmt",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Rencontrez l'analyste financier d'Amazon qui emmène le Luxembourg au Championnat du monde Excel à Las Vegas",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "aboutamazon.eu"
-    },
-    {
-      "id": "8ad86c94010aa0252925cad0fded33348dab7336",
-      "title": "Από το Λουξεμβούργο των 85.000 ευρώ στην Ελλάδα των 18.772: Τελευταία η χώρα μας στην αγοραστική δύναμη",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMU1sSDl0OHA1ZkRXR1hwbG9xUHctVm9IY0lISVdkMmtMdkItN2dhYU9MN0xlcXVZMlhBellBTTRXa3JrTEVHX3kyQzltN212TlprNUZ1R2ozR05ILUZPckZoSEZ3Wlo1TF92djR1aXFBRjZOVWdzYU82U2lheFAxckNtdkFYU2ZRdFJzNDh0WEJtLV9VRFk3aTVqS0hyYzY0dGNBNy1xVWZUaHlOaThScWt6VmhnUzd1Zi0ybHVJaTYxSEpjbUs3VjVDckRwRzB2aTlV0gGqA0FVX3lxTE9VU1hNOHBTbEZDQVhTSzZIU0JPQmFVSkx5VGhveWUwQmFPLVhwZFN0YmlRc1FtRDdiMTVuM2lGV2piLXRFNEQxVldNd1BVZk9UMHo3c1BDelA1aWIwS2FmcHpnelNtWGE2cEZ6LWRtWjREaDBFVHhobWlKamtFbjZpU2pUd0lYV1phMEFFckUzOTNKLUFWN2M5Z2M0cHRWa3NrdlE0SUlzSmFBeVhuTXF6Z3UzTHVMZnJWQjB1Ym92NEZ3ZDN5ZXlTTE1meU9mNnhRYW0ySHhYYkh4VjkxUFhZUmFfVVVkZTNmOUtoRi1tN0VxOVdXN2lEelFVdG9fb3hsdjBLRzl2NE1SbjNaWDJ5RHdtRmdEcklPVG1PTzVJajRneU9FXzg3RGFTWkF5ODRLdnBnU2Nfd192T181aHZPZjFkUGE5bTFjeXlhbUVQdlpESDZEUm1ndjNuOEgtV3dkNXdVejZhTk01ZmxzZEloLS1wY09WdHhpZWFWcmRxUE1YM0hPMzVvYjRXM25TY1ZYQ3d1MXdva3Fsa0lneTdSUnRzZjItR1oxUQ?oc=5",
-      "source": "Gargalianoionline",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-26T16:33:08.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Vu Lëtzebuerg vun 85.000 Euro a Griicheland vun 18.772: Eist Land steet a punkto Kafkraaft lescht",
-          "summary": ""
-        },
-        "de": {
-          "title": "Von Luxemburg mit 85.000 Euro bis Griechenland mit 18.772: Unser Land liegt in Sachen Kaufkraft auf dem letzten Platz",
-          "summary": ""
-        },
-        "en": {
-          "title": "From Luxembourg of 85,000 euros to Greece of 18,772: Our country is last in terms of purchasing power",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Du Luxembourg de 85.000 euros à la Grèce de 18.772 : Notre pays est dernier en termes de pouvoir d'achat",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "5b1038c62c0bf97d022e003da0385b9f65be4ad4",
-      "title": "Le ras-le-bol des élus mosellans face aux dépôt d'ordures sauvages : \"On a 80 000 euros d’amendes à récupérer au Luxembourg\"",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVXZGMEJrMXlZT0U1RE4tZmN5M3FRU1dCWWFsa3RneFlOZWdudUkwX1NfUjZiOW92QTRGZlBLeFdpU2NMdXE1bUpIRlBnYXl0T1Y0TkJyQ1UtQXNsU0Fjc0E0OUptbjMzczJ1MG5UM2RwLUdYYk1PenpWbkdhNnBzcnc4UGRZNmlvOU1uNllXMHVpemxsOUFxazh2RkNUV2ZoVmI1bkZFZy1DX01TRkQwVFQ5ZUlwSW9vTm1lLWo3MTVkdlJabmJaR0ZuVm4wVEE2ak5zOTcxOHp1MlRPMnhJUFVMYVJVTlh5cUdZVGRHTmRkM01SMlBGWmRyT2lCem9MSmN1Mmhmc2pZc0YyS29VcnYzOTBiVW9BQkU3aXRLVQ?oc=5",
-      "source": "France 3 Régions",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-26T16:22:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Museler gewielte Beamten sinn midd vum Dumping vun illegalem Offall: \"Mir hunn 80.000 Euro Geldstrofe fir zu Lëtzebuerg ze recuperéieren\"",
-          "summary": ""
-        },
-        "en": {
-          "title": "The Moselle elected officials are fed up with the dumping of illegal waste: “We have 80,000 euros in fines to recover in Luxembourg”",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die gewählten Vertreter der Mosel haben genug von der illegalen Müllentsorgung: „Wir müssen in Luxemburg 80.000 Euro Geldstrafe eintreiben“",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "france3-regions.franceinfo.fr"
-    },
-    {
-      "id": "eb72aa2b2b98b3da8f2950b16685bf6dc271562e",
-      "title": "De la plaza de Luxemburgo al súper de Alcorcón",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbExMb0xKR2lJdnMxaEs1eGx0N1JBY3dkdHg5SUhQLWNNdEI3eWg3MEcwaGFGOTlGcHNNTy02LTJqUTR2cURaZDM3bjhiUEI1REYyNmpJcUlNS3lTS1hDVTlCWk91VkE1aW9xWXhHaUtURllobkhvUXFMWXVsNFgwVjAtbzQ3WU5PWG44bVZIYVo?oc=5",
-      "source": "El Campo de Asturias",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-26T16:09:53.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Vom Luxembourg-Platz bis zum Alcorcón-Supermarkt",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Vun der Place de Luxembourg bis zum Supermarché Alcorcón",
-          "summary": ""
-        },
-        "en": {
-          "title": "From Luxembourg Square to the Alcorcón supermarket",
-          "summary": ""
-        },
-        "fr": {
-          "title": "De la place du Luxembourg au supermarché Alcorcón",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "coag.org"
-    },
-    {
-      "id": "d9e324d2e09c8829e262af45989dec3be798e6a3",
-      "title": "Carrù conquista la stampa estera e accoglie giornalisti da Svizzera e Lussemburgo",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY0pfLTJkeno3U1lGQ2RVYjBxRnhqUUU1OVNWOHF5WXlUcE1NdHdVSUJqcDRsUE5zQUhUNU5Zb1EycENNRmRfbExuZjh5dGl1UnpxLTJWb1pRU1BvQXFOd1QxRHZCTTY3YU5RNHNLLW13NU5VTWNjekRrOE5kUUNrTk5GazhYTmo3OHpLdTNFazNWZE9JNk5YZkxDY1pITzZaWmdjNno4RkFrTFdmSjFGMER0SWdBbTlrY1diWmRXN0xlWG5KNHU3WTZyNEtpcVJGX0E?oc=5",
-      "source": "Cuneodice.it",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-11-26T15:50:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Carrù erobert die ausländische Presse und empfängt Journalisten aus der Schweiz und Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Carrù erobert déi auslännesch Press a begréisst Journalisten aus der Schwäiz a Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Carrù conquers the foreign press and welcomes journalists from Switzerland and Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Carrù conquiert la presse étrangère et accueille des journalistes suisses et luxembourgeois",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e48b8d7fba4ae1c864dec13d5e219385a69073a3",
-      "title": "Arbeitsmarkt für Grenzgänger: EU-Spitzenreiter Luxemburg: So stark sind die Löhne gestiegen",
-      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-arbeitsmarkt-fuer-grenzgaenger-gehaelter-ziehen-an_aid-158656825",
-      "source": "Volksfreund",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-11-26T15:41:00.000Z",
-      "summary": "Nicht neu ist: Luxemburg zahlt EU-weit die höchsten Löhne. Neu ist allerdings: Im vergangenen Jahr gab’s eine kräftige Lohnerhöhung. Wie hoch die ausgefallen ist und wer am meisten davon profitiert.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/1/8/4/5/8/3/tok_65046699127ce8eb5f4ba6478f7545ce/w950_h950_x1493_y1021_DPA_tmnbd_dpa_5FB2D600D8763907-3e34cba2d737ed25.jpg",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Aarbechtsmaart fir Grenzpendler: EU-Leader Lëtzebuerg: D’Léin sinn esou vill an d’Luucht gaangen",
-          "summary": "Wat net nei ass, ass, datt Lëtzebuerg déi héchst Léin an der EU bezilt. Nei ass awer, datt et d'lescht Joer eng däitlech Lounerhéijung gouf. Wéi héich et war a wien dovunner profitéiert."
-        },
-        "en": {
-          "title": "Labor market for cross-border commuters: EU leader Luxembourg: Wages have risen so much",
-          "summary": "What is not new is that Luxembourg pays the highest wages in the EU. What is new, however, is that there was a significant wage increase last year. How high it was and who benefits most from it."
-        },
-        "fr": {
-          "title": "Marché du travail pour les frontaliers : leader européen Luxembourg : les salaires ont tellement augmenté",
-          "summary": "Ce qui n’est pas nouveau, c’est que le Luxembourg paie les salaires les plus élevés de l’UE. Ce qui est nouveau, cependant, c'est qu'il y a eu une augmentation significative des salaires l'année dernière. Quelle était sa hauteur et qui en profitait le plus."
-        }
-      },
-      "sourceDomain": "volksfreund.de"
-    },
-    {
-      "id": "bc9e97cd727cec292a3cca2d928ad74b58380e6f",
-      "title": "Bolt starts self-driving service in Luxembourg with safety operators",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU241TDBJX1dIZ0ZDMVo2VTQwUFJnbjZfc0ZHRlF0UjFWWkJOZXJWRS0yQk1nbDRJR0M0UTFmaW8yNnotU1RVcTUtaDE4VTZuYnhzTS1zbmxJbVhXbGFYdWJKMVYyLXVfMmlQSFdkRmFKVlFOS3l4bmdnaTlkM3dWVjZBY2hkQzhjM1FvNVMtbGYzaVRaN2l3R01oSlFzcWlCS3c?oc=5",
-      "source": "Zag Daily",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T15:36:11.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Bolt fänkt Self-Driving Service zu Lëtzebuerg mat Sécherheet Bedreiwer",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bolt startet Selbstfahrdienst in Luxemburg mit Sicherheitspersonal",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Bolt lance un service de conduite autonome au Luxembourg avec des opérateurs de sécurité",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8a1d6b8bf2b255fda14cc78250359eb9e805fbc5",
-      "title": "लक्ज़मबर्ग 2028 से व्यक्तिगत आयकर की एक ही दर अपनाएगा।",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFZHUTc4SjVxVU9TVXRxeGlSaGpNTGZLaDZIRUFJb2pwYVZGZWZlYnNSanFpc3hVNkE1bVdMLXV6ZnFOcVpDcWJWeE1XYTQwbDRldzliQTQ2clBqdDJpZ185X1JjSnVjUkVuVWZwMGxpT184X19tMl85LXczenpzN2NnUUc3NUdUTjQzeGktS2o2ME5yMzdXclVFNjk?oc=5",
-      "source": "Vietnam.vn",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-11-26T15:31:14.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg wäert vun 2028 un een eenzege perséinlechen Akommessteiersaz uhuelen.",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg wird ab 2028 einen einheitlichen Einkommensteuersatz einführen.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg will adopt a single personal income tax rate from 2028.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Luxembourg adoptera un taux unique d’impôt sur le revenu des personnes physiques à partir de 2028.",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "vietnam.vn"
-    },
-    {
-      "id": "2e303cb07b409eadeeddabd6c5fbde509aec763f",
-      "title": "Chile conquista su primer oro en el Mundial de Gastronomía de Luxemburgo",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHJWQmpvRXpkTzBSTzdsQ0w4OVhmUkZoZGg1S0NCSTFpV3ZHS2xSbURaS01pb3JOODIyX1Z1NzQ0ekk4clZzaE91MC1ORzhPbE9kSVlKdXd3YzJDVmR0NFl3bEZJQnBUci1Bd2ZwYUV3dnJ5eDVWaEN1M0hJanJVYTZSeGZ4UWY3Vml2U3ozV25EM2ZxSW5lc0dhUUt2MFFtdUs5d21HRE1TZUlLNkJOazJiNlFTV2E3MS1DSTQ3TjgzQThKeGpRc1hUY3o0Q3E4dEpBNG5UVQ?oc=5",
-      "source": "El Mostrador",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-26T15:30:40.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Chile gewinnt sein erstes Gold beim Luxembourg Gastronomy World Cup",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Chile gewënnt dat éischt Gold op der Lëtzebuerger Gastronomie-WM",
-          "summary": ""
-        },
-        "en": {
-          "title": "Chile wins its first gold at the Luxembourg Gastronomy World Cup",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Chili remporte sa première médaille d'or à la Coupe du monde de gastronomie luxembourgeoise",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b17d2cdb39569f076883537dc991c4f41a0db088",
-      "title": "México busca ampliar comercio e inversiones con Luxemburgo mediante nueva estrategia bilateral",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb0lTbENJS0J1b2tuZC1zb2FRdXA0V0VXWDZ3NERINWtsdTY1OE5kcHJwSlhqeGVJNDlSWU1GMVFWbnNBVlBQdWxTTVN5TW8za0hfazhtWVNlQU1Pd09PZDFkdzZYWmVkWjZYcnRUSUZrdjhsSEJwLWN6UzBtbzQ3dC1hMDBpMXozenM1ZEd3b0F4Y1JXcFNfeXZFRlVaY3NMSXY3T1FnaWRDb0psV2x5RjdGTkZnR2c4LVNjY0VzOUNkSGlXTWF5N2sta0NERnFhU0phYlpENA?oc=5",
-      "source": "ContraRéplica",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-26T15:08:57.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Mexiko will den Handel und die Investitionen mit Luxemburg durch eine neue bilaterale Strategie ausbauen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Mexiko probéiert den Handel an Investitioune mat Lëtzebuerg duerch eng nei bilateral Strategie auszebauen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Mexico seeks to expand trade and investments with Luxembourg through a new bilateral strategy",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Mexique cherche à développer le commerce et les investissements avec le Luxembourg grâce à une nouvelle stratégie bilatérale",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "contrareplica.mx"
-    },
-    {
-      "id": "172424598dc12944b3ddbdd1d42f2dc94b516ec9",
-      "title": "Matmut Group to launch Luxembourg reinsurer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVNDVDVtYnRxb1dlZG03dndzOXp2ZUFzR0F2dFFTZEt3YTZPbXREb3ZNVWl4RGQxamdDSGx6MWFQNGk1elVkeEI3TFYyX2FEUnRPcHpJMW1CMmlOS0xVMGNCejlFcnVlbVNfc2I1aVoyY245OUdzUXR6bmZJWXdYSllIOFo?oc=5",
-      "source": "www.businessinsurance.com",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T14:35:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Matmut Group lancéiert Lëtzebuerger Reversurer",
-          "summary": ""
-        },
-        "de": {
-          "title": "Matmut Group gründet luxemburgischen Rückversicherer",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le groupe Matmut lance un réassureur luxembourgeois",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c78b558c4b3ad0c0314a8f491796e2d5d203595a",
-      "title": "Matmut to open Luxembourg reinsurer to curb climate volatility",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcVJrYTNnX3ZhZVJ6T2RYUjdhVDdYZ0JWa256YXRHajR1eWhmOERJVmhYN0cyTEJBUVNfV09jMlRxR1FvVkwyYWdmdks1U3FoVndCekNyYWdwdl9aNHJvd3pCd0xiWm0zb3NnY1pqRE5RTmNlUGEyeVBMVFQtY2Ewa0lMMGVjZ2JMeDFYTXhQMkpTODEzcURIMERjemhzUFRWdkJFeXZFRTNsUVFCNmR4eWJEZFZoNXVwd29IQVFsNXVBNm12MkxBRVliU0tudXotTFZPdmw2alRSZw?oc=5",
-      "source": "Insurance Business",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T14:09:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Matmut mécht de Lëtzebuerger Reversurer op fir d'Klimavolatilitéit ze bekämpfen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Matmut eröffnet einen luxemburgischen Rückversicherer, um die Klimavolatilität einzudämmen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Matmut va ouvrir un réassureur luxembourgeois pour lutter contre la volatilité climatique",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "df82011b6b0811acb59dfbdf9df0887383af2f0e",
-      "title": "Martin Rajna meets Luxembourg!",
-      "url": "https://www.youtube.com/watch?v=9O1xBnVd948",
-      "source": "Philharmonie Luxembourg",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "tr",
-      "publishedAt": "2026-11-26T13:58:46.959Z",
-      "summary": "Since naming Martin Rajna as our new Music Director, you've had the chance to get to know him. Now it's his turn to get to know ...",
-      "imageUrl": "https://i.ytimg.com/vi/9O1xBnVd948/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBE-nOV--4PwiGo2GKV8SUyUM4b8Q",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Martin Rajna meets Luxembourg!",
-          "summary": "Zënter datt Dir de Martin Rajna als neie Museksdirekter benannt hutt, hutt Dir d'Chance him kennen ze léieren. Elo ass et säin Tour fir kennen ze léieren ..."
-        },
-        "de": {
-          "title": "Martin Rajna trifft Luxemburg!",
-          "summary": "Seit der Ernennung von Martin Rajna zu unserem neuen Musikdirektor hatten Sie die Gelegenheit, ihn kennenzulernen. Jetzt ist es an ihm, es kennenzulernen..."
-        },
-        "en": {
-          "title": "Martin Rajna meets Luxembourg!",
-          "summary": "Since naming Martin Rajna as our new Music Director, you've had the chance to get to know him. Now it's his turn to get to know..."
-        },
-        "fr": {
-          "title": "Martin Rajna rencontre le Luxembourg !",
-          "summary": "Depuis que Martin Rajna a été nommé notre nouveau directeur musical, vous avez eu la chance de le connaître. C'est maintenant à son tour de faire connaissance..."
-        }
-      }
-    },
-    {
-      "id": "2a38b79def0c67036d70fbac260dc337a33b9b25",
-      "title": "🇱🇺 Luxembourg Work Visa 2027 | No IELTS? High Salary Jobs & Full Process",
-      "url": "https://www.youtube.com/watch?v=WV4uVUuSZOE",
-      "source": "Shanawaz Backpacker",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-11-26T13:58:46.837Z",
-      "summary": "Luxembourg Work Visa 2027 | No IELTS? High Salary Jobs & Full Process LUXEMBOURG FREE WORK VISA 2027 ...",
-      "imageUrl": "https://i.ytimg.com/vi/WV4uVUuSZOE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0SfoB9FGqRm1juuybqo9PEYJc4A",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "lb": {
-          "title": "🇱🇺 Lëtzebuerg Aarbechtsvisum 2027 | Keng IELTS? Héich Pai Aarbechtsplazen & Voll Prozess",
-          "summary": "Lëtzebuergesch Aarbecht Visa 2027 | Keng IELTS? Héich Pai Jobs & Volle Prozess LUXEMBOURG GRATIS AARBECHTVISUM 2027 ..."
-        },
-        "de": {
-          "title": "🇱🇺 Luxemburgisches Arbeitsvisum 2027 | Kein IELTS? Jobs mit hohem Gehalt und vollständigem Prozess",
-          "summary": "Luxemburgisches Arbeitsvisum 2027 | Kein IELTS? Jobs mit hohem Gehalt und vollständigem Prozess LUXEMBURG KOSTENLOSES ARBEITSVISUM 2027 ..."
-        },
-        "fr": {
-          "title": "🇱🇺 Visa de travail luxembourgeois 2027 | Pas d'IELTS ? Emplois à salaire élevé et processus complet",
-          "summary": "Visa de travail luxembourgeois 2027 | Pas d'IELTS ? Emplois à salaire élevé et processus complet VISA DE TRAVAIL GRATUIT AU LUXEMBOURG 2027 ..."
-        }
-      }
-    },
-    {
-      "id": "93e1f2b8a6b1f8496b3c28d7486e83eb84b40773",
-      "title": "Luxembourg's Luc Frieden Backs EU Budget Shift, Demands Fair Contributions From All | AC1B",
-      "url": "https://www.youtube.com/watch?v=vcAe1F6GE0E",
-      "source": "DRM News",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-11-26T13:58:45.919Z",
-      "summary": "Luxembourg's Prime Minister Luc Frieden discusses the EU's next long-term budget during the special European Council summit ...",
-      "imageUrl": "https://i.ytimg.com/vi/vcAe1F6GE0E/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtVo4Ker5AUK42H-weczTc49_M3g",
-      "topics": [
-        "politics",
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Lëtzebuerger Luc Frieden ënnerstëtzt EU-Budgetswiessel, fuerdert gerecht Bäiträg vun alle | AC1B",
-          "summary": "De Lëtzebuerger Premier Luc Frieden diskutéiert während dem speziellen Europäesche Conseil Sommet iwwert den nächste laangfristeg Budget vun der EU ..."
-        },
-        "en": {
-          "title": "Luxembourg's Luc Frieden Backs EU Budget Shift, Demands Fair Contributions From All | AC1B",
-          "summary": "Luxembourg's Prime Minister Luc Frieden discusses the EU's next long-term budget during the special European Council summit ..."
-        },
-        "de": {
-          "title": "Luc Frieden aus Luxemburg unterstützt EU-Haushaltsumstellung und fordert faire Beiträge von allen | AC1B",
-          "summary": "Luxemburgs Premierminister Luc Frieden diskutiert während des Sondergipfels des Europäischen Rates über den nächsten langfristigen Haushalt der EU ..."
-        }
-      }
-    },
-    {
-      "id": "3a8da632bdcdc4c5130fddc3d660229f7c4d4a6f",
-      "title": "Les M2 SIS-SSI de l’UFR MIM en immersion dans la cybersécurité à Proximus Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSnlrTFdnSVlVZUd5LWhoRWF5c2dSQnJ1OXI3QTY3ZDNLUkNmUGFDLWcxVDdYTUxsWHVhVlNlVU1TUTZac0ctbEFKMUdaSmtzZ3AwTVVUWEp5TTcwVnVJcXJYckZfZlk0UXJxV0M5NmxSbTE4U253Q0lqV0I4RGJZOFYySnlQR2NJeE1PMzdvb0NuTDdEb1hTbkxSTzMxYTFCM3NxQmhUaXBGVC1pUExETXk0TzVEUUpzSmhtc0NBUEgwbGM?oc=5",
-      "source": "Université de Lorraine",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-26T13:49:54.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "tech"
-      ],
-      "translations": {
-        "lb": {
-          "title": "M2 SIS-SSI vun der UFR MIM ënnergeet an der Cybersécherheet bei Proximus Luxembourg",
-          "summary": ""
-        },
-        "en": {
-          "title": "M2 SIS-SSI from UFR MIM immersed in cybersecurity at Proximus Luxembourg",
-          "summary": ""
-        },
-        "de": {
-          "title": "M2 SIS-SSI von UFR MIM befasst sich mit Cybersicherheit bei Proximus Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6c1078efdf0ec3f0b1b7c18e1adb2243b56b5788",
-      "title": "Menus de Noël et du Nouvel An à Luxembourg-Ville : réveillons et brunch de Noël (2026)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGU0SVRzNnNtRDc4WVQ3dTlCaGI4VkRfc2xwTEV3QXNmY05Nb1dPckFtcHlQSlRLQnNCc0hBeG5vWDRYbkd2SEdpTk5tVnRTZ2tjMTNyUklua2VxNmRqdVozS0lTWV9tRWlfOHRINGFQYW1ZbG9ObnRCNU9Xbl9LbWQ1TDNvZTM2VmliMWRzQ3g3TjBwVFBmeUlZQmlpU01vUGlaVXY3eEppRVNfUXRRYUZoMjgtaTd6Z1NNWjRhUE4?oc=5",
-      "source": "Info-lux.com",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-26T12:59:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Chrëscht- an Neijoersmenü an der Stad Lëtzebuerg: Chrëschtdag a Brunch (2026)",
-          "summary": ""
-        },
-        "en": {
-          "title": "Christmas and New Year menus in Luxembourg City: Christmas Eve and brunch (2026)",
-          "summary": ""
-        },
-        "de": {
-          "title": "Weihnachts- und Neujahrsmenüs in Luxemburg-Stadt: Heiligabend und Brunch (2026)",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "info-lux.com"
-    },
-    {
-      "id": "a70553144da95d00291fcb307ba923e1862960c3",
-      "title": "România a câștigat două medalii la Cupa Mondială de Gastronomie din Luxemburg. Opt tineri bucătari au reprezentat țara",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRmtieF84UklCbGNBdGI0aGtmU25PVDdianRwZTA3RUFONVRpYmZVOFotWUQ0LUJjWTU5NlZVaXlyZXRFbEp1VHdjbG1rZXZQb3U3QmxoY0lCRkpCaHpaZk05SmlhcDFnSEQzcHZlWUEwQm40N1h6RGxXSi0xcmhDNUpIMWg1YlBOeHhtV0IwNWljMmVjc1pkVmtIQVZXNnplWXVWczEyYm1kUlY0WThuQTdUQmstdGxDQ2hlLUMyVXpKUlNKd2NBNDNSbC1MR1hJbS1UNFpaS05qaUdiZlAtQXNINjBOVTNQaGxSbjdB?oc=5",
-      "source": "Antena 3",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-26T12:55:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Rumänien huet bei der Weltcup vun der Gastronomie zu Lëtzebuerg zwou Medaillen gewonnen. Aacht jonk Käch hunn d'Land vertrueden",
-          "summary": ""
-        },
-        "de": {
-          "title": "Rumänien gewann beim World Gastronomy Cup in Luxemburg zwei Medaillen. Acht junge Köche repräsentierten das Land",
-          "summary": ""
-        },
-        "en": {
-          "title": "Romania won two medals at the World Gastronomy Cup in Luxembourg. Eight young chefs represented the country",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Roumanie a remporté deux médailles à la Coupe du monde de gastronomie au Luxembourg. Huit jeunes chefs représentaient le pays",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "antena3.ro"
-    },
-    {
-      "id": "bbb1b4574da7fdd4f6756393559018f8a9db7a78",
-      "title": "Bolt Begins Self-Driving Operations in Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZU9RZWVNZjZPQi0tdWp4Mkw1TFJENWc1ZEJ6WFUxRks5N0xHLVFScHRwc2ZtZlM1WVJxSzN3UnktbHp6Mzg1Qmw2S3dLbGVaODF3UUdZaVV3VjAzQnBxUlBNM1QzWldReVpzOTlmdjdESTJMam9qLVpsUXdtbXZERUFtVjRWdm9jTEY4?oc=5",
-      "source": "Future Transport-News",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T12:46:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Bolt fänkt Self-Driving Operatiounen zu Lëtzebuerg un",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bolt beginnt mit dem selbstfahrenden Betrieb in Luxemburg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Bolt démarre ses opérations de conduite autonome au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a8154c10bb7bf8b3f9b39b9f4889e5fdc6b57ca6",
-      "title": "Education. Au Luxembourg, « le processus d’orientation va loin »",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlRzMVphbk9rNkNDYm1wVFlqMDhtTV9vQVZwTDJBRTBvVl80QmNSc1NLOVpCUjdUWFRuSDkxZjFSQThpVjNmZm45aTRRMkE3a29nVUpxS0xnTVUwRVNGU3RpNU1fNktnOTMydDV5UHI5VTNQa1JXLUNYRGZ5VEtmelVfU3o2cjRyeF9XMjJxQ3hCVTgxVVJTYmpRX0Z2TjlpMlh6aVJEV292QQ?oc=5",
-      "source": "La Semaine",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-26T12:31:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Educatioun. Zu Lëtzebuerg geet den Orientéierungsprozess wäit",
-          "summary": ""
-        },
-        "en": {
-          "title": "Education. In Luxembourg, “the orientation process goes a long way”",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bildung. In Luxemburg „geht der Orientierungsprozess weit“",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "lasemaine.fr"
-    },
-    {
-      "id": "d0278fde1cac1e301785f8a75bb92525fe40ee9a",
-      "title": "Salariile din Europa, diferențe uriașe. Cât câștigă un angajat în Luxemburg și pe ce loc se află România",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHJWTFR6UW5wS3VnOUdFVGFRSkQtM3BURXljOWRNdDdsa0FkbzFnNmo1OFlfdGtMN2d0RWdRLUdUeWVZWjNEZmJ2bUhYQVY5UGNaenZjakdlc24tWWd2UkhWZFZUQ1BhX0xnV2l4bzFJbUljSThhMUtmZzVPOVJkclpyN2xjRlBJaHRwWG5FTW1tYXJMb05JQXNPTEVwQkNLa0I3MVM4TTNJRlVrVUUtRktiUlo1UjZsR1RKS0lTbEZkYVdNb3pJb0x4UQ?oc=5",
-      "source": "DoctorulZilei",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-26T12:30:32.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Léin an Europa, grouss Differenzen. Wéi vill verdéngt en Employé zu Lëtzebuerg a wou ass Rumänien?",
-          "summary": ""
-        },
-        "de": {
-          "title": "Löhne in Europa, große Unterschiede. Wie viel verdient ein Arbeitnehmer in Luxemburg und wo liegt Rumänien?",
-          "summary": ""
-        },
-        "en": {
-          "title": "Wages in Europe, huge differences. How much does an employee earn in Luxembourg and where is Romania?",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Les salaires en Europe, d'énormes différences. Combien gagne un salarié au Luxembourg et où se trouve la Roumanie ?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "deb6a4ef99f91e87b9167907dec6ab5dd27dbf55",
-      "title": "Brașoveanca Alexia Stan obține ARGINTUL alături de Echipa de Juniori a României la cea mai importantă competiție mondială de gastronomie: Culinary World Cup 2026 - Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaGZMbXA3U3FjS2xwZ3NraWpoX2t4WVRRSExTX05pYU9EWThSeEdXaUc2dDF1a3ZHQTJjcTZOckxZNHN5NF9vVXd3c2ZnTnMwTk9GZm9od2pYaVM1SmtDOFp3aGxlT3lOS3pZV09LNVBtZThyV1JZVFp5STQ3dTF4SWdST2o4aXNmY0hhUXcwX0d3b2VXb21wSTEtdEk4RmxtQ3V2Zkw2TXEzMDB6Y2VJMjdTakVidGxGUGlUX0E0eG04WDZTWTJoUU9TaUxfaWVHXy1tSUI5UzlTTE15SGZITjJzTmowemY3X0VMRXJYN0UtRFhPMTFPOTFPZjd2djU0SjU4T0k1UjlyMWNfQnNDZnFmTG1WVXhCUnhCQ18zWQ?oc=5",
-      "source": "Codlea Info",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-26T12:22:17.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Alexia Stan vu Brașov kritt d'SILVER mat der rumänescher Juniorequipe um wichtegste globale Gastronomie-Concours: Culinary World Cup 2026 - Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Alexia Stan aus Brașov erhält mit dem rumänischen Juniorenteam das SILBER beim wichtigsten globalen Gastronomiewettbewerb: Culinary World Cup 2026 – Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Alexia Stan from Brașov gets the SILVER with the Romanian Junior Team at the most important global gastronomy competition: Culinary World Cup 2026 - Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Alexia Stan de Brașov remporte l'ARGENT avec l'équipe junior roumaine au plus important concours gastronomique mondial : Coupe du Monde Culinaire 2026 - Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a526b3ae97e06933afe1bbd1000e691ec3dc0827",
-      "title": "Η ελληνική γαστρονομία κατέκτησε τον κόσμο – Ιστορική διάκριση στο Λουξεμβούργο (PHOTOS)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMFJFb1hWRkRZdkZaZ0RKXzQ1RHl1OWVZSG9faERQbkFvV29ZajBDQ190YlR1amZKMzh2b2dXWXpsVm5EOVQ2bXFOUjlsWlFUTGYzTm9XZmdWZ2VRVHpKU2NFZ1NSWlljTkM4bWFwNHVMRUtuRUlTSXFmV21Db1NoSkdOdENvMGx0Y2FFeXFQT1QwcEQzekZXZ0xWc3AxeV95OTZJQnVjYmFqNXEyaFJiWGdIRE5kY1doVnlyRjBLZXZBeXdsc3ozQg?oc=5",
-      "source": "Rthess",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-26T12:18:13.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Griichesch Gastronomie huet d'Welt eruewert - Historeschen Ënnerscheed zu Lëtzebuerg (FOTOEN)",
-          "summary": ""
-        },
-        "de": {
-          "title": "Griechische Gastronomie eroberte die Welt – Historische Auszeichnung in Luxemburg (FOTOS)",
-          "summary": ""
-        },
-        "en": {
-          "title": "Greek gastronomy conquered the world – Historical distinction in Luxembourg (PHOTOS)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La gastronomie grecque a conquis le monde – Distinction historique au Luxembourg (PHOTOS)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3189030053943084774e16027e7540f5dd0897a7",
-      "title": "Ueno bank recibió millones de fondos verdes de Luxemburgo",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGFQbzZlOVBwdTJPTGpZOFdEa09YTWdzUmM4QzhoeVZFY0R5a3AyZldjczRjSktuT2lfVnRGdGVzY1pqZU9sUWEwZkJNQUxodlBZX0FBMTlZMmpVUTJwTEl6NXFvV0RuUzlKd1ZJTV8tUU1acVpBMkFVLVNpUmVwZE5oT2tUWm5QYUNaa1JTWHJLNVdvLWdB?oc=5",
-      "source": "Resumen de Noticias",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-11-26T12:10:14.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Die Ueno-Bank erhielt Millionen grüner Gelder aus Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "D'Ueno Bank krut Millioune gréng Fongen vu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Ueno bank received millions of green funds from Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La banque Ueno a reçu des millions de fonds verts du Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "96dd544ab0f1e96a795c6762a0050ade7640facf",
-      "title": "Enzymatica AB schließt Partnerschaft mit TheOTCLab für Marketing, Verkauf und Vertrieb von ColdZyme im Vereinigten Königreich, in Irland, den Niederlanden, Belgien und Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRmlaN3p4eWxTbUZYQ0VoMjZfSkpOSVdWY19hYXpsVF9TMnRjck5yVHlhUWRKM2paZXNtU2VTRV9PUzZ6bWRWWkZpSHB0Vm1kb3Nkb29TM0ltcWFfbU15R2lBRFFfWGtsaENONV9nZ1cySk1hZFBHQ0lqMTg3WTBhd3ZLTzV3REF0ZmZZZ1c2RGlYTjFsVWJBb213T1BHNmVwTjFEeTdSU09UVmJkc09Ma2lQUDF2VXllYTJ6X1NyQVQyTVl2a2NqcmVzeFRCUGNSZ0RxR1R0cGU0OHA0VjM3TWM3X0taazVqb3pBZEE4ZEluSmFsa1Z1MEdn?oc=5",
-      "source": "MarketScreener Deutschland",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-11-26T12:08:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Enzymatica AB Partner mat TheOTCLab fir Marketing, Verkaf a Verdeelung vu ColdZyme a Groussbritannien, Irland, Holland, Belsch a Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Enzymatica AB partners with TheOTCLab for marketing, sales and distribution of ColdZyme in the UK, Ireland, Netherlands, Belgium and Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Enzymatica AB s'associe à TheOTCLab pour le marketing, les ventes et la distribution de ColdZyme au Royaume-Uni, en Irlande, aux Pays-Bas, en Belgique et au Luxembourg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "de.marketscreener.com"
-    },
-    {
-      "id": "d611ce824946f1c93f77b3b5065454c2974dac18",
-      "title": "Enzymatica AB sigla un accordo di partnership con TheOTCLab per il marketing, la vendita e la distribuzione di ColdZyme nel Regno Unito, in Irlanda, nei Paesi Bassi, in Belgio e in Lussemburgo",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdlFyV2J0clFSZWdyTHdUYWN6aFNFZkYwUHhDQXNDdFFmY25ENEwybE9CM0kxdy1PQUw5bEt3QU1hSjczMTgwZGFxQl9XUFNSTlBaeVlpRUFjeVZNU29aaDZuMGdFSzVIWkpwMFJMdERqYURlWHozbndnS25MNjl3d25GNXA1WmkwRmN2OVhXdUhyQmZLS0VzVXRsQWtIVWM5RE1ZUUZMOTkwMHZNNWphUWEySzl2RnJqeVNrWGtDNGlucUk3ODNLNG1lZVpjM004TTM3LXA4MWlHLTZyVVFmT3ktYmUyOFNnc3c?oc=5",
-      "source": "MarketScreener Italia",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-11-26T12:08:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Enzymatica AB unterzeichnet Partnerschaftsvereinbarung mit TheOTCLab für die Vermarktung, den Verkauf und den Vertrieb von ColdZyme im Vereinigten Königreich, Irland, den Niederlanden, Belgien und Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Enzymatica AB ënnerschreift Partnerschaftsvertrag mat TheOTCLab fir de Marketing, Verkaf a Verdeelung vu ColdZyme a Groussbritannien, Irland, Holland, Belsch a Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Enzymatica AB signs partnership agreement with TheOTCLab for the marketing, sales and distribution of ColdZyme in the UK, Ireland, the Netherlands, Belgium and Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Enzymatica AB signe un accord de partenariat avec TheOTCLab pour la commercialisation, la vente et la distribution de ColdZyme au Royaume-Uni, en Irlande, aux Pays-Bas, en Belgique et au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6fbc6cfd1a1205ba799b4cda0926344c58bc1aab",
-      "title": "塞浦路斯女足vs卢森堡女足新闻资讯【2026年11月30日】",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfMVYzaWwxNlRwZFI4Y1RreHdPdWxaNy1MSE5KamM3ZHlaaGwyZXRCMHVaUVB6R3ktN0RXMkdqTHZOVDBSZDBoLWxld1NNeUVTUzJuckpfQVQ4Zw?oc=5",
-      "source": "球迷屋",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T11:48:13.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Zypern Women's Football Team vs Luxembourg Women's Football Team News an Informatioun [30. November 2026]",
-          "summary": ""
-        },
-        "de": {
-          "title": "Neuigkeiten und Informationen zur zyprischen Frauenfußballmannschaft gegen die luxemburgische Frauenfußballmannschaft [30. November 2026]",
-          "summary": ""
-        },
-        "en": {
-          "title": "Cyprus Women’s Football Team vs Luxembourg Women’s Football Team News and Information [November 30, 2026]",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Équipe de football féminine de Chypre contre équipe de football féminine du Luxembourg Actualités et informations [30 novembre 2026]",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "qiumiwu.com"
-    },
-    {
-      "id": "19975c20223f31e64a421a45f0991bfd2488e0b0",
-      "title": "Από το Κιλκίς στο Λουξεμβούργο – Στην ευρωπαϊκή Δικαιοσύνη ο 13ος και ο 14ος μισθός",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFgxRzdnRjVIUVdNZFMxQW14MEpKYnJDbDMtSy1ockNra3VxVm5jVGNRcjU1MVlKaDBKTkNBcmZJMjRER3pnWDFRbzA3U2dtSV9SVFhlSlNNOHUwTkFBbTVsUGxuWkJzZUg4WUhrX0JoMHZfSW5pSkp2N0pYOGZTVGhrTHVvUnlaWXVFQ09WV0NvVkdjQ3p5eldDcjB0dkRpOTJGZHFBSGw?oc=5",
-      "source": "difernews",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-26T11:47:53.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Vun Kilkis op Lëtzebuerg – An der Europäescher Justiz den 13. a 14. Pai",
-          "summary": ""
-        },
-        "de": {
-          "title": "Von Kilkis nach Luxemburg – In der Europäischen Justiz das 13. und 14. Gehalt",
-          "summary": ""
-        },
-        "en": {
-          "title": "From Kilkis to Luxembourg – In the European Justice the 13th and 14th salary",
-          "summary": ""
-        },
-        "fr": {
-          "title": "De Kilkis au Luxembourg – Dans la Justice européenne les 13ème et 14ème salaire",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e0fdab0400768627d63b6f38db60829dfe81ddda",
-      "title": "国际友谊：塞浦路斯女足vs卢森堡女足预测分析 谁先止颓",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMX0t2ZFdRZldoaW8yelpGYk9qSUVuRDJ4eVRpQVdSTmpzdkQ3N0pHbDJJTTlpN1NIX3NGVzNoemdudTdFNzBvaHFoTmI0SlhmbGhIMg?oc=5",
-      "source": "球迷屋",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:57:02.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "International Frëndschaft: Zypern Women's Football Team vs Luxembourg Women's Football Team Prognose an Analyse: Wien wäert den Ënnergang als éischt stoppen?",
-          "summary": ""
-        },
-        "de": {
-          "title": "Internationale Freundschaft: Zyperns Frauenfußballmannschaft vs. Luxemburger Frauenfußballmannschaft Vorhersage und Analyse: Wer wird den Niedergang zuerst stoppen?",
-          "summary": ""
-        },
-        "en": {
-          "title": "International Friendship: Cyprus Women’s Football Team vs Luxembourg Women’s Football Team Prediction and Analysis: Who will stop the decline first?",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Amitié internationale : équipe féminine de football de Chypre contre équipe féminine de football du Luxembourg Prédiction et analyse : qui arrêtera le déclin en premier ?",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "qiumiwu.com"
-    },
-    {
-      "id": "5636a54666b6881148383c5c09ea3fc0ba210dec",
-      "title": "Performanță internațională pentru o hușeancă: Chef Anca a câștigat medalia de bronz la Cupa Mondială Culinară din Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDF3clJYOGZyckM3ZE92bWw5UDJYOUFvRjRibjM5YU8ydXFfVnd4SFFXTkNJNXpLOGVuellJMldLNVJULXhjNlB1WkxPclhmYjdkRTVwdHFqX3lzdEZWXzN0RGVleEF1OTUyaVY1bXNXa0EwMnI5V1dvSjh4aVRhaDBXVmVZc3R0X1VKcm1udUJQVmtoSWloVXo1WDJudnJ6bWltalpQdzRVa0xKR1kyU1JsbmxIY01nNndvNEJUQTZOMXB3NmFmcWVIdmJaWm1Md3V4cE14UElWY21xa1pEcmlWa1JzQzZ4dm40?oc=5",
-      "source": "Vaslui azi",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-26T10:49:25.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "International Leeschtung fir eng Husian Fra: Chef Anca huet d'Bronzemedail op der Culinary World Cup zu Lëtzebuerg gewonnen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Internationale Leistung für eine Husianerin: Köchin Anca gewann die Bronzemedaille beim Culinary World Cup in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "International performance for a Husian woman: Chef Anca won the bronze medal at the Culinary World Cup in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Performance internationale pour une femme husienne : la chef Anca a remporté la médaille de bronze à la Coupe du monde culinaire au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "0713cfd0a5a9439ec0a2ea4dbde883e3ef3ba190",
-      "title": "Dutch rave crew faces potential €750,000 fine over illegal rave in Luxembourg nature reserve",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVlJwOTVrZWhpSW9faDdVMFA5TDQ0X3hSaU5jb0Fjamx6T0EtUkNqeTJmTGJtVmhnTnJlZ2RhakJGWWgwd2pYYnVIWUF4LWZoRloyNmExXzBfaENyTjlmdG1sNjBBcGVrQkdhOUU1US1CN3N6R1k0b1VYOUdtdVVKaGR3RWpRMjlqVVNSb2g4LVBCUVlYMG5DalBLUG1VRk9ZZ1FEWjJqZWhDY1BBMW02RFNtVVVrdEFnMGM0RA?oc=5",
-      "source": "PLAYY. Magazine",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T10:33:13.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Déi hollännesch Rave-Crew riskéiert eng Geldstrof vun 750.000 € wéinst illegaler Rave am Naturreservat zu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Niederländischer Rave-Crew droht wegen illegalem Rave im luxemburgischen Naturschutzgebiet eine Geldstrafe von 750.000 Euro",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L’équipe néerlandaise d’une rave risque une amende potentielle de 750 000 € pour rave illégale dans la réserve naturelle luxembourgeoise",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "cb7a0b21c94c13bd1013ecc620cec2fb547529e7",
-      "title": "Food Trade Events Luxembourg 2026–27: Buyer Calendar",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qbGN0NDZWUUJvTzZRaW9zZVN4RFdhOTZma05NdGY3M1kxYTRJLWpIMWotZVh1NEdmV1d1Tk5MOU83MzRrWU5zY056T2RYQmpkVTEzRHgxaHFtRGo1bm5ZSTN4RDNWWmRIcUNzclpScw?oc=5",
-      "source": "Grocery Trade News",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-26T10:08:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Food Trade Events Lëtzebuerg 2026–27: Keefer Kalenner",
-          "summary": ""
-        },
-        "de": {
-          "title": "Lebensmittelhandelsveranstaltungen Luxemburg 2026–27: Einkäuferkalender",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Événements du secteur alimentaire Luxembourg 2026-27 : Calendrier des acheteurs",
-          "summary": ""
-        }
-      }
     },
     {
       "id": "e672b4a4b04633f0cea7135cf582fe5881293c4d",
