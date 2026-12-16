@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:31:13.137Z",
+  "generatedAt": "2026-12-16T21:46:42.224Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -400,7 +400,7 @@
       },
       "france3-regions.franceinfo.fr": {
         "feed": null,
-        "checkedAt": "2026-12-02T16:08:21.829Z"
+        "checkedAt": "2026-12-16T21:46:15.457Z"
       },
       "saarbruecker-zeitung.de": {
         "feed": "https://www.saarbruecker-zeitung.de/feed.rss",
@@ -1842,10 +1842,6 @@
         "feed": "https://pt.euronews.com/rss",
         "checkedAt": "2026-12-16T01:14:32.425Z"
       },
-      "sfin.ro": {
-        "feed": "https://www.sfin.ro/feed/",
-        "checkedAt": "2026-12-16T01:14:32.425Z"
-      },
       "mmjdaily.com": {
         "feed": "https://www.mmjdaily.com/rss.xml",
         "checkedAt": "2026-12-16T01:14:32.425Z"
@@ -1949,6 +1945,34 @@
       "unternehmen-heute.de": {
         "feed": null,
         "checkedAt": "2026-12-16T12:29:12.794Z"
+      },
+      "dailylviv.com": {
+        "feed": "https://dailylviv.com/rss",
+        "checkedAt": "2026-12-16T21:46:15.457Z"
+      },
+      "financefeeds.com": {
+        "feed": null,
+        "checkedAt": "2026-12-16T21:46:15.457Z"
+      },
+      "diariocoimbra.pt": {
+        "feed": "https://www.diariocoimbra.pt/feed/",
+        "checkedAt": "2026-12-16T21:46:15.457Z"
+      },
+      "sterke-erven.nl": {
+        "feed": null,
+        "checkedAt": "2026-12-16T21:46:15.457Z"
+      },
+      "theatrematters.com.au": {
+        "feed": "https://theatrematters.com.au/feed/",
+        "checkedAt": "2026-12-16T21:46:15.457Z"
+      },
+      "pointdevue.fr": {
+        "feed": null,
+        "checkedAt": "2026-12-16T21:46:15.457Z"
+      },
+      "noyb.eu": {
+        "feed": null,
+        "checkedAt": "2026-12-16T21:46:15.457Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -1956,6 +1980,297 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "ccccf9ec2bfe9a4b355ea612018072426dcdb7d0",
+      "title": "Indian Diaspora in Luxembourg Hails India-EU FTA as Historic Milestone",
+      "url": "https://www.youtube.com/watch?v=KGsa4sNyCGI",
+      "source": "PB-SHABD",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-16T20:45:38.308Z",
+      "summary": "Entrepreneurs and members of the Indian diaspora in Luxembourg have welcomed the India-EU Free Trade Agreement, calling it ...",
+      "imageUrl": "https://i.ytimg.com/vi/KGsa4sNyCGI/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARg3IFYocjAPovOX_wMOCOHqi9kGGODqBCDgqAE=&rs=AOn4CLD8bFmj726UqzsEtsSgNwJXHiOraA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "d4c1ea451e266636d15099f70dd616f508d11526",
+      "title": "Essert. Hockey : les jeunes Lions disputent leur premier tournoi au Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZENHaWlLYkd0WEhsRlZBenphQTVmRkNleGVWREVBelkzRWhxcmFkUnNURWQxcHJPb3JqN1lpMGp2dlJKdm1OY2JfMnVuXzRxanBWT3NyZ1hFSEZiME9TLVdXQnRxQ3hNY3ZtN2FEVGZvSHpGcVlobmtrVUgwQlVkeDA4d1pGYjF2NEFPT3o3N0VtTUt6bmRsWU03cXBONnpHcDY4bWp6MlRRSjZxQXpiTWlYZk13bFU4?oc=5",
+      "source": "L'Est Républicain",
+      "sourceCountry": "",
+      "sourceDomain": "estrepublicain.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-16T19:47:48.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "099ddfecac56cb6464b2f31bd80715c75a8457b2",
+      "title": "India-EU FTA लंबे इंतजार के बाद ऐतिहासिक उपलब्धि: Sahil Goel, President, IAL",
+      "url": "https://www.youtube.com/watch?v=ikt3on0XoZg",
+      "source": "DD News",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-16T19:45:38.308Z",
+      "summary": "WATCH | Sahil Goel, President of the Indian Association of Luxembourg, welcomed the signing of the India–EU Free Trade ...",
+      "imageUrl": "https://i.ytimg.com/vi/ikt3on0XoZg/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEMoKTAP&rs=AOn4CLAFUYg7JthtjyGH6Rtxkp2qAUO-Gg",
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "abcac182fdeee5002e209e346fb0cc11c63a4417",
+      "title": "Призначено Почесного консула Великого Герцогства Люксембург у Львові з юрисдикцією на шість областей",
+      "url": "https://dailylviv.com/news/polityka/pryznacheno-pochesnoho-konsula-velykoho-hertsohstva-lyuksemburh-u-lvovi-z-yurysdyktsiyeyu-na-shist-oblastey-201426",
+      "source": "DailyLviv.com",
+      "sourceCountry": "",
+      "sourceDomain": "dailylviv.com",
+      "type": "article",
+      "lang": "uk",
+      "publishedAt": "2026-12-16T18:04:00.000Z",
+      "summary": "Екзекватуру на виконання консульських функцій вручив Міністр закордонних справ України Андрій Сибіга.",
+      "imageUrl": "https://dailylviv.com/storage/153883/sytabruafsl4n5wk87rrartv9jp26eq25qdp8lxn.webp",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "46db179e7c87ed9a133aad064ad6504f987ca1e4",
+      "title": "Prime Minister of Luxembourg: Owner of N1 and Nova S withdraws request for change of ownership",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVEVOQ1VWb1hLRE5yeTRTMXZvMGJMdXl3dmRHb1Z3WFNXdXRnTTdXT1FVLWZyZVR0TUo4M3lJdDJKZ1FFcjduWWVLRTd4MFdCVGhoV0RSMW5zY0hrX213U0dPN1RuSGNqUWphRUZpYVNxang3akQ3NFRjTmVBX1E4MXpSWQ?oc=5",
+      "source": "vreme.com",
+      "sourceCountry": "",
+      "sourceDomain": "vreme.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-16T17:39:02.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "8e493df5c4d2507a74e5bf439f0f77d15c16ac39",
+      "title": "Премьер-министр Люксембурга: Владелец автомагистралей N1 и Nova S отозвал запрос на смену владельца.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRi11Q2NzbWkyeTBxZS1VWG1QT0I2dGw1bDNXWnNWS0hpLV9HNFNRQmdZajU3VkVPSDN3U01xVW5MMzlLYkdKQVBBMGVZN2hCUUpvRHFEMktHM0pCQWphQVFsY0ROd2czYl8wRmpESVpTbG54V3A1QTBmT2FCVUREb0tUWQ?oc=5",
+      "source": "vreme.com",
+      "sourceCountry": "",
+      "sourceDomain": "vreme.com",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-16T17:39:02.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "8153494faf856be8dca5de95da2831b9d715e9c5",
+      "title": "Iedereen op aarde zou in Luxemburg kunnen staan.",
+      "url": "https://www.youtube.com/watch?v=FWLSDrzq7kQ",
+      "source": "FACTONAUT 🌎",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "nl",
+      "publishedAt": "2026-12-16T16:45:38.707Z",
+      "summary": "Everyone on Earth could stand inside Luxembourg. All 8.3 billion of us, in this tiny country. Standing shoulder to shoulder, each ...",
+      "imageUrl": "https://i.ytimg.com/vi/FWLSDrzq7kQ/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGEoVTAP&rs=AOn4CLAFiJjiY-rZDsav0GWyXCNDBHyLDA",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "bf05b4675cd54205931a6576f6084683ead0bff5",
+      "title": "Gogu, Lüksemburg’da: Avrupa adalet standartları vatandaşların günlük yaşamında hissedilmelidir",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0pMUVJvWUNDdExPdHR3djRVdHBGRXp5RTZCTFM5UzA4UVg3UUNMdUJEVnU5MVZ3SlcwdkR4NTk2eXpra3N5Z1hOYWFhXzZlQ25ncVktX1V5Y1JMelpsT3U4XzdDQXVENFRYVzBHeERxdWd0MmRwVHBhRkJLc2JJeGR5OEtETU43Tlh2dWNfSEttV3hEZVZ2UU80WklIM3Y4VFk0dGdjNkRwTEF2RVdLUmh3OHJFZw?oc=5",
+      "source": "RTSH - Radio Televizioni Shqiptar",
+      "sourceCountry": "",
+      "sourceDomain": "rtsh.al",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2026-12-16T16:33:05.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "7b12f90104f0e9b9c57f498946a99b248cf86adc",
+      "title": "Luxembourg. Un homme est conduit en prison... pour ne pas avoir payé ses amendes",
+      "url": "https://www.republicain-lorrain.fr/faits-divers-justice/2026/12/16/un-homme-est-conduit-en-prison-pour-ne-pas-avoir-paye-ses-amendes",
+      "source": "Le Republicain Lorrain",
+      "sourceCountry": "",
+      "sourceDomain": "republicain-lorrain.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-16T16:16:54.000Z",
+      "summary": "A Esch-sur-Alzette, un homme qui faisait l'objet d'un contôle d'identité a été conduit en prison. Pour cause, il avait plusieurs amendes impayées et a été condamné à une « peine de substitution ».",
+      "imageUrl": "https://cdn-s-www.republicain-lorrain.fr/images/F3180871-F1C3-4010-BF69-A43B968006D5/FB1200/photo-1778868801.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {},
+      "enrichedAt": "2026-12-16T21:46:31.910Z"
+    },
+    {
+      "id": "989f60cc813b45f4b5d007c1a5a9c629cbc37b64",
+      "title": "廚藝實力征服國際舞台 正修科大盧森堡世界盃摘下1金3銀 總統府賀電肯定",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oYnRsa1VfNlZlNEZsQVhWSFktOGxCdl9lTWc4TDBpbkhQVVBmU3J5dnBxeEZzUm5XWmNSbkJNcmdVemZqTlNxVEQ2ZWdoM0d3bGc?oc=5",
+      "source": "蕃新聞",
+      "sourceCountry": "",
+      "sourceDomain": "n.yam.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-16T16:07:45.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "a45f612e83696c351822060bd3539f600395e494",
+      "title": "\"Obrigado, José\". Liceu luxemburguês surpreende porteiro na sua despedida",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3pZdmlqMjBObk5sX0ctN0ZEb19iVDVja040ZXFlRVZhYUM4N3BVaXJySVZ1ZThDRFdPUU8xMFdKMTd2bVp2NzJyYjNMOEtqcVltbVVrWjcyd0VrWWI1RXdodERoY2NoZ0tCZ09ESXdvVk4xMkpmYkMtOG5hSHhqalVLTXFPVGtfY21pSUNKYmdkU1J0dDZyTUJRWkxxMVlXU3BXY1VDX1ltY0xHT1NJdDVRUEVnQQ?oc=5",
+      "source": "Notícias ao Minuto",
+      "sourceCountry": "",
+      "sourceDomain": "noticiasaominuto.com",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-16T15:38:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "18b4d79c09818e6e05ee4263432e2b8acc2d449b",
+      "title": "Obrigado, José! Porteiro português despedido com homenagem emotiva no liceu LTC Kirchberg, Luxemburgo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHV6LW5UZ2tLMm9WM1UzSF9qMi02MlF3d3pvcldOamN5TzJtZ2FoTkIySEotaGw5a0F5QVgyTV93dzd2TzVDZmdfTVdwVEJib0N2NERUUjQ5alNreXBsMlRINnBKbEYzV3VwcFJyUDhxYlQwQ1NtdTVKaFBxNmp4VWpUblpCVE5NOE1uci1WSGp0Z0Rka2RmZk1pb0w5MVl1YnJXTDJfTC1ra3dPSEtRNWhWSlA4cVZMM0dJRmhmRV8xNC1mUDVTMlNZcDFqaDFhQXpjWDBn?oc=5",
+      "source": "Diário de Coimbra",
+      "sourceCountry": "",
+      "sourceDomain": "diariocoimbra.pt",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-16T14:59:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "5ecef99da2fce630d7f75cf3f10c474986f891a4",
+      "title": "Urteil: Landkreis muss Kosten für Kitaplatz in Luxemburg übernehmen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1JDRU5BUnNiWEFwUlkyOEdMX1RfQkczRXkzM1A1RkRrbmhMZUh2ZFVQNnZVcWVySHRpcVRLZlRHb2h1dFBPUTh2aUs0OTFKcURVVjJoVGtTWEpKNU9faUJaQkVpTzllYW5rU1J0NnFRYTEtY3d6QUxaVHlJSlZxMTBBTkhEdHdycUhqLWNR?oc=5",
+      "source": "Yahoo Nachrichten",
+      "sourceCountry": "",
+      "sourceDomain": "de.nachrichten.yahoo.com",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-16T14:42:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "48d8129d30ef419922890fe68970cd67009e1d0f",
+      "title": "Amazon joins the Solistes Européens, Luxembourg to unite Europe through music",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlZhTW1rVUdsTGNwNjJVSjFEd1BHUmJKdXg3X1hKUnZ0cW5heTk4LWNkR3hzMFhUallydDdFZFRtT09TNXYwbjUxcWNsaHYxdGhRcmNCQXFSa2o3TnZ4alJYR012UGU2bHZnQzI1YWJWUDA4Vl9XMEcwM1JIZE56WVV2V3FjWkhZWlc4MzdoU3lpRkJ6cS0xR1FxSHdoZ01yV0J2MG9LaTBsMFJRQnVVTUwyLUhYMHMxQnBtXzNR?oc=5",
+      "source": "About Amazon Europe",
+      "sourceCountry": "",
+      "sourceDomain": "aboutamazon.eu",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-16T14:32:43.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "8bec7c2c60ab40c7b7257bd80ed21574fb627e65",
+      "title": "L'Allemagne et trois pays européens commandent pour 2,42 milliards d'euros de missiles Patriot américains, le SAMP/T NG français attend toujours la signature du Luxembourg",
+      "url": "https://www.forum-militaire.fr/lallemagne-et-trois-pays-europeens-commandent-pour-242-milliards-deuros-de-missiles-patriot-americains-le-samp-t-ng-francais-attend-toujours-la-signature-du-luxembourg/",
+      "source": "Forum Militaire",
+      "sourceCountry": "",
+      "sourceDomain": "forum-militaire.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-16T14:23:55.000Z",
+      "summary": "Allemagne, Pays-Bas, Espagne, Suède : quatre pays européens viennent de remettre 2,42 milliards d’euros sur la table pour des missiles Patriot GEM-T, commandés par l’intermédiaire de l’OTAN. Quatre pays, un seul chèque. L’Allemagne, les Pays-Bas, l’Espagne et la Suède regarnissent ensemble leurs st…",
+      "imageUrl": "https://www.forum-militaire.fr/wp-content/uploads/2050/12/Lanceur-de-missiles-Patriot-allemand-sur-camion-rampe-levee-sous-un-ciel-bleu-nuageux.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {},
+      "enrichedAt": "2026-12-16T21:46:31.910Z"
+    },
+    {
+      "id": "5fe054f76f2ff3c61daa1f2462d83b7782a7f1df",
+      "title": "Exposition Marie Laurencin au musée du Luxembourg à Paris",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXZ3N1ByczY3WW5xOXduMThQb1J1eDFYX1pqdXBkNUttNzR6TWZ3N3g1MkJLUC15cDBxNnpvMWVTZzRtSWtXQ2NBTmx0VXNFR20zb0ZuOUVLRWdwZXBWY3RtMTRrUFp6WEFfTFlxWlN4N2RjeE55R0c1UFhvdVhfU3EtbTdDd1h1dElWS19SSUVMa1E?oc=5",
+      "source": "Arts in the City",
+      "sourceCountry": "",
+      "sourceDomain": "arts-in-the-city.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-16T14:23:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "06bcb03c5c662ecad34847a791ba186977b6aacd",
+      "title": "Apex Group's New Europe CEO Won't Run UK or Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXhlTGRHS2hBV1kzQ2EwdTBraUNKZFl0NllBbjJxRGRGRkkzeko4NWlRT2Z6ZG1mMTR1QVg0YXZVdVR3akg3ejV5a29lVG9rT2c1cjVDLXViME5KRVhBQ1VpTnRUdVAxRlY4dXlnMVhTbUlaQy1zOUdwTV9sbllLYUNUc1RNTm9UdlIxbXZsaVVPdEozbkl0YmRTZC1IZll4UHVfdk1Vd3luT0U?oc=5",
+      "source": "FinanceFeeds",
+      "sourceCountry": "",
+      "sourceDomain": "financefeeds.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-16T12:23:53.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
     {
       "id": "d3add8a46d1aaeab826d0a3a336a51101ad433a3",
       "title": "Top 50 IAM taps elite cyclist for Luxembourg expansion",
@@ -1985,6 +2300,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "4405f1bd3bb3ecf421f2863d2a4126a1342c09f7",
+      "title": "Lussemburgo-Estonia | Gironi | Under 19 Femminile 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRk43M3dudWpfNUJoelVjRTRvZVFJZnNCU1o2SFZ3dktxQU5ZLU5TRVZSZ2xHd2VzaENCTDdhMFZ0WVY4THJlTWJfTm50R3hCa2dLUlg4WnZaS1FQQ0Y4TUVOMzhvbmdnZUs2UzFrQm9OdVNXMXlldFNnWmxfNXVQOTl3MFN2UVJH?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "it.uefa.com",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-16T11:49:50.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "82c124248097bceefd4ce30eb0f2e355f1ebff2f",
@@ -2649,6 +2981,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "b04fb01800c0366917616abd31e0294633bafd28",
+      "title": "ボスニア・ヘルツェゴビナ対ルクセンブルクのスコアと予想",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc3RJOWJMMk9GcWROVU5uYW5zSXlaMExTcUlzUjJ2b0dibmJsVW9QOUZ1SzJzd2xKQUtUdm50WXJPVGdiRDFEYjU1NmQtcXluaWxUcjVEXy1HRF9fZmd5X0xjU3VESTY4X2xxckZLX24yb0pkalVrazI5aGtwc1IxWjNoSlhhLW9CQUpacFZsSl8?oc=5",
+      "source": "Sofascore",
+      "sourceCountry": "",
+      "sourceDomain": "sofascore.com",
+      "type": "article",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T08:14:06.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "3a2b1c2413c23ef50872f7a0f5563612e953d068",
@@ -3598,6 +3947,40 @@
       "enrichedAt": "2026-12-16T01:15:35.748Z"
     },
     {
+      "id": "99b72883ea825a3e2d5a99a6810eca06c58c2495",
+      "title": "إحصائيات الركلات الركنية والبطاقات لفريق لوكسمبورغ تحت 21 عامًا في موسم 2021",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90NDBvclUwN1JwbS1yaENBdjloRmN1UGNtZU01eF9kbE0xekZvcGN4WE5OODE2My01aEc0Qzc1dzRyQms1ZjhwMWpoaFNtSTBRY1NTR1Q2RG1veHdkd2FseTlSWERFZw?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-15T20:41:19.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "5002de07e6bec990f643b708566eb83adc258aa0",
+      "title": "BGL Ligue (Luxemburg) 2024/25 Etapa 19 rezultate",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwR25lMnZLc2FPV3ZrOHd6dURsUWcwZG1Nck9QTTQxNEtRVWxLQkhoblZQR2dFSDJyYTZha2hTQkpSWkZmbVRVak85eHRPdUdsbkhv?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "ro",
+      "publishedAt": "2026-12-15T20:23:34.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "dd7702d373fa20eddc2175c611e5c5f17b8344c9",
       "title": "Luksemburg U21 – statystyki rzutów rożnych i kartek 2019 (Euro U-21): rożne na mecz, żółte kartki, strzały | All Football",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDOVpFUE1ma1FRLXFzQ1VGRHFKN2J3bGpIRlNCclBqS185SWdvbzZ2bVEtejdoV1VJR0dlX2Z3YTRmeldxVmhQbUtqaEJORnB1ck44VnF1Mnk0elR2U0V5RUZDLXk?oc=5",
@@ -3691,6 +4074,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "6c1a7a045088b0dc0c326e230d68d1bc73fb0753",
+      "title": "Luxemburgo-Kosovo | Grupos | Europeo sub-17 de la UEFA 2027",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QV2ZVdVlFT1hwR0d1eWUtbHJEUUh5QW9YSmlpWmszUFlncEpDbzZBTFgzcWZVQkp4aVNRaklnb3EzMzZFbWw3Wmk1QXhwWTFzcEFhWGExdmNSMG9Md3Zxa3RfTlRFRTJqN1lqWDdxVGJGejJRdGhoZXNVeUJoM0U?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "es.uefa.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-15T17:33:18.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "b6575aec08c6d836d7ac72d238ca1d5c1728ce36",
@@ -3925,6 +4325,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "ce4039f839f08d345a62dcba698b5419b334417c",
+      "title": "Bielorrusia-Luxemburgo | Femenino sub-19 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BNjFON19EUDRsdWQyZHluSUdSUUF2c1VOaFpMbUZ4aXJJem43Vl9wVjVDUGUwSnFBd1llb1U0T3lBdFdMMEVSVE1DcW9QZUowQU1hZEZ5eU16NlZRWkgtcUFlLXo1TXg5SFFadnlUVkFKeUNKWURMM2RESQ?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "es.uefa.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-15T16:30:41.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "8cc098517d97d4848b0112f76f0ebf13dd8cf7d5",
@@ -4791,6 +5208,23 @@
       }
     },
     {
+      "id": "6d76cdd4ff9278cff6609ebe74e04174404a98b6",
+      "title": "Luxemburgo-Kosovo | Estatísticas | UEFA Sub-17 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGNSRWxYTnk2MFd2ZmNXdDh5YTFpS0dXVW93VndQMEZpSUx1Z3JVU1FLMk11Wk9QWU0xMlMwQ2hmbjgwdmE2bENwbURNcE92c2l6RTFJSE01eC0xelRXdjh3dFhGOXBPU0NBaGdDUEtsNjlZdWFyT1d2UHVFSXVlRw?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "pt.uefa.com",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-15T09:18:30.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "85161ff39d01339bd9bf4054dc1df98cdd6cbf93",
       "title": "Luxemburgo-Kosovo | UEFA Sub-17 2027",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RcGdXT19mVnpaX3l4WmUzVW5HX0dSeUpZdTczanVVYW9paFhtc0RyaXFYd1hiaFZSUWw1QWZWZl80TE9IZTdGUEhqZUc3b0RaV2tWZ2M3eTIzUUZuNEQ2c0lJeGZ4cnd5SjZoR1VjZlBxdw?oc=5",
@@ -5427,6 +5861,23 @@
       }
     },
     {
+      "id": "260e8ada923d18a503e83b5ccfd44a7547d9ba94",
+      "title": "\"Nous serons toujours des âmes sœurs\" : Louis de Luxembourg et Scarlett-Lauren Sirgue se confient, quatre ans après la rupture de leurs fiançailles",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKRW43RFQ4WGpGeGtFRnFtSWlXQllKUE5HM2R3WFFDc3JuX09yTEN5ZTRTbk9neW5hNE5FS24xaGVINVQybEhiNmhnQ01NVTlFSFpDRTlSbjVEdnZxQnpRS095dmlPeVN0THdOWDZwWVNpUDhyZXdHT1N6Vmc?oc=5",
+      "source": "Yahoo Actualités",
+      "sourceCountry": "",
+      "sourceDomain": "fr.news.yahoo.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-14T22:15:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "7cd6c9ef8238673f425d6b475a59ff87dfe64189",
       "title": "Η PCS υποστήριξε τη συγχώνευση αμοιβαίου κεφαλαίου της Alpha Asset Management στο Λουξεμβούργο",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnItc2daSC1WZjMwaDdNUVdvV0lFdm5IVjlKcFduZ1oteVJLZlJVeEQxU1c5dHFtNmNYcHhEYzJUWVBGRnpPRFUyR1Mzd0RuMDFLdDRwcTlnZEY2YjFrd3dsYnRVZy1fOW9CSmFQcU0zekdaNGpSMWg0ZjZzYVFuOHVFMWhBX0dyMTl0VDcycFhyV296Wmw4SFdVeW9qSFlUdXgzTEdRT2tpUURGcVJsaEMwTmRqckd5NktIYjZJRHptekhSVGN2YWhn?oc=5",
@@ -5493,6 +5944,40 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "54300b5be0bdcef0820b0488697100ec50b9f6d0",
+      "title": "Hijacking exercise by the Luxembourg Police special unit at Findel #ZesummeFirIech #exercice",
+      "url": "https://www.youtube.com/watch?v=1hc7Rt-PV2E",
+      "source": "PoliceLux",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-14T21:45:39.232Z",
+      "summary": "In mid-November, a hijacking exercise was carried out at Findel, in which a hostage situation on an aeroplane was simulated.",
+      "imageUrl": "https://i.ytimg.com/vi/1hc7Rt-PV2E/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLC2tS-dTNivYAYcF2YChKFg2TS5wA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "33d2877b6e130a21b28da1945daed09c4a744ff9",
+      "title": "Люксембург 🇱🇺 — страна мечты! 😱 #Факты #Люксембург #Shorts",
+      "url": "https://www.youtube.com/watch?v=a2oxII6gp6U",
+      "source": "Factcorex",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ru",
+      "publishedAt": "2026-12-14T21:45:38.761Z",
+      "summary": "Люксембург — одна из самых необычных стран Европы! Здесь общественный транспорт полностью бесплатный, высокие ...",
+      "imageUrl": "https://i.ytimg.com/vi/a2oxII6gp6U/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhCIFcoZTAP&rs=AOn4CLCnzlc1S9fxpjClfa9Eb_FTmBmtzA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "03bad50403e9d8e758c2a3e9a15bb73761cee446",
@@ -6956,6 +7441,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "c67b7d61c063cfdde05034a9b82a32c5660f52fb",
+      "title": "Logement abordable au Luxembourg : Rapprocher les recommandations européennes et l’action nationale en faveur du logement",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRURpMEJJX1FaemUyMXFGMi1JZFI5YlAxMDQyS05NektTT2k5X2JwMWtiVllTYkdUTWt2YnFzaXJ1a1dBUVNJVlVxYTdrVTRRd0dSbXd6Y1I1SFZQcVZXWTF6cmlsRDl2elFhcnJfUkNkVzRTTVV4NF9VTFJiaFd4Yk1oZUtGbkowQ3hZbXlFY1JRMkprd3FhdS11V3JyNHZhVm1nN3RIb3kwRzlRbUZEVXJ6SHNhRF90QVM5ODQtQzZiQ19saEl3U2htT29jVlBaTmZlOWdGTFdqWDdnUklHREVtZlluTjFkbk5Od0s0d2E0a2xYaFEyRWt6UzQwYWN4X2doVmVTZ1lLaXNwLXg4OEpuLUZMX1puUndUYlFoSENaakxMdVd3MjlZUlZPVVQ5VkE?oc=5",
+      "source": "Représentation de la Commission Européenne au Luxembourg",
+      "sourceCountry": "",
+      "sourceDomain": "luxembourg.representation.ec.europa.eu",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "14973190763bab405be83514a5f60edff1cffe5f",
@@ -11616,6 +12118,23 @@
       }
     },
     {
+      "id": "d9c3455e45ee5e12dd8d16eaba68d27410848936",
+      "title": "普徠仕(盧森堡)系列基金－普徠仕美國大型價值股票基金A級別(美元) 的總覽 | 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPRlhTdUd5VTFtZVNHUmQ0V2hfeTRQWTkwUFBkcFNJYUI4UUNfYVlUeUM5ekE1ZmxoRnhyMVRva0lqbU1DSjdvM1g4bU5PZlBWeEl4akYtbktfcnpoaThQZERRbTV2Y1UtUFZfcDc1d3lkY2NnbmxjNDNBYXRwYllBV01FU2ItUFVkNGJGQVljR01aVjRyYWNZUV9oRi0zbkFRQ3NadTlXcUFxMWI4UE5wZl8zNDFPNFBGUUp3LVJfakpGSVV0ZkpNU3pFa0w0WGtvT0NLRjY3V1V6NThzNF9pcFpxVkRUQXRwNlg4Vkw4czJ5ZnRTc1lxSkJZd0ZUSnRBV2NOb3BrYUI1UGYzY0FhYVBBTHRtdVB1NDhZU05ud1FpM3ZiSFZLVzNmTTNFSUtKQ3BMdzl1TWJCbjRRdjVBN3dmbXZyU1pIa2c0cG9TVlJCWEcyclRUZG5ublpYT3J6LVdlS2ZnODBBaVBsY2RHMTBoS0stZVU2elhoUHdEclo2Z3ZzNzlId2ZLT05lWWFIRFhDQkRIQkVZclFLUVFZOGlzNk45eDNYNmtrellFbnV1R0hxZ0hlSjEtMURWZjg?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "fe1c9e4065475ba9e4dd6b44123e266a37dce383",
       "title": "Bettembourg vs FC Victoria Rosport का नतीजा (1-2) – लक्ज़मबर्ग नेशनल डिवीज़न: लाइनअप और आंकड़े | All Football",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sek1zXzY2T29iaFVpalpPMXg3S2lLY05kNmFjVjZnc01IT3FjSlVqZEg3STRnX1YxbDdmNmcxUG5WMkZzSTF4WUlmdHRHM0gwWTlV?oc=5",
@@ -12132,6 +12651,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "634f40fd84458c94496ba5c67ae3f417c134a71c",
+      "title": "O País Mais Rico da Europa Que Está Virando Português",
+      "url": "https://www.youtube.com/watch?v=gx9WNEUB_20",
+      "source": "Ponto no Mapa",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-10T21:45:39.232Z",
+      "summary": "No censo de 2021 de Luxemburgo — o país mais rico da Europa —, o português apareceu à frente até do francês como língua ...",
+      "imageUrl": "https://i.ytimg.com/vi/gx9WNEUB_20/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLAKyOXMAC_ttRGHn4fd7-0ES9OLmA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "ecea2b2aff4d34efa9fec669a5800987c95b013c",
@@ -14527,6 +15063,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "1e55637fa7e7860a445cab7048548dcd57f9538e",
+      "title": "65% of kids in Luxembourg start school without the language",
+      "url": "https://www.youtube.com/watch?v=LK9pHgUfZKU",
+      "source": "SMALL POND, BIG FISH.",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-09T21:45:38.308Z",
+      "summary": "\"Over 65% of children, when they start school, have never heard the language of instruction, which is Luxembourgish.\" Tahereh ...",
+      "imageUrl": "https://i.ytimg.com/vi/LK9pHgUfZKU/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIFgoPjAP&rs=AOn4CLCq3-fTPiGVnSNFpmFSwXxHX0W5Og",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "d08825997292f2abad6f4a75cf1fa369f285e66b",
@@ -20371,6 +20924,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "421734e31bd610a25522b06143cfc5393a688872",
+      "title": "【画像】中国とルクセンブルクの金融分野での協力が前進、ユーロおよび元建て債券が現地で上場",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TLTQyRERLYXd4NGxtSGlSRC1TWVBHNjFEci0wR1Z5Z2tocGVKUk5oVzBqYjJRdS1yVndMYVRGZ3JwRjk3a1gzM3pXV3RVc2FJVFBkcmh3SkktbUJoR3d5bzBGbVpNQ2F0ODFLVHFPM3BybWl2RU9zbmRua2k?oc=5",
+      "source": "ライブドアニュース",
+      "sourceCountry": "",
+      "sourceDomain": "news.livedoor.com",
+      "type": "article",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T09:20:01.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "73767b7ea6ed2851e745df2c8a5e2c461bc37df8",
@@ -41690,6 +42260,24 @@
       }
     },
     {
+      "id": "a848e6463c26d13a46b4e9a8419e62ca0a9bc2a5",
+      "title": "Brussels to Luxembourg 🇧🇪🇱🇺 | FlixBus Travel, FREE Public Transport | Luxembourg Travel Vlog",
+      "url": "https://www.youtube.com/watch?v=p8GgS4Xp8yY",
+      "source": "Sabrina's Lenscape",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-02T21:45:39.005Z",
+      "summary": "Join us on an exciting European day trip from Brussels, Belgium to Luxembourg by FlixBus! In this travel vlog, we take ...",
+      "imageUrl": "https://i.ytimg.com/vi/p8GgS4Xp8yY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCf3GlDdm8LWXtbJCNEknW2NXErug",
+      "topics": [
+        "eu",
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
       "id": "76db76b6bb39b66705419497bab0e5de6d83a269",
       "title": "(video flipatic): Van Stayen naar het Groothertogdom: Truiense architect Tom (53) bouwt al een kwarteeuw in Luxemburg",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYXplUGdMMVMwX2ZxYlIzX2c4M2NkRDlreG5uRGw1UTNCOXFqMGlvS29HUVRjZS1JVnlNakViM2JiUTltMjFiNXo5ZE95TFBwV21fVnp5NFZkSWdLQTZYUEgxMy05RTJpTl83YWpzeHUzTDVCZ3Q5RXhEUDRjZm9lZlNIaFR5d21wSU1CSjg3Q1pyR0otTTZIaHg0TFRJWGY0LWVQXzBxMDhJeDdlYkdZaDBJSmhjU0d1SmIzMDJXWERpZEl4T1VxTi12MW43MGwteFY3OExWR3cyZ3hybVpkNVhEZ0thV1VHcUlBY0F2NA?oc=5",
@@ -44318,6 +44906,23 @@
       }
     },
     {
+      "id": "de4cbd6cca545f65fdb97a43c0bdbb84ca945c59",
+      "title": "外交部通告各方，卢森堡副首相带着账本飞郑州，欧盟的“去风险”喊了个寂寞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10Ni13ZFh3WVdxVjcwbTB2UEFOZi01OFVWUWpJdGxXZ21fcVZ4d1pKTnZKVENjYjVSS0sxenFSX2pGYzFYRFpSZUM3UW9fSGl6al9lZm53?oc=5",
+      "source": "QQ News",
+      "sourceCountry": "",
+      "sourceDomain": "news.qq.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "b28b65690857f160b6295a8653d30d6bc4cdedf6",
       "title": "लक्ज़मबर्ग के उप-प्रधानमंत्री ने की भारत की कार्यक्षमता की जमकर तारीफ",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3dWZjdQaXRjLUZCcXF0VUF4Z0xMREluTUZfeTRCTXJ4bHBiV0oyNGpPbkd3UXFsTUk2TE5kX2lkQ3pzZEZoOFZMU05JQXdQLTE0Wk50b0RVaXB1Y1RQMHhULUFLc0VFQnFxNmttZnZlQkZtbTNYWUVka0FtWDFRcWpxMnZ0RndHZk8tZklKeWVtRWcyLVl0ZldKcGNRbmdZaDFv?oc=5",
@@ -44750,6 +45355,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "aab37539d5639a12a9ce47dba801ef91badb75ca",
+      "title": "Musikszene trauert: Bekannt aus „The Voice of Germany“: Sänger Isaac Roosevelt ist tot",
+      "url": "https://www.volksfreund.de/region/kultur/bekannt-aus-the-voice-isaac-roosevelt-ist-tot-v1_aid-159235585",
+      "source": "Trierischer Volksfreund – Luxemburg",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-02T06:19:00.000Z",
+      "summary": "Wie seine ehemalige Band mitteilt, starb der Sänger der luxemburgischen Formation Funky P kürzlich.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/0/2/8/1/8/5/3/tok_96b6949224bf86c988fff5e8ef4cf111/w950_h950_x1796_y1197_gr33uph8q_gr33uph8q.1-97c3ee37ec887269.jpg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "19e8bc27ff456bc2139dec8adede5d03c30896f0",
@@ -48242,6 +48864,23 @@
       }
     },
     {
+      "id": "693649ccdfcb72bb8c056cbfe21754d8304b1d5a",
+      "title": "Vorschau: Luxemburg • Kleines Land, große Vielfalt",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44bkNrQWlqTW1xVWRfSlZLNllNZS0xVWRBeFZsRzl5ODhQc2lWVVdiM3g1UERXMTItdEJJTlluNHptSGNORVFsMm0wSi1UOF9wMU10WXFNWGFFX0F1ZWhLNTJfZ0NGbVdSUWxobFJzR01pdw?oc=5",
+      "source": "ARD Mediathek",
+      "sourceCountry": "",
+      "sourceDomain": "ardmediathek.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "05db4fff0064b58185bd220e4a82e7053eadbd45",
       "title": "لوكسمبورغ.. تركيا و8 دول توقع اتفاقية تأسيس بنك للدفاع والأمن",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mQ1pIUTVXYXBCOURadF8yZC1VSE1YMlRmSWZlXzE1N2FmQ09wTnBlR3pwdzFwTm9PZ2FVZnFWc29iSUhtMGFQQTdYRVR1UExfbzB3?oc=5",
@@ -49598,1207 +50237,6 @@
         }
       },
       "sourceDomain": "aa.com.tr"
-    },
-    {
-      "id": "4f0ce942ae6c61f9185972c690170f0e171cec51",
-      "title": "Türkiye'den Lüksemburg'da savunma finansmanı ve mali işbirliği için iki imza",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUdJaTVLRkYtVlpqYllsNnUyUzlLZ213XzNOQUEtNERRZjZSVTFWczBoLUk5RUZuQlcwS3N2TDFJQVJIS2NrZHZtdmplM1RQWWliRlJMRUo3LURWWFJ0VUZINmpkRE1sMUI5SEZObXVJdzNzTm1EYXZ2a2h4ZGFja0JvSk9QallkNFF1V2hOWTBCdHRkWHcwS0toZWtGa3BhR0Y0RUpydHF6bU0zYzliY1ppY1hraFdLV2s0TkJaeG1YcWM?oc=5",
-      "source": "TRT Haber",
-      "sourceCountry": "",
-      "sourceDomain": "trthaber.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-11-30T21:15:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Zwou Ënnerschrëfte vun der Tierkei fir Verteidegungsfinanzéierung a finanziell Zesummenaarbecht zu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Zwei Unterschriften aus der Türkei für Verteidigungsfinanzierung und finanzielle Zusammenarbeit in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Two signatures from Türkiye for defense financing and financial cooperation in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Deux signatures de la Turquie pour le financement de la défense et la coopération financière au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7a4d23fa94eea4b9d42205455c7c80f4f8d5d643",
-      "title": "Culinary Napoli Team, medaglia d’argento alla Coppa del Mondo di Cucina 2026 in Lussemburgo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1ozRE1OQVUwbnlOV2duRlNFNmdsQWtQSXdJcTY4MVM4NDVWVkt4aTVEQUtRMXBwb09kd1E0LWtMdW02c0szekhPejZGWnowbkR4UHExUFRHTzAwaVJqYWpTTmhGclVIQVVTQUM5UE8yWURINTJHVDdBUTd3Vl9FWnRjM0pGRzV2NDUyckwwdy1MTEtNeFFsOThIX2ltbHM0SS1SUXQ1S21NNWZjM05PaUtEdVJVZ3cxdEpKTS14OVBxSzZFWDZIbVdsemRHSWVzWU9NbUVR?oc=5",
-      "source": "il Gazzettino vesuviano",
-      "sourceCountry": "",
-      "sourceDomain": "ilgazzettinovesuviano.com",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-11-30T20:53:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Culinary Neapel Team, Sëlwermedail op der Culinary World Cup 2026 zu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Culinary Napoli Team, Silbermedaille bei der Culinary World Cup 2026 in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Culinary Napoli Team, silver medal at the 2026 Culinary World Cup in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Culinary Napoli Team, médaille d'argent à la Coupe du Monde Culinaire 2026 au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b18368b8ccc5aa19c3ab14164d2b4d4d33073499",
-      "title": "Enseignant tenté par la Suisse ou le Luxembourg : disponibilité, refus, démission, que décider avant la rentrée 2027",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSTR5V00zVmJKOHZjOGNCZlJFYmkyQV82b2VtdzlaNVJlVmNDVjgzSkhrWVBwOFJNT2txcE9TTUNjaVBfRGluNE9jR3pldHVTX3RpcUxUZ1NZbUpqeUVfMVZDZDlCMHloWmZmT1BBbHJ1cU4zLWZXNnhYNXpqY3BWMGRVMlRESUctdzRVWllXZ21RNVY1UGhBSF9BUXRJYlI5MXpnSnRod2YycFY3ZC1n?oc=5",
-      "source": "Hassan KOHEN",
-      "sourceCountry": "",
-      "sourceDomain": "kohenavocats.com",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-30T19:42:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Enseignant versicht vun der Schwäiz oder Lëtzebuerg: Disponibilitéit, Refus, Demissioun, wat fir de Start vum Schouljoer 2027 ze entscheeden",
-          "summary": ""
-        },
-        "en": {
-          "title": "Teacher tempted by Switzerland or Luxembourg: availability, refusal, resignation, what to decide before the start of the 2027 school year",
-          "summary": ""
-        },
-        "de": {
-          "title": "Lehrer werden von der Schweiz oder Luxemburg in Versuchung geführt: Verfügbarkeit, Ablehnung, Rücktritt, was vor Beginn des Schuljahres 2027 zu entscheiden ist",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a70624353e74f36bcc3d9bb67971071f85ea5d3f",
-      "title": "Alexandru Nazare cere o piață de capital diversificată: cum ajută parteneriatul cu Luxemburgul?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlY0YzVMbkRqZXZaZjJGVk5rNHpUQ040QkZ3cFZDQmVNZ3ZxbWlfcWR1VzY3em8yclhxQ3c5TWpLYUVmTzZSc1RYX1dDb25pakNWa0NDcHcyamtNZVRzcDF1aGMyMG9MZ3lodERqZEJuZXN6dWtQNjE4TVNjZ1RmMmxpd3lfTTd5YlYydnZUblFkdzBEbVNsUDMtZw?oc=5",
-      "source": "Newsweek România",
-      "sourceCountry": "",
-      "sourceDomain": "newsweek.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T19:23:35.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Alexandru Nazare fordert einen diversifizierten Kapitalmarkt: Wie hilft die Partnerschaft mit Luxemburg?",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Den Alexandru Nazare fuerdert en diversifizéierte Kapitalmaart: Wéi hëlleft d'Partnerschaft mat Lëtzebuerg?",
-          "summary": ""
-        },
-        "en": {
-          "title": "Alexandru Nazare calls for a diversified capital market: how does the partnership with Luxembourg help?",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Alexandru Nazare plaide pour un marché des capitaux diversifié : en quoi le partenariat avec le Luxembourg peut-il aider ?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "904f5f72cab39c90373a664c9244c18cabb7ecc2",
-      "title": "Ministrul Finanțelor, Nazare, anunț de la lansarea unei noi bănci: Cooperarea cu Luxemburgul poate contribui…",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOU1BNa3VVZVVhX01LMnZJbVdIM3c0WFpBSC1JZ0pIbTcyalVQWkJZUl9Cb1B6T3NEanJuZFFMc3VKNHVocDFoWXp0TXg5ZlNWUlRyX0NhYmtQWk9RVFZPd29xcGNvVTVfRHRVcHZUSkpxWTBsd29YNGtBRmtWODdWMmdoM3o4dndha1pnMW1feDQ1OFBzQzJ4a1lDU19KWmRnV2tmVHN1SnhBZWNMcE9VcXR4SEl3Q2NFTkU4T3JueUl0Q2VYQmZoRS1oYzBRQlh6dGdjXzBWbEl1TThCV1pfYWlsUGhvYUJrNHgwNTlNUEFYQ2NURHRLMGlJN3c1SG1zTi12N2JsWGlmQ3dmQkk0dEpWWXNLRG1LbGRJS0NCdWM2MEE4dGdZZVBUeno1Um1l0gG2AkFVX3lxTFBIcG9iX0hJd1VsOW5KX3hpZkk2a3Q4UmRQV0Y0QW1tSGxWZmV3UTRKQXRHOW90bmlmeGQ5YllDNnpaZ1UxWGdCSHhtMDhfMWlBLUF2UU03QWo4a25nOTJrNnVMZDVwcXJXenFCbGdsLTc3WmFoU2Nyc0JTb0pKWjFiWGlBeVhUM3BJRUNnejFtRzkwdHU4ZXVPUnIzeDA3ZXRnb21OVUhPNzU3b1lNdWFNTkhjWHRCckJEVFRfMmRRb24xckxtY1ozYzZHUHVTbTRlMkloS2FPdjlQVlVYMGVuZWpmdWpuR3BaWHpKYm9BdFRmQ1dMWWdOVEhZWm9TYkRraGxtSC1PSy1WUHhtNEt0YjUtSW9QNXQzSFVLNjZqdmV6S0M3a2tQWDZmbHhRSjViLWZmYkE?oc=5",
-      "source": "Economica.net",
-      "sourceCountry": "",
-      "sourceDomain": "economica.net",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T19:16:47.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Finanzminister Nazare, Ankündigung zur Gründung einer neuen Bank: Zusammenarbeit mit Luxemburg kann dazu beitragen...",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Finanzminister Nazare, Ukënnegung vum Start vun enger neier Bank: Zesummenaarbecht mat Lëtzebuerg kann dozou bäidroen...",
-          "summary": ""
-        },
-        "en": {
-          "title": "Minister of Finance, Nazare, announcement from the launch of a new bank: Cooperation with Luxembourg can contribute...",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Ministre des Finances, Nazaré, annonce du lancement d'une nouvelle banque : La coopération avec le Luxembourg peut contribuer...",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a58d2154dec18c7ccd8106e5bcf8994923d9c772",
-      "title": "Εννέα χώρες με Ελλάδα, Τουρκία και Ουκρανία υπέγραψαν στο Λουξεμβούργο ιδρυτική συμφωνία για τράπεζα άμυνας",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd05LNlVIUHRkT2JmRlgxTWNTLVNzLXVrTWJRTGx1WWhlZkhRUE1HT2F4Z1dOek5peHJZOGRpaDg0Q0s4NHZRZXZ6T2N1SFdoX1g5ZGQyZDlBQzRGTV9acUgwWkgyRVVMR3ROV0FWbWE4SUxKTmktTDZ0cEt4VkJBQVNmQ0Jtc2M0clZ2OVFHZUlYVnNwbmhMeU1Ja19oWjB4eHZVXzlBa0FqcXJjYW1nb1hMZG1hMUVHVER1RTQ4YTBCNXdFSk9Ybk1EZFE3OTBTTTg2bDkxT0poVEZU?oc=5",
-      "source": "Cyprus Inform",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-30T19:07:35.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Néng Länner dorënner Griicheland, Tierkei an der Ukraine hunn e Fundamentaccord fir eng Verteidegungsbank zu Lëtzebuerg ënnerschriwwen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Neun Länder, darunter Griechenland, die Türkei und die Ukraine, unterzeichneten einen Gründungsvertrag für eine Verteidigungsbank in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Nine countries including Greece, Turkey and Ukraine signed a foundation agreement for a defense bank in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Neuf pays, dont la Grèce, la Turquie et l'Ukraine, ont signé un accord de création d'une banque de défense au Luxembourg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "kiprinform.com"
-    },
-    {
-      "id": "f7f1bbbc6867b2d00d5d9c36c725705593a31018",
-      "title": "Alexandru Nazare, discuții cu Gilles Roth, ministrul Finanţelor din Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQktURVVKd2hvdUFSNnByNXNLbE9qaHV3Y1NLVXNGZ0kyNHBqZFQyRGlPS2RDeXBuMVFLd1ExMERSODJUVnY0TXhKbklTUHRBbFpNYzI0N1BlM0k0eU9tOWx2NlNQMXFRZ3pMOGdDZklqcEYxaEJGZzRGalFJQVNfMjVuVlBzU3h2NlJRbUFmVExrX3NpMkNtX1Z5LVFYbEdURTc2SDdqeTNINXloMnE1anBKT2xIZzN2c05fMUhBSnVLWmRpQTFXYmdlT2g1Vkt0SmxGQVZhTEIwNi1EMU9DR1NtVUhLZl9CbWZXdk1JZ21jUVpmQ1VfSlJqWHJKTEFwbWE1WjVSa0pNc0hVZlR4T1U2bUtwc3NETnZYOE1JRDRQWTgxUUt5UHJGbDVVVkNRLVFhemN2STJMU3ZVMkdQa2swcFBEd2dzUjRud2dnakNjeERwZFBVRmllWktBZw?oc=5",
-      "source": "Stiripesurse",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T19:00:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Alexandru Nazare, Gespräche mit Gilles Roth, Finanzminister aus Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Alexandru Nazare, Gespréicher mam Gilles Roth, Lëtzebuerger Finanzminister",
-          "summary": ""
-        },
-        "en": {
-          "title": "Alexandru Nazare, discussions with Gilles Roth, Minister of Finance from Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Alexandru Nazare, entretiens avec Gilles Roth, ministre des Finances du Luxembourg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "stiripesurse.ro"
-    },
-    {
-      "id": "2849fb9b77bf3069b9f43f63277ec9fd66386948",
-      "title": "Bolt Launches Luxembourg Pilot With 5 Autonomous Arcfox Electric SUVs",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNME1DelVlR3dLb3k2b3c0U2o1M2dtTG5SYTliRHJnQ0NtcEU1YjFZd0tmRER2eUJOTGhJZktoTDhkRzM1MzhGY2tGNVdXUkl3SGNoSlEtN0p1M2xiWEF1N2p1MmNhUnN2WDl6dUJoWWFNVWdrWEZBcHlJR0l0aGozMGVzRHRRVW95bHNBTzlwcW50ZElYSWdocw?oc=5",
-      "source": "Retail News Asia",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-30T18:51:36.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Bolt lancéiert de Lëtzebuerger Pilot mat 5 Autonomen Arcfox Elektresch SUVs",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bolt startet Luxemburger Pilotprojekt mit 5 autonomen Arcfox-Elektro-SUVs",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Bolt lance un projet pilote luxembourgeois avec 5 SUV électriques autonomes Arcfox",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "retailnews.asia"
-    },
-    {
-      "id": "bcd5a86ab6fbb0fab2728e610327091fc91ec6fa",
-      "title": "Τράπεζα Άμυνας, Ασφάλειας και Ανθεκτικότητας: Ελλάδα και Τουρκία ανάμεσα στα εννέα ιδρυτικά μέλη – Υπογραφή στο Λουξεμβούργο",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVAwUHE3ejlGamp2cWpEYzJlalhfZlFQVkhOLVVIX3dNOW1COVBuVWlQN015OVI1TGl2RjJFZXlsbkRabDNZOERBbVJyaEg3WW4yMUlfc2t2VW5QRWJNc05LVnJIT1JrV3ppZDNwTFZhdmdmaVN6UU5HRW04WlBpbkFDRmY3NzNUN2hsa3N6bV8welBKSnBVMlMwRUVVdTNPcGxTUFFqY2RQc2tMcjNEMGZLelo?oc=5",
-      "source": "Nemesis HD",
-      "sourceCountry": "",
-      "sourceDomain": "nemesishd.gr",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-30T18:20:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Defense, Security and Resilience Bank: Griicheland an Tierkei ënnert néng Grënnungsmemberen - Ënnerschriwwen zu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bank für Verteidigung, Sicherheit und Resilienz: Griechenland und die Türkei gehören zu den neun Gründungsmitgliedern – Unterzeichnet in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Defense, Security and Resilience Bank: Greece and Turkey among nine founding members – Signed in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Banque de défense, de sécurité et de résilience : la Grèce et la Turquie parmi les neuf membres fondateurs – Signé au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "23f5be759a5c39d8ca0b5a506c149b2e71ce126c",
-      "title": "إسرائيل تواصل قتل المزيد من الفلسطينيين في غزة وألمانيا ولوكسمبورغ تدينان الاعتداء على صحافيين في الضفة",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kX0FWeEpDd2NwNVVpXzFCZS1OeXZaTmpya0pDUzQ0eFpxV2xSbk84UEV4emdzQmxlZk0xYUdSMU1xaDZDTk1TLQ?oc=5",
-      "source": "جريدة الأنباء الكويتية",
-      "sourceCountry": "",
-      "sourceDomain": "alanba.com.kw",
-      "type": "article",
-      "lang": "ar",
-      "publishedAt": "2026-11-30T18:12:13.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Israel mécht weider Palästinenser a Gaza ëmbréngen, an Däitschland a Lëtzebuerg veruerteelen d'Attentater op Journalisten op der Westbank.",
-          "summary": ""
-        },
-        "de": {
-          "title": "Israel tötet weiterhin mehr Palästinenser in Gaza und Deutschland und Luxemburg verurteilen die Angriffe auf Journalisten im Westjordanland.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Israel continues to kill more Palestinians in Gaza, and Germany and Luxembourg condemn the attacks on journalists in the West Bank.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Israël continue de tuer davantage de Palestiniens à Gaza, et l'Allemagne et le Luxembourg condamnent les attaques contre les journalistes en Cisjordanie.",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3a470f069af0b2bf32d2d68c040d6d80f28ac535",
-      "title": "Albania becomes a founding member of Defence, Security and Resilience Bank as Hoxha signs charter in Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNem93UE9LdFRnQkZ4QUJwRTJpNmpfeS04dHp2aUkxbEZzRXNkVl9lYzZ3QTRKYlJhUy10N1NDbm5ZUUFPcEpGa0dGYTJ6ZnV1dVFnNGJMTUNPYXRqSUVPb1Y4YUpCT1NHUDFZVUxxd3FNMmkwTDJ1NUhCWjFKNV9XZ2RDSmxuSno1bS0wbnlPS0tpeTc2RVZEZUN1NmM4eE5Za3RpNzBOeUs2aEtfMFowa09PTVpHNi1qbUtjQnYzejFWeFJ0QXVqclRxNVdIY1U?oc=5",
-      "source": "Euronews Albania",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-30T17:35:15.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance",
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Albanien gëtt Grënnungsmember vun der Defence, Security and Resilience Bank wéi Hoxha d'Charta zu Lëtzebuerg ënnerschreift",
-          "summary": ""
-        },
-        "de": {
-          "title": "Albanien wird Gründungsmitglied der Defence, Security and Resilience Bank, als Hoxha in Luxemburg die Charta unterzeichnet",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'Albanie devient membre fondateur de la Banque de défense, de sécurité et de résilience alors que Hoxha signe une charte au Luxembourg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "euronews.al"
-    },
-    {
-      "id": "44f60e7635bd69ee258f2fdea8c391cc765cee91",
-      "title": "Ministrul Nazare, aflat la Luxemburg: Am prezentat programul „Diaspora Investește Acasă”, parte din pachetul de relansare economică a României",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSUJoV0hfSGZoOWl4ZWg0ai1OT2h0ajk3RC1KN21aaW1MTnllNnJBQzFVOVRqQjVsa0pvUGV4ZE03ci1td0l6Ql91dEFHUnltLUtCYzFqYk5DTDAtc2hrTlFDTFNBdDladXVIOGNKOGFxNm1wY3V1UFR1ZFNEZXpxYklSRFVMc2lIa3l5dUVfQ0pUaFZlSEdQbW9ISFJnaTBfVUNtVXozTWNpaXpWYUpldW5RZFFOUjUxM25IbmFkTDhfamNXS05zU0JMSHgyN3RSNWJGOFhwWGcweXZacVp2MkxXdW9MZHhnbWgxSkZOZ3FwUmNLNENFZlBWalM0U19PSDR1ZVh3RnZXTjN0bVRZWlFUc2RXVnREaFlOSkNoc19IdzNGNGNMRmdwci1pLXc0Sms1WTVxZk5Qc2FEeVRlS01TWUVsTEZp?oc=5",
-      "source": "G4Media",
-      "sourceCountry": "",
-      "sourceDomain": "g4media.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T17:29:50.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy",
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Minister Nazare in Luxemburg: Ich habe das Programm „Diaspora Invest Home“ vorgestellt, das Teil des Konjunkturpakets Rumäniens ist",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Minister Nazare, zu Lëtzebuerg: Ech hunn de Programm \"Diaspora Invest Home\" presentéiert, Deel vum Rumänien sengem wirtschaftlechen Erhuelungspaket",
-          "summary": ""
-        },
-        "en": {
-          "title": "Minister Nazare, in Luxembourg: I presented the \"Diaspora Invest Home\" program, part of Romania's economic recovery package",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Ministre Nazaré, au Luxembourg: j'ai présenté le programme \"Diaspora Invest Home\", qui fait partie du plan de relance économique de la Roumanie",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9765b418e3dbe2849e47f547b824cf28d52a5a32",
-      "title": "Poliția germană a închis târgurile de Crăciun dintr-un oraș aflat în apropierea graniței cu Luxemburg,…",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDJ1TTEtRUt4akxOVkJrajJxYnlkdmlZazJQckZMb3JJVEtBbG1ialNKR0h2SFdqVFVBSE9ZWTRuMXZqa0ltWFpCelhUVUszYXlpSGc4cFoxRnZtZVNsYkJXcGlOR19xTEZfM0dXc2tQZF80aEc3cklyREFkb28yWVQtWmZjWjRyNTl0OEJmTDBEZVhIeERkSUpNaEwtZ9IBowFBVV95cUxNS2N2ZV9JOElUZEp2eXVqcmtWN1Q3bnQzRnF0di1RSjRpVlFKVDVMOWxrWW54RElxTzM2cFZmYWdQOF9meEZiLVlkS19KX3M5WjRVbWljWmpCNGVDczdyLWNGcVVVd2RyY1JMUjNQNVdLM3lEWjIyUDlIZ0MtM3RrRTVHdWtVZjRUREs1bzktZFBETGtUejB5UHZpaXhTQ2JNTnZz?oc=5",
-      "source": "Gândul",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T17:14:39.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Die deutsche Polizei schloss Weihnachtsmärkte in einer Stadt nahe der Grenze zu Luxemburg,…",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Déi däitsch Police huet Chrëschtmäert an enger Stad bei der Grenz zu Lëtzebuerg zougemaach,…",
-          "summary": ""
-        },
-        "en": {
-          "title": "German police closed Christmas markets in a town near the border with Luxembourg,…",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La police allemande a fermé les marchés de Noël dans une ville proche de la frontière luxembourgeoise,…",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "gandul.ro"
-    },
-    {
-      "id": "8bda90c7f83e7515a3699b177a5946ae04abf388",
-      "title": "Dîner au sommet chez Gérard Larcher : sous les dorures du Petit Luxembourg, résidence du président du Sénat depuis 1825, un rendez-vous décisif s’annonce pour la présidentielle 2027",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOc0YzWlhzZjE0bWhNa0ctdjRHWFBWaEpsOThvZjZOaVZrQXVCdWpINVN3MjBUdzNNdUEzc1R1c2lMTURBeWk3a2ZfUGdwX3dKY0M1VF9kUnpiVzU1SkpZbGxPZm1WYWRobG1XcG00THJ2LXhrT09OeHIzcGZOLXFYNjdnRnlFa29RTTVUcWVuem43V242YXdDOXctSkJnaUw2ajNDR3lCeElVbGhvaWZwZHlXdDJWWnVudFBHN0VfS0pyZmVYRXZUUWd4S1A1YVhtV29mUVg5TUJ3dnp5bG53WnMtNDN5QjUxM0VTZGw3alk4WnVWOXlBbWtTMjhYYVJhb3JTTW5NTmliOEZMSFdnNjZoQnNxT2ZjSFkwZjRUQlk0OWgyN0gtcWdvb3Rma0VURXJOZWxQbUVBVkN5?oc=5",
-      "source": "Gala",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-30T17:07:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "politics"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Owesiessen um Sommet um Gérard Larcher: ënner dem vergëlltene Petit Luxembourg, Residenz vum Senatpresident zënter 1825, erwaart eng entscheedend Reunioun fir d'Presidentschaftswahlen 2027.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Dinner at the summit at Gérard Larcher: under the gilded Petit Luxembourg, residence of the President of the Senate since 1825, a decisive meeting awaits for the 2027 presidential election",
-          "summary": ""
-        },
-        "de": {
-          "title": "Abendessen beim Gipfel bei Gérard Larcher: Unter dem vergoldeten Petit Luxembourg, seit 1825 Sitz des Präsidenten des Senats, erwartet Sie ein entscheidendes Treffen für die Präsidentschaftswahl 2027",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "gala.fr"
-    },
-    {
-      "id": "0a91285df1bf3dfc68b9b597646133367b434d6c",
-      "title": "هجوم على صحفيين بالضفة الغربية يشعل غضب ألمانيا ولوكسمبورغ",
-      "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxPVThsdXZ5eFZyMERtOEFiN0xFZnRqOF9ZYk1yMm54QUNmRU1CdDRBbF9RR3dyd2xCOFRQZFh2VXkwTzZLMm1HM2M5dkNRNzNvaWJnYzdpY1JiX2lWd2thdlN2RUdHTXh6YlNoTGJvOVNrMnBtWGtyVE9lUmdSbkp2eHpST1A1bF9ZNkFQZy12NUszN2Frc1NiczZmMHkwWDJjeVpKT2ZjVW43U21MeHNzWmpMS09YbjhiWUhCalhTZlBSZ0d3TlZTNG4yZEhnYTFESU96N0dGSjJoRlV6TEo3V0dWSkVXMUJGMlpHYk8yZHcwOEVoMW1iTEpnOUp2TFo4OHpnclNuc2RBOC1FTXNWNDJKZGVuSHhyWWl0X285X0VvMlVjUGc4NXhydGtsak9RRWtERTN6a3ZfOTdJNVFaY3NJQmZCV2hwM3hrZmc3eWdjTXNtcDRlWndFLVRxZmJwM0RxYXlqZElMSzJmY1RQcGhncV83WjVLcl95NVo0ZFgyNWZlSGxGX3pDMHRqZlpPd3pid2xVLXpLRDhBaEttUXMyNW1zZTFKOUxIN2hNY01PRlF2Z3lWUEM2UHY3LXFzN0N0M3JDUkVpRkJ6SE51dXFGSVpoUjZvcTd6TnBFSWpsaWV5dEJHbTBidzhvN2NyY2hiR0FXSGRwNTRjSk40Rko4c3daSlhFTXBOalBSSWhITUtUa1llSkdEZlVZSFpF0gGmBEFVX3lxTFBpam0zaHNKaWdoX2tiaUVRMWZ3dkJMelZTUmJSRGhjektHS3NZdXd1Vmh0S2JKc3ZjanVEY0RtNl84Q1FhbXJyV2NjbE15OTd1RXRCNDVBRHkweGloSDZyUDZJMVJtS1BnY2VfTzRVb08zbTZYQlFkcXVsb0w1WVBTWU5MdExFZXZ3cEx4SlE4WklFWlBVY0N1SGpraUFzVVJvNG12ZGN2ZERfTENzdU5YY2gxMkNvckp1N1VsWjRwS3pFNWpZYkNiQ0NqT1RvQWFvTGVrZ29PMzVud1M1UUxobHR3aDR3c3p5SXQxX0pnanBkLU5aYmw4Z0dYZGpITDlybk1fWDExdzdyazNVYTZDQU5MUnYtQVczX3Y3NW1rLTJYcFJxOHF0RXRlOUE0ZTBEV3paZTMxWnFoQkxNdGI3QWF2SzhzNmRMcG5KSjJNa1dPWHRfUlFhUm5sZDBJZ09CVndndXFzRjZQVzJ5QWM5YWg0Z3NNLXhrSHUwU2hiMWhMZExYd1NpZGVJbG1pY0tQOEc1ZFJFZzU2ZEMwUkVwUkFnOXBjcTBxZmJ4WEtXd3hId0xyeXFXcHVQSFNFeUZ2UTNqemlFcWVvSmRrQ0JjRkpYT2M1WnNxRFVEZmRQVXJza1dsZE43MDg2MjVpMGhrOUsySWh1VnlGZ0ltQ0Rsb2RfS3pQRHQ5dzM2Tnk0aTFJTVNVVXN2NGJpOThaekVpWl9maXc?oc=5",
-      "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
-      "sourceCountry": "",
-      "sourceDomain": "almashhad.com",
-      "type": "article",
-      "lang": "ar",
-      "publishedAt": "2026-11-30T16:54:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Eng Attack op Journalisten op der Westbank entzündegt d'Roserei vun Däitschland a Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ein Angriff auf Journalisten im Westjordanland entfacht die Wut Deutschlands und Luxemburgs",
-          "summary": ""
-        },
-        "en": {
-          "title": "An attack on journalists in the West Bank ignites the anger of Germany and Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Une attaque contre des journalistes en Cisjordanie déclenche la colère de l’Allemagne et du Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9b9626413a8f55886a5303b628423caccf872ab3",
-      "title": "Giudice del Lussemburgo rinvia all'1 febbraio udienza Lmdv-Basilico",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUUNRNG1VQlhKR1hKMUlJd1FfMGo4MGhfZXUyTEtHMFZDZnA5Y3FfUFNIMzJzX21GZWhCd2ZrbERoYnlSZVpqVmVMdGRPQkh3LThwaktEanpLRWNOSU5pX2FCaWpmTnRPZE9wT1BPMlFMa1A4ZTRPYjc0Qk52MWJucGtrazctVlRxNzNNczVuWjlBcnNfZEd5cTR3dW54R01iQk8wOG1icFhBaW5wWWpNNzBuRENKWWVTLURLU1EyQkxrWDY2NGlfOWZFNXFmT04wYWNiY0pMSU12b0s1dzlnT0xQWWY3NXZvajc3aklBTV9DS0XSAfgBQVVfeXFMT1h5WjltUjhsQTBycTVGRG1xSTVXblZJVUFPTWJIVjdjM0NQQ1gzMkdBQlRGT0NyeVVnYXh4blNNNHBWT0d2bTVrc1RpNFhzX2tsdEFwbVF3Z1ZxOFZhLTlzbnh4c2VEVkdFR0dvVHR0OUtFVDN4Q05FVVgzR09QSGsxTFM5cHgtcVZrVFFhb1JrZDRtaGtFbHppZEE1dUhPVjZFZ083YmFhZkt2SU0wYnk5OUNBU1dQdGQ5c0s1UU1RaTBVS3JsZjJLZVVaUEhnUHlLdS1VM1YxMW91X19MRER1QktKU1d5S2NLSVA1UHhiaXNVREw2UnY?oc=5",
-      "source": "ANSA",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-11-30T16:50:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburger Richter verschiebt Lmdv-Basilico-Anhörung auf den 1. Februar",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Lëtzebuerger Riichter stellt d'Lmdv-Basilico-Héieren op den 1. Februar op",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg judge postpones Lmdv-Basilico hearing to February 1st",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le juge luxembourgeois reporte l'audience Lmdv-Basilico au 1er février",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "ansa.it"
-    },
-    {
-      "id": "20b01585eaffa002a1e7ecf85f78d23f52bab1d0",
-      "title": "România caută noi surse de finanțare pentru apărare. Ce prevede acordul semnat la Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0ZvQ05nYWVmbnVQVFJUWkh5WWlxZ3hHYWJmRmZHeWtzblNhZlNHMERYRUphX01MN1pva1FnVU9oX1Vyam1DdHNTWFNhZWpiWDdVNXFQUlhERG5EcFVKOFBFUWJGQ2tWNW9MQ25OQ2ZhSFZFMUFreDhpa2dHQWhqWnI1RlpuNVFlcUl0TW9QMWt2QVA1RGo4QzhSMUZxdzVQWFFQWXZCcGpXSWstdU1xMUtVYmlILUNJUVVyRzVxU0hHSWtOUU01X3FEcHhrMXM?oc=5",
-      "source": "CugetLiber.ro",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T16:44:39.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Rumänien sucht nach neuen Finanzierungsquellen für die Verteidigung. Was sieht das in Luxemburg unterzeichnete Abkommen vor?",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Rumänien sicht nei Finanzéierungsquellen fir d'Verteidegung. Wat gëtt den Accord, deen zu Lëtzebuerg ënnerschriwwen ass",
-          "summary": ""
-        },
-        "en": {
-          "title": "Romania is looking for new sources of financing for defense. What does the agreement signed in Luxembourg provide",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Roumanie recherche de nouvelles sources de financement pour la défense. Que prévoit l’accord signé au Luxembourg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "cugetliber.ro"
-    },
-    {
-      "id": "44dd9567e3672803817f7182150561e5ee1947f2",
-      "title": "Excursie decontată în ie și pantofi de oraș: „vrednicii” Consiliului Județean Neamț au bifat și Luxemburgul",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbGxUX2YxMjdqRG1Kd3Z5c2N6WUUtOEpBZERjS01TQWtNMnNRQTFFZHkyejVVQzRCRlJrTmNPNmQ4TTZ1WTVWNW84Y2Myb01VdGJuRWpxQUpRN2Fma01CbzcyWGFmR2xENU91T0QxWlZVU0dEekMwbEpVdF9lLUdsSDdHd2poTTZwaHNxeTlzTDIwTHFXeElnTUdsTGhOSk0yTzZ5aThHX2FMOHFEY3QxblE4alBhbVdOVjR1Vk85elRfWFRuZXdDblB6X1RfM2pOLWxvUkt3?oc=5",
-      "source": "Mesagerul de Neamț",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T16:34:24.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Ausflug in Schuhen und Stadtschuhen angesiedelt: Die „Würden“ des Neamt County Council haben auch Luxemburg abgehakt",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Ausfluch a Schong a Stadschong néiergelooss: de \"Würdeg\" vum Gemengerot Neamt huet och Lëtzebuerg ugekräizt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Excursion settled in shoes and city shoes: the \"worthy\" of the Neamt County Council also ticked off Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Excursion réglée en chaussures et chaussures de ville : les « dignes » du Conseil Départemental de Neamt ont également coché le Luxembourg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "mesagerulneamt.ro"
-    },
-    {
-      "id": "6e64f30cd0bd62844fa9f41436a9b77f80fa268d",
-      "title": "Cricqueville-en-Bessin. Le Comité de la Pointe du Hoc au Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFpPU09mYjVaTTU1bFBfWDRiSHZTVldxbUlWNkpIT1N6UWctQmllX2pvR053elAyY0JDVnYxOGk0bjRYckNXT0NUbXpmM2ZDTWdYQ19yVEpoM0hyenJ5TlNRRXRuU3RQVmZfZ3NpOXpYYWkwZnlGb1VNajZzQWNFOGlXY1IwU0p6b2FKbzZVT3RETnVqZGVfSGFnMjRfczJIU2Z3WFhmVmRseHJGMGpBLTBSdw?oc=5",
-      "source": "lamanchelibre.fr",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-30T16:02:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Cricqueville-en-Bessin. De Pointe du Hoc Comité zu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Cricqueville-en-Bessin. The Pointe du Hoc Committee in Luxembourg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Cricqueville-en-Bessin. Das Pointe du Hoc-Komitee in Luxemburg",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "lamanchelibre.fr"
-    },
-    {
-      "id": "282535464cb8abfd6d524f41137532fc4e7da0bb",
-      "title": "Savunma bankası için 9 ülke Lüksemburg'da kuruluş anlaşmasını imzaladı",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1ZtY0V4aW5NREwwdnhZMFBQb05wbEpYWGpqZXItT0ZodUlBUTRVblVQUlVVaG5wVlNVejFWRGsxSlJlWHlTVjZjUUxvZmpZNlB1SEI0UjBFenFjUG5VTnlXSTFXT3RVNU5yN0FjTi1EaS1feEFzNFJKcUFsWHluQk5BaW4yYTVIa1NwNk1sVWxHZ2JrU3c4aHh5SDI?oc=5",
-      "source": "Haber Kenti",
-      "sourceCountry": "",
-      "sourceDomain": "haberkenti.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-11-30T16:01:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "9 Länner hunn den Etablissementsaccord fir d'Verteidegungsbank zu Lëtzebuerg ënnerschriwwen",
-          "summary": ""
-        },
-        "de": {
-          "title": "9 Länder unterzeichneten die Gründungsvereinbarung für die Verteidigungsbank in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "9 countries signed the establishment agreement for the defense bank in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "9 pays ont signé l'accord de création de la banque de défense au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "285870b0c5ef3f6d6b64e99fa177d46ac2119d7a",
-      "title": "WATCH | Cyprus Women vs Luxembourg Women LIVE | International Friendly 2026 |Live Score & Commentary",
-      "url": "https://www.youtube.com/watch?v=C0eH4w1spjg",
-      "source": "The Daily Guardian",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "it",
-      "publishedAt": "2026-11-30T15:58:46.019Z",
-      "summary": "Join us for the Cyprus vs Luxembourg LIVE football watchalong in the Women's International Friendly 2026. Follow live score ...",
-      "imageUrl": "https://i.ytimg.com/vi/C0eH4w1spjg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmzBdL9XZoNiSYKgAMpNSJaCCZQw",
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "AUCH | Zypern Fraen vs Lëtzebuerger Fraen LIVE | International Frëndschaft 2026 | Live Score & Kommentar",
-          "summary": "Maacht mat fir den Zypern vs Lëtzebuerg LIVE Fussball kucken an der Women's International Friendly 2026. Follow Live Score ..."
-        },
-        "de": {
-          "title": "ANSEHEN | Zypern Frauen vs. Luxemburg Frauen LIVE | Internationale Freundschaftsspiele 2026 |Live-Ergebnis und Kommentar",
-          "summary": "Seien Sie bei der LIVE-Fußballübertragung Zypern gegen Luxemburg beim Freundschaftsspiel der Frauen-Länderspiele 2026 dabei. Verfolgen Sie den Live-Score ..."
-        },
-        "en": {
-          "title": "WATCH | Cyprus Women vs Luxembourg Women LIVE | International Friendly 2026 |Live Score & Commentary",
-          "summary": "Join us for the Cyprus vs Luxembourg LIVE football watchalong in the Women's International Friendly 2026. Follow live score ..."
-        },
-        "fr": {
-          "title": "REGARDER | Chypre Femmes vs Luxembourg Femmes LIVE | Match amical international 2026 | Score en direct et commentaires",
-          "summary": "Rejoignez-nous pour le match de football Chypre vs Luxembourg LIVE lors du match amical international féminin 2026. Suivez les scores en direct..."
-        }
-      }
-    },
-    {
-      "id": "5987db26c96f4e7a07ed5fd3d0226743a48a5707",
-      "title": "Luxembourg condemns Israeli occupiers’ attack on journalist",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjZzbUM4bmZDQnVPZ1M3c2JNRXFxdUdnemE3WGJ5ckVpQ3k1SFBOM21hMGtJbEZzb2Vsdi11TnJQdld4TFlHSzd2SlBDazJSZ1RiODFuU1RhSHNLTmxuTnpYMjk5TWNmaWpmMC1oT3c4bExLdTd3Q3N2amNaaGZQc2d1SzBzLXVQWDh1bHdXVWk5aHFEaXBHUkJod3ZWLVU?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-30T15:45:31.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg veruerteelt den Attentat vun den israeleschen Okkupanten op de Journalist",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg verurteilt den Angriff der israelischen Besatzer auf einen Journalisten",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Luxembourg condamne l’attaque contre un journaliste par les occupants israéliens",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "aa.com.tr"
-    },
-    {
-      "id": "d01f678be385daab04eaaba51a57b767c907397f",
-      "title": "Cyprus vs Luxembourg Women LIVE | Women's International Friendly 2026 |WATCH LIVE Score & Commentary",
-      "url": "https://www.youtube.com/watch?v=TXx_bDTh-Ps",
-      "source": "ITV Blink",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ja",
-      "publishedAt": "2026-11-30T14:58:46.492Z",
-      "summary": "Cyprus vs Luxembourg Women LIVE | Women's International Friendly 2026 | WATCH LIVE Score & Commentary Cyprus Women ...",
-      "imageUrl": "https://i.ytimg.com/vi/TXx_bDTh-Ps/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5JBLx_dKJIw0fRGVi0yjHAP2MSg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Zypern vs. Luxemburg Frauen LIVE | Frauen-Länderspiel-Freundschaftsspiel 2026 | LIVE Ergebnis und Kommentar ansehen",
-          "summary": "Zypern vs. Luxemburg Frauen LIVE | Frauen-International-Freundschaftsspiel 2026 | LIVE Ergebnis & Kommentar Zypern Frauen ansehen ..."
-        },
-        "lb": {
-          "title": "Zypern vs Lëtzebuerger Fraen LIVE | Women's International Friendly 2026 | WATCH LIVE Score & Commentary",
-          "summary": "Zypern vs Lëtzebuerger Fraen LIVE | Fraen International Frëndschaft 2026 | LIVE Score & Kommentar Zypern Fraen kucken ..."
-        },
-        "en": {
-          "title": "Cyprus vs Luxembourg Women LIVE | Women's International Friendly 2026 |WATCH LIVE Score & Commentary",
-          "summary": "Cyprus vs Luxembourg Women LIVE | Women's International Friendly 2026 | WATCH LIVE Score & Commentary Cyprus Women ..."
-        },
-        "fr": {
-          "title": "Chypre vs Luxembourg Femmes EN DIRECT | Match amical international féminin 2026 | REGARDER EN DIRECT Score et commentaires",
-          "summary": "Chypre vs Luxembourg Femmes EN DIRECT | Match amical international féminin 2026 | REGARDER EN DIRECT Score et commentaires Chypre Femmes ..."
-        }
-      }
-    },
-    {
-      "id": "6c8aa1f227135f9bfed2e30efad5e0d00107bd73",
-      "title": "JUST IN: Canada SIGNS Its Defence Bank In Luxembourg, And Washington Isn't In It",
-      "url": "https://www.youtube.com/watch?v=x_1dI8RJjJM",
-      "source": "Canada Next",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-11-30T14:58:45.864Z",
-      "summary": "Canada just signed a defence bank into existence in Luxembourg, and neither Washington nor London is in the room.",
-      "imageUrl": "https://i.ytimg.com/vi/x_1dI8RJjJM/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCNRot1FRDc9nZSDJMrUBw02S-koA",
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "JUST IN: Kanada ënnerschreift seng Verdeedegungsbank zu Lëtzebuerg, A Washington ass net dran",
-          "summary": "Kanada huet just eng Verteidegungsbank zu Lëtzebuerg ënnerschriwwen, a weder Washington nach London sinn am Raum."
-        },
-        "de": {
-          "title": "JUST IN: Kanada unterzeichnet seine Verteidigungsbank in Luxemburg, und Washington ist nicht dabei",
-          "summary": "Kanada hat gerade die Gründung einer Verteidigungsbank in Luxemburg unterzeichnet, und weder Washington noch London sind im Raum."
-        },
-        "fr": {
-          "title": "JUST IN : Le Canada signe sa banque de défense au Luxembourg, et Washington n’en fait pas partie",
-          "summary": "Le Canada vient de signer la création d’une banque de défense au Luxembourg, et ni Washington ni Londres ne sont présents."
-        }
-      }
-    },
-    {
-      "id": "802a1bf2ea7b23a41dd5e584b38dc765c3126cb4",
-      "title": "Complementary Identification Tools Reveal 31 Wild Bee Species in Luxembourg Surveys",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLTlwNFJUY3ZadF9HOUxLOU4wWFkzLXZKcDJQNDh1QlZiQWJkV21mTjdmbHNRc295TmN1VDMzZGdOMm1GV1NHTHJfOHY1eFo4WVJ3ZXpCUWlNRmRQTUhDbGVtUVdxdHdfbWhRSzdpX053MUplMVNBOTAwRkdpWHI5czZPOTh5VXlnSXZWRDIta2J3eVhGY29xR0VQYkg5OVdxYnc2QnhNYmhhWHJx?oc=5",
-      "source": "Bioengineer.org",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-30T14:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Ergänzlech Identifikatiounsinstrumenter Entdeckt 31 Wild Bee Arten a Lëtzebuerg Ëmfroen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Komplementäre Identifizierungstools enthüllen 31 Wildbienenarten in luxemburgischen Untersuchungen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Des outils d'identification complémentaires révèlent 31 espèces d'abeilles sauvages dans des enquêtes luxembourgeoises",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "bioengineer.org"
-    },
-    {
-      "id": "6a958560b93482a7203a55b2254d0cb96995e150",
-      "title": "Alexandru Nazare: Biroul regional al DSRB de la București poate deveni o oportunitate de dezvoltare pentru România",
-      "url": "https://www.digi24.ro/stiri/economie/alexandru-nazare-biroul-regional-al-dsrb-de-la-bucuresti-poate-deveni-o-oportunitate-de-dezvoltare-pentru-romania-4059181",
-      "source": "Digi24",
-      "sourceCountry": "RO",
-      "sourceDomain": "digi24.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T14:49:26.000Z",
-      "summary": "Ministrul Finanțelor, Alexandru Nazare, a semnat luni, la Luxemburg, acordul de înființare a Băncii pentru Apărare, Securitate și Reziliență (DSRB), România urmând să participe la constituirea instituției în calitate de stat fondator. Bucureștiul va găzdui biroul regional al băncii pentru flancul s…",
-      "imageUrl": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjMwJTJGMzA5MzA2OV8zMDkz/MDY5XzkyODIzMDc5NV8xNzM2MzA5OTc0/NzIyNjg4XzYyMTA1MzUzMTMwMjc2Njc2/NjRfbi5qcGcmaGFzaD05ZDA1NWY1NDljMTYwMzlkMThiODFlMTY3Mzk1YjJhNg==.jpg",
-      "topics": [
-        "culture",
-        "travel"
-      ],
-      "translations": {
-        "de": {
-          "title": "Alexandru Nazare: Das DSRB-Regionalbüro in Bukarest kann zu einer Entwicklungschance für Rumänien werden",
-          "summary": "Der Finanzminister Alexandru Nazare unterzeichnete am Montag in Luxemburg die Vereinbarung zur Gründung der Bank für Verteidigung, Sicherheit und Widerstandsfähigkeit (DSRB). Rumänien wird sich an der Gründung der Institution als... beteiligen."
-        },
-        "lb": {
-          "title": "Alexandru Nazare: Den DSRB Regionalbüro zu Bukarest kann eng Entwécklungsméiglechkeet fir Rumänien ginn",
-          "summary": "De Finanzminister Alexandru Nazare huet e Méindeg zu Lëtzebuerg den Accord ënnerschriwwe fir d'Bank fir Verdeedegung, Sécherheet a Widderstandsfäegkeet (DSRB) ze grënnen, Rumänien wäert un der Grënnung vun der Institutioun deelhuelen als..."
-        },
-        "en": {
-          "title": "Alexandru Nazare: The DSRB regional office in Bucharest can become a development opportunity for Romania",
-          "summary": "The Minister of Finance, Alexandru Nazare, signed on Monday, in Luxembourg, the agreement to establish the Bank for Defence, Security and Resilience (DSRB), Romania will participate in the establishment of the institution as..."
-        },
-        "fr": {
-          "title": "Alexandru Nazare: Le bureau régional du DSRB à Bucarest peut devenir une opportunité de développement pour la Roumanie",
-          "summary": "Le ministre des Finances, Alexandru Nazare, a signé lundi, à Luxembourg, l'accord portant création de la Banque pour la défense, la sécurité et la résilience (DSRB), la Roumanie participera à la création de l'institution en tant que..."
-        }
-      }
-    },
-    {
-      "id": "4350af5797ab5a69e018930f1e80711e79f79933",
-      "title": "Luxemburg führt Reisepass-Ranking der deutschsprachigen Staaten an",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNelUyR1hsSTdLdzBweTBzcjB6YUZRVko3YkZyYlBQN1hWU0h0a1RWZFRQZ1RSS1dfbTNIeGhrQzZmbGViNlJBYWZqMFpOUmhRZWJJQ1dHUVRNb0NFeWtyRnlyMGt0Y21fNktDako0U1ByUThKS2JPRjJhMFBkNVBZem9BYXFRR2tId08wZ1NwLTlkdjdkbXMxb2JpS3laSmFIZklnZ19CX2tHa0xQc3pzMXdFZkNGdw?oc=5",
-      "source": "TAGESKARTE",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-11-30T14:45:44.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg féiert de Passrangement vun däitschsproochege Länner",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg leads the passport ranking of German-speaking countries",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Luxembourg en tête du classement des passeports des pays germanophones",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "tageskarte.io"
-    },
-    {
-      "id": "4ff4db8332de997cdfe75279f0c1940730a235ae",
-      "title": "Germany, Luxembourg condemn attack on journalists in West Bank",
-      "url": "https://www.thehindu.com/news/international/germany-luxembourg-condemn-attack-on-journalists-in-west-bank/article71762289.ece",
-      "source": "Free Malaysia Today",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-11-30T14:43:04.000Z",
-      "summary": "The incident took attack place as the journalists visited a school northwest of Jericho, Der Spiegel reported",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/2efcob/article71762413.ece/alternates/LANDSCAPE_1200/YE_Global_Best_of_2_26_Photo_Gallery__3257.jpg",
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Däitschland, Lëtzebuerg veruerteelen Attack op Journalisten op der Westbank",
-          "summary": "Den Tëschefall huet Attacke stattfonnt wéi d'Journalisten eng Schoul nordwestlech vu Jericho besicht hunn, huet Der Spiegel gemellt"
-        },
-        "de": {
-          "title": "Deutschland und Luxemburg verurteilen Angriff auf Journalisten im Westjordanland",
-          "summary": "Der Vorfall ereignete sich, als die Journalisten eine Schule nordwestlich von Jericho besuchten, berichtete Der Spiegel"
-        },
-        "fr": {
-          "title": "L'Allemagne et le Luxembourg condamnent l'attaque contre des journalistes en Cisjordanie",
-          "summary": "L'incident s'est produit alors que les journalistes visitaient une école au nord-ouest de Jéricho, a rapporté Der Spiegel."
-        }
-      },
-      "sourceDomain": "thehindu.com"
-    },
-    {
-      "id": "62e362fd03b18f8f59b8dc729293558eed9461fd",
-      "title": "Ministrul Finanțelor, Alexandru Nazare, a semnat la Luxemburg acordul de înființare a Băncii pentru Apărare, Securitate și Reziliență (DSRB), iar Bucureștiul va găzdui biroul regional pentru flancul sudic",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bTY4cUJ0dWJOTXBLcFMyMFFJYm02RWRiRUhNSGczZm40ZE83OHJYR3g3Ukd2MGJiZGVxRDdkZ29leDdibTg3S3JPZTNxUkh5eUk2S29pTzVvbHM4azNoa0tCdEJUZmtQMUpLYy1zX2hRTk1RV3VKRS00eWM?oc=5",
-      "source": "TRUmedia.ro",
-      "sourceCountry": "",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T14:39:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der Finanzminister Alexandru Nazare unterzeichnete in Luxemburg die Vereinbarung zur Gründung der Bank für Verteidigung, Sicherheit und Widerstandsfähigkeit (DSRB), und Bukarest wird das Regionalbüro für die Südflanke beherbergen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Finanzminister Alexandru Nazare huet zu Lëtzebuerg den Accord ënnerschriwwen fir d'Defense, Security and Resilience Bank (DSRB) ze grënnen, a Bukarest wäert de Regionalbüro fir d'Südflank ophalen.",
-          "summary": ""
-        },
-        "en": {
-          "title": "The Minister of Finance, Alexandru Nazare, signed in Luxembourg the agreement to establish the Defense, Security and Resilience Bank (DSRB), and Bucharest will host the regional office for the southern flank",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le ministre des Finances, Alexandru Nazare, a signé à Luxembourg l'accord portant création de la Banque de Défense, Sécurité et Résilience (DSRB), et Bucarest accueillera le bureau régional pour le flanc sud",
-          "summary": ""
-        }
-      },
-      "sourceDomain": "trumedia.ro"
-    },
-    {
-      "id": "e86b29089b0029c6071d329b75c82c93fdee8f53",
-      "title": "Plus-value immobilière au Luxembourg : la règle des cinq ans",
-      "url": "https://www.youtube.com/watch?v=0QODfTIwYCs",
-      "source": "Ayrton B. SIlva",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-11-30T14:35:55.650Z",
-      "summary": "Le guide et le calcul : https://estimation-luxembourg.lu/actualites/plus-value-immobiliere-luxembourg-regle-des-cinq-ans/ ...",
-      "imageUrl": "https://i.ytimg.com/vi/0QODfTIwYCs/hq2.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Immobilien Kapital Gewënn zu Lëtzebuerg: d'Fënnef Joer Regel",
-          "summary": "De Guide a Berechnung: https://estimation-luxembourg.lu/actualites/plus-value-immobiliere-luxembourg-regle-des-cinq-ans/ ..."
-        },
-        "en": {
-          "title": "Real estate capital gains in Luxembourg: the five-year rule",
-          "summary": "The guide and calculation: https://estimation-luxembourg.lu/actualites/plus-value-immobiliere-luxembourg-regle-des- cinq-ans/ ..."
-        },
-        "de": {
-          "title": "Immobilienkapitalgewinne in Luxemburg: die Fünf-Jahres-Regel",
-          "summary": "Der Leitfaden und die Berechnung: https://estimation-luxembourg.lu/actualites/plus-value-immobiliere-luxembourg-regle-des-cinq-ans/ ..."
-        }
-      }
-    },
-    {
-      "id": "98f6d8886fb65a64b33c540b3b43e3f60986e360",
-      "title": "Vendre un bien loué au Luxembourg : ce que devient le bail",
-      "url": "https://www.youtube.com/watch?v=I4f-a9IEYbs",
-      "source": "Ayrton B. SIlva",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-11-30T14:35:55.650Z",
-      "summary": "Le guide complet : https://estimation-luxembourg.lu/actualites/vendre-bien-loue-luxembourg-locataire/ La vente ne met pas fin au ...",
-      "imageUrl": "https://i.ytimg.com/vi/I4f-a9IEYbs/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgB3gOAAtYGigIMCAAQARhZIGEoZTAP&rs=AOn4CLBDjcTYJEwrY38fn4AW838sNUM5EQ",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Verkaafen vun engem gelounten Immobilie zu Lëtzebuerg: wat geschitt mam Loyer",
-          "summary": "De komplette Guide: https://estimation-luxembourg.lu/actualites/vendre-bien-loue-luxembourg-locataire/ De Verkaf schléisst den ..."
-        },
-        "en": {
-          "title": "Selling a rented property in Luxembourg: what happens to the lease",
-          "summary": "The complete guide: https://estimation-luxembourg.lu/actualites/vendre-bien-loue-luxembourg-locataire/ The sale does not end the ..."
-        },
-        "de": {
-          "title": "Eine vermietete Immobilie in Luxemburg verkaufen: Was passiert mit dem Mietvertrag?",
-          "summary": "Der vollständige Leitfaden: https://estimation-luxembourg.lu/actualites/vendre-bien-loue-luxembourg-locataire/ Der Verkauf endet nicht ..."
-        }
-      }
-    },
-    {
-      "id": "1693e4a24ee68fbb6ddc1471e61b89078c2cc50c",
-      "title": "Le marché de Noël d'une ville allemande fermé temporairement après une possible menace : un homme arrêté",
-      "url": "https://www.lalibre.be/international/europe/2026/11/30/le-marche-de-noel-dune-ville-allemande-ferme-apres-une-possible-menace-les-autorites-deployees-sur-place-FB4FX2XZYRG2XIWC6KJ6PCO7CU/",
-      "source": "La Libre Belgique",
-      "sourceCountry": "BE",
-      "sourceDomain": "lalibre.be",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-11-30T14:29:06.000Z",
-      "summary": "Le marché de Noël de la ville allemande de Trèves, à la frontière avec le Luxembourg, a été fermé ce lundi. Déployée en nombre, la police a finalement arrêté un homme. ...",
-      "imageUrl": "https://www.lalibre.be/resizer/v2/4TV7BDQUYZFB5NLVEBNXJWGBBE.jpg?auth=19c33a3ac397c782748e3307c2d25a8cfa2161e5e21ae192cbd4c0a5c7658dcc&smart=true&width=1200&height=800",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Däitsch Stad Chrëschtdag Maart temporär zougemaach no méiglecher Bedrohung: Mann festgeholl",
-          "summary": "De Chrëschtmaart an der däitscher Stad Tréier, op der Grenz zu Lëtzebuerg, war e Méindeg zou. A grouss Zuelen agesat huet d'Police endlech e Mann festgeholl. ..."
-        },
-        "en": {
-          "title": "German city's Christmas market temporarily closed after possible threat: man arrested",
-          "summary": "The Christmas market in the German city of Trier, on the border with Luxembourg, was closed on Monday. Deployed in large numbers, the police finally arrested a man. ..."
-        },
-        "de": {
-          "title": "Weihnachtsmarkt in deutscher Stadt wegen möglicher Drohung vorübergehend geschlossen: Mann festgenommen",
-          "summary": "Der Weihnachtsmarkt in der deutschen Stadt Trier an der Grenze zu Luxemburg war am Montag geschlossen. In großem Aufgebot konnte die Polizei schließlich einen Mann festnehmen. ..."
-        }
-      }
-    },
-    {
-      "id": "189c0c3bc89bd4745b428b9c08fa2ec8f0164e9f",
-      "title": "Misiune strategică la București pentru noua arhitectură financiară a NATO. Alexandru Nazare a semnat la Luxemburg actul de naștere al băncii de apărare",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWkdkcm1mTFpZWDMydGw2Z1hiWGRGLVoydFlyeWNSajdnRmRwRm9xT000X1J1Tml4RDVRT005RVJPSnBSNUpLeUcwalJVbldtc1dXbnRqajkzbmFOMHE5RmtiZ1E4a1pVMHVIQjZsWkZucFVUSEFWaVRZWnM3NVFFM2xuQXFIV0ZnQlJFSXdBYURjaHpxdHc3S3Q0Q0c3QzFX?oc=5",
-      "source": "Ziare.com",
-      "sourceCountry": "",
-      "sourceDomain": "ziare.com",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-11-30T14:19:35.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "eu"
-      ],
-      "translations": {
-        "de": {
-          "title": "Strategische Mission nach Bukarest für die neue Finanzarchitektur der NATO. Alexandru Nazare unterzeichnete die Geburtsurkunde der Verteidigungsbank in Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Strategesch Missioun zu Bukarest fir déi nei Finanzarchitektur vun der NATO. Den Alexandru Nazare huet de Gebuertsschäin vun der Verdeedegungsbank zu Lëtzebuerg ënnerschriwwen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Strategic mission to Bucharest for the new financial architecture of NATO. Alexandru Nazare signed the birth certificate of the defense bank in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Mission stratégique à Bucarest pour la nouvelle architecture financière de l'OTAN. Alexandru Nazare a signé l'acte de naissance de la banque de défense au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c7947a19ceb91d89b546fb307650241962eb5364",
-      "title": "Εννέα χώρες στο Λουξεμβούργο στήνουν ταμείο 100 δισ. για αμυντικά έργα, με ελληνική μετοχική συμμετοχή",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1ZnajBEcFFaMnFNTHpVUEdtS0kxcDA5SVQ2MGhKcFBmMUZZbTZ4OTc3X190VElMcWZPSkhNcVZQWVprNG8wOE9DbUVlVktPb3NuM3dKbU9LWnlDVzhWRUdxSndhQnZVVkVSaDNVYjFjcVRQUDEtbGZPdHNWSWFoRV9waTg3UHdjcHZub291bUhnUFVLVnlZUmlpeDB4a2h2ZFQzOHBhVkZHcGhvZmkzQ0YtbVBTVEhBX0VZeTY2azVIN1I3ZnRIX1l0MlBPbDVN?oc=5",
-      "source": "Fpress.gr",
-      "sourceCountry": "",
-      "sourceDomain": "fpress.gr",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-11-30T14:04:55.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Néng Länner zu Lëtzebuerg hunn en 100 Milliarde Fong fir Verteidegungsprojeten op d'Been gestallt, mat griichescher Equity Participatioun",
-          "summary": ""
-        },
-        "de": {
-          "title": "Neun Länder in Luxemburg haben einen 100-Milliarden-Fonds für Verteidigungsprojekte eingerichtet, an dem sich Griechenland beteiligt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Nine countries in Luxembourg set up a 100 billion fund for defense projects, with Greek equity participation",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Neuf pays luxembourgeois ont créé un fonds de 100 milliards pour des projets de défense, avec une participation grecque",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8c22e0ff5519e1a7ab04849512f9fcba68bb90b4",
-      "title": "The most MAGICAL Christmas in Luxembourg 2026",
-      "url": "https://www.youtube.com/watch?v=Ze8o5mawbVo",
-      "source": "Food Tour",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-11-30T13:58:46.837Z",
-      "summary": "Experience the most magical Christmas in Luxembourg in 2026! In this video, we take you on a festive journey through the heart ...",
-      "imageUrl": "https://i.ytimg.com/vi/Ze8o5mawbVo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBldpkjb_XzMPoxwXXuxmIaPMDSwQ",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Déi mageschst Chrëschtdag zu Lëtzebuerg 2026",
-          "summary": "Erlieft déi mageschst Chrëschtdag zu Lëtzebuerg 2026! An dësem Video huelen mir Iech op eng feierlech Rees duerch d'Häerz ..."
-        },
-        "de": {
-          "title": "Das MAGISCHSTE Weihnachten in Luxemburg 2026",
-          "summary": "Erleben Sie das magischste Weihnachtsfest in Luxemburg im Jahr 2026! In diesem Video nehmen wir Sie mit auf eine festliche Reise durch das Herz ..."
-        },
-        "fr": {
-          "title": "Le Noël le plus MAGIQUE au Luxembourg 2026",
-          "summary": "Vivez le Noël le plus magique du Luxembourg en 2026 ! Dans cette vidéo, nous vous emmenons dans un voyage festif au cœur..."
-        }
-      }
-    },
-    {
-      "id": "1bae353029a5c00a301f339c81e58e2effb3e0fc",
-      "title": "30 Hours in Luxembourg /Christmas Markets/Family",
-      "url": "https://www.youtube.com/watch?v=jKtY5SX9i54",
-      "source": "Emski",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "de",
-      "publishedAt": "2026-11-30T13:58:46.597Z",
-      "summary": "00:00 Opening Credits 00:30 Intro, Explanations & Funny Outfits 02:16 Eleven Hours on a Bus 04:00 Auchan Cloche d’Or ...",
-      "imageUrl": "https://i.ytimg.com/vi/jKtY5SX9i54/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_PtMJQFLri9tylKE8lDxOytZ4Tw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "30 Stonnen zu Lëtzebuerg / Chrëschtmäert / Famill",
-          "summary": "00:00 Ouvertureszäiten 00:30 Intro, Explikatiounen & Witzeg Outfits 02:16 Eleven Hours on a Bus 04:00 Auchan Cloche d'Or ..."
-        },
-        "en": {
-          "title": "30 Hours in Luxembourg /Christmas Markets/Family",
-          "summary": "00:00 Opening Credits 00:30 Intro, Explanations & Funny Outfits 02:16 Eleven Hours on a Bus 04:00 Auchan Cloche d’Or ..."
-        },
-        "fr": {
-          "title": "30 heures au Luxembourg /Marchés de Noël/Famille",
-          "summary": "00:00 Générique d'ouverture 00:30 Intro, explications et tenues amusantes 02:16 Onze heures en bus 04:00 Auchan Cloche d'Or..."
-        }
-      }
-    },
-    {
-      "id": "1b03d9fdf200e16e2bfa93b9ba3a5af8ab4a1eff",
-      "title": "WATCH | Cyprus vs Luxembourg LIVE | Women's International Friendly 2026 | Live Football Watchalong",
-      "url": "https://www.youtube.com/watch?v=2isX8j2ZVL8",
-      "source": "The Daily Guardian",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ja",
-      "publishedAt": "2026-11-30T13:58:46.492Z",
-      "summary": "Watch Cyprus vs Luxembourg LIVE in the Women's International Friendly 2026. Cyprus Women take on Luxembourg Women in ...",
-      "imageUrl": "https://i.ytimg.com/vi/2isX8j2ZVL8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHexcxIGbGgaE6knrmycFJg5d3_Q",
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "ANSEHEN | Zypern vs. Luxemburg LIVE | Frauen-International-Freundschaftsspiel 2026 | Live-Fußball-Zuschauer",
-          "summary": "Sehen Sie Zypern gegen Luxemburg LIVE im Women's International Freundschaftsspiel 2026. Zypern-Frauen treten gegen Luxemburg-Frauen an ..."
-        },
-        "lb": {
-          "title": "AUCH | Zypern vs Lëtzebuerg LIVE | Fraen International Frëndschaft 2026 | Live Football Watchalong",
-          "summary": "Kuckt Zypern vs Lëtzebuerg LIVE am Women's International Friendly 2026. Zypern Fraen huelen d'Lëtzebuerger Fraen an ..."
-        },
-        "en": {
-          "title": "WATCH | Cyprus vs Luxembourg LIVE | Women's International Friendly 2026 | Live Football Watchalong",
-          "summary": "Watch Cyprus vs Luxembourg LIVE in the Women's International Friendly 2026. Cyprus Women take on Luxembourg Women in ..."
-        },
-        "fr": {
-          "title": "REGARDER | Chypre vs Luxembourg EN DIRECT | Match amical international féminin 2026 | Regarder le football en direct",
-          "summary": "Regardez Chypre contre le Luxembourg EN DIRECT lors du match amical international féminin 2026. Les femmes chypriotes affrontent les femmes luxembourgeoises en ..."
-        }
-      }
     },
     {
       "id": "e672b4a4b04633f0cea7135cf582fe5881293c4d",
