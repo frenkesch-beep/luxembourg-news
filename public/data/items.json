@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:56:05.142Z",
+  "generatedAt": "2026-12-18T18:57:43.206Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -2154,10 +2154,6 @@
         "feed": null,
         "checkedAt": "2026-12-18T13:55:20.890Z"
       },
-      "nl.headtopics.com": {
-        "feed": "https://nl.headtopics.com/rss",
-        "checkedAt": "2026-12-18T13:55:20.890Z"
-      },
       "bouwenuitvoering.nl": {
         "feed": "https://bouwenuitvoering.nl/feed/",
         "checkedAt": "2026-12-18T13:55:20.890Z"
@@ -2225,6 +2221,70 @@
       "financieel-management.nl": {
         "feed": null,
         "checkedAt": "2026-12-18T13:55:20.890Z"
+      },
+      "cineuropa.org": {
+        "feed": null,
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "brf.be": {
+        "feed": "https://brf.be/feed",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "expansion.com": {
+        "feed": "https://www.expansion.com/rss/googlenews/portada.xml",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "thedefiant.io": {
+        "feed": "https://thedefiant.io/feed",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "abonne.lunion.fr": {
+        "feed": null,
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "elespanol.com": {
+        "feed": "https://www.elespanol.com/rss/",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "elconfidencial.com": {
+        "feed": null,
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "yen.com.gh": {
+        "feed": "https://yen.com.gh/rss/all.rss",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "oncodaily.com": {
+        "feed": "https://oncodaily.com/feed",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "legit.ng": {
+        "feed": "https://www.legit.ng/rss/all.rss",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "ambacht.net": {
+        "feed": null,
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "hetkontakt.nl": {
+        "feed": "https://www.hetkontakt.nl/rss",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "hetkompashardinxveld-giessendam.nl": {
+        "feed": "https://www.hetkompashardinxveld-giessendam.nl/rss",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "lifepr.de": {
+        "feed": "https://www.lifepr.de/rss/pressemitteilungen",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "newsquawk.com": {
+        "feed": null,
+        "checkedAt": "2026-12-18T18:57:20.096Z"
+      },
+      "greenreport.it": {
+        "feed": "https://www.greenreport.it/?format=feed&type=rss",
+        "checkedAt": "2026-12-18T18:57:20.096Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2232,6 +2292,608 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "babb5a7a2a0aa2ab4530f1b5e043ba16216e4653",
+      "title": "“자전거와 계곡을 오르다”…룩셈부르크 파펜탈 승강기",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrQ2JfblVySWVNMUU2Z0lXdnlZMEpjYW9OMm9YeVFoM3g1WXJrb1RIRElleXVIR3U5aVhJclV5RTdBVWFLZ05EVnZJWktNMHpNY01QNFpkdzZjSF9VRjNCTlk2VjF1Zw?oc=5",
+      "source": "비건뉴스",
+      "sourceCountry": "",
+      "sourceDomain": "vegannews.co.kr",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-18T18:50:32.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2d668462c497b8395f8391f82885c969de68962e",
+      "title": "Verhuizing hoofdkantoor Bos Kalis naar Luxemburg leidt tot regionale stappen naar kabinet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0NBRmczaW44eHNmTFpCNnZCS0tLRzJIUzJ0VjNmOEJyandYcC1neWlndHN1ZHcwOFc3MkZGam5XT0pSc2FQRWlIUFMta2NqVW5PXzloSUl4YUJoaFlRcE1FcHJBS1NWRE5HeExSU3c1TTFUVURDajlsU19Obm51RUtIS3R2VV9NYnRyR0FtYTRlNDBQNUJTZlNLVlpHc0NWaWVLNTlaSEVTRm5qVmlqNWFZZEJyTzJ3enZFVnR1S1hGTGVvWUE?oc=5",
+      "source": "Ambacht.net",
+      "sourceCountry": "",
+      "sourceDomain": "ambacht.net",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T18:44:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "e3618df6ab7c5bde1ba95b7eb89328a5d506ef0a",
+      "title": "La familia March traslada a Luxemburgo sus tres sicav históricas tras la autorización de la CNMV",
+      "url": "https://www.youtube.com/watch?v=-3XdzHiF6_8",
+      "source": "RADAR · Prensa 3.0",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-18T18:24:48.641Z",
+      "summary": "La familia March traslada a Luxemburgo sus tres sicav históricas tras la autorización de la CNMV La familia March pone fin a sus ...",
+      "imageUrl": "https://i.ytimg.com/vi/-3XdzHiF6_8/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgB3gOAAtYGigIMCAAQARhyIFgoKzAP&rs=AOn4CLBr_uHdYfc_u5lyOR4DoEC36PZa4A",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "33d3305e126702fa2feb2b9603710885c97e3b8c",
+      "title": "Tanken im Nachbarland: Spritpreise in Luxemburg – Diesel wird teurer",
+      "url": "https://www.volksfreund.de/region/luxemburg/spritpreise-in-luxemburg-diesel-wird-teurer_aid-78116137",
+      "source": "Trierischer Volksfreund – Region",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T17:08:00.000Z",
+      "summary": "Welche Spritpreise gelten an den Tankstellen in Luxemburg? Hier finden Sie die aktuelle Übersicht für Super 95, Super 98 und Diesel. Die Maximalpreise werden staatlich festgelegt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/1/4/5/4/1/5/6/8/3/tok_9fa11edac06190d5404a9b23fc969043/w950_h950_x1639_y1082_MBS_mc_01BADE0047C98F67-24eac9ea657ae3ef.jpg",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "f296a419b550c1fc7f52fed27fbca2bc831421b3",
+      "title": "Jérôme Franssen trifft luxemburgischen Bildungsminister Claude Meisch",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25fMjJ5RVpuTS01bVZNYmV0VkNVdUY1OVJpNmNQQW9KeF9LNjR1YmtGMEs1d0E3dHlQN2FRVHZvVW1lSC1aU1lEekxWeHBqSHJudEE5Q0ZESkdrYUE2V2g2bW1UWXFoUS1oaTNLT1I5R0NhZTNwb0tRbWpLQ3h0ZHltNWkyR0gtWUlSOEJRcWNNdFpackFUb1BaVFllaFl1aXdJOUkyX3JIcGRjTFh0Ymx2OGExbjFCYXhsaDJR?oc=5",
+      "source": "GrenzEcho",
+      "sourceCountry": "",
+      "sourceDomain": "grenzecho.net",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T16:59:03.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "a65cd317942ded3b2a69d5e62d80e0ca0f752dc5",
+      "title": "Le boxeur rémois Ibrahim Traoré va devoir « aller chercher d’autres ressources » pour rester champion du Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnF0TllHblpIT0dHRHZDTXJVNUFFNE1uWkpubVMyakgtVzUyVnNuNVZ1MnE2bTV5cTQwZVRlTTZSMkRVY3FmX3dSaG5IQ0hTaGMxYjRMRUZFUHR3V0ZzV1R0QXl6cXlqRXhCOUZZZ1UxYjhETTliRTlHd20xcWdockI1WTR6SnVUVnoyNkt1Q01SWS1hbndwenJ3QktrM2g0MWlDdnRKaXVHRkRrVEZIOGg4TVpPSEkzNUdESThCdGVnTU9VSzN0RFdzamZDdw?oc=5",
+      "source": "L'Union",
+      "sourceCountry": "",
+      "sourceDomain": "abonne.lunion.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-18T16:58:36.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "24b12d10684261a107a4013b2c90a66c58b54e43",
+      "title": "Franssen berät über engere Zusammenarbeit mit Luxemburg",
+      "url": "https://brf.be/regional/2134850/",
+      "source": "BRF Nachrichten",
+      "sourceCountry": "",
+      "sourceDomain": "brf.be",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T16:57:00.000Z",
+      "summary": "Die Bildungsminister der Deutschsprachigen Gemeinschaft Jérôme Franssen und Luxemburgs Claude Meisch haben am Freitag eine engere Zusammenarbeit erörtert. Bei dem Treffen im Großherzogtum ging es auch um die laufenden Reformen der Lehrpläne in beiden Bildungssystemen. \"Luxemburg hat in den vergange…",
+      "imageUrl": "https://brf.be/wp-content/uploads/2026/12/jeromefranssenclaudemeischkabinettfranssen.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {},
+      "enrichedAt": "2026-12-18T18:57:32.502Z"
+    },
+    {
+      "id": "be584a93d708c4fdc597d180712d8c848f0a1115",
+      "title": "Baccara - Parlez-Vous Français? (LIVE) | Luxembourg 🇱🇺 | Eurovision 1978",
+      "url": "https://www.youtube.com/watch?v=2RbGfKo8oNc",
+      "source": "Eurovision Song Contest",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T16:56:49.253Z",
+      "summary": "Subscribe and to Eurovision https://www.youtube.com/user/eurovision?sub_confirmation=1 ​ Get the latest news and ...",
+      "imageUrl": "https://i.ytimg.com/vi/2RbGfKo8oNc/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBkxbA37YhkUmmB6wfzoSLcOnpCtg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "0990e0b230d42865e5bd48824259116810a4027e",
+      "title": "Boskalis zegt Nederland na 116 jaar vaarwel: zetel gaat naar Luxemburg | Omroep Bouw TV",
+      "url": "https://www.youtube.com/watch?v=Y6Dvw7U2Nww",
+      "source": "Omroep Bouw TV",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T16:56:48.988Z",
+      "summary": "Boskalis verplaatst na 116 jaar zijn statutaire zetel van Nederland naar Luxemburg. Het baggerconcern gaat daar verder als ...",
+      "imageUrl": "https://i.ytimg.com/vi/Y6Dvw7U2Nww/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvrD0-2Aiw8VVDRT2zuqVftt_Lcw",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "453649f8e5959f09ca4df6ac8e92a5bf9e8228f3",
+      "title": "Augenzeuge berichtet: Mann setzt Frau in Brand – „Mehrere Passanten hielten ihn fest“",
+      "url": "https://www.volksfreund.de/blaulicht/luxemburg-mann-setzt-frau-auf-offener-strasse-in-brand_aid-160280003",
+      "source": "Trierischer Volksfreund – Region",
+      "sourceCountry": "DE",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T16:51:00.000Z",
+      "summary": "Dramatischer Einsatz in Luxemburg: Polizei und CGDIS sind am Freitag mit zahlreichen Einsatzwagen zum Glacis ausgerückt. Dort soll eine Person eine Frau angezündet haben.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/2/3/3/0/2/1/5/tok_dff1b8c55a9f55b53fb89af53248b9a3/w680_h510_x364_y248_20433_12f3a716f40a7b79aabe6a967c8a74f7-8dd8ba866f49e04b.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "d53cdc9a375df6d70f2915ad37597a79998f3895",
+      "title": "Nederlandse plofkraakverdachte (20) overgeleverd aan Luxemburg: ’Wil in Nederland dicht bij familie blijven!’",
+      "url": "https://www.telegraaf.nl/binnenland/nederlandse-plofkraakverdachte-20-overgeleverd-aan-luxemburg-wil-in-nederland-dicht-bij-familie-blijven/166474952.html",
+      "source": "De Telegraaf",
+      "sourceCountry": "",
+      "sourceDomain": "telegraaf.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T16:15:00.000Z",
+      "summary": "Een 20-jarige Nederlander die wordt verdacht van meerdere plofkraken in Luxemburg, is uitgeleverd aan het groothertogdom. Onze landgenoot wordt van tal van misdaden verdacht, al lijkt hij geen buit te hebben gemaakt. Zijn advocaat probeerde in Nederland, vergeefs, zijn overlevering tegen te houden.",
+      "imageUrl": "https://prod-img.telegraaf.nl/public/incoming/tsho90-15905f4eb8a55f7a5fdad93a25047053cd1b9f6c.jpg/alternates/BASE_SIXTEEN_NINE/15905f4eb8a55f7a5fdad93a25047053cd1b9f6c.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "9e95a2cd5d77da160d385ec65abfaad2654fda5e",
+      "title": "Frau in Luxemburg offenbar angezündet – Passanten greifen ein",
+      "url": "https://blaulichtreport-saarland.de/2026/12/frau-in-luxemburg-offenbar-angezuendet-passanten-greifen-ein/",
+      "source": "Blaulichtreport-Saarland.de",
+      "sourceCountry": "",
+      "sourceDomain": "blaulichtreport-saarland.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T16:13:45.000Z",
+      "summary": "Schockierende Szenen mitten in Luxemburg-Stadt: Ein Mann soll am Freitagmittag eine Frau mit einer brennbaren Flüssigkeit übergossen und angezündet haben. Passanten sollen eingegriffen haben, Polizei und Rettungskräfte rückten zu einem Großeinsatz an. Ein Verdächtiger wurde Medienberichten zufolge…",
+      "imageUrl": "https://blaulichtreport-saarland.de/wp-content/uploads/2022/11/2-1.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "415cc48a8d7f581d15c527f9fcf182410eb02030",
+      "title": "Banca March se refuerza en Luxemburgo con la fusión de sus Sicav institucionales",
+      "url": "https://www.expansion.com/mercados/2026/12/18/banca-march-refuerza-luxemburgo-fusionando-sicav-institucionales.html",
+      "source": "Expansión",
+      "sourceCountry": "",
+      "sourceDomain": "expansion.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-18T16:07:09.000Z",
+      "summary": "A cierre de junio de 2026, Torrenova, Bellver y Lluc administraban conjuntamente cerca de 3.000 millones de euros y contaban con más de 11.800 accionistas.",
+      "imageUrl": "https://e00-xlk-ue-expansion.uecdn.es/files/article_main_microformat/uploads/2026/10/08/17724798230152.webp",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "cda1e1df6fbf31c79c746c0c4c3ff7bbe1fb21df",
+      "title": "Banca March agrupará en Luxemburgo sus Sicav institucionales mediante una fusión",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbk5nVHh1X05zNVJ4YUluWUJZR0JhTVQyblhfTkRwVm1qcGFpNl9vT0FxTThBTWt6ODFwTFE3YXBvNmlfQUc2WnEzR1d6N1JiZDE4anNES2hoWU5SY2xfWm1sU2RXbE54U3dQdVduYzRxaTRfNzRYQnBvRlBJOUd3V0RETVItTjhiT3E5c1lmSDB0QU4xRHh4c2JnU1pGWmZSR0VuS2t2MmZSbzE5NFQyRTRaN2NaUdIBuwFBVV95cUxQWlcwR3hRUHpYQVg4THVjcjBTRVA5WmNIRlVhbHZkNDZZUzRFSmVuTzNFeFZjY0dZV0ZRNEl1VGxRc1p1TmRSS0VfU2doY0xpemsxWnJrZFdfbmtNcE9uSGp4ei1SV1NnNkhVVG1Zdjc2Q1JRTnpnMTNrR1BKYTctR0xVMUtDaU01QjhDeGthMmdESll0YndYWlQyVGs1RzVPdWpvdWQ5UkY2RzR5Q3g0NXcxYV81WVkydDVB?oc=5",
+      "source": "Demócrata",
+      "sourceCountry": "",
+      "sourceDomain": "democrata.es",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-18T15:58:49.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "abe930b3b5f7a3960e0357f9f3b80e3ea75263d0",
+      "title": "O Banca March vai agrupar em Luxemburgo suas Sicav institucionais por meio de uma fusão",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVp3RVVIcFU0bWR2dHB1Tzl6WFA0dG52NzZNQmxJRGw1U2lrb2JBWElEc0ZvSmpYV2RoNkFKOXAtSGlCWE1XY0syRFlLSUlqbUotRWxhQ0cxVkp3ZGNXT0tFTFc5UVBmSDhEQkF2ZWk5T3lNR2RVMGZiajZGSzRrNVVJM2pfNGZtb2RBZlF0enJIUERfeldYSjJQTXBGZXQzb19tbFByelozOXlqTDlOMnpqMkJLN19RUVdJQzhCdmNqdG_SAcgBQVVfeXFMTm5zZkR5SjZzOUtOeGxWYU1WTi1FZGl5UUxMTlgzOGVSQTJKcmxOTjNMaUJ4UmN5dEVZazlINkQ2TnhvaEppMzVFQkw5Y3hmMHJyYUktellxVEVHUTV6cnNwUnpUVmxYM1NLNERYNm15WTFMc3FBc0Y4VUhwVVNGUEpHcEtlWGNWclUweDU1NnVrbDZQUC1qZDB3NENNbVltRU1qNS1WN0E4Vjh6WVY2eVVTZXp3dG85eHdaaDdHUUUzbXpTbVNSSkc?oc=5",
+      "source": "Demócrata",
+      "sourceCountry": "",
+      "sourceDomain": "democrata.es",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-18T15:58:49.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "aa1445cdf0f427a2a6559e83b92c15d73e7bcbfc",
+      "title": "Banca March riunirà in Lussemburgo le sue Sicav istituzionali mediante una fusione",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekkxQl9PZ0hGZDM4aEh5dXVwRlRZN3pnM1B6X3BaWmFURlhLeG5iNjBYUGh5U0F6eldaZm5YWGhaMVowVG1IWlplWGZRZkhEWFUwV2VuMnNRRi1mN1VVejJaQmY5UFR1LXI5SkF2N1VUQlI3LWo1UEdQb0FIeldRQVhNMU94WlB6cVNHeFhfVzNKQXJadXB6VkRfZjZGOEU5UW9KZTJBSlEyTDZISC1pZ3FWWTZ2cEpWN2wwSNIBwgFBVV95cUxQMmpYNF81bHVMZEZpbTFMMkRQTUdQM0laS0oyWHV2eGtBTFUtMjk4QjAtdlFRYXY2SkZ0RUpuRnhhbERaa0xLTXlrRzY3d3k4QXpqb19EZ3Foem9wbXprbklGbk9GdUZ5N0Y0ZGNONjJOcGJkV1NxVEVmYTJhUW5LMC1Xa0hMMUdoMVNUeEtIYTlpOHBfZGJXQVpjYTBaVkJrTU5xMnZrY2NrVl9UX2J0UlVKN0J1QzVWRW9FQy11TmR5QQ?oc=5",
+      "source": "Demócrata",
+      "sourceCountry": "",
+      "sourceDomain": "democrata.es",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-18T15:58:49.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "e3ea3377a5d463a95244e287ad92c863a9851c9e",
+      "title": "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
+      "source": "The Defiant",
+      "sourceCountry": "",
+      "sourceDomain": "thedefiant.io",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T15:51:52.000Z",
+      "summary": "DWS plans to issue shares of its first tokenized money market fund on Canton and Stellar for eligible institutions. The fund has yet to launch.",
+      "imageUrl": "https://cdn.sanity.io/images/6oftkxoa/production/0dc6af62fd40a5ed474584b07f6282c978100ef8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "9ac1f183a4100b0bd0197df600d0800ebe0f040b",
+      "title": "Digestive Cancer Luxembourg Joins the DiCE Community – Digestive Cancers Europe",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QMHJMaFlLZDV1UXZ1QnFZZEhLNUpQM3N6TlJTYTE5MC0wYktnZFdUUVY1OHhjenZRVl8zWDE4cFppakIteXNTeER1YnhFWl94czBrVkxwcldXYU9ZaUxzemdpY0RJOUhQUXd0N2swVHA?oc=5",
+      "source": "Oncodaily",
+      "sourceCountry": "",
+      "sourceDomain": "oncodaily.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T15:39:32.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "ae5eb554c95b587cdf60e243089c9afce7fd6063",
+      "title": "Banca March centraliza los 3.000 millones de sus históricas sicav Torrenova, Bellver y Lluc en Luxemburgo",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNzY3MXN6N3VoN0k0R3ZNb2Y4WnBGV1FzZ09RZUtxaFk2bnQzNHhWQ0xkYmpCS2VuLTViMncyWGNxWC1sb0JpQ2NFNWdYTGJtQUVPX0NQNmNhQlVBN09uMlpPMGVKTkJNU0FFM3BCcGtzRGNNYnNDbDFHY2VTMjNIZzBsdmR3b0wyd0lwb0lNZU1zRTFSOC1DMFg1LXBkSUtRUHNQUDdGWW5VQk1UTHVtNkM4bGZNQm1VS25mUXFwMk42UC1hTUI0R2g3X2pQWUx4dVM5ZVNqUHNwVVQ1RHNEVzhwZnpXQ2ROTmZPeXFOeWpxUU9KU2lYLW1ueVhlTDRaX2wwb2ZKM1B4c0Vw0gGSAkFVX3lxTE01ZmpIc19iSDJHdFhNN19JQUxiSm1vd3l4VHBIZFRZTjBMLTNvaW1nT1FwZFVHeWt4aHdpeGxMaTQ2d2NPcUJ0ZnM2Y2dmMjdkdTd3ekxEcnppMVdhN3A5M0VlNE9OYlFxNHJQUjBpUzA0NjJKN3UxRjFyR29JTHlMLTZpaG1nMVRPdzZlTWZxMUtKOVhpbkZwUGoyU25pNWhjazFmSHF0NzRzWnNxbzlVUjN3Q19ielJ5ZjVyZU8ta0tQaDVVRXloYlYyeElZenJBaHlFVGRqY3BuVXl0SExUM0pfR2g5bF9yUXUyODY1eVAwWngteE85Y2ViNFlRc3Y2bE1lOHFCX05XY05UZ29RY1E?oc=5",
+      "source": "El Español",
+      "sourceCountry": "",
+      "sourceDomain": "elespanol.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-18T15:37:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "27efab422da7f259d8052f1173dfd90350f96c6c",
+      "title": "Film Fund Luxembourg awards €10.65 million to 29 projects",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MRU9CRHBzRjdWenJYQVpRNGRRUmtCVGJnZGlqa0txZHJfVGhJM1ZfNU52Z0ZDd2RqbVM0aGxNSjlDSHhFTjNleDFyODdHMjgzUGpBQw?oc=5",
+      "source": "Cineuropa",
+      "sourceCountry": "",
+      "sourceDomain": "cineuropa.org",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T15:28:50.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "03b875baae1a012dc9ee2ca91252667baa7ae5bb",
+      "title": "Le Film Fund Luxembourg accorde 10,65 millions d’euros à 29 projets",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxUmVwaXpwdFc0dTRLVGdEUUFTZklkU256QWNBUWQ3aUJ2ZUtWd0UxZlZLRjkybFhtaldheGNfRkpnbXctMnNzSVRKSUVSM3hQdHRIbg?oc=5",
+      "source": "Cineuropa",
+      "sourceCountry": "",
+      "sourceDomain": "cineuropa.org",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-18T15:28:03.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "d0d90c27d37bbbdde23bf11b40d9bf3d8b734953",
+      "title": "El Film Fund Luxembourg concede 10,65 millones de euros a 29 proyectos",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ra0l1SHhneU1TZ2ZwMEpQTEFsR2lkaGpSYW9leHN2MWxRVVhjUmRYOE03bTlvTGpLR1NUdDE5TTBVbnlNUFVOZHhnc1ZlTERRZVpRcg?oc=5",
+      "source": "Cineuropa",
+      "sourceCountry": "",
+      "sourceDomain": "cineuropa.org",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-18T15:27:53.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "abd717f767f54609d59d97978f7faf26d5df886f",
+      "title": "Il Film Fund Luxembourg assegna 10,65 milioni di euro a 29 progetti",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBla2F3OVdrRjhyMlpCemtmbl9KbU1GRlRNZGNFaFQzSF9WcmhHQ3FtSXVFVXFkS1F6VHNnNzJTSk1yTFU3X2JpakNNY3kwUUh4LVZEM25n?oc=5",
+      "source": "Cineuropa",
+      "sourceCountry": "",
+      "sourceDomain": "cineuropa.org",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-18T15:26:54.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "229d65ccbfacb5099474ce605b5fc81f443ae933",
+      "title": "Making mistakes is part of progress: Amazon's approach to learning from failure, from a Luxembourg-based colleague's perspective",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmprNEVUa3FOM0gxMmRCdTV2aDdLMU9zQ3JFQktJYy1jSmI2S1RwVXN6Y1NVcWdPOFpyb3NMXzgxY0FoU3lKOHVEUXE1ckhaNXo3UzdDS3ZibXlRcjMycmdmb1FpcW9XNmxtN25wbGgzTVFveGQwOFNUNUtKRGtZZEtVb3JtZjVIckdWbkRQT1Y2R0FmN0FWNVVscVloY1NoQjNSVzRTbUUySDFXNFBvX1hXN2p0azhjRmkyeEZNekJKTUM2RlFsZDdwQ2pnb2xyVmo3cTczZTNMT2Y5VjcybVZnQWNPQQ?oc=5",
+      "source": "About Amazon Europe",
+      "sourceCountry": "",
+      "sourceDomain": "aboutamazon.eu",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T15:22:58.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "1ae57baf7d431de4caa2de8015bf780e7e007251",
+      "title": "Banca March avanza en su internacionalización y fusiona sus tres grandes sicavs (3.000 M) en Luxemburgo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnViSlNraFE2aGVjbHBpYS1lSkdZZm1iVlR1VDEzcnF2dUxYNkpHYVB4cm1wTll1eThhVm9KYVdjdFJ3ZUNXMnBTbEtiV0lqbER4b2xwQklRZllFMDRRaUpqSEpDMFU1Tm8tQmxXLW5rc2thVjZUekNxSmVkWTZQX0pjaTZOcVJtcHZkN3NnUHhNcF81Ui1uX2dZQ1l1VmozSnlEWXNSVUpjejlKMXZ0N25yRnBYQQ?oc=5",
+      "source": "El Confidencial",
+      "sourceCountry": "",
+      "sourceDomain": "elconfidencial.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-18T15:19:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2bc62d893aca267a08981464fef63fff23994a14",
+      "title": "Jetten over vertrek baggerbedrijf Boskalis: politiek heeft te lang te weinig gedaan",
+      "url": "https://nos.nl/l/2644528",
+      "source": "NOS",
+      "sourceCountry": "NL",
+      "sourceDomain": "nos.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T15:17:22.000Z",
+      "summary": "De aankondiging van Boskalis vandaag is een \"wake-upcall\". Dat zei premier Jetten in zijn laatste wekelijkse persconferentie van dit jaar. Het baggerbedrijf verplaatst zijn hoofdkantoor naar Luxemburg, vanwege Nederlandse regels die het ondernemerschap moeilijk zouden maken. De premier benadrukt da…",
+      "imageUrl": "https://images.cdn.nos.nl/1/7/U/G/1/2/b4Y2oFPSpP8n9iLHTymWXRkovqxftJZMgAYncQo/1x0x3856x2169-1024x576.webp",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "efb83b7c064e6cde52e87016499f9b668a566f02",
+      "title": "La familia March pone fin a sus históricas sicavs en España y traslada 2.650 millones a Luxemburgo",
+      "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-18/la-familia-march-pone-fin-a-sus-historicas-sicavs-en-espana-y-traslada-2650-millones-a-luxemburgo.html",
+      "source": "Cinco Días",
+      "sourceCountry": "",
+      "sourceDomain": "cincodias.elpais.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-18T15:04:31.000Z",
+      "summary": "La CNMV autoriza la absorción de Torrenova, Cartera Bellver y Lluc por tres fondos luxemburgueses de la gestora del grupo",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/WX7E76BWZFGTVBVSBVIO55HV5E.jpg?auth=fcf7daaef40d91ba88aa9b1e7420ac3b18a68c2b793566dc1d6c8fe9e27424f2",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "fcdc52a17afa5a344b0ed358700838d7583936de",
+      "title": "Emergenza sicurezza? L’Italia ha il più basso tasso di omicidi in Ue dopo il Lussemburgo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcUdNQzZvT3RORVdITFFEWGFHRFB4MzJuTmMxWUdkVmd5WVJyc3AxUk5xS2JtaExpQ3pqZ2xsZWE5WHpnWDNrY0Z3dUNtY3lyUjc4WG5sVEJyMVFqQTRFS3JwUGszZGpiX21QTTNTQzVIWTctVndNREpQV2FIQjJ4Q2xrLXFia1ZtYlhUb1YybkVOcjkyU0tKTmZybXozSnVzTnpnNVZna3NFR2xCYS1LUTY1TWtWZ3RRb3otUm8tbS14WWdvVFdMQkMxUEZKNzF6MzcxQXdXaw?oc=5",
+      "source": "Greenreport.it",
+      "sourceCountry": "",
+      "sourceDomain": "greenreport.it",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-18T14:55:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "955470d77bb082fdda5c8fa0969f017ac1072c7d",
+      "title": "Boskalis wil hoofdkantoor van Papendrecht naar Luxemburg verplaatsen",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ2JlZmhfRWdHQlR6cjlkOHk3RDEwTWd0X3JTOVg4bUV5M1dlNm42WE9sRzFZdHdoUjdEbUNSWmx4eVlFZl9jN2lZVDVZNXF5UHNoVFhIb1JtQXdaQmUta3lJYmh6bVpMNWpUV3hyVkpMeEJ3aVRhc0N5bGVYZHJSeUdPZnpuWVpLeGYtX3RvWW93bngwNVZZcmplV1BoREx5a2EzeFFuajhNUUVreG5JdE4wXzJ6Y1E?oc=5",
+      "source": "Het Kontakt",
+      "sourceCountry": "",
+      "sourceDomain": "hetkontakt.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T14:35:05.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "b793a789be08bd39b5eed03248869f72dd90dd31",
+      "title": "Luxembourg Bars 3 Categories of Foreigners From Its 5-Year Long-Term Residency Route",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUm5pamZQcUs2RjdkR1NmeE9ldTNrR3RHYkJ6S2hUdWRBSV9vNDdiVXdHd3FvWkhzQkl5Qks4YzQ0VFJoVmh5ekRiWnlybG5uUkNfWUNSSklNaWctM2V2N3IxT3FHMVpMcWJDb0dmcGR2em9GNVFlNnFBWEJNYkhETFNVNkpZcXRKc2FXaGpUZXlZRFRZYnJsQTdNRFhrVFdpcGRQbmhLMVliSEViaFVsc1dn?oc=5",
+      "source": "Yen News",
+      "sourceCountry": "",
+      "sourceDomain": "yen.com.gh",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T14:32:31.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "94c2b5433d31c1afd2f18bb2bd8f591c071dbd4b",
+      "title": "Luxembourg Names 3 Categories of Foreigners Excluded From Its 5-Year Long-Term Residency Route",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZC1wS2VUSUtZREp3UENaSFZyVWFqU2JsUzZyUUZXY2JhRGtEaTY3a25YYXdvTVZxSzZHZFZhTHlFczZIN1JCNlQtb3lnTWNUV1FpR09jMi1ya1Fqc2J6UHpCSjI4dC1iQi00aG81RnhseU00RTBsR3FZUkFqd0lZVElha09tMnpCbWRNTDRvcU1TZ0FoN0tsS0FvdUlzU1c5QUdJdzlSc09qWVl1cXFKdVBPZktGa0VLMEE?oc=5",
+      "source": "Legit.ng",
+      "sourceCountry": "",
+      "sourceDomain": "legit.ng",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T13:59:42.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2523ddabb0244d0a2c2a414295537cedfebd44ec",
+      "title": "++ Schock in Luxemburg: Frau in Brand gesetzt – Passanten halten Tatverdächtigen fest ++",
+      "url": "https://lokalo.de/artikel/441647/schock-in-luxemburg-frau-in-brand-gesetzt-passanten-halten-tatverdaechtigen-fest/",
+      "source": "lokalo.de",
+      "sourceCountry": "",
+      "sourceDomain": "lokalo.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T13:47:30.000Z",
+      "summary": "LUXEMBURG-STADT. Ein erschütternder Vorfall hat sich am Freitagmittag, 18. Dezember 2026, im Luxemburger Stadtteil Limpertsberg ereignet. Nach Angaben der Police Grand-Ducale wurde eine Frau in der Avenue de la Faïencerie […]",
+      "imageUrl": "https://lokalo.de/wp-content/uploads/2026/09/absperrung-polizeiband-5.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {},
+      "enrichedAt": "2026-12-18T18:57:32.502Z"
+    },
+    {
+      "id": "e5dc8456c910ac8268a8b0dce4a516a52d1e5867",
+      "title": "Frau in Luxemburg in Brand gesetzt – Passanten überwältigen Verdächtigen",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRFMwVmRLZXpuSnVCM0Z5ZVkxS0J5emZEM1VIalRHMC0xRWx3bUZuQlhUOHEzUDdrZFVoamRoXzlfT0xsc2d3ZjhoZnloRVoxcU83emVHdktJaElwcFp3cmluT3Y4NFYtTGxCVWdRamo3Y0dRNnVaN1RueDU3VEd3SmZoSnI1MG9welVqTUVrSFp1UWU0REpiQm9FUktLT3luaV9CV2hkMG9Ec3gwLWVYODlEX0JZb2s?oc=5",
+      "source": "SOL.DE",
+      "sourceCountry": "",
+      "sourceDomain": "sol.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T13:47:09.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "cef3ac3bfa448b5742a549c81ef0c159c64e4ddb",
+      "title": "Switzerland-Luxembourg | UEFA Under-17 2028",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uZkRVdW1ldnlJTXJJb1NKenJTMkRrZWFQb2Y0eHI3WmtoNUw4WU1sY3I0UnJwT3p4cXUtOXV3T0RhaWVkMDlWalhfOThxaHRjdnJSakk4ZGwyeVRQeUtGeGdxeHlBbF80TXVtSV83VDlqTjdFb0lGUDNR?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "uefa.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T13:24:19.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "47810c4edee8064dd47c261b7c63f6493554bec5",
+      "title": "Lituânia-Luxemburgo | UEFA Sub-17 2028",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzJ1ZzFfZGZxMk1BcTlkUklfZVdGdHlWc3pIRnZmRVhsUmt4cVJfd3R1NzRJOEJ2UWFERlFVbV94ZFZGVUtLWXY2cGJNdjR3eXNGN0xBTTM3QUQ0aFcyVmF0MVdheW1nRlc3MWFJMkhZbDNZLU5NZGs1cW85UE11U1Fn?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "pt.uefa.com",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-18T13:13:40.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
     {
       "id": "b08d1df6616840ec6c4e452c688fb847d6eaf4bd",
       "title": "Grootste openingsdag ooit voor Marvel Studios' \"Avengers: Doomsday\" in België en Luxemburg - Actueel Cinema",
@@ -2389,6 +3051,23 @@
           "summary": "L'Ambassade d'Espagne au Luxembourg a accueilli la présentation de l'Association des scientifiques et chercheurs espagnols au Luxembourg (ACIEL), lors d'un événement auquel ont participé environ 60 scientifiques et chercheurs espagnols du…"
         }
       }
+    },
+    {
+      "id": "ceb05453afadad396304518896adc4a265b59ecd",
+      "title": "Van oorsprong Sliedrechtse baggerconcern Boskalis verplaatst zetel naar Luxemburg",
+      "url": "https://www.hetkompashardinxveld-giessendam.nl/lokaal/economie/1337026/van-oorsprong-sliedrechtse-baggerconcern-boskalis-verplaatst-",
+      "source": "Het Kompas Hardinxveld-Giessendam",
+      "sourceCountry": "",
+      "sourceDomain": "hetkompashardinxveld-giessendam.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T12:43:00.000Z",
+      "summary": "[SLIEDRECHT] Het Nederlandse baggerconcern Boskalis verplaatst zijn zetel van Nederland naar Luxemburg. Dat wordt gemeld in de Staatscourant. De stap heeft te maken met het verslechterende ondernemingsklimaat in Nederland. Hoewel het hoofdkantoor tegenwoordig in Papendrecht staat, ligt de bakermat…",
+      "imageUrl": "https://images.pubble.cloud/worker/jpg/default/840/3959588/96897487/content/2026/7/a8815469-05f0-4828-9c2b-632866acb7e9",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "80ef45cda87ee70f4e4f59ce2835d3f956cbd4e2",
@@ -2678,6 +3357,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "14fd942265752dffa3d1ff3d1aee037005b661e1",
+      "title": "Luxembourg Trade Balance (Oct) -0.83B (Prev. -0.85B)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmFWeGdiS3c2UEozb3pRcllrbkk5Rjh3a21MU2hTeEwwUURKalBhRzBDTldzX05zZHdFc2k1Qy1RcWRQcXdWV2pDdndxeHBFb05mdlRqQ3RjbWh3Sk5nQ1A0UUkydDFvYXREaF9xOEx3amhsbUlNMGxwRVNKajlRdkxaczBKX0hK?oc=5",
+      "source": "Newsquawk",
+      "sourceCountry": "",
+      "sourceDomain": "newsquawk.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T11:20:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "712a6ca2a5718a7064fe7698787c27e9770b6522",
@@ -3438,6 +4134,23 @@
       }
     },
     {
+      "id": "9895227ff251d8bbf0950de6532b1bcbb52feb94",
+      "title": "Boskalis leaving the Netherlands is a real blow to our country",
+      "url": "https://www.youtube.com/watch?v=jrpYNQjQoTY",
+      "source": "De Telegraaf",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T08:56:48.988Z",
+      "summary": "Maritime group Boskalis is leaving the Netherlands after 116 years. The company is relocating its headquarters to Luxembourg ...",
+      "imageUrl": "https://i.ytimg.com/vi/jrpYNQjQoTY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCS5aCjz2xzTyVEQ_uvzl73_ZCuZg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
       "id": "9abf8b909adcd97bba117aa164a814c63e382be2",
       "title": "Wereldberoemd baggerbedrijf Boskalis vertrekt na 116 jaar uit Nederland richting Luxemburg",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT0xIR3UxTW5nM1k3V1YxWE9XTGc0ekJEeEloSWZrcUUyTWZuNmNRTzJjcXlXZFg3NERwSmEtYlZXVGpMWDF4MGVwN2Q0MzF0bHVpVlAwdE9JZG1OaURYYUdPMzRsRVBSaWRwdDY4RXBwM2pXODNjYUg0WkpNZmNmQ0ZOZnQ0WHFfcXNuYjIwU3F6SXNRQTVXbHRvcWpObmxKYUw1elowYWxXUm5LZC04eFJBN3diZXA1N29OY0s4cUtuZmF4Qjh0WE5HU3d6RDkzb2ZlakhR?oc=5",
@@ -3602,32 +4315,19 @@
     {
       "id": "6dc8fd6732631ce50fa62a8020900d6a63737d55",
       "title": "Trotz deutschem Tankrabatt – Diesel in Luxemburg 33 Cent günstiger",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWJWQTNlalcyeHpaa2p4aXdMYUxhTWlRUWR3SE9fd3djS09Mb05Sd1pnNm11ZkNzQm8wVUJMY2Z6aW9DMWRjYVlMUnZGNXdxU3RzcnZnT2lDXzVpNWtXbm1lNm1fNmN5NHVNN0wtQUZObmxFVWlJZlIwMkg5MEVGX2dyd1Ytc2haSTg0N1NuUDVfQzlBTHJxX2k2dnFWcUpDRWNpSHpkYVlEaVFNTG1n?oc=5",
+      "url": "https://blaulichtreport-saarland.de/2026/12/trotz-deutschem-tankrabatt-diesel-in-luxemburg-33-cent-guenstiger/",
       "source": "Blaulichtreport-Saarland.de",
       "sourceCountry": "",
       "sourceDomain": "blaulichtreport-saarland.de",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-12-18T07:28:05.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Saarbrücken/Luxemburg. (Von unserem Reporter Thorsten Kremers) Eine Fahrt zum Tanken nach Luxemburg lohnt sich derzeit besonders. Während Autofahrer im Saarland am Freitagmorgen durchschnittlich 2,031 Euro für einen Liter Diesel bezahlen, kostet dieser im Großherzogtum lediglich 1,70 Euro. Auch bei…",
+      "imageUrl": "https://blaulichtreport-saarland.de/wp-content/uploads/2026/12/4b87d921-6786-48d2-82f8-30223ac54292.jpeg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "Trotz der däitscher Brennstoffrabatt – Den Diesel gëtt zu Lëtzebuerg 33 Cent méi bëlleg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Despite the German fuel discount – diesel is 33 cents cheaper in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Malgré la réduction allemande sur le carburant, le diesel est 33 centimes moins cher au Luxembourg",
-          "summary": ""
-        }
-      }
+      "translations": {}
     },
     {
       "id": "e90274d281a5e7f875a0ca0cd3b970a009c660cd",
@@ -3662,6 +4362,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "209fabe8386820af127c5ec08e957ab3bbc0ae57",
+      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (3TB9) Bond Price and Quote",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGxtVEhvVlY1VlVkMHRlS1Y5RkRyODRSOUYyemZwYjVKR3RYT0RxdWxCMWtyZmlDM0RQa01XMjlubDNnYnNhN2JEWjAyd0RYY3pWWTNaTzhmaEhSQlpGWEpGVnEwUkhENkpWNW9mTzdYVTNENUhIelNabzdjR0RlLUhkVkpaTTZERE5QdHE4ZXdjT1drSzZLRnNmclR3SGliMWdCQ2Jydm4?oc=5",
+      "source": "London Stock Exchange",
+      "sourceCountry": "",
+      "sourceDomain": "londonstockexchange.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T06:27:57.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
     },
     {
       "id": "f689d818f045a6ed010f193fb21523961e2ed556",
@@ -4176,6 +4893,23 @@
       }
     },
     {
+      "id": "732f32958d4f64928a6692937abdc6ee9eb68360",
+      "title": "Авнер — Статистика гравців 2008/2009 Люксембург: Національний дивізіон",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnRPWjFKdVk1YzFyYlgzOUg4ZUl6OVljZE1BTm91UDF6cUoyMXRVNTBYV2xaMF8zMGZKU1hFanU3a3ljSEdjdVNDRnRoQU9Sck5QdWl1Sk5MVGd2MnFQVWhwVFJVaXQ5bXBzMHlLLXBDR01YMnliNDlGWTdHUWM0cmpXVUxidy1WYm5nLU9TTmItZ0pldV9iUU9Ucl9YaGxXVHlrMTRR?oc=5",
+      "source": "Tribuna.com",
+      "sourceCountry": "",
+      "sourceDomain": "ua.tribuna.com",
+      "type": "article",
+      "lang": "uk",
+      "publishedAt": "2026-12-17T17:49:20.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "a47c3770610034b192d4101a21306b7f0d0c300c",
       "title": "Люксембург-Сан-Марино | Лига наций УЕФА среди женщин 2027/28",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa2prbXlnTDRUdmVnV0NDWHZPZlFNNzg2MkNtd19mOUtCbHpvTE9JaTAtRm5TQ2h1ZzhYcjkzQ3pvUkhNb2ZCVEdoS0xHOHhGb3pfS0N4MnpVMGxFSVRZMkZ5WWRHTG1xV3piYWdCMHk2Z1hYNWgxTGpTaHB2Z095ZkNlc2RxbzA?oc=5",
@@ -4270,6 +5004,23 @@
       }
     },
     {
+      "id": "d070a4046494a17a6379880f3d33d2c21e27e15c",
+      "title": "Lucembursko U17",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDdHWm5EQUJ2dXd0MnMwQ0hFbXRvUGs0dWFuR3ppSWpUQnZpY1VGa3pIOGFCTmlLaE91emd6RXJha2RWYTFRZ0RENE9SdU1NNFZTbUJ0V1BmdU5WeU5zckowVnZRb0dkQjVjYU8xSFRFOWtwWEVrM1NoUHh3b25NeXVNbFI?oc=5",
+      "source": "Sofascore",
+      "sourceCountry": "",
+      "sourceDomain": "sofascore.com",
+      "type": "article",
+      "lang": "cs",
+      "publishedAt": "2026-12-17T16:59:38.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "3b80ac96e1e04b7a2eef8e4a9f224cc799b3df7b",
       "title": "Santo Antão: Cinco directoras do Internato Grão-Ducado do Luxemburgo homenageadas nos 30 anos da instituição",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVY5NEpfSzNDYUtwOUI5VWlydjZCekdTdHRqQ3NRSHpYTW1obEQxcDNQQk1IM09naWlITFlDc3hTMnJhTGc4M09QcnpoWUZTQ3lDOWFPVVpySzh4bGNJLUF3Q0RlaUx0b2pRQlI0MjBJb292Qmk2aGVXUFV6WW9fejJYY2ZDUzd4amFfRkNyQWhTbFk5SmVZN3dzWG9pc1hNTXBBWGpvXzlqQzlzNGVzRTk4dEJGMWN4R3h3Sk04TUpBbTk0VEtwZU5nV1h5RFRwbUdrMg?oc=5",
@@ -4336,6 +5087,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "a425a7bf9e266e58687d0acff1901862f4832586",
+      "title": "Fotbal Online: Lucembursko - Litva 0:0, Kvalifikace ME",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fMUhBcHRsMkZfNVdFNVJ5d2c2Rnh4Mk42STN5aEgxVDhEQ2hYb1ZWYlF1dGViU2NoTmxVcS1CWm5ObGh6M2djdDJVSDJnR2JXTWNHNWV0ZlBwLXBxRVltZmU1dE1aYm5LNlF5OG1R?oc=5",
+      "source": "iDNES.cz",
+      "sourceCountry": "",
+      "sourceDomain": "idnes.cz",
+      "type": "article",
+      "lang": "cs",
+      "publishedAt": "2026-12-17T15:20:19.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "ed8b2a87ae89de0cfb4146e2a331c231e3399f8a",
@@ -7988,6 +8756,24 @@
       }
     },
     {
+      "id": "4311bf296b4d78384f602e304795688c0e919284",
+      "title": "Luxembourg Funds Ten PPPs In Data, AI, And Quantum Tech",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pSFRVMXRUeXZVcnExanhubVViYnJkUGxldUZiaHVDd1hhSWJMbHZsLTh3OXlGWDVJRy1tSS13ZkVrT181Q0lhdDFfR29EcUR1YXlnUlYzZmdmSllCcTREbnV1MWZTWHRxNU1BYkVLWEdpRmhQOWc?oc=5",
+      "source": "Quantum Zeitgeist",
+      "sourceCountry": "",
+      "sourceDomain": "quantumzeitgeist.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance",
+        "tech"
+      ],
+      "translations": {}
+    },
+    {
       "id": "5884d4cbfd36d0a80fefa3482a69b1fcd8d84485",
       "title": "萬順新材(300057.SZ)：盧森堡子公司目前產品包括雙零鋁箔、鋁板帶",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQTmQzd2M3c0FNNV8zYWpJR3pxZ3lzTVJSbk8tb3VnRG5xTFJnMUpoMWdqcHRsX0I1WmFvcHFHOUZEcWFHcnhVLTN4VWdiY01jU3VMaTZqNUE5S1h0X09UN2I1d09ZX2FGZGc?oc=5",
@@ -10660,6 +11446,23 @@
       }
     },
     {
+      "id": "bc3b0779aff945926c9f8ce6bcc83f35a093dc8f",
+      "title": "普徠仕(盧森堡)系列基金－普徠仕美國大型價值股票基金I級別(美元)",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPV3ZyTjZCZmFIVVVlR3hjLW5uQTlUTVlHMDNJeGpnY0FiQW14RXJOeUpSd1ZpbVR1cGpIOHlGODVvbGkxaDlQNVpzVWhReXhuVTRmQUpIZlZpZjNYTHhoRVhwRWVhd3JLaGo5NmgxdjVnS2FmNzluR1EyNkhCdmg2RER6ZmFQazJISjJsVnIxVlVWdlpyVHBSbzJ0bFRlMXBUV2hSekx1bE9tWjBSNlF3R2FBQmsyN0ZIYmdiY3lxclAyWDFPTFZEaEh3cnJNeUJPeDU2LUFpdlpUNk1BM1lTcWYxd1dkS09HdHh5aFF0M3FRTy1zeFdhbDh3VGZtVUltcEQ4LU1MTnNCcEZ1R0pudGVBSlljZHdMWEVFRW1tTVpZYlpxb3Q5V1FNQ3k4VzdSdFZZSEM1NTdrWEpNQzNVSGNiVG1nekFJeDg5RjBORW5DZGRKcExoVU9vbmhfaEVPTEZvaWpwRUIwMW4yVlA1WmlPcDBRclp1VDBjMjJUTFdYcl9rQkJxbDhndDdya2pmREZocGtKTHVsRVdCc0hMVUF1LWQ?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "a238fdcc5df4aba6d41b1b81e822979795fcc580",
       "title": "Luxemburg U17 - Kosovo U17 live resultat, H2H och uppställningar",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3lGM0xRc2Jjb3RvZ0lzanJuR3pvZVB6aVNhQjdHUlR3QkJ4OEV0MFFMMS04UGM5RjVEX2lmRXNvUjNkZE9EakEyN1Vnc295SHlWRlcweDZJTzNsbGt4bmMtWUNnTFZxR2hTYld6OGljOHVfLXdlRVlOQlJUZTluMlNrU2o?oc=5",
@@ -11134,6 +11937,23 @@
       }
     },
     {
+      "id": "3d1b70c840f2d05d912d6cb48338c9320ab4177e",
+      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (5RS0) Bond Price and Quote",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUNuUmR5OFVPWlZrWW9iVDhYa2RzdVhfYWVWLVRYbHd4ZHYxTjVjZDB1YXBtYU16cDFvT3Z0VzAtXzVtc0ppRlM0c1h6cHpyaGFMdXdOYXlTbXJZVk5ZUnhTZXRtNEpmaWJsUGlFRjlUSHJOM1k3S2VJR08wYllXbTdTcWEwNU9xLUtmUWw5Y3ZsZFJQc2Q4R3BscFI2OHl4TUxjaktzck0?oc=5",
+      "source": "London Stock Exchange",
+      "sourceCountry": "",
+      "sourceDomain": "londonstockexchange.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-14T23:38:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
+    },
+    {
       "id": "eb269b03bb07349e741bd74c51024141a9349065",
       "title": "«دوري الأمم الأوروبية»: لوكسمبورغ تهزم بلغاريا بأرضها... وفنلندا تقسو على سان مارينو «بالسبعة»",
       "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxPUVBVNmV6ZzlKTmRLVWZ4N2VXUEZzdmJ6dUkzQmZYcmJUZWR3Wk9KY000QTFFdHJIX3lGZDJxS0p6eDYtaFhFVHBjYlBmdnFIb0R5X1ExTE1OZ0Q2RWtjOEU3c1V4NmYza2ZoWjhmSzNndVV6cjFieXRzUzEtVGVKQVNLcWdTbHdVU05XX1Z6bk5WdE1YOVBKdVVIdDVHZENFYnNGRHVNUnQxOUQ4QV96MmowLUdrRWp1Tkt5c1p4eGRsNnhqZnd5c2FlY3ItNGFKMl9sUGtvRXpIdTNyd2ktM1JxU2llWURHOTRobDVuUmlwQS11VGNjRk1iN2ZaOWZBOU5jREwzNnBDdW51QjdkZERTRW1faURiTXdDeE9iLUx0Yk1pQ0JtTE9aQVcxRkFSS0xYWG9RYld0aVBJY3VPRDR1QWt5Wm5iNlFPTURHbTZfeFdoLW9DVWdzQXlUamptOG1HNnVXeWg3ZjhFWlVMRXFJeHRia2oteWp5Uk9VREhJQlQtQk9ESWs1UHZ0R1hFUzFodU5LNFRoRTNnTzhXY01uZDl3TENmR2VRX0YzS0RXN0FhaXlXMWpibEFLbHQ0VExjT2dTQXlyNXF6YVMxZU90Z0o2TXZSMzdlSk9wUXVJeWIxdTlqOGFVQ1FOT0QyNGRwZXVEbV9LNFVWMGdCZnZHeHNyOV83Z2d3MjZ3cnBaQ3oyS25TclBrMFIwTEdqVGZXdjl5Znl2R3ZablVrS3ZLN2V4RG91LVJLZVdxYy1mams5ekVvX05NMy1iUi1TTG12X2F5N01OZ1VOYU43OVFYc2Q0SkU1QlhNZVc4a1ZBbW8tU2RBZGJINWVmRjNfbWdsWlcyOEtqR0I4eHdJRTdRQlVyR09IcWlPZmtJTC11Y091RWFtWk50cC1wTDBI?oc=5",
@@ -11362,6 +12182,23 @@
           "summary": "Luxembourg is one of the most unusual countries in Europe! Here public transport is completely free, high..."
         }
       }
+    },
+    {
+      "id": "12dc0e7fa30a0f772a1211fa4542a26b8192b172",
+      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1ZK8) Bond Price and Quote",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGNUWDZnYnN1VE5MR1FQWVdiYk5PRjFpT1M1VlBnbWVhdDhTTnRiSHB4ekRBckdqa2lOUk8xY1ZTd3BfUFNOMVh1Vm00VnZ6cTlDbF9qcUM3RXcwVmNDdDFON3BUN0FlQnZhNFRYOVhtak03X051RnhRNU1veWxUU1lYTGJHdXZfaWpKdm5hdEJiS2JqZVJERko0emlaYTdGMzZCQ1UyR0s?oc=5",
+      "source": "London Stock Exchange",
+      "sourceCountry": "",
+      "sourceDomain": "londonstockexchange.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-14T21:30:49.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
     },
     {
       "id": "03bad50403e9d8e758c2a3e9a15bb73761cee446",
@@ -24270,6 +25107,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "f3ec714d56052fe70c3f5dcf01bbb3e7b364d79f",
+      "title": "Как Люксембург стал богатым? От бедных крестьян до самой богатой страны Евросоюза",
+      "url": "https://www.youtube.com/watch?v=rnEDuiQU06Y",
+      "source": "Деньги мира",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ru",
+      "publishedAt": "2026-12-08T18:56:49.058Z",
+      "summary": "Весна 1852 года, север Люксембурга. 23-летний крестьянин Николя продаёт свою полоску земли и единственную корову, ...",
+      "imageUrl": "https://i.ytimg.com/vi/rnEDuiQU06Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAAw47myxEHdH-_NfdeQq-bXF5dGQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "552bcf62dbd66f772cd43ca94b37f15b8de2de91",
@@ -39520,6 +40374,76 @@
       }
     },
     {
+      "id": "7d658449e857216297dd69c3f4ec079ef5c04067",
+      "title": "극동아시아타이거즈 - 룩셈부르크 [불후의 명곡2 전설을 노래하다/Immortal Songs 2] | KBS 261128 방송",
+      "url": "https://www.youtube.com/watch?v=VaemsLWLmT0",
+      "source": "KBS 레전드 케이팝",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ko",
+      "publishedAt": "2026-12-04T18:56:49.739Z",
+      "summary": "극동아시아타이거즈 - 룩셈부르크 Copyright c KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지 [불후의 명곡2 ...",
+      "imageUrl": "https://i.ytimg.com/vi/VaemsLWLmT0/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCRtRkfA1dvrepyf5-JL6Fwkemi6w",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "ff0c24cc274c99f80a08b21a0fb27c28a9e020ef",
+      "title": "LUXEMBOURG BY REGION: Stereotypes, local habits, and life in a small but very rich country",
+      "url": "https://www.youtube.com/watch?v=Ih4bDvkn4ic",
+      "source": "DeniLine",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ru",
+      "publishedAt": "2026-12-04T18:56:49.058Z",
+      "summary": "What lies behind the banks, castles, and high salaries of Luxembourg? In this video, we travel through the cantons of this ...",
+      "imageUrl": "https://i.ytimg.com/vi/Ih4bDvkn4ic/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVudKL7taLG8KUVYVFi2R1WB37Gw",
+      "topics": [
+        "finance",
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "f7de0d96cef8f8bf1541fec13f8faba58cd5125e",
+      "title": "🇱🇺 Luxembourg under pressure over investments linked to Ueno Bank",
+      "url": "https://www.youtube.com/watch?v=k8yemh1jOZE",
+      "source": "América TV Paraguay ",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-04T18:56:48.641Z",
+      "summary": "🇱🇺 The Ueno Bank crisis reaches Europe and generates concern among Luxembourg investment funds. 💶 The recovery of invested ...",
+      "imageUrl": "https://i.ytimg.com/vi/k8yemh1jOZE/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhSIFMoZTAP&rs=AOn4CLBYAQr4FhBKRVfx3UxU9A-pyKxCFw",
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "6023832450bc96911a7641303704dd5a8b1d6a57",
+      "title": "Nueve países firman en Luxemburgo el primer banco global de defensa",
+      "url": "https://www.youtube.com/watch?v=vihNSMow-Ts",
+      "source": "Noticias de Hoy 24",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-04T18:56:48.641Z",
+      "summary": "Nueve países firmaron este lunes 30 de noviembre de 2026 en Luxemburgo la carta fundacional del Banco de Seguridad y ...",
+      "imageUrl": "https://i.ytimg.com/vi/vihNSMow-Ts/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgTIC4ofzAP&rs=AOn4CLDcvayrphzcIXJdy_-jXG0hLCJpuA",
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
       "id": "db601275ffdcd94dd69a609d214f7103ff57a36b",
       "title": "Eurowizja: Znamy finalistów Ukrainy i datę premier Luksemburga • Czy będą zmiany w systemie głosowania Eurowizji? Znamy szczegóły pomysłu • Bela, Clödie i Monika Urlik o swoich utworach na preselekcje. Kim jest Ola Hamilton?",
       "url": "https://dziennik-eurowizyjny.pl/2026/12/04/eurowizja-znamy-finalistow-ukrainy-i-date-premier-luksemburga-czy-beda-zmiany-w-systemie-glosowania-eurowizji-znamy-szczegoly-pomyslu-bela-clodie-i-monika-urlik-o-swoich-utworac/",
@@ -49394,1647 +50318,6 @@
         },
         "fr": {
           "title": "Wang Yi a rencontré le Ministre luxembourgeois des Affaires étrangères",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a94ef768b6922a446478998d96065ecdb3e5421b",
-      "title": "Bolt trials self-driving cars in Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX2VLRVBwekdFeDI2cmtNT1JQLXBYRnJMc2syZVRJVnVpcmlTQnllVl8zRGo3SVZRTTcyMVo4VmdQb01NaDFIcWk4cXZrTGI0RjFialRvQU5EcV83cVVqS0xmRVlKUUdCREhMZjIyaGNONGNZMEw1X1A4TkRuYlVOd1pn?oc=5",
-      "source": "Travel News",
-      "sourceCountry": "",
-      "sourceDomain": "travelnews.co.za",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T16:05:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Bolt testet selbstfahrende Autos in Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Bolt probéiert selbstfueren Autoen zu Lëtzebuerg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Bolt teste des voitures autonomes au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "01a47b8d01b35b0b10eee1d6ca097ffdd88768b9",
-      "title": "La démographie luxembourgeoise ralentit sa progression, le million d'habitants ne sera pas atteint avant 2070",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZTREbUN0V1RhTllVTmhnMGExNkx6VEg3N0NaaVhfRGFicEd3Nmd1SXhjOW1ZMGdYcWVRU1lHOFNxMllETU5uamlmblZqajV1OWlRRU5LYkg1NHRwVjFoSWpiOXRmVmNuSThySE1nWndfZm54X0VLeUJZMjJpQ2VFMkw5cDBTaWU0N2tSaDE1T2tVTU1wWkNXeXI5ZVl5OXhINXJ0UE1GeHdyRFZJY3BjV2QyYXFXVUZpZGdiNXJPTGJMSm80YktENDhJOXFRSGx0OWtJY1JXQXNFWEVPS1RkWVk0N05tUjBxLVdEVEFxUVRuVTFmNHgyLUdCSDRaY3Z0Mk4tSkNhSUFaMmVOTUJ3?oc=5",
-      "source": "France 3 Régions",
-      "sourceCountry": "",
-      "sourceDomain": "france3-regions.franceinfo.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T16:00:04.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Lëtzebuerger Demografie verlangsamt, eng Millioun Awunner wäerte bis 2070 net erreecht ginn",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die demografische Entwicklung Luxemburgs verlangsamt sich, eine Million Einwohner wird nicht vor 2070 erreicht",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg's demographics are slowing down, one million inhabitants will not be reached before 2070",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a3b5e2404955887d8b2b75afbef553703f5536c7",
-      "title": "Wang Yi führt Gespräch mit Luxemburgs Außenminister",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxNU5ud0J5MHBrV0NLQW1HT0QxRU9hOWMybkt1ajFQX2NsbTU1aWJTYzBXQTNVaWFTNE1vZWlTRUJZaDlWck1EMmp1aG1mQzFUT0Uyd2ROSERhMV96a09SRXlzYw?oc=5",
-      "source": "国际在线",
-      "sourceCountry": "",
-      "sourceDomain": "german.cri.cn",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-02T15:57:55.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "politics"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Wang Yi schwätzt mam Lëtzebuerger Ausseminister",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Wang Yi s'entretient avec le ministre luxembourgeois des Affaires étrangères",
-          "summary": ""
-        },
-        "en": {
-          "title": "Wang Yi holds talks with Luxembourg's Foreign Minister",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "d0173c6f78267c92ca5f72c67ff218553f916a42",
-      "title": "PreZero Lamesch : le Luxembourg s’offre un centre de tri 4.0",
-      "url": "https://www.recyclage-recuperation.fr/materiels/tri-separation-deconditionnement/prezero-lamesch-le-luxembourg-soffre-un-centre-de-tri-4-0/",
-      "source": "Recyclage Récupération",
-      "sourceCountry": "",
-      "sourceDomain": "recyclage-recuperation.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T15:31:43.000Z",
-      "summary": "Faisant la part belle à l’IA et à la robotique, le tout récent centre de tri PreZero Lamesch de Bettembourg résulte d’un investissement de 26,7 M€. \"Cette installation... Article PreZero Lamesch : le Luxembourg s’offre un centre de tri 4.0 disponible en intégralité sur Recyclage Récupération.",
-      "imageUrl": "https://www.recyclage-recuperation.fr/app/uploads/sites/2/2026/12/lamesh-1024x768.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "PreZero Lamesch: Lëtzebuerg kritt en 4.0 Sortéierungszenter",
-          "summary": "Den AI an d'Robotik sinn houfreg, dee ganz rezente PreZero Lamesch Sortéierungszenter zu Beetebuerg ass d'Resultat vun enger Investitioun vu 26,7 Milliounen €. \"Dës Installatioun... Artikel PreZero Lamesch: Lëtzebuerg bitt sech..."
-        },
-        "de": {
-          "title": "PreZero Lamesch: Luxemburg bekommt ein 4.0-Sortierzentrum",
-          "summary": "Das jüngste PreZero Lamesch-Sortierzentrum in Bettemburg, das der KI und der Robotik einen besonderen Stellenwert einräumt, ist das Ergebnis einer Investition von 26,7 Millionen Euro. „Diese Installation... Artikel PreZero Lamesch: Luxemburg bietet sich an…“"
-        },
-        "en": {
-          "title": "PreZero Lamesch: Luxembourg gets a 4.0 sorting center",
-          "summary": "Giving pride of place to AI and robotics, the very recent PreZero Lamesch sorting center in Bettembourg is the result of an investment of €26.7 million. \"This installation... Article PreZero Lamesch: Luxembourg offers itself…"
-        }
-      }
-    },
-    {
-      "id": "f7ed2ae2a1d7ba96b2e962c7c4d873f3037bb21e",
-      "title": "Handball - En amical. Fam’Elites : Palente accueille Dijon, Metz et le Luxembourg ce week-end",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0YweXlwU0RWbFc3TWU4U01kbTRXZnFuOHl2UTd5ZmRXbXlUWmtad3lFYXQ5OXNYVlQ4MGxvSXhnUzZvOW5TdnRSUk10MFc3V1JJamlSTzdYRVUxdDRnOUxGWGRFY01Pb09CTzZFeUw0a2Z0UTlETGtOeDNxZ0RjSmp3WXpPbVdCSVZPVE51MGlaWmZqNmRIejluZjlBdHBkMnRnOFVMaGljWk1rZWZrV25GWjh2Zw?oc=5",
-      "source": "L'Est Républicain",
-      "sourceCountry": "",
-      "sourceDomain": "estrepublicain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T15:09:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Handball - Frëndschaft. Fam'Elites: Palente begréisst Dijon, Metz a Lëtzebuerg dëse Weekend",
-          "summary": ""
-        },
-        "de": {
-          "title": "Handball - Freundschaftlich. Fam’Elites: Palente empfängt dieses Wochenende Dijon, Metz und Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Handball - Friendly. Fam’Elites: Palente welcomes Dijon, Metz and Luxembourg this weekend",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b7731bb24efbd4335eb4f83dbad6df3e09ea666c",
-      "title": "Hungary Women's U19 vs Luxembourg Women's U19 live stream",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TR3hMalBpdU5jSVdUYnlrbWtiRUlXbWlWSHMyemVPV01pMmk4YUk2aXYxQjF5RkNueDJ0RzdjQnp4blR1OTBEY2hnOWk4NkFz?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Ungarn Frauen U19 vs. Luxemburg Frauen U19 Live-Stream",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Ungarn Dammen U19 géint Lëtzebuerg Dammen U19 Livestream",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Hongrie Femmes U19 vs Luxembourg Femmes U19 Diffusion en direct",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4500e00c274fd9f19dfb73e45bbed9c623db1f02",
-      "title": "Hungary Women's U19 vs Luxembourg Women's U19 en direct et en streaming",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ScEJYVVgxRjMzcE1NV1J2bWt4VkhEOEcwbHRkSW9xblB3VWZSNThBNDVBM0ZYdFprNzhORUVsYXlxN2pmamNIek9yX1UxSFpp?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Ungarn Dammen U19 vs Lëtzebuerg Dammen U19 Live a Streaming",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ungarische Frauen-U19 gegen Luxemburgische Frauen-U19 live und im Stream",
-          "summary": ""
-        },
-        "en": {
-          "title": "Hungary Women's U19 vs Luxembourg Women's U19 live and streaming",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f0ac3b926834ba7af9e4ceb997948f0132b038b8",
-      "title": "匈牙利女足U19vs卢森堡女足U19直播_女欧U19视频直播在线观看_动画直播_懂球帝App免费高清看",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XWVl5X0szM1RFb3BCMU9ucl9rRzNKNnI0bjdVbFRDOVh0NlRxLUhxZnhnd3NMX1F5R1VVMExYRmU4aFVRc1ZWZDljMGFIdw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Ungarischer Frauenfußball U19 vs. Luxemburgischer Frauenfußball U19 Live-Übertragung_Sehen Sie sich das U19-Europavideo der Frauen live online an_Live-Animationsübertragung_Knowball Emperor App, kostenlose HD-Anzeige",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Ungarn Dammefussball U19 vs Lëtzebuerger Dammefussball U19 Live Iwwerdroung_Kuckt d'Dammen Europa U19 Video live online_Animatioun Live Sendung_Knowball Emperor App gratis High-Definition Viewing",
-          "summary": ""
-        },
-        "en": {
-          "title": "Hungary women's football U19 vs Luxembourg women's football U19 live broadcast_Watch the women's European U19 video live online_Animation live broadcast_Knowball Emperor App free high-definition viewing",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Hongrie Football féminin U19 vs Luxembourg Football féminin U19 Diffusion en direct_Regardez la vidéo européenne féminine U19 en direct en ligne_Diffusion en direct d'animation_Knowball Emperor App Visualisation haute définition gratuite",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c317c15a9146c307759865890ec2b6946cb285c2",
-      "title": "匈牙利女足U19 vs 盧森堡女足U19 直播",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nZkd3RlljNUF6dHdzMnVXV1BuUkJidzl2VklpSkhzT2lZaGN1YVozSkJaeWUzMWI1SzFZcUk2Z1o4bTNHeGxYV2FGNWZ1QWtOeVE?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Ungarische Frauenfußballmannschaft U19 vs. Luxemburgische Frauenfußballmannschaft U19 Live",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Ungarn U19 Damen Fussball géint Lëtzebuerg U19 Dammen Live",
-          "summary": ""
-        },
-        "en": {
-          "title": "Hungary Women's Football Team U19 vs Luxembourg Women's Football Team U19 Live",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Équipe de Hongrie féminine de football U19 vs Équipe du Luxembourg de football féminin U19 en direct",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c5922ea76fea8421bf5e695189abd8f49f83126d",
-      "title": "Dove vedere Albania-Lussemburgo in diretta tv e in streaming: canali, data, orario e formazioni",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83aVNSNnpKYjVPN1N2QU82a2hYX1gtdGVCQzdlZC1mbVFEaEJlN215c2NESmllcFBlUmFmT2dwc0J5S3B5VjVkWmRoTldxNkhjMlZn?oc=5",
-      "source": "شبكة تواصل الإخبارية",
-      "sourceCountry": "",
-      "sourceDomain": "twaslnews1.twaslnews.com",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-12-02T14:59:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Wou Dir Albanien-Lëtzebuerg live op der Tëlee an am Streaming kuckt: Kanäl, Datum, Zäit an Opstellung",
-          "summary": ""
-        },
-        "de": {
-          "title": "Wo Sie Albanien-Luxemburg live im Fernsehen und im Streaming sehen können: Kanäle, Datum, Uhrzeit und Aufstellungen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Where to watch Albania-Luxembourg live on TV and in streaming: channels, date, time and lineups",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Où regarder Albanie-Luxembourg en direct à la TV et en streaming : chaînes, date, heure et programmation",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "02194a1fa77d05064f62c6530be69bdd06e32d3e",
-      "title": "Embaixadora do talento nacional: grã-duquesa Stéphanie celebra a excelência do artesanato no Luxemburgo",
-      "url": "https://caras.pt/realeza/2026-12-02-embaixadora-do-talento-nacional-gra-duquesa-stephanie-celebra-a-excelencia-do-artesanato-no-luxemburgo/",
-      "source": "Caras Portugal",
-      "sourceCountry": "",
-      "sourceDomain": "caras.pt",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-02T14:30:00.000Z",
-      "summary": "A soberana integrou o júri da terceira edição do Prémio de Artesanato Fino e destacou o talento dos criadores nacionais O post Embaixadora do talento nacional: grã-duquesa Stéphanie celebra a excelência do artesanato no Luxemburgo apareceu primeiro em Caras.",
-      "imageUrl": "https://caras.pt/wp-content/uploads/2026/12/261202_1000149231-600x315.jpg",
-      "topics": [
-        "eu",
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Ambassadeur vum nationalen Talent: D'Grande-Duchesse Stéphanie feiert d'Exzellenz vum Handwierk zu Lëtzebuerg",
-          "summary": "De Souverän war Deel vun der Jury fir déi drëtt Editioun vum Fine Craftsmanship Award an huet d'Talent vun den nationalen Creatoren ënnerstrach."
-        },
-        "de": {
-          "title": "Botschafterin nationaler Talente: Großherzogin Stéphanie feiert die herausragende Handwerkskunst in Luxemburg",
-          "summary": "Der Herrscher war Teil der Jury für die dritte Ausgabe des Fine Craftsmanship Award und hob das Talent nationaler Schöpfer hervor. Der Beitrag Botschafter nationaler Talente: Großherzogin Stéphanie feiert die Exzellenz der Handwerkskunst in…"
-        },
-        "en": {
-          "title": "Ambassador of national talent: Grand Duchess Stéphanie celebrates the excellence of craftsmanship in Luxembourg",
-          "summary": "The sovereign was part of the jury for the third edition of the Fine Craftsmanship Award and highlighted the talent of national creators The post Ambassador of national talent: Grand Duchess Stéphanie celebrates the excellence of craftsmanship in…"
-        },
-        "fr": {
-          "title": "Ambassadrice des talents nationaux : la Grande Duchesse Stéphanie célèbre l'excellence de l'artisanat luxembourgeois",
-          "summary": "La souveraine faisait partie du jury de la troisième édition du Prix des Beaux-Arts et a mis en avant le talent des créateurs nationaux Le post Ambassadrice des talents nationaux : La Grande Duchesse Stéphanie célèbre l'excellence de l'artisanat en…"
-        }
-      }
-    },
-    {
-      "id": "275e4f846159722a25cc2c99611c827c7dbb3768",
-      "title": "Autoroute A3 au Luxembourg : voici quand les premiers automobilistes seront verbalisés par les radars de covoiturage",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ1VkOWFUOFdseEViUGdXSTdJamRoTHhweDdMV3NldVpQR0lLOXNXWDZtWDVTUFZhOWpMRzc3SVJJaFZBVGdRVkZ5TGtqS0VybUg3S2lta3BndTlGTy1UbW5xNVV3b3lGMzNDSnNEYW4wdnBaa1pPbDJwSkJUMmE1S3JMSzU0RU55MHZxNE1Ob2t2enBIeFZPTGNTSlFsYVRUakUzTW0xX1hJOUw2QWQybkNjVFlhSWVXVV83TXNNdjY3VmUwTklwU3BZbV9mWWR2bGNQcXI3aDRzd1k5VFlFQWNmeGVUbFk?oc=5",
-      "source": "Actu.fr",
-      "sourceCountry": "",
-      "sourceDomain": "actu.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T14:27:11.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Autobunn A3 zu Lëtzebuerg: Hei ginn déi éischt Automobilisten duerch Radare mam Carpooling bestrooft",
-          "summary": ""
-        },
-        "de": {
-          "title": "Autobahn A3 in Luxemburg: Hier werden die ersten Autofahrer mit Fahrgemeinschaftsradaren bestraft",
-          "summary": ""
-        },
-        "en": {
-          "title": "A3 motorway in Luxembourg: here is when the first motorists will be fined by carpooling radars",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "11b7ec77e7822cd29cb7c57a7058b84f2a2cac32",
-      "title": "Au premier janvier prochain, plus de bus Virton-Luxembourg, les usagers ne comprennent pas",
-      "url": "https://www.rtbf.be/article/au-premier-janvier-prochain-plus-de-bus-virton-luxembourg-les-usagers-ne-comprennent-pas-11824243",
-      "source": "RTBF",
-      "sourceCountry": "",
-      "sourceDomain": "rtbf.be",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T13:45:13.000Z",
-      "summary": "Les nouveaux Horaires de la SNCB, un train toutes les demi-heures dès la mi-décembre, est une belle alternative au départ...",
-      "imageUrl": "https://static-content.rtbf.be/article/image/770x433/7/c/0/ea129910690441a00fc5c0d10e87d557.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Den 1. Januar keng Virton-Lëtzebuerg Busser méi, verstinn d'Benotzer net",
-          "summary": "Den neie SNCB-Fuerplang, en Zuch ab Mëtt Dezember all hallef Stonn, ass eng super Alternativ fir ze verloossen ..."
-        },
-        "de": {
-          "title": "Am 1. Januar gibt es keine Busse mehr zwischen Virton und Luxemburg, das verstehen die Nutzer nicht",
-          "summary": "Der neue SNCB-Fahrplan, ab Mitte Dezember jede halbe Stunde ein Zug, ist eine tolle Alternative zum Verlassen..."
-        },
-        "en": {
-          "title": "On January 1, no more Virton-Luxembourg buses, users don't understand",
-          "summary": "The new SNCB timetable, a train every half hour from mid-December, is a great alternative to leaving..."
-        }
-      }
-    },
-    {
-      "id": "00e456a2ccea80b9a3138aef3970a66a5db3ec95",
-      "title": "Advent, Advent: Wo die schönen Weihnachtsmärkte in Luxemburg zu finden sind",
-      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-termine-fuer-die-schoensten-weihnachtsmaerkte-2026-v2_aid-138410827",
-      "source": "Volksfreund",
-      "sourceCountry": "",
-      "sourceDomain": "volksfreund.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-02T13:44:00.000Z",
-      "summary": "Von großer Beleuchtung bis hin zu mittelalterlichem Flair: Das alles gibt es zur Adventszeit im Großherzogtum. Hier finden Sie eine Auswahl an Märkten, die teils nicht alltäglich sind.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/2/4/8/5/7/1/8/1/9/tok_a23080468762693dc9980be8f813d3c3/w950_h950_x1582_y1404_marche-noel_032-b227dacf89dfb2a1.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Advent, Advent: Wou déi schéin Chrëschtmäert zu Lëtzebuerg ze fannen sinn",
-          "summary": "Vu flotter Beliichtung bis zum mëttelalterleche Flair: et ass alles an der Adventszäit am Grand-Duché. Hei fannt Dir eng Auswiel u Mäert, vun deenen e puer net allgemeng sinn."
-        },
-        "fr": {
-          "title": "Avent, Avent : Où se trouvent les beaux marchés de Noël au Luxembourg",
-          "summary": "De la superbe lumière au style médiéval : tout est là pendant l'Avent au Grand-Duché. Vous trouverez ici une sélection de marchés dont certains ne sont pas courants."
-        },
-        "en": {
-          "title": "Advent, Advent: Where the beautiful Christmas markets in Luxembourg can be found",
-          "summary": "From great lighting to medieval flair: it's all there during Advent in the Grand Duchy. Here you will find a selection of markets, some of which are not commonplace."
-        }
-      }
-    },
-    {
-      "id": "5f69e76af0c6ed224e4d5db1aad0851ca0734ae9",
-      "title": "Deux lignes TEC vers Luxembourg supprimées au 1er janvier : interpellations d'usagers virtonais",
-      "url": "https://www.tvlux.be/actu/info/mobilite/deux-lignes-tec-vers-luxembourg-supprimees-au-1er-janvier-interpellations-d-usagers-virtonais_53276",
-      "source": "TV Lux - Naturellement Proche",
-      "sourceCountry": "",
-      "sourceDomain": "tvlux.be",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T13:34:00.000Z",
-      "summary": "Le TEC Namur-Luxembourg va supprimer, au premier janvier, deux lignes exploitées depuis une trentaine d'années : la 83, Virton - Luxembourg, et la 84, Marbehan - Luxembourg, jugées non rentables et de moins en moins utilisées. A Virton, un groupe d'usagers interpelle les mandataires politiques.",
-      "imageUrl": "https://www.tvlux.be/medias/images/featured/261202-6b101f049d66a-deux-lignes-tec-vers-luxembourg-supprimees-au-1er-janvier-interpellations-d-usag.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Zwou TEC Linnen op Lëtzebuerg annuléiert den 1. Januar: Verhaftunge vu Virton Benotzer",
-          "summary": "Den TEC Namur-Lëtzebuerg eliminéiert, den 1. Januar, zwou Linnen, déi zanter ronn drësseg Joer operéiert goufen: déi 83, Virton - Lëtzebuerg, an déi 84, Marbehan - Lëtzebuerg, déi net rentabel a manner a manner nëtzlech ugesi ginn..."
-        },
-        "de": {
-          "title": "Zwei TEC-Linien nach Luxemburg am 1. Januar eingestellt: Verhaftungen von Virton-Nutzern",
-          "summary": "Der TEC Namur-Luxemburg wird am 1. Januar zwei Linien abschaffen, die rund dreißig Jahre lang in Betrieb waren: die 83, Virton – Luxemburg, und die 84, Marbehan – Luxemburg, die als unrentabel und immer weniger nützlich erachtet werden..."
-        },
-        "en": {
-          "title": "Two TEC lines to Luxembourg canceled on January 1: arrests of Virton users",
-          "summary": "The TEC Namur-Luxembourg will eliminate, on January 1, two lines operated for around thirty years: the 83, Virton - Luxembourg, and the 84, Marbehan - Luxembourg, deemed unprofitable and less and less useful..."
-        }
-      }
-    },
-    {
-      "id": "4252137cd5f8e916273da3a146bb86514eb88f35",
-      "title": "Chinese vice premier to attend 2026 Zhengzhou-Luxembourg \"Air Silk Road\" Forum for Int'l Cooperation",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZHpHcjJsNlZSSzV3d2JiR2ZDNm16dlFnZTdJbGk4MUlOd0xoWmFFSWljQXoyRHZ3WVotdmcwYnlrckFITW0zQ0Yya2FLN29kX0VncGVKLWVQQl92dG5JRkZpeUhCblYyQXhJTlRBU1BGczF0RWttYWsxbW5YVFZySXp6UFlodHBCOVVsbGc3ZG82NHRPMDZ4d0QweWdDME5FQm9FN1laU3lEc041NzVhaTA2VXJCeW9JODZaR2RwbEh2NDhWa2dTdks1SkRWdnJRMnR6SFhiZUtPT2tXR2p0SFhoTQ?oc=5",
-      "source": "巴士的報",
-      "sourceCountry": "",
-      "sourceDomain": "bastillepost.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T13:18:04.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Chinesischer Vizepremier wird am „Air Silk Road“-Forum für internationale Zusammenarbeit 2026 zwischen Zhengzhou und Luxemburg teilnehmen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Chinesesch Vizepremier fir 2026 Zhengzhou-Lëtzebuerger \"Air Silk Road\" Forum fir Int'l Cooperatioun deelzehuelen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre chinois participera au Forum 2026 Zhengzhou-Luxembourg sur la « Route de la soie aérienne » pour la coopération internationale",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "549c5016c57eff0aaede6341352bef13f9d2ee92",
-      "title": "Highvern completes PANDOO deal, adding Luxembourg to its €65B platform",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajBmSE5YM3d1cUNUaFBYMWlOQTJySjQ2eVo5VVBheERIUm10VXJfZmxSWldxUWdGZENQSlEwNVhzWmZYS0ctRjZFakRPODkwcDdDUTgyOGc2aEFIMlRiV1VXV0Y3dVhIVHBjMC1SLWd0ckdFQXBLbUkxZWV2WnNoSlV0UHlMQUVJeWQ3NDhYWmFJSVlQSVo4S1ZKQ1lLdjh0Y0hVXw?oc=5",
-      "source": "Dealroom",
-      "sourceCountry": "",
-      "sourceDomain": "app.dealroom.co",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T13:15:50.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Highvern schließt PANDOO-Deal ab und erweitert seine 65-Milliarden-Euro-Plattform um Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Highvern fäerdeg de PANDOO Deal, a bäidréit Lëtzebuerg op seng € 65B Plattform",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Highvern finalise l'accord PANDOO, ajoutant le Luxembourg à sa plateforme de 65 milliards d'euros",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4d674a68704b1fa80eca996b42910b29db8f73f2",
-      "title": "郑州—卢森堡空中丝路国际货运量突破11.5万吨",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xel84WDQ4V0RvRE41VWdxS3FxYUExMHBSUXlaU01meTNySGhHbV9Sd3pKWUhkNWJFcGFNQ2lyM21qWFVaWWwzNkctM1BNTFd4VW4ycEhHdFZNUHd0ZnY5ZGxFcGx6XzQ?oc=5",
-      "source": "Dosya Haber",
-      "sourceCountry": "",
-      "sourceDomain": "dosyahaber.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T13:13:47.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Das internationale Frachtvolumen der Zhengzhou-Luxembourg Air Silk Road übersteigt 115.000 Tonnen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Zhengzhou-Luxembourg Air Silk Road international Frachtvolumen iwwerschreift 115.000 Tonnen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Zhengzhou-Luxembourg Air Silk Road international freight volume exceeds 115,000 tons",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le volume de fret international Zhengzhou-Luxembourg Air Silk Road dépasse 115 000 tonnes",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "81670d8c4a528f68614d7a2acaea1ddd403c469e",
-      "title": "Luxemburgul, „Delaware-ul Europei”: paradisul fiscal al marilor averi, între legalitate, opacitate și întrebările pe care România încă nu le pune Saptamana Financiara",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN2pZOHo4ZTBFRUVpN2J2UmpfQ1NzUkFFRjFBNzBpY2hBLWY4YjkycmlXM1RSQ05JMF9ZVnJWdEVPY2p3bW14V1MzVFRnaWhEZG03VkVMVEhzOU9Rb3EtS08xZGZucWgxdGZtUTRXTHdPZi1NeXdJXzJIMjdrYVB4Mk5CRnZIdENPaDhRcEZEeWlWSEcySl80cjdFZVJtV1pfTzRtUFhkNmk0WEdsYmhJWjBMSnBOY1ZmZG85d3BqSGxoYUM2U0lkSFBjTzVCUHRHWHR4RXpqRGVrSlRKZm50anZRcmNhTHJ4eTZxTFBENHBydw?oc=5",
-      "source": "Saptamana Financiara",
-      "sourceCountry": "",
-      "sourceDomain": "sfin.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-02T13:13:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg, das „Delaware Europas“: das Steuerparadies der großen Vermögen, zwischen Legalität, Undurchsichtigkeit und den Fragen, die Rumänien bei der Financial Week immer noch nicht stellt",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg, de \"Delaware vun Europa\": d'Steierparadäis vun de grousse Verméigen, tëscht Legalitéit, Opazitéit an de Froen, déi Rumänien nach ëmmer net Finanzwoch stellt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg, the \"Delaware of Europe\": the tax paradise of the great fortunes, between legality, opacity and the questions that Romania still does not ask Financial Week",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg, le « Delaware de l'Europe » : le paradis fiscal des grandes fortunes, entre légalité, opacité et questions que la Roumanie ne pose toujours pas Financial Week",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "741bb39c83ff7b12c6b2089f32ac1bb28115ac92",
-      "title": "Australien, Luxemburg, Pakistan - Unser Blick in die Medien weltweit am 02.12.2026",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYURFN29DYWhDZW0zcUZhQkNSdERGVzNaaDRSbXVwV09FSWpTYm5ZbzhkVm1uRWJLajJ5U3p4R2Y4N0tuYXlIZWdXclBDd1huTGFwTWEweWJfYVdaYWprSEwwdWxQblFLcGtMTUpiaFlKVmZodEtCbDVEcExXVUxCSU9IN0Y0MW8teWVN?oc=5",
-      "source": "Deutschlandfunk",
-      "sourceCountry": "",
-      "sourceDomain": "deutschlandfunk.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-02T13:11:48.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Australien, Lëtzebuerg, Pakistan - Eise Bléck op d'Medien weltwäit den 2. Dezember 2026",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Australie, Luxembourg, Pakistan - Notre regard sur les médias dans le monde au 2 décembre 2026",
-          "summary": ""
-        },
-        "en": {
-          "title": "Australia, Luxembourg, Pakistan - Our look at the media worldwide on December 2nd, 2026",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "baa019fda14c3d296e00e7007562d4fca129129c",
-      "title": "丁薛祥周六出席鄭州盧森堡「空中絲綢之路」 國際合作論壇",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPMGtpWnFuWVIyaU0zZTZqaWRtVWU2dGo1SHZKemZNNmNuTDJrdEtEZG1kX2NIUlFiTGwxb2EzQ1E2bmVRdjRwSXZ0R2I0Z3dVQkdrWWhSNnJSX1dSc1FvWUhEV3dpN1oyaWQ0UjdjaG9IOC1uYzhTTm1TcWtRUk1Ibk13WkRCeTl4RHBsbGVIbVE5WkJTY2t4WjFlSDc5SDU3cXQ5b2dLb1V3OEhfV0h2elAzRHVNY1JuNUI5Tl9KNE0xcnlHZHNrd2hsNjM3b0xtLW9yZ2pia3otdzlMOFROU0wtakpydktBUWo1ZjZOWkhrODU2RTl5QUhCaUNMUjZtSkNuNnQzdEZGY0ZOX0hGbmctTE8yNHpOa1hGb1BnU2NuRV9UQXE2SWV0eG5ZQU1MdFRYelFKTEdCRmhfdGptZnRfU1FKSG1ZenR3R29ZN08tLXNjaVkwTzR1VUtyaXkwdW1PeUR2b21BWnl6dVE?oc=5",
-      "source": "巴士的報",
-      "sourceCountry": "",
-      "sourceDomain": "bastillepost.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T13:11:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Ding Xuexiang nahm am Samstag am internationalen Kooperationsforum „Aerial Silk Road“ zwischen Zhengzhou und Luxemburg teil",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Den Ding Xuexiang ass e Samschdeg um Zhengzhou-Lëtzebuerg \"Aerial Silk Road\" International Cooperation Forum deelgeholl",
-          "summary": ""
-        },
-        "en": {
-          "title": "Ding Xuexiang attended the Zhengzhou-Luxembourg \"Aerial Silk Road\" International Cooperation Forum on Saturday",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Ding Xuexiang a participé samedi au Forum de coopération internationale Zhengzhou-Luxembourg « Route de la soie aérienne »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "d3e34454e84130905e14644aa67999908d6d0241",
-      "title": "卢森堡副首相兼外交、外贸大臣贝泰尔将访华,外交部介绍此访期待 | 外交部记者会实录（2026.12.2）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVg5eTM1YnhCdjlZNVh6MmMxM1lyZ2FkQUxodkpBQkFZRDVTVk5sZDg1bUFqSHo5ZHEtdUNCNXhnc1h5eVozY01zaXVUeEFaM2RzZVFmZms2S0NJMWZwY0ZXOWdHYk5NdG1jc3RVdElaUHdUOTRBWllEMXNqeFFUa2h1NmJDSjRQ?oc=5",
-      "source": "Sohu",
-      "sourceCountry": "",
-      "sourceDomain": "m.sohu.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T12:50:05.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der stellvertretende luxemburgische Premierminister und Außen- und Außenhandelsminister Bertel wird China besuchen. Das Außenministerium stellt Erwartungen für den Besuch vor | Aufzeichnung der Pressekonferenz des Außenministeriums (2026.12.2)",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier a Minister fir Aussepolitik an Aussenhandel Bertel besicht China. Den Ausseministère stellt Erwaardungen op d'Visite vir | Rekord vun der Pressekonferenz vum Ausseministère (2026.12.2)",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg's Deputy Prime Minister and Minister of Foreign Affairs and Foreign Trade Bertel will visit China. The Ministry of Foreign Affairs introduces expectations for the visit | Record of the press conference of the Ministry of Foreign Affairs (2026.12.2)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois et ministre des Affaires étrangères et du Commerce extérieur Bertel se rendra en Chine. Le ministère des Affaires étrangères présente ses attentes concernant la visite | Compte rendu de la conférence de presse du Ministère des Affaires étrangères (2026.12.2)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "52110e80e44a6b190dd5d834c3eb1cea4a24d4fb",
-      "title": "郑州—卢森堡“空中丝绸之路”国际货运量突破11万吨",
-      "url": "https://baijiahao.baidu.com/s?id=1883517922175382826",
-      "source": "中国新闻网",
-      "sourceCountry": "",
-      "sourceDomain": "baijiahao.baidu.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T12:47:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Das internationale Frachtvolumen der „Luftseidenstraße“ zwischen Zhengzhou und Luxemburg übersteigt 110.000 Tonnen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Zhengzhou-Luxembourg \"Aerial Silk Road\" international Frachtvolumen iwwerschreift 110.000 Tonnen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Zhengzhou-Luxembourg \"Aerial Silk Road\" international freight volume exceeds 110,000 tons",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le volume de fret international Zhengzhou-Luxembourg de la « Route aérienne de la soie » dépasse 110 000 tonnes",
-          "summary": ""
-        }
-      },
-      "enrichedAt": "2026-12-04T09:43:12.337Z"
-    },
-    {
-      "id": "c2228ed1bee03e84172f330c903762c7eed8a338",
-      "title": "Artigo | Protocolo de Luxemburgo e os 15 euros que mudam o futuro ferroviário",
-      "url": "https://agenciainfra.com/blog/artigo-protocolo-de-luxemburgo-e-os-15-euros-que-mudam-o-futuro-ferroviario/?utm_source=rss&utm_medium=rss&utm_campaign=artigo-protocolo-de-luxemburgo-e-os-15-euros-que-mudam-o-futuro-ferroviario",
-      "source": "Agência iNFRA",
-      "sourceCountry": "",
-      "sourceDomain": "agenciainfra.com",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-02T12:47:02.000Z",
-      "summary": "Leonardo Cezar Ribeiro* Por 15 euros, uma locomotiva pode receber um número único e permanente de 16 dígitos. A placa fixada ao equipamento permite identificá-lo mesmo quando ele muda de operador. Para quem financia uma frota, esse detalhe tem valor econômico: identificar com precisão o bem dado em…",
-      "imageUrl": "https://agenciainfra.com/blog/wp-content/uploads/2026/12/Banner-AD1-1800x160-3.png",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Artikel | Lëtzebuerger Protokoll an déi 15 Euro déi d'Zukunft vun der Eisebunn änneren",
-          "summary": "Leonardo Cezar Ribeiro* Fir 15 Euro kann eng Lokomotiv eng eenzegaarteg a permanent 16-Ziffer Nummer kréien. D'Plack un d'Ausrüstung befestegt erlaabt et z'identifizéieren och wann et Bedreiwer ännert. Fir déi, déi eng…"
-        },
-        "de": {
-          "title": "Artikel | Das Luxemburger Protokoll und die 15 Euro, die die Zukunft der Eisenbahnen verändern",
-          "summary": "Leonardo Cezar Ribeiro* Für 15 Euro kann eine Lokomotive eine eindeutige und dauerhafte 16-stellige Nummer erhalten. Das am Gerät angebrachte Schild ermöglicht die Identifizierung auch bei einem Betreiberwechsel. Für diejenigen, die ein… finanzieren"
-        },
-        "en": {
-          "title": "Article | Luxembourg Protocol and the 15 euros that change the future of railways",
-          "summary": "Leonardo Cezar Ribeiro* For 15 euros, a locomotive can receive a unique and permanent 16-digit number. The plate attached to the equipment allows it to be identified even when it changes operator. For those financing a…"
-        },
-        "fr": {
-          "title": "Article | Le Protocole de Luxembourg et les 15 euros qui changent l'avenir du ferroviaire",
-          "summary": "Leonardo Cezar Ribeiro* Pour 15 euros, une locomotive peut recevoir un numéro unique et permanent à 16 chiffres. La plaque fixée sur l'équipement permet de l'identifier même lors d'un changement d'opérateur. Pour ceux qui financent un…"
-        }
-      }
-    },
-    {
-      "id": "ea71754ce8cbe3fa46fb45f58b6d294ccbcc8d9c",
-      "title": "[직캠] 극동아시아타이거즈(Far East Asian Tigers) - 룩셈부르크  [불후의 명곡2 전설을 노래하다] | KBS 261128방송",
-      "url": "https://www.youtube.com/watch?v=P5RASYrq0uA",
-      "source": "KBS 레전드 케이팝",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ko",
-      "publishedAt": "2026-12-02T12:28:48.076Z",
-      "summary": "[직캠] 극동아시아타이거즈(Far East Asian Tigers) - 룩셈부르크 Copyright c KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI ...",
-      "imageUrl": "https://i.ytimg.com/vi/P5RASYrq0uA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQa-olzd9lTE0IFSH0URdAkRCoZw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "[Fancam] Far East Asian Tigers - Lëtzebuerg [Immortal Song 2 Singing the Legend] | KBS 261128 Emissioun",
-          "summary": "[Fancam] Far East Asian Tigers - Lëtzebuerg Copyright c KBS. All Rechter reservéiert. Onerlaabt Reproduktioun, Ëmverdeelung a Gebrauch (AI ..."
-        },
-        "de": {
-          "title": "[Fancam] Far East Asian Tigers – Luxemburg [Immortal Song 2 Singing the Legend] | KBS 261128 Ausstrahlung",
-          "summary": "[Fancam] Fernostasiatische Tiger – Luxemburg Copyright c KBS. Alle Rechte vorbehalten. Unerlaubte Vervielfältigung, Weiterverbreitung und Nutzung (KI...)"
-        },
-        "fr": {
-          "title": "[Fancam] Tigres d'Asie d'Extrême-Orient - Luxembourg [Immortal Song 2 Singing the Legend] | KBS 261128 Diffusion",
-          "summary": "[Fancam] Tigres d'Asie d'Extrême-Orient - Luxembourg Copyright c KBS. Tous droits réservés. Reproduction, redistribution et utilisation non autorisées (AI..."
-        },
-        "en": {
-          "title": "[Fancam] Far East Asian Tigers - Luxembourg [Immortal Song 2 Singing the Legend] | KBS 261128 Broadcast",
-          "summary": "[Fancam] Far East Asian Tigers - Luxembourg Copyright c KBS. All rights reserved. Unauthorized reproduction, redistribution and use (AI..."
-        }
-      }
-    },
-    {
-      "id": "2a38b79def0c67036d70fbac260dc337a33b9b25",
-      "title": "🇱🇺 Luxembourg Work Visa 2027 | No IELTS? High Salary Jobs & Full Process",
-      "url": "https://www.youtube.com/watch?v=WV4uVUuSZOE",
-      "source": "Shanawaz Backpacker",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-02T12:28:47.781Z",
-      "summary": "Luxembourg Work Visa 2027 | No IELTS? High Salary Jobs & Full Process LUXEMBOURG FREE WORK VISA 2027 ...",
-      "imageUrl": "https://i.ytimg.com/vi/WV4uVUuSZOE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0SfoB9FGqRm1juuybqo9PEYJc4A",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "🇱🇺 Luxemburgisches Arbeitsvisum 2027 | Kein IELTS? Jobs mit hohem Gehalt und vollständigem Prozess",
-          "summary": "Luxemburgisches Arbeitsvisum 2027 | Kein IELTS? Jobs mit hohem Gehalt und vollständigem Prozess LUXEMBURG KOSTENLOSES ARBEITSVISUM 2027 ..."
-        },
-        "lb": {
-          "title": "🇱🇺 Lëtzebuerg Aarbechtsvisum 2027 | Keng IELTS? Héich Pai Aarbechtsplazen & Voll Prozess",
-          "summary": "Lëtzebuergesch Aarbecht Visa 2027 | Keng IELTS? Héich Pai Jobs & Volle Prozess LUXEMBOURG GRATIS AARBECHTVISUM 2027 ..."
-        },
-        "fr": {
-          "title": "🇱🇺 Visa de travail luxembourgeois 2027 | Pas d'IELTS ? Emplois à salaire élevé et processus complet",
-          "summary": "Visa de travail luxembourgeois 2027 | Pas d'IELTS ? Emplois à salaire élevé et processus complet VISA DE TRAVAIL GRATUIT AU LUXEMBOURG 2027 ..."
-        }
-      }
-    },
-    {
-      "id": "99082a124a529269c39f71f57b4dcc73f43d5c06",
-      "title": "Luxembourg Country Work Visa 2027 how to apply Luxembourg work visa from Indian Pakistani #job",
-      "url": "https://www.youtube.com/watch?v=TiUs60lqgHY",
-      "source": "Subdegul",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-02T12:28:47.781Z",
-      "summary": "luxembourgvisa #luxembourgworkvisa #luxembourgjobs **LUXEMBOURG COUNTRY WORK VISA 2027 | HOW TO APPLY ...",
-      "imageUrl": "https://i.ytimg.com/vi/TiUs60lqgHY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAp67kHIXWsEjD13fpqNq1eyRDcKA",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburgisches Arbeitsvisum 2027, wie man ein luxemburgisches Arbeitsvisum von einem indisch-pakistanischen #job beantragt",
-          "summary": "Luxemburg-Visum #LuxemburgArbeitsvisum #LuxemburgJobs **LUXEMBURG-LAND-ARBEITSVISUM 2027 | So bewerben Sie sich ..."
-        },
-        "lb": {
-          "title": "Lëtzebuerger Land Aarbechtsvisum 2027 wéi ee Lëtzebuerger Aarbechtsvisum vun indeschen Pakistani gëlt #job",
-          "summary": "luxembourgvisa #luxembourgworkvisa #luxembourgjobs **LUXEMBOURG COUNTRY WORK VISA 2027 | WEI UMELDUNG..."
-        },
-        "fr": {
-          "title": "Visa de travail luxembourgeois 2027 Comment demander un visa de travail luxembourgeois depuis un Indien pakistanais #job",
-          "summary": "visa luxembourg #luxembourgworkvisa #luxembourgjobs **VISA DE TRAVAIL PAYS LUXEMBOURG 2027 | COMMENT POSTULER..."
-        }
-      }
-    },
-    {
-      "id": "3fc40d4d4492722b38781f111c1c2c6bd0788764",
-      "title": "Christmas Markets in Luxembourg 🇱🇺 Europe’s Most Magical Christmas Markets",
-      "url": "https://www.youtube.com/watch?v=Obnjn3cSurw",
-      "source": "Riccardo Wanderlust ",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "es",
-      "publishedAt": "2026-12-02T12:28:47.760Z",
-      "summary": "Experience the magic of Christmas in Luxembourg City during the festive Winterlights season in ultra-high-definition 4K ...",
-      "imageUrl": "https://i.ytimg.com/vi_lc/Obnjn3cSurw/hq720_en-US.jpg?sqp=CJyGitkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS9PYm5qbjNjU3Vydy9ocWRlZmF1bHQuanBn&rs=AOn4CLDozNub6zV7jJ4EoySwUUfecizLlA",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Chrëschtmäert zu Lëtzebuerg 🇱🇺 Europe's Most Magical Christmas Markets",
-          "summary": "Erlieft d'Magie vu Chrëschtdag an der Stad an der feierlecher Winterlights Saison an ultra-High-Definition 4K..."
-        },
-        "de": {
-          "title": "Weihnachtsmärkte in Luxemburg 🇱🇺 Europas magischste Weihnachtsmärkte",
-          "summary": "Erleben Sie den Weihnachtszauber in Luxemburg-Stadt während der festlichen Winterlights-Saison in ultrahochauflösendem 4K..."
-        },
-        "en": {
-          "title": "Christmas Markets in Luxembourg 🇱🇺 Europe’s Most Magical Christmas Markets",
-          "summary": "Experience the magic of Christmas in Luxembourg City during the festive Winterlights season in ultra-high-definition 4K..."
-        },
-        "fr": {
-          "title": "Marchés de Noël au Luxembourg 🇱🇺 Les marchés de Noël les plus magiques d'Europe",
-          "summary": "Vivez la magie de Noël à Luxembourg-Ville pendant la saison festive des Winterlights en ultra haute définition 4K..."
-        }
-      }
-    },
-    {
-      "id": "416ded8bd5d83a92aea3d37ba3e187eae02626da",
-      "title": "🇱🇺 Public transport is completely free in this country! 😱 #Luxembourg #Facts #Shorts",
-      "url": "https://www.youtube.com/watch?v=CUd6EYYn_pU",
-      "source": "FactBoom",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ru",
-      "publishedAt": "2026-12-02T12:28:47.489Z",
-      "summary": "Did you know that Luxembourg was the first country in the world to offer completely free public transportation? 🇱🇺 Here ...",
-      "imageUrl": "https://i.ytimg.com/vi/CUd6EYYn_pU/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIF4oUzAP&rs=AOn4CLBdmOOvmlJqGBQ3SEUy6tN2y0ky9Q",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "🇱🇺 Den ëffentlechen Transport ass hei am Land komplett gratis! 😱 #Lëtzebuerg #Fakten #Shorts",
-          "summary": "Wousst Dir, datt Lëtzebuerg dat éischt Land op der Welt war, dat komplett gratis ëffentlechen Transport ubitt? 🇱🇺 Hei..."
-        },
-        "de": {
-          "title": "🇱🇺 Der öffentliche Nahverkehr ist hierzulande völlig kostenlos! 😱 #Luxemburg #Fakten #Shorts",
-          "summary": "Wussten Sie, dass Luxemburg das erste Land der Welt war, das völlig kostenlose öffentliche Verkehrsmittel anbot? 🇱🇺Hier..."
-        },
-        "en": {
-          "title": "🇱🇺 Public transport is completely free in this country! 😱 #Luxembourg #Facts #Shorts",
-          "summary": "Did you know that Luxembourg was the first country in the world to offer completely free public transportation? 🇱🇺Here..."
-        },
-        "fr": {
-          "title": "🇱🇺 Les transports en commun sont totalement gratuits dans ce pays ! 😱 #Luxembourg #Faits #Shorts",
-          "summary": "Saviez-vous que le Luxembourg a été le premier pays au monde à proposer des transports publics totalement gratuits ? 🇱🇺Ici..."
-        }
-      }
-    },
-    {
-      "id": "f70d9a34385bcdb963f705ba864e153f653a6597",
-      "title": "720,000 lives: more than the entire population of Luxembourg 🌍 #Shorts",
-      "url": "https://www.youtube.com/watch?v=rnba6lu1OtA",
-      "source": "Lo que pasa RD",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "es",
-      "publishedAt": "2026-12-02T12:28:47.172Z",
-      "summary": "How do you visualize an estimate of 720,000 people? According to analyses and estimates cited by Mediazona and Meduza ...",
-      "imageUrl": "https://i.ytimg.com/vi/rnba6lu1OtA/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgXIE0ofzAP&rs=AOn4CLBO66LtSzoQRxx8bZUkkYuwJDpdyg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "720.000 Liewen: méi wéi déi ganz Bevëlkerung vu Lëtzebuerg 🌍 #Shorts",
-          "summary": "Wéi visualiséiert Dir eng Schätzung vu 720.000 Leit? Laut Analysen an Schätzungen zitéiert vu Mediazona a Meduza ..."
-        },
-        "de": {
-          "title": "720.000 Leben: mehr als die gesamte Bevölkerung Luxemburgs 🌍 #Shorts",
-          "summary": "Wie stellen Sie sich eine Schätzung von 720.000 Menschen vor? Nach Analysen und Schätzungen von Mediazona und Meduza ..."
-        },
-        "en": {
-          "title": "720,000 lives: more than the entire population of Luxembourg 🌍 #Shorts",
-          "summary": "How do you visualize an estimate of 720,000 people? According to analyzes and estimates cited by Mediazona and Meduza ..."
-        },
-        "fr": {
-          "title": "720.000 vies : plus que l'ensemble de la population luxembourgeoise 🌍 #Shorts",
-          "summary": "Comment visualisez-vous une estimation de 720 000 personnes ? Selon les analyses et estimations citées par Mediazona et Meduza..."
-        }
-      }
-    },
-    {
-      "id": "0e003a877e254e1e42f667ef6ee0c9bde74468d5",
-      "title": "Assurance-vie luxembourgeoise : pourquoi les Français s'y ruent… et ses pièges #shorts",
-      "url": "https://www.youtube.com/watch?v=j5znta-TTqU",
-      "source": "NOVANEWS",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T12:28:47.118Z",
-      "summary": "Selon le régulateur luxembourgeois (CAA), les épargnants français ont versé environ 18 milliards d'euros de primes ...",
-      "imageUrl": "https://i.ytimg.com/vi/j5znta-TTqU/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLC4Jmqv9PmP4oMmAMuTl1Zhp9RPmA",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Liewensversécherung: Firwat kommen d'Fransousen dohinner ... a seng Falen #Shorts",
-          "summary": "Dem Lëtzebuerger Reguléierer (CAA) no hu franséisch Spuerer ronn 18 Milliarden Euro u Boni bezuelt..."
-        },
-        "de": {
-          "title": "Luxemburgische Lebensversicherung: Warum die Franzosen darauf strömen … und ihre Tücken #shorts",
-          "summary": "Nach Angaben der luxemburgischen Aufsichtsbehörde (CAA) zahlten französische Sparer rund 18 Milliarden Euro an Prämien..."
-        },
-        "en": {
-          "title": "Luxembourg life insurance: why the French are flocking to it… and its pitfalls #shorts",
-          "summary": "According to the Luxembourg regulator (CAA), French savers paid around 18 billion euros in bonuses..."
-        }
-      }
-    },
-    {
-      "id": "6076ccf3ca472dcceb11921c118648b4ce3759e9",
-      "title": "В Люксембурге состоялся День туризма и культуры Узбекистана",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2dmcFR4VzNMRk9GV2UyNTF0dnV2aUUwczhJUXBuNlBNUnBEaVBGeTBpemNvWXNVS1I0UnBPLTdhQVhpdFp0Wnk3Z2h0c0tPbDZNMlc5U2oyYzFCVDM5TTlkZUtldHNGRTJDZWNSRVk0OW03Z2dva2phLXVHMFF5WmV2T1hoS3BhNU1MZnJ5RmY?oc=5",
-      "source": "Dunyo",
-      "sourceCountry": "",
-      "sourceDomain": "dunyo.info",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-02T12:15:58.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Den Dag vum Tourismus a Kultur vun Usbekistan war zu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der Tag des Tourismus und der Kultur Usbekistans fand in Luxemburg statt",
-          "summary": ""
-        },
-        "en": {
-          "title": "The Day of Tourism and Culture of Uzbekistan took place in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Journée du tourisme et de la culture de l'Ouzbékistan a eu lieu au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8f14296223dc7812745434a8ce640593448cde16",
-      "title": "Bank of China's Luxembourg Branch to List 2 Billion Yuan, 300 Million Euro Notes in Hong Kong",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmlDQkxiUXZXX2l5Q2ZqdjhXUWUtQlU4Q2dsUEpSX0pqMkpfRFpaSU80LWNHeGhXYmxPZ2ZnYk9ULU9YTVUxYm5HRk80Nk50bGVhSVNGcEdWQWUtR3FMZHJNVmFFZzM4RkZCdWFiMks3TXRKOVdtbUk2YmpJYXRqMlFwbjhTU0ZYTm5ud004YVpZOGQwZ3dwR3B6RDFLNUY1WGlUT1JWLU1DUmdjNlhRZkFiRTREVlZCWlFYVnVUbjZGdzRsVXo5WlVyNnVpM3pWRGRQNzh4QV9YNWU4TXc?oc=5",
-      "source": "marketscreener.com",
-      "sourceCountry": "",
-      "sourceDomain": "marketscreener.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T12:01:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Die Luxemburger Niederlassung der Bank of China wird 2 Milliarden Yuan und 300 Millionen Euro-Schuldverschreibungen in Hongkong auflisten",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Bank of China's Luxembourg Branch fir 2 Milliarde Yuan, 300 Milliounen Euro Notes zu Hong Kong ze notéieren",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La succursale luxembourgeoise de la Banque de Chine va inscrire des billets de 2 milliards de yuans et 300 millions d'euros à Hong Kong",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e95b999af958e6afd466fc254cbbf21f5f424597",
-      "title": "La sucursal en Luxemburgo de Bank of China cotizará bonos por 2.000 millones CNY y 300 millones EUR en Hong Kong",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeDFrc1lUV3JjYUFkV3ZjLWJCb09XSDJIdjN3cHVrSll4S0pFX0hvX05TQV9tNjVBaHJBY3lFTGJ4Sm01LUs2M1A0T2kyc3FxMGdwRjd2ZDVSV293SGNvZzlOQWp2Zk51QmJ2NmhsLXhSejdQUmFaam9RZ1Jmc3lnLUFKVEpzaUN5ZmJIRktheG1ROHB6ZEE5djVPV3pPSzhKNnBocVk3U1J3XzVTQkVxam9zak54V2dIWjNnYUZGcnF6bDcwRlk5Y05nOGUxUmlsTEJ2S2VwYlhsQVpXX1RxT280N0VmcXo5a3c?oc=5",
-      "source": "MarketScreener España",
-      "sourceCountry": "",
-      "sourceDomain": "es.marketscreener.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-02T12:01:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Bank of China Luxembourg Branch wird in Hongkong Anleihen im Wert von 2 Milliarden CNY und 300 Millionen Euro notieren",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Bank of China Luxembourg Branch fir 2 Milliarde CNY, 300 Milliounen EUR Obligatiounen zu Hong Kong ze notéieren",
-          "summary": ""
-        },
-        "en": {
-          "title": "Bank of China Luxembourg Branch to List CNY 2 Billion, EUR 300 Million Bonds in Hong Kong",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La succursale luxembourgeoise de la Banque de Chine va coter des obligations de 2 milliards CNY et 300 millions d'euros à Hong Kong",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "dfebdec393152dcd33e392c112f0709779b6996a",
-      "title": "Λουξεμβούργο: Ανάκληση παρτίδων τσαγιού Fuze Tea λόγω αυξημένων χλωρικών",
-      "url": "https://www.dnews.gr/eidhseis/kosmos/626065/louksemvoyrgo-anaklisi-partidon-tsagioy-fuze-tea-logo-afksimenon-xlorikon",
-      "source": "Dnews",
-      "sourceCountry": "",
-      "sourceDomain": "dnews.gr",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-12-02T11:47:04.000Z",
-      "summary": "Ανάκληση παρτίδων παγωμένου τσαγιού Fuze Tea διέταξαν οι αρχές του Λουξεμβούργου, το πρόβλημα που εντοπίστηκε. Στην ανάκληση συγκεκριμένων παρτίδων του παγωμένου τσαγιού Fuze Tea με γεύση ροδάκινο προχωρούν οι αρμόδιες αρχές στο Λουξεμβούργο, λόγω αυξημένης περιεκτικότητας σε χλωρικά, έναν περιβαλλ…",
-      "imageUrl": "https://www.dnews.gr/media/k2/items/cache/740f6104ef597bcf4ee96403d4c0b236_L.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg: Batches vu Fuze Tea zréckgeruff wéinst erhéicht Chloraten",
-          "summary": "Batches vun Fuze Tea Äis Téi bestallt vun de Lëtzebuerger Autoritéiten zréckgeruff, Problem identifizéiert. Déi zoustänneg Autoritéite fuere weider mam Réckruff vu spezifesche Chargen Fuze Tea Iced Téi mat Peach Aroma ..."
-        },
-        "de": {
-          "title": "Luxemburg: Chargen von Fuze Tea wegen erhöhter Chloratwerte zurückgerufen",
-          "summary": "Von den luxemburgischen Behörden wurden bestellte Chargen von Fuze Tea-Eistee zurückgerufen, Problem festgestellt. Die zuständigen Behörden führen den Rückruf bestimmter Chargen des Fuze Tea-Eistees mit Pfirsichgeschmack durch..."
-        },
-        "en": {
-          "title": "Luxembourg: Batches of Fuze Tea recalled due to elevated chlorates",
-          "summary": "Batches of Fuze Tea iced tea ordered recalled by Luxembourg authorities, problem identified. The relevant authorities are proceeding with the recall of specific batches of Fuze Tea iced tea with peach flavor..."
-        },
-        "fr": {
-          "title": "Luxembourg : Rappel de lots de thé Fuze en raison d'une teneur élevée en chlorates",
-          "summary": "Lots de thé glacé Fuze Tea commandés rappelés par les autorités luxembourgeoises, problème identifié. Les autorités compétentes procèdent au rappel de lots spécifiques de thé glacé Fuze Tea au goût de pêche..."
-        }
-      }
-    },
-    {
-      "id": "e232304486451dbf02d9341c99899b93021ccf12",
-      "title": "Luxembourg: history at the end of history",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0FVRWIyN1F6aU9WMm8zaTR3Q2RWeWUySUY0UGFST2VrYWE2V3o5S1YwYi1EQ0dkWEZ1N2ZqNEktVmhZb2UzTkZRUWpYREQ1bGlVZ2hJNHdvX0ZmX2d3aDZGQnZZajFYY0hDLUUzalRsUlA3Z0RpQTBXVUJRYXlpODhVTGg?oc=5",
-      "source": "Engelsberg Ideas",
-      "sourceCountry": "",
-      "sourceDomain": "engelsbergideas.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T11:42:53.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg: Geschichte am Ende der Geschichte",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg: Geschicht um Enn vun der Geschicht",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg : l'histoire à la fin de l'histoire",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "d2173eee877f7b794a1addaff21f8d8a488bed9a",
-      "title": "Lüksemburg Başbakan Yardımcısı Bettel, 3-7 Aralık'ta Çin'i ziyaret edecek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR2RhckMzZ1FSWlNKRy1VdW45Wi1BR25GblhWUEhkYWJibDdTdmZ3UHdtM0RTNVdqUE0yZWVvQXdhaTRjNVRFaV9PWVJ0OEVJQ00temtWQVlMZ0kxOEV6SW9qal9LanIwaWc2QVZDMzJldGNFNmRVMzdDSmxWOTlKRFFnYlpZbnJkb3c3S3F6QUJpclV2SzF2RlYzWDVuMVh60gGcAUFVX3lxTE9TMG0yTG5obk10c0JTU1YtTWFwZHVoY2VaakRqUm0xQ3FvdWJzaVZkOFE3LUpCYmFxR3ZaY2pwM0R0YnNNV2JEcHZnaS1xZ3l4MjU1SDByb2U1MUVRM1g0SkRsM0FzNUh5WGpIZFI5SWhsRlhjUDFmQlJhc0RuRHlQRTRiMk5oTFJiUG55dzZkeXdWWUxHeVd6VGs1QQ?oc=5",
-      "source": "Son Dakika",
-      "sourceCountry": "",
-      "sourceDomain": "sondakika.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-02T11:19:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier Bettel besicht China den 3.-7. Dezember",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der stellvertretende luxemburgische Premierminister Bettel wird vom 3. bis 7. Dezember China besuchen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Deputy Prime Minister Bettel will visit China on 3-7 December",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois Bettel se rendra en Chine du 3 au 7 décembre",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4f3969c9fa52ab7e12892960d7fb32e6a4c8eba6",
-      "title": "Luxembourg's deputy prime minister to visit China: spokeswoman",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXlGNWRnNW1MUS1UMzBXZDF5WWNCbG5hUXBKeG5ER003a2RYVk84eWdzcUVJY2QtYk1DdnJXMEZER1Y5R2dyeW01Y01jVUNlcWJfcmJHWmItd3pzX3FNeExqMlpvS1BFMm1GdFctSXNORkdOT05OMDFRWk5ydE9OVHN5amFwSlpvNTMxYnhLaUpCeWt4ZXVDYmEzWFJUSk1PTEdMNThNUFhSaUkwNUxoSDVn?oc=5",
-      "source": "巴士的報",
-      "sourceCountry": "",
-      "sourceDomain": "bastillepost.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T11:17:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "politics"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburgs stellvertretender Ministerpräsident besucht China: Sprecherin",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerger Vizepremier op Besuch a China: Spriecherin",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois se rendra en Chine (porte-parole)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "20a23a471bfceea2dab23291f6b93939aa058de0",
-      "title": "Lüksemburg Başbakan Yardımcısı Bettel, Çin'de Hava İpek Yolu forumuna katılacak",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTdpRWxIWlVrVDVPRzhwRjlDemdjWFZ1aDk1LUVoSS1hM1BNd3hYOE1MX29YYV83VzRPRk5VYnNuQ3pwcnJQcEdnSEotNUJkWEhONFFEM0tZTDJXYy1lMF9JZU1kTHNtRHAxRjBoeEVsNjRlSktta0tGUXhMQXdtVElwd0diMUFIR3RheHJIWUFXZ2pCZWRtZkVjdHhhR2PSAZsBQVVfeXFMUGxVUnNFcGtVYUVxV1BKRGxHNll3X1YyWTM0aEZOQ29KaWwxS0FIRHBDY0JxdDRMNzNIa0IwcVZhQXpXZ2lSMnhYRGp5aENUQVZhazFDaU5kbkN2Q0p5UFBUQU1qakZhMU5sUEFpdnl6dUNaYjNnYUVFN2x4a3FTRFhoZDBYYVJkVy1RNWNyVHI3cmh0NGpMT0tQTGc?oc=5",
-      "source": "Haberler",
-      "sourceCountry": "",
-      "sourceDomain": "haberler.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-02T11:16:26.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier Bettel wäert um Air Silk Road Forum a China deelhuelen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der stellvertretende luxemburgische Premierminister Bettel wird am Air Silk Road-Forum in China teilnehmen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Deputy Prime Minister Bettel will attend the Air Silk Road forum in China",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois Bettel participera au forum Air Silk Road en Chine",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3ffe57f80f924153727c07ee83ccc39cdc2fc794",
-      "title": "中国银行卢森堡分行发行20亿元人民币及3亿欧元票据于12月3日上市_公司新闻_财经",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQjA4UXVuZ0NtVGtuem4yZ1NwYWN5eUc1NjA1ZWhmRVQ4bmppaGpUUGhlU0NpSk5kZVozRU9mMm9fa3NzNmxRT1FMS2thZGxoeTZEa3lFb2VGNXByUnl3VA?oc=5",
-      "source": "证券之星",
-      "sourceCountry": "",
-      "sourceDomain": "wap.stockstar.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T11:09:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Die Bank of China Luxembourg Branch gab Schuldverschreibungen im Wert von 2 Milliarden Yuan und 300 Millionen Euro aus und ging am 3. Dezember an die Börse_Unternehmensnachrichten_Finanzen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Bank of China Luxembourg Branch huet 2 Milliarden Yuan an 300 Milliounen Euro u Scholden erausginn an den 3. Dezember ëffentlech ginn_Company News_Finance",
-          "summary": ""
-        },
-        "en": {
-          "title": "Bank of China Luxembourg Branch issued 2 billion yuan and 300 million euros in notes and went public on December 3_Company News_Finance",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La succursale luxembourgeoise de la Bank of China a émis 2 milliards de yuans et 300 millions d'euros de billets et est devenue publique le 3 décembre_Company News_Finance",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "aa9eb4acbcd2907ba61ee2a976c1767e168bafd5",
-      "title": "卢森堡副首相兼外交外贸大臣将访华 深化中欧合作新篇章",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yRjU0Z0ZZaWpPU3Y5VURkRFNfTWk0X2hMNFVralZyNGJ0cjE5THFiU3BmM3h5TVB3eHJ3ZkFPNXdyZkRqUkQ4VV9XbVNDZGpHMGlVV2NOejVNVWhJeXY3Qms1ckktaERMRWRPdWV5eVE?oc=5",
-      "source": "中华网",
-      "sourceCountry": "",
-      "sourceDomain": "news.china.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T11:08:43.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der stellvertretende Premierminister Luxemburgs und Minister für auswärtige Angelegenheiten und Außenhandel wird China besuchen, um die Zusammenarbeit zwischen China und der EU in einem neuen Kapitel zu vertiefen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier a Minister fir Aussepolitik an Aussenhandel besicht China fir an engem neie Kapitel China-EU Zesummenaarbecht ze verdéiwen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg’s Deputy Prime Minister and Minister of Foreign Affairs and Foreign Trade will visit China to deepen China-EU cooperation in a new chapter",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre et ministre des Affaires étrangères et du Commerce extérieur du Luxembourg se rendra en Chine pour approfondir la coopération Chine-UE dans un nouveau chapitre",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "de807ed02f77968acf1f172b4bb456d1cb1b81e7",
-      "title": "Herserange. Mégane Gentilhomme revient d’un voyage humanitaire à Madagascar : « Je ne me plains plus »",
-      "url": "https://www.republicain-lorrain.fr/culture-loisirs/2026/12/02/megane-gentilhomme-revient-d-un-voyage-humanitaire-a-madagascar-je-ne-me-plains-plus",
-      "source": "Le Républicain Lorrain",
-      "sourceCountry": "FR",
-      "sourceDomain": "republicain-lorrain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "summary": "Mégane Gentilhomme, d’Herserange, est responsable feuilletage en pâtisserie chez Caterman, au Luxembourg. Elle a troqué son tablier pour s’envoler à Madagascar, du 18 octobre au 2 novembre, pour une mission humanitaire. Cette expérience a changé son regard sur la vie.",
-      "imageUrl": "https://cdn-s-www.republicain-lorrain.fr/images/72EF4858-88D9-4CBC-8297-F371791B07E0/FB1200/photo-1796205576.jpg",
-      "topics": [
-        "travel"
-      ],
-      "enrichedAt": "2026-12-02T16:09:19.905Z",
-      "translations": {
-        "lb": {
-          "title": "Herserange. D'Mégane Gentilhomme kënnt zréck vun enger humanitärer Rees op Madagaskar: \"Ech beschwéieren net méi\"",
-          "summary": "D’Mégane Gentilhomme vun Hersereng ass responsabel fir Pâtisserie Pâtisserie bei Caterman zu Lëtzebuerg. Si huet hir Schürtel ertauscht fir op Madagaskar ze fléien, vum 18. Oktober bis den 2. November, fir eng humanitär Missioun.…"
-        },
-        "de": {
-          "title": "Herserange. Mégane Gentilhomme kehrt von einer humanitären Reise nach Madagaskar zurück: „Ich beschwere mich nicht mehr“",
-          "summary": "Mégane Gentilhomme aus Herserange ist für die Blätterteigkonditorei bei Caterman in Luxemburg verantwortlich. Sie tauschte ihre Schürze, um vom 18. Oktober bis 2. November für eine humanitäre Mission nach Madagaskar zu fliegen.…"
-        },
-        "en": {
-          "title": "Herserange. Mégane Gentilhomme returns from a humanitarian trip to Madagascar: “I no longer complain”",
-          "summary": "Mégane Gentilhomme, from Herserange, is responsible for pastry puff pastry at Caterman, in Luxembourg. She swapped her apron to fly to Madagascar, from October 18 to November 2, for a humanitarian mission.…"
-        }
-      }
-    },
-    {
-      "id": "d252f0f877dfc52bdf991ee2cb4ea9353eb1817d",
-      "title": "“J’ai payé l’addition !” : Gérard Larcher mis sur le gril par Bruce Toussaint, il s’explique après son dîner controversé dans sa résidence du Petit Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQMi1NTHJwY0lQU24tdTJoVnVIdnB0bndfUW44VkZrTWJBTEZETWJyNEpEcXdfa00yT19hS1pjUmFtdWQ1WUZMSTJmSkR1aXF0ampDU0NPN2ZUSGx0amxsc0l1ZWNiVnVfZ3BxbGhlT2VRSXhwclpfd0s1eExmRHkzT1ZaaTBRQm5tQVNwWmhNUGhJTmdFem1lUGhFakQ0amNSVFkzZlhMQlF3djZSY1NlaHFtbWh6VVFHR0FZeTlJZkxUb1VaNS1CT3piNWsxUGwxNXFiNndsVWU1dzA5ZldvbUpZVDMyMjB5Mld2bTFkTk1mZDlybzQ0V2tWYy04YVI0dkluMHNvSG9hSWlwY29Oa09UeUt5MVpucXc?oc=5",
-      "source": "Gala",
-      "sourceCountry": "",
-      "sourceDomain": "gala.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-02T10:53:46.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "\"Ech hunn d'Rechnung bezuelt!\" : De Gérard Larcher huet de Bruce Toussaint op de Grill gesat, erkläert hien sech no sengem ëmstriddenen Iessen a senger Residenz zu Petit Luxembourg",
-          "summary": ""
-        },
-        "de": {
-          "title": "„Ich habe die Rechnung bezahlt!“ : Gérard Larcher wird von Bruce Toussaint auf den Grill gestellt, erklärt er sich nach seinem kontroversen Abendessen in seiner Residenz im Petit Luxembourg",
-          "summary": ""
-        },
-        "en": {
-          "title": "“I paid the bill!” : Gérard Larcher put on the grill by Bruce Toussaint, he explains himself after his controversial dinner in his residence in Petit Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1a1bd18044a80bfe0fdf7991d44be9c9503287b8",
-      "title": "Brasileiros lideram ranking de estrangeiros que conquistaram cidadania de Luxemburgo entre 2020 e 2025",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSFRGSmU1TVZlQUcwejJBLVA3UzJ6ZzFmVTUzZm5qeUY4RzIzNWMyRXBGdTg2ckVwb21aejJQWF9USVYyOVY0U2dXMXZJU1Rib1JQU2V2VTVmWGFVS3N3UU9aUk1BdERTUExyQVRnbmQ1QlNKYlE4aHBSd0luVVplV2VFMFJNbXZmRGRKNXVvdXp3d0xJa0ROVnhLeDMwRzdpUUYtUnJXdkVLd2VhbGVtRFBOcUZkdkpFcmU0QzZJRlNIM2pNSUE?oc=5",
-      "source": "www.radio96fmns.com.br",
-      "sourceCountry": "",
-      "sourceDomain": "radio96fmns.com.br",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-02T10:32:26.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Brasilianer féieren am Ranking vun den Auslänner, déi d'Lëtzebuerger Nationalitéit tëscht 2020 an 2025 kruten",
-          "summary": ""
-        },
-        "de": {
-          "title": "Brasilianer führen die Rangliste der Ausländer an, die zwischen 2020 und 2025 die luxemburgische Staatsbürgerschaft erlangt haben",
-          "summary": ""
-        },
-        "en": {
-          "title": "Brazilians lead the ranking of foreigners who gained Luxembourg citizenship between 2020 and 2025",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Les Brésiliens sont en tête du classement des étrangers ayant acquis la nationalité luxembourgeoise entre 2020 et 2025",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "41aa28e98b4b0c9fc07751a4186ab714a28e3b9c",
-      "title": "盧森堡副首相將訪陸 出席鄭州盧森堡「空中絲綢之路」論壇",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HQWxXazk1THV5d0JobWdPcV95VjZJZE80M2VLRXdOa3BONDNiRzVXd1lVT3E1eG5TdWNPYW5sdFJIRGV4ejM5cW1Pa252dHliTjFZT3NB0gFWQVVfeXFMTUdBbFdrOTVMdXl3QmhtZ09xX3lWNklkTzQzZUtFd05rcE40M2JHNVd3WVVPcTV4blN1Y09hbmx0UkhEZXh6MzlxbU9rbnZ0eWJOMVlPc0E?oc=5",
-      "source": "UDN",
-      "sourceCountry": "",
-      "sourceDomain": "udn.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T10:13:33.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der stellvertretende Premierminister Luxemburgs wird das chinesische Festland besuchen, um am Zhengzhou-Luxemburg-Forum „Luftseidenstraße“ teilzunehmen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier Minister besicht Festland China fir um Zhengzhou-Lëtzebuerger \"Aerial Silk Road\" Forum deelzehuelen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg’s Deputy Prime Minister will visit mainland China to attend the Zhengzhou-Luxembourg “Aerial Silk Road” Forum",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois se rendra en Chine continentale pour participer au forum Zhengzhou-Luxembourg sur la « Route aérienne de la soie »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ba6dfb7cdacc77249beb4944e0469f1f28909957",
-      "title": "Highvern schließt PANDOO-Transaktion ab: Luxemburg wird achte Jurisdiktion der Gruppe",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzRIb21RdjRWMHIwbGx3NjdiaUJ0Mm1iQkhlbjZPMTVlTjJnZTdtUm9yeG1SRVZrRHhDcHBHOVFzcU5rMXlPQlZ6TXZ4RHFaNWlQY2hCdjZIVnMtTXBndWZsV3BFVFRuMVY5UGh6dmJMb2MzM2tyaDFMMURZaDJMQjVkQzhLdU5xYmFZeDJ0Mmd4dHcxdlBYQ19vc1BPenJJTFk5U25XaHFNSTVlNktjOTZ3cEEteUpseFc2ZFM1YURvR1k?oc=5",
-      "source": "openPR.de",
-      "sourceCountry": "",
-      "sourceDomain": "openpr.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-02T10:12:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Highvern fäerdeg PANDOO Transaktioun: Lëtzebuerg gëtt déi aachte Juridictioun vum Grupp",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Highvern finalise la transaction PANDOO : le Luxembourg devient la huitième juridiction du groupe",
-          "summary": ""
-        },
-        "en": {
-          "title": "Highvern completes PANDOO transaction: Luxembourg becomes the group's eighth jurisdiction",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "55bac21dd8e16e75731a27e577536ed889fce3bf",
-      "title": "На тайном собрании в Люксембурге европейские неонацисты прославляли Гитлера и жгли еврейские книги",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdXJIZGRtSTEtV3k5REtBYWdYMWZ3MkNIMXYzT2w5YkQyMkxmamc2LWdCYm1kNExtdmNXSzl6ampHcngxTEpUc0N4ZHMzb2tUdWpYSzl0bWhQTDkwTkYxMlRDOHNPQlpFNEswVjU5cnhaZmJ1Ym1kd2NJQ2o0LVppdWN5WVI5ckJoTWxZZFlNREF3OXFHLVZmX213dVBzY2k0SDFHeEI1azhvWllqNFh2Q3FyRVd3Qld5RTd2d2E1dTFQRW1RRkczRw?oc=5",
-      "source": "STMEGI",
-      "sourceCountry": "",
-      "sourceDomain": "stmegi.com",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-02T10:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Op enger geheimer Versammlung zu Lëtzebuerg hunn europäesch Neo-Nazis den Hitler verherrlecht a jiddesch Bicher verbrannt",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bei einem geheimen Treffen in Luxemburg verherrlichten europäische Neonazis Hitler und verbrannten jüdische Bücher",
-          "summary": ""
-        },
-        "en": {
-          "title": "At a secret meeting in Luxembourg, European neo-Nazis glorified Hitler and burned Jewish books",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Lors d'une réunion secrète à Luxembourg, les néo-nazis européens ont glorifié Hitler et brûlé des livres juifs",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "12a1bdf853a859018d30bd27f2d43bc33c1c5eb1",
-      "title": "Beneluxparlement bijeen in Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GalIzRHNhRXlYQTAxY3BsMmRCczBIN0NTcGtaRmxTMF9rQWV1aGZvdHRVNmhfNlJtdWZZQV9DbmF1Z2JxZXlEMEtWTWNTWW5sX2F3UFdqMk1JMi1SajIzSzYwVlhhT0xiZWNxRElMQVNILVhKbEEzQQ?oc=5",
-      "source": "Eerste Kamer",
-      "sourceCountry": "",
-      "sourceDomain": "eerstekamer.nl",
-      "type": "article",
-      "lang": "nl",
-      "publishedAt": "2026-12-02T09:48:20.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "politics"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Benelux Parlament Sëtzung zu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Sitzung des Benelux-Parlaments in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Benelux parliament meeting in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Réunion du Parlement Benelux à Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "aa5741a377f273f026161e07f37390b391e77502",
-      "title": "宏國德霖科大洪以萱摘盧森堡世界廚藝盃金牌餐旅系師生合力奪下一金一銀兩銅及一項佳作| 程霽玥 | 地方新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QSW52WGluY05BVnY3VFJlelJxRFNpNndiMUFRSTFpWk5lMGhRbGFFTW5JQmsxQ3pjQnRjWDZRVFJlS3dhMTliMDhQNkE4UQ?oc=5",
-      "source": "風傳媒",
-      "sourceCountry": "",
-      "sourceDomain": "storm.mg",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-02T09:44:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Hongguo Delin Branch Dahong Yixuan gewann die Goldmedaille beim Luxembourg World Culinary Cup. Lehrer und Schüler der Abteilung für Gastgewerbe und Tourismus gewannen gemeinsam eine Goldmedaille, eine Silbermedaille, zwei Bronzemedaillen und ein Meisterwerk | Cheng Jiyue | Lokale Nachrichten",
-          "summary": ""
-        },
-        "lb": {
-          "title": "D'Hongguo Delin Branch Dahong Yixuan huet d'Goldmedail vun der Coupe de la Culinaire de Luxembourg gewonnen. Enseignanten a Studenten aus dem Departement vun Gaaschtfrëndlechkeet an Tourismus hunn zesummen ee Gold, ee Sëlwer, zwou Bronze an ee Meeschterwierk gewonnen | Cheng Jiyue | Lokal Neiegkeeten",
-          "summary": ""
-        },
-        "en": {
-          "title": "Hongguo Delin Branch Dahong Yixuan won the Luxembourg World Culinary Cup gold medal. Teachers and students from the Department of Hospitality and Tourism jointly won one gold, one silver, two bronzes and one masterpiece | Cheng Jiyue | Local News",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La succursale de Hongguo Delin, Dahong Yixuan, a remporté la médaille d'or de la Coupe culinaire du monde luxembourgeoise. Les enseignants et les étudiants du Département de l'Hôtellerie et du Tourisme ont remporté conjointement une médaille d'or, une d'argent, deux bronzes et un chef-d'œuvre | Cheng Jiyue | Nouvelles locales",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9166e98369f05f79037d4ef60b866a8dd40780b0",
-      "title": "Vice-Premier Ding Xuexiang to attend Zhengzhou-Luxembourg Air Silk Road forum​",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93RGFyN2xpSGxTTUYwd2FMUTJGUDF5WlNzNVZxVk5Ma21YVHd3ZEJvTk9ZZGNPaWk0MHdfUGJrVU54VlFpSXZibFJaMXRBcXUyY21tWjdIM3NCVmRWUTJpTlFLLVFnN0xXU2FpUzhFQXByQUgzZzVXSlhkVl9lZw?oc=5",
-      "source": "China Daily",
-      "sourceCountry": "",
-      "sourceDomain": "chinadaily.com.cn",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-02T09:24:58.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Vize-Premier Ding Xuexiang fir Zhengzhou-Luxembourg Air Silk Road Forum deelzehuelen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre Ding Xuexiang participera au forum Zhengzhou-Luxembourg Air Silk Road​",
-          "summary": ""
-        },
-        "de": {
-          "title": "Vizepremier Ding Xuexiang nimmt am Zhengzhou-Luxemburg Air Silk Road-Forum teil",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a741d96b34548072809b4b773ac3764dfc9c802e",
-      "title": "Barbórka i tradycje górnicze wpisane na listę UNESCO. Wspólny sukces Polski, Austrii i Luksemburga",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcUs0bHNGbmdfNGNlNGg1VXFWOE1sZ1FBRkdGRHJ0ZTZWRUlGQk1wNjd1RTAyeGJBUkFhdVp0Z1ozc19oSDlVTkpPMnhBMUhPSE5tUHdGYTVjVVdjWnVIWmtJcWV6cUNHSUVPYkRrQUZNOXJLS05jd0FWbWpaSFdQZUJkZW0wWXZWajhVX25LU051amYtcHpMbWtMV1VkQVIzOXoydm9KcFItYVlpVGpxR0NyTzNMU1ZHN3E0a0k1WC1vWFBPd0F1dXFRaDhCOEJXZ2NvTlBQcTc?oc=5",
-      "source": "Energetyka24",
-      "sourceCountry": "",
-      "sourceDomain": "energetyka24.com",
-      "type": "article",
-      "lang": "pl",
-      "publishedAt": "2026-12-02T09:10:42.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Barbórka a Biergbau Traditiounen op der UNESCO Lëscht abegraff. Gemeinsame Succès vu Polen, Éisträich a Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Barbórka und Bergbautraditionen auf der UNESCO-Liste. Gemeinsamer Erfolg von Polen, Österreich und Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Barbórka and mining traditions included on the UNESCO list. Joint success of Poland, Austria and Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Barbórka et traditions minières inscrites sur la liste de l'UNESCO. Succès commun de la Pologne, de l'Autriche et du Luxembourg",
           "summary": ""
         }
       }
