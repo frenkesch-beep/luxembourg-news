@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:44:45.409Z",
+  "generatedAt": "2026-12-18T06:39:15.014Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -2117,6 +2117,10 @@
       "araberara.it": {
         "feed": null,
         "checkedAt": "2026-12-17T21:15:56.000Z"
+      },
+      "idnes.cz": {
+        "feed": "https://servis.idnes.cz/rss.aspx",
+        "checkedAt": "2026-12-18T06:38:07.750Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2124,6 +2128,66 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "f689d818f045a6ed010f193fb21523961e2ed556",
+      "title": "Tanken in Luxemburg jetzt günstiger: Was Benzin und Diesel am Freitag kosten",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOF9DN0dXcm1aSExjdlVXR0E5ZGI0eFMyN1VHWEtsQlYyanhwWXJRUWxkN3hLNFNsM2lqYXlfblBkbTBVVU1SRWtJeFVyUDUwS0dTbkVYS3lsWk1YdVdGMjRHSW50R1dyNl9QLUltc25qS0JDZTE0SmJHMm1qVTMxQ2QtekVIZ1QzaGZxeGF2U054ajNQM3VZNVB6RWxiUmctYzJFNkxCQXJMRi1kdlpvMDhDQkhFZWlzdUVN?oc=5",
+      "source": "SOL.DE",
+      "sourceCountry": "",
+      "sourceDomain": "sol.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-18T06:18:35.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Fëllen zu Lëtzebuerg gëtt elo méi bëlleg: Wat Bensin an Diesel e Freideg kaschten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Filling up in Luxembourg is now cheaper: What petrol and diesel cost on Friday",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Faire le plein au Luxembourg est désormais moins cher : combien coûtent l'essence et le diesel vendredi",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "daa17296d90b3a00fdd02d6bc034a84406cb3294",
+      "title": "De riches familles chinoises sont les véritables propriétaires de Leclanché, qui ne paye plus ses employés",
+      "url": "https://www.rts.ch/info/regions/vaud/2026/article/leclanche-une-riche-famille-chinoise-controle-le-groupe-dans-l-ombre-29451939.html?rts_source=rss_t",
+      "source": "RTS Info",
+      "sourceCountry": "CH",
+      "sourceDomain": "rts.ch",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-18T05:32:53.000Z",
+      "summary": "Selon des informations de la RTS, les héritiers d'un empire de l'aluminium et du textile se cachent derrière le fonds luxembourgeois devenu l'actionnaire presque unique du célèbre fabricant de batteries du Nord vaudois. Une mainmise qui interroge, alors que la faillite menace et qu'aucune solution…",
+      "imageUrl": "https://img.rts.ch/articles/2026/image/72b9750d-29451979.image?w=320&amp;h=180",
+      "topics": [
+        "finance"
+      ],
+      "translations": {
+        "de": {
+          "title": "Reiche chinesische Familien sind die wahren Eigentümer von Leclanché, das seine Mitarbeiter nicht mehr bezahlt",
+          "summary": "Nach Informationen von RTS verbergen sich hinter dem Luxemburger Fonds, der fast alleiniger Anteilseigner des berühmten Batterieherstellers aus dem nördlichen Waadtland geworden ist, die Erben eines Aluminium- und Textilimperiums.…"
+        },
+        "en": {
+          "title": "Rich Chinese families are the real owners of Leclanché, which no longer pays its employees",
+          "summary": "According to information from RTS, the heirs of an aluminum and textile empire are hiding behind the Luxembourg fund which has become the almost sole shareholder of the famous battery manufacturer from Northern Vaud.…"
+        },
+        "lb": {
+          "title": "Räich chinesesch Famillen sinn déi richteg Besëtzer vum Leclanché, dee seng Mataarbechter net méi bezilt",
+          "summary": "RTS-Informatiounen no verstoppen sech d'Ierwe vun engem Aluminium- an Textilräich hannert dem Lëtzebuerger Fong, deen bal eenzegen Aktionär vum berühmten Batteriehersteller aus Nordvaud ginn ass..."
+        }
+      }
+    },
     {
       "id": "2ba4737aeeeba4b30ff74397628d64696639b48f",
       "title": "Wat als Luxemburg zou proberen zijn verloren gebieden terug te winnen?",
@@ -2139,7 +2203,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Was wäre, wenn Luxemburg versuchen würde, seine verlorenen Gebiete zurückzugewinnen?",
+          "summary": "Fakten #Geographie #Geschichte."
+        },
+        "lb": {
+          "title": "Wat wier wann Lëtzebuerg probéiert seng verlueren Territoiren erëm ze kréien?",
+          "summary": "Fakten #Geographie #Geschicht."
+        },
+        "en": {
+          "title": "What if Luxembourg tried to regain its lost territories?",
+          "summary": "facts #geography #history."
+        },
+        "fr": {
+          "title": "Et si le Luxembourg tentait de reconquérir ses territoires perdus ?",
+          "summary": "faits #géographie #histoire."
+        }
+      }
+    },
+    {
+      "id": "031bcfb04c48c2ea369cbfcc67f510e44f8e3795",
+      "title": "غرفة تجارة الأردن تبحث تعزيز الشراكات التجارية والاستثمارية مع بلجيكا ولوكسمبورغ",
+      "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxNOW9pU0tvN1AxYktEdkJCa1RBQkltX29kTG1CTnZKdHpYMHJ1M29zUWQ2YkxoYm5DMEtQcUxrS3hkb0FLeVNCaDRZbFVtWHhkQ0VORzgyUmVmMVlPM2U2WTlESWtsVmpjNk02eE9LVXhwelBGLWRpRXVoZTNGUEQtdUVPYVNhUWNDUnNIejJRS3gyelVfNVZ4aGFtbmplanBEY0stMm91N041ai1VcTdwdndPcmJoTnRGa3Y5bkhIMk9UTjFlNGlkaXc2UzVfa3o1SjZGWF9LWnBTOWlmMzJITlVoM3VkM3oyOVFmVktIZ1I5SU9oTzM4Rkd1QjRPZnZob1dmNmhwam1DdEdBXzhmQTlfOWFGSVpTdG92UVdZX2wwVVJFbjhHaDFCRzR6YzNIQk1WYW96WTR5anI4RWwxd1RjUEVXWnFfa1pzYS1ZQjJTR3V3Ym1oT1JiVVNCbDVqVGdDWnVFVWNvdmZvREVVZHBfdDNYS3lyUURrazdtWWhIa2pkd0NVSDhKb2JSeFBlNGlpb0RuZ1hEdmNYbmZBRWUtdmZ3cDFJWkQ0ek5CNUs2T0tyWV9BWmxsaVVTbGNjMTBXZnV1QXIwbTktMl9Rb1ZUbUJqempsOE9YbndJVXZBWUg3WlBVYnRMR1FpcUFScDhCM3pQbFdfNGpUNTR4Ylk2OThZa2JaVEp6bTV4TzdseXJNMHE5UFFRWGhTeU1OV0tSSDRtaEIwSzNTZTBLd2FqTHdPWUFZV0tFTGpGRjYzUEY2NUZ5ZTBYcUxkQ3lkc2d3Mm5tcnE3VWhJZVJtM2dFZ3NBWDZWVWxKdWlnMUhublJHenRXNWxqbVE3S29KQnhjOXlXT0dJZHhXWjJUNkptNzBZZw?oc=5",
+      "source": "وكالة الانباء الاردنية",
+      "sourceCountry": "",
+      "sourceDomain": "petra.gov.jo",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-17T20:41:40.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "D'Jordan Chamber of Commerce probéiert d'Handels- an Investitiounspartnerschafte mat der Belsch a Lëtzebuerg ze stäerken",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die jordanische Handelskammer möchte die Handels- und Investitionspartnerschaften mit Belgien und Luxemburg stärken",
+          "summary": ""
+        },
+        "en": {
+          "title": "The Jordan Chamber of Commerce is looking to strengthen trade and investment partnerships with Belgium and Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La Chambre de Commerce de Jordanie cherche à renforcer les partenariats commerciaux et d'investissement avec la Belgique et le Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3ae93d9b79c724f523f770d3a113a653c2584b88",
@@ -2156,7 +2271,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Von Louise: eine Boutique für Abendkleider und Zeremonien, nur einen Steinwurf von Luxemburg entfernt, in Paris",
+          "summary": ""
+        },
+        "en": {
+          "title": "By Louise: an evening and ceremony dress boutique a stone's throw from Luxembourg, in Paris",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Vum Louise: eng Owend- an Zeremonie-Kleedboutique zu Paräis e Steen ewech vu Lëtzebuerg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "00cc0fbf45ea1c61ef1f20698ddf7f411afc654d",
@@ -2173,7 +2301,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Von Louise: eine Boutique für Abend- und Abendmode, nur einen Steinwurf von Luxemburg entfernt, in Paris",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Vum Louise: eng Owes- a Formalwear-Boutique zu Paräis e Steen ewech vu Lëtzebuerg",
+          "summary": ""
+        },
+        "en": {
+          "title": "By Louise: an evening and formal wear boutique a stone's throw from Luxembourg, in Paris",
+          "summary": ""
+        },
+        "fr": {
+          "title": "By Louise : une boutique de tenues de soirée et de cérémonie à deux pas du Luxembourg, à Paris",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "abebff26558f7fe23fde5a2b4ac255b601f5d467",
@@ -2190,7 +2335,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Von Louise: Boutique für Abendkleider und besondere Anlässe in Paris, nur wenige Schritte vom Jardin du Luxembourg entfernt",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Vum Louise: Owend a speziell Occasiounskleeder Boutique zu Paräis, Schrëtt vum Jardin du Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "By Louise: Evening and special occasion dresses boutique in Paris, steps from the Luxembourg Garden",
+          "summary": ""
+        },
+        "fr": {
+          "title": "By Louise : Boutique de robes de soirée et grandes occasions à Paris, à deux pas du Jardin du Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "b438ce4f6344afbe3378518f15f3241c3a76896b",
@@ -2207,7 +2369,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Vum Louise: Owend a Formal Kleedungsgeschäft, en Otem ewech vu Lëtzebuerg, zu Paräis",
+          "summary": ""
+        },
+        "de": {
+          "title": "Von Louise: Geschäft für Abend- und formelle Kleidung, einen Hauch von Luxemburg entfernt, in Paris",
+          "summary": ""
+        },
+        "en": {
+          "title": "By Louise: evening and formal dress shop, a breath away from Luxembourg, in Paris",
+          "summary": ""
+        },
+        "fr": {
+          "title": "By Louise : boutique de robes de soirée et de cérémonie, à couper le souffle du Luxembourg, à Paris",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f8dc9eb23c4c8d8b0629c307777e7bb5ca85663e",
@@ -2224,7 +2403,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Big Time Rush, Luxexpo Open-Air, Luxemburg – 10. Juli 2027",
+          "summary": ""
+        },
+        "en": {
+          "title": "Big Time Rush, Luxexpo Open-Air, Luxembourg – July 10, 2027",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Big Time Rush, Luxexpo Open-Air, Luxembourg – 10. Juli 2027",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "09996b9601e50e7eb017f2961517f27d238c1f0a",
@@ -2241,7 +2433,54 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Umbrella SCS/SCSp: Luxembourg Partnership Compartments – A&O Shearman",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Regenschirm SCS/SCSp: Lëtzebuerger Partnerschaftskompartimenter - A&O Shearman",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Umbrella SCS/SCSp : Compartiments de partenariat luxembourgeois - A&O Shearman",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "47f744f92c4c818d58b92983f165c3aa26c48794",
+      "title": "ルクセンブルク訪問を知事に報告 小松空港国際化推進協｜政治｜石川のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PY2lBNmVtRHpQYjUyUW11M1pnQm1DVXZUUkk5c3JVanNVNUZ5V3c5T2ZCeTdNMlE0RnV2NjByRjNDWWdobGJUcnhOLUs2QnB2U255MmxXdw?oc=5",
+      "source": "北國新聞",
+      "sourceCountry": "",
+      "sourceDomain": "hokkoku.co.jp",
+      "type": "article",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T20:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Komatsu Airport Internationalization Promotion Association mellt Visite zu Lëtzebuerg un de Gouverneur | Politik | Ishikawa Neiegkeeten",
+          "summary": ""
+        },
+        "de": {
+          "title": "Komatsu Airport Internationalization Promotion Association meldet Besuch in Luxemburg beim Gouverneur | Politik | Ishikawa-Nachrichten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Komatsu Airport Internationalization Promotion Association reports visit to Luxembourg to governor | Politics | Ishikawa News",
+          "summary": ""
+        },
+        "fr": {
+          "title": "L'Association pour la promotion de l'internationalisation de l'aéroport de Komatsu annonce une visite au gouverneur du Luxembourg | Politique | Actualités Ishikawa",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "05668f8b302cbd86b3113106fd0798e975737395",
@@ -2258,7 +2497,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg L u x e m b o u r g",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Luxembourg L u x e m b o u r g",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg L u x e m b o u r g",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "03806501d8b32acf0dccff1961f2310c7f53eb6c",
@@ -2275,7 +2527,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Der Lebensstandard in der EU weist Unterschiede auf, vom höchsten in Luxemburg bis zum niedrigsten in Ungarn",
+          "summary": ""
+        },
+        "lb": {
+          "title": "D'EU Liewensstandard weisen Differenzen op, vu Lëtzebuerg héich bis Ungarn",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les niveaux de vie dans l'UE révèlent des disparités, du plus élevé au Luxembourg au plus bas en Hongrie",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "687a6f00f03e14824ecfb8fca970f4df67deeb9e",
@@ -2292,7 +2557,54 @@
       "topics": [
         "tech"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg Terre de Cœur: Cyber-Resistenz!",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Terre de Cœur: Cyber-resistance!",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg Terre de Cœur: Cyberresistenz!",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "a47c3770610034b192d4101a21306b7f0d0c300c",
+      "title": "Люксембург-Сан-Марино | Лига наций УЕФА среди женщин 2027/28",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa2prbXlnTDRUdmVnV0NDWHZPZlFNNzg2MkNtd19mOUtCbHpvTE9JaTAtRm5TQ2h1ZzhYcjkzQ3pvUkhNb2ZCVEdoS0xHOHhGb3pfS0N4MnpVMGxFSVRZMkZ5WWRHTG1xV3piYWdCMHk2Z1hYNWgxTGpTaHB2Z095ZkNlc2RxbzA?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "ru.uefa.com",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-17T17:42:56.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburg-San Marino | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg-San Marino | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg-San Marino | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Saint-Marin | Ligue des Nations féminine de l'UEFA 2027/28",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3be07e42d547e14ed1bfba8e6239e71bc70fbdd6",
@@ -2309,7 +2621,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Alkemya Luxembourg S.à r.l. Lässt ALKN zum Handel mit Bitfinex-Wertpapieren zu",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Alkemya Luxembourg S.à r.l. Erkennt ALKN fir op Bitfinex Securities ze handelen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Alkemya Luxembourg S.à r.l. Admet ALKN à négocier sur les titres Bitfinex",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "e9e2fc48bcc24eaef07663752f530702e577d931",
@@ -2326,7 +2651,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Fahrten, Begünstigte, Ziele: Welche Ergebnisse ergeben sich für den Solidaritätstransportdienst Portes du Luxembourg?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Journeys, beneficiaries, destinations: what results for the Portes du Luxembourg solidarity transport service?",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Reesen, Beneficiairen, Destinatiounen: Wéi eng Resultater fir de Portes du Luxembourg Solidarité Transportservice?",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3b80ac96e1e04b7a2eef8e4a9f224cc799b3df7b",
@@ -2343,7 +2681,58 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Santo Antão: Fünf Direktoren des Internats des Großherzogtums Luxemburg werden zum 30-jährigen Jubiläum der Einrichtung geehrt",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Santo Antão: Fënnef Direktere vum Internat Grand-Duché de Luxembourg um 30. Anniversaire vun der Institutioun geéiert",
+          "summary": ""
+        },
+        "en": {
+          "title": "Santo Antão: Five directors of the Grand Duchy of Luxembourg Boarding School honored on the institution's 30th anniversary",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Santo Antão : Cinq directeurs de l'Internat du Grand-Duché de Luxembourg honorés à l'occasion du 30e anniversaire de l'institution",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "070b57243943008bdb09888fa9eba7e30a13252e",
+      "title": "Fotbal Online: Lucembursko - Sev. Irsko 0:0, Kvalifikace ME",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GSVpHX0hseWV1S3U4cGxVVDEtMEFsOFdDSEtXZkhaZXowYUJaN2toLTNGNUNXcnZpdnIwcUQwVXVPejBPS1RBMk5kWW55WGxJRjVpa0QwRVJuOHlETlZjdk4tcHdxYllUV29nYlZRRWFfRWFpSnJEOQ?oc=5",
+      "source": "iDNES.cz",
+      "sourceCountry": "",
+      "sourceDomain": "idnes.cz",
+      "type": "article",
+      "lang": "cs",
+      "publishedAt": "2026-12-17T16:01:45.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Football Online: Luxembourg - Sev. Irland 0-0, EM Qualifikatioun",
+          "summary": ""
+        },
+        "de": {
+          "title": "Fußball Online: Luxemburg - Sev. Irland 0:0, EM-Qualifikation",
+          "summary": ""
+        },
+        "en": {
+          "title": "Football Online: Luxembourg - Sev. Ireland 0-0, EC Qualification",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Football en ligne : Luxembourg - Sév. Irlande 0-0, qualification CE",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ed8b2a87ae89de0cfb4146e2a331c231e3399f8a",
@@ -2455,7 +2844,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg führt neue AIF-Struktur ein",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg lancéiert nei AIF-Struktur",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg lance une nouvelle structure de FIA",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f233392db6045e0bb12baa8001bd17e3fe72fdf7",
@@ -2668,7 +3070,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg verabschiedet Mindeststeuervergünstigungen für US-Unternehmen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg passéiert Mindeststeierversécherungen fir US Firmen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg adopte des exemptions d’impôt minimum pour les entreprises américaines",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "588077399d176b394e47b127537416161a9c2adf",
@@ -2749,7 +3164,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wäiss Chrëschtdag zu Tréier, Eifel a Lëtzebuerg? Elo ginn d'Wiederprevisiounen méi konkret",
+          "summary": ""
+        },
+        "en": {
+          "title": "White Christmas in Trier, Eifel and Luxembourg? Now the weather forecasts are becoming more concrete",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Noël blanc à Trèves, dans l'Eifel et au Luxembourg ? Désormais, les prévisions météorologiques deviennent plus concrètes",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c2d13a44a478643048c3e393504e6ea2ae2312c3",
@@ -2801,7 +3229,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Match: Litauen vs Lëtzebuerg - 01.10. 19:45 Uhr",
+          "summary": ""
+        },
+        "de": {
+          "title": "Spiel: Litauen vs. Luxemburg – 01.10. 19:45 Uhr",
+          "summary": ""
+        },
+        "en": {
+          "title": "Match: Lithuania vs Luxembourg - 01.10. 7:45 p.m",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Match : Lituanie contre Luxembourg - 01.10. 19h45",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d6cfd88636618b113db553f1dc147a0bdc5c6817",
@@ -3019,7 +3464,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Bergamo, in Luxemburg gesucht, wegen versuchten Mordes verhaftet",
+          "summary": ""
+        },
+        "lb": {
+          "title": "De Bergamo, zu Lëtzebuerg gesicht, wéinst Mordversuch festgeholl",
+          "summary": ""
+        },
+        "en": {
+          "title": "Bergamo, wanted in Luxembourg, arrested for attempted murder",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Bergame, recherché au Luxembourg, arrêté pour tentative de meurtre",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7d594732a5d5953dd7b0e9d4c7a2ae9e06c3e631",
@@ -3294,7 +3756,20 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "de": {
+          "title": "Die luxemburgischen Gemeinden müssen entscheiden, welche Abfallsammlung sie in Zukunft wünschen",
+          "summary": "Was die Abfallbewirtschaftung betrifft, ist der Rückgang der wallonischen Beihilfen und der APE-Arbeitsbeihilfen ein harter Schlag, aber in..."
+        },
+        "en": {
+          "title": "Luxembourg municipalities will have to choose which waste collection they want for the future",
+          "summary": "Regarding waste management, the drop in Walloon aid and APE job aid is a hard blow but in..."
+        },
+        "lb": {
+          "title": "D’Lëtzebuerger Gemenge musse wielen, wéi eng Offäll si fir d’Zukunft wëllen",
+          "summary": "Wat d'Offallmanagement ugeet, ass de Réckgang vun der Wallounescher Hëllef an der APE Aarbechtshëllef e schwéiere Schlag, awer an ..."
+        }
+      },
       "enrichedAt": "2026-12-17T21:16:14.956Z"
     },
     {
@@ -3491,6 +3966,100 @@
       }
     },
     {
+      "id": "a4d946db30581de445ea6f20be318c57d28f8503",
+      "title": "老挝与卢森堡共同批准2027年法治与良治项目行动计划",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hNkZfS2l4ZzhZdjR1UDhzRWxOb09UMXVNR1FmLVc4elJJY1B6SHFMdUhTQmtTemNmMmFkODVDSWV3bGNZdGpfcXM0Zw?oc=5",
+      "source": "东盟头条",
+      "sourceCountry": "",
+      "sourceDomain": "aseantop.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-17T07:58:08.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Laos und Luxemburg genehmigen gemeinsam den Aktionsplan für das Projekt „Rechtsstaatlichkeit und gute Regierungsführung“ für 2027",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Laos a Lëtzebuerg stëmmen zesummen 2027 Rechtsstaatlechkeet a Good Governance Project Action Plan",
+          "summary": ""
+        },
+        "en": {
+          "title": "Laos and Luxembourg jointly approve 2027 Rule of Law and Good Governance Project Action Plan",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Laos et le Luxembourg approuvent conjointement le plan d'action du projet 2027 sur l'État de droit et la bonne gouvernance",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "3daecd6a61a1b8b0f23f04b6c95273b70ee24721",
+      "title": "Vianden Castle  *  Luxembourg",
+      "url": "https://www.youtube.com/watch?v=wZGWlrrl5PA",
+      "source": "FALCONI",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-17T06:37:40.655Z",
+      "summary": "Vianden Castle#luxembourg #4K Drone Footage Vianden Castle (Luxembourgish: Veianer Schlass Veiner Schlooss [ French: ...",
+      "imageUrl": "https://i.ytimg.com/vi/wZGWlrrl5PA/hqdefault.jpg?sqp=-oaymwEgCOADEI4CSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDrSn6elVrQeNkpAHg4OKNis_inFQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Schloss Vianden * Luxemburg",
+          "summary": "Burg Vianden#luxemburg #4K Drohnenaufnahmen Burg Vianden (luxemburgisch: Veianer Schlass Veiner Schlooss [ Französisch: ..."
+        },
+        "lb": {
+          "title": "Schlass Veianen * Lëtzebuerg",
+          "summary": "Vianden Castle#luxembourg #4K Drone Footage Vianden Castle (Luxembourgish: Veianer Schlass Veiner Schlooss [ Franséisch: ..."
+        },
+        "fr": {
+          "title": "Château de Vianden * Luxembourg",
+          "summary": "Château de Vianden#luxembourg #4K Drone Footage Château de Vianden (luxembourgeois : Veianer Schlass Veiner Schlooss [ français : ..."
+        }
+      }
+    },
+    {
+      "id": "fadb120a2b35ec88188705df0688805effff20e2",
+      "title": "Luxembourg Travel Vlog 🇱🇺 | Europe का सबसे खूबसूरत देश 😍 | 55 Amazing Places | Full Travel Guide",
+      "url": "https://www.youtube.com/watch?v=1Msqt4ihILU",
+      "source": "Travel with Modi",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-17T06:37:40.655Z",
+      "summary": "Welcome to Luxembourg – Europe's hidden gem! इस वीडियो में हमारे साथ घूमिए यूरोप के ...",
+      "imageUrl": "https://i.ytimg.com/vi/1Msqt4ihILU/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAuGZb9HvFG1sFTc1Eyi7ykEXKRlQ",
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburger Reise-Vlog 🇱🇺 | Europa का सबसे खूबसूरत देश 😍 | 55 erstaunliche Orte | Vollständiger Reiseführer",
+          "summary": "Willkommen in Luxemburg – Europas verborgenem Juwel! इस वीडियो में हमारे साथ घूमिए यूरोप के ..."
+        },
+        "lb": {
+          "title": "Luxembourg Travel Vlog 🇱🇺 | Europa का सबसे खूबसूरत देश 😍 | 55 erstaunlech Plaze | Voll Travel Guide",
+          "summary": "Wëllkomm zu Lëtzebuerg - Europa säi verstoppte Bijou! इस वीडियो में हमारे साथ घूमिए यूरॕ४ इ"
+        },
+        "fr": {
+          "title": "Vlog de voyage luxembourgeois 🇱🇺 | Europe का सबसे खूबसूरत देश 😍 | 55 endroits incroyables | Guide de voyage complet",
+          "summary": "Bienvenue au Luxembourg – le joyau caché de l'Europe ! इस वीडियो में हमारे साथ घूमिए यूरोप के ..."
+        }
+      }
+    },
+    {
       "id": "8184b291dc5ea3828912f86e365fd6d8eb75c53e",
       "title": "IFSCA Clarifies Regulatory Framework for Marketing IFSC Funds to Investors in Luxembourg",
       "url": "https://taxguru.in/finance/ifsca-clarifies-regulatory-framework-marketing-ifsc-funds-investors-luxembourg.html",
@@ -3536,7 +4105,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Geschichte: Polen 4:0 Luxemburg | UEFA EURO 1968",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Geschicht: Polen 4-0 Lëtzebuerg | UEFA EURO 1968",
+          "summary": ""
+        },
+        "en": {
+          "title": "History: Poland 4-0 Luxembourg | UEFA EURO 1968",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Histoire : Pologne 4-0 Luxembourg | UEFA EURO 1968",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f12556e20ac995cd0139c06f624e2980ab04884e",
@@ -3677,7 +4263,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Nano One gründet europäisches Entwicklungsunternehmen für LFP-Kathodenprojekte in Luxemburg",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Nano One grënnt eng europäesch Entwécklungsfirma fir LFP-Kathodeprojeten zu Lëtzebuerg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Nano One establishes European development company for LFP cathode projects in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Nano One crée une société européenne de développement pour les projets de cathodes LFP au Luxembourg",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "ae3d1ceb63f2fcb768643870a5687b49a5b1c532",
+      "title": "Preston Arche Jose Da Silva Dos Paciencia — статистика 2026/2027 вища ліга Люксембург",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWUVCOUxWenoyTElZZGZYWkVfYVBwWVpiZTEtVGRWMzhYN3ltWF8zWUNVT0UzVmEta2xYRUpYOHRvd3o5TmZxQjJ2ZG1OMWEtb01Qcm5MN1BhaGxnM3p4a2dVd3lUR0RTMUpjeGl5R0NWR2FXRE5idGNhVzc3MnhUNl9FbkdoR1RhdFJrajRCb3p6b2JSQzg1ZnFnN2xnRnNocmdGWWhyNV93UG9aNHhsNVl6VjNZR1pPOEt4eTBVdUgzdklzU2o0?oc=5",
+      "source": "Tribuna.com",
+      "sourceCountry": "",
+      "sourceDomain": "ua.tribuna.com",
+      "type": "article",
+      "lang": "uk",
+      "publishedAt": "2026-12-17T04:35:59.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Preston Arche Jose Da Silva Dos Paciencia - Statistik 2026/2027 Topliga Luxemburg",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Preston Arche Jose Da Silva Dos Paciencia - Statistiken 2026/2027 Top league Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Preston Arche Jose Da Silva Dos Paciencia - statistics 2026/2027 top league Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Preston Arche Jose Da Silva Dos Paciencia - statistiques 2026/2027 top league Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "74a80b293880a45f21013ea96e085557ce4d5068",
@@ -3826,7 +4463,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Warum Luxemburg seine eigene Festung abriss",
+          "summary": "Die Festung Luxemburg hatte die Stadt jahrhundertelang geschützt. Warum also sah ein Vertrag den Rücktritt vor? Der Vertrag von 1867..."
+        },
+        "lb": {
+          "title": "Firwat Lëtzebuerg seng eege Festung ofgerappt huet",
+          "summary": "D'Lëtzebuerger Festung huet d'Stad zënter Jorhonnerte geschützt. Also firwat huet e Vertrag verlaangt datt et erofgeet? Den Traité vun 1867..."
+        },
+        "en": {
+          "title": "Why Luxembourg demolished its own fortress",
+          "summary": "Luxembourg's fortress had protected the city for centuries. So why did a treaty require it to come down? The 1867 Treaty of..."
+        },
+        "fr": {
+          "title": "Pourquoi le Luxembourg a démoli sa propre forteresse",
+          "summary": "La forteresse de Luxembourg protégeait la ville pendant des siècles. Alors pourquoi un traité a-t-il exigé qu’il soit abandonné ? Le Traité de 1867..."
+        }
+      }
     },
     {
       "id": "dec9d51085a9ca72c76deb44308bf551f2e91eaf",
@@ -3909,7 +4563,24 @@
         "economy",
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg – das reichste Land Europas ist auch das günstigste zu besuchen.",
+          "summary": "Dieses Land hat ein Pro-Kopf-BIP von 135.000 US-Dollar. Höher als die Schweiz. Höher als Katar. Höher als Norwegen. Und fast..."
+        },
+        "lb": {
+          "title": "Lëtzebuerg - dat räichste Land an Europa ass och dat bëllegst fir ze besichen.",
+          "summary": "Dëst Land huet e PIB pro Kapp vun $135000. Méi héich wéi d'Schwäiz. Méi héich wéi Qatar. Méi héich wéi Norwegen. A bal ..."
+        },
+        "en": {
+          "title": "Luxembourg - the richest country in Europe is also the cheapest to visit.",
+          "summary": "This country has a GDP per capita of $135000. Higher than Switzerland. Higher than Qatar. Higher than Norway. And almost..."
+        },
+        "fr": {
+          "title": "Le Luxembourg – le pays le plus riche d’Europe est également le moins cher à visiter.",
+          "summary": "Ce pays a un PIB par habitant de 135 000 dollars. Plus élevé que la Suisse. Plus élevé que le Qatar. Plus élevé que la Norvège. Et presque..."
+        }
+      }
     },
     {
       "id": "ccccf9ec2bfe9a4b355ea612018072426dcdb7d0",
@@ -4770,7 +5441,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Direktflüge zwischen Luxemburg und Riga werden ab Mai 2027 eröffnet / Artikel",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Direktflich tëscht Lëtzebuerg a Riga ginn ab Mee 2027 op / Artikel",
+          "summary": ""
+        },
+        "en": {
+          "title": "Direct flights between Luxembourg and Riga will open from May 2027 / Article",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les vols directs entre le Luxembourg et Riga ouvriront à partir de mai 2027 / Article",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d3add8a46d1aaeab826d0a3a336a51101ad433a3",
@@ -8051,7 +8739,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "San Marino-Luxemburg | Gruppen | UEFA U17 2027",
+          "summary": ""
+        },
+        "lb": {
+          "title": "San Marino-Lëtzebuerg | Gruppen | UEFA U17 2027",
+          "summary": ""
+        },
+        "en": {
+          "title": "San Marino-Luxembourg | Groups | UEFA U17 2027",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Saint-Marin-Luxembourg | Groupes | UEFA U17 2027",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6d76cdd4ff9278cff6609ebe74e04174404a98b6",
@@ -8280,6 +8985,36 @@
         "fr": {
           "title": "Résultats en direct de Luxembourg U17 - Kosovo U17, face-à-face et compositions",
           "summary": ""
+        }
+      }
+    },
+    {
+      "id": "4adfd548a93dedf96e83094e63bae48d34d15a75",
+      "title": "Luxembourgeois au Luxembourg, à savoir pour les frontaliers de France, de Belgique et d’Allemagne",
+      "url": "https://www.youtube.com/watch?v=3H3QjSde4k0",
+      "source": "luxsearch®",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "fr",
+      "publishedAt": "2026-12-15T06:37:40.190Z",
+      "summary": "Luxembourgeois au Luxembourg, à savoir pour les frontaliers de France, de Belgique et d'Allemagne Vous apprenez le ...",
+      "imageUrl": "https://i.ytimg.com/vi/3H3QjSde4k0/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLC0WQ1fLg_yg825xdJEvH6gOtsiYg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburger in Luxemburg, und zwar für Grenzgänger aus Frankreich, Belgien und Deutschland",
+          "summary": "Luxemburger in Luxemburg, nämlich für Grenzgänger aus Frankreich, Belgien und Deutschland Sie lernen die ..."
+        },
+        "en": {
+          "title": "Luxembourgers in Luxembourg, namely for cross-border workers from France, Belgium and Germany",
+          "summary": "Luxembourgers in Luxembourg, namely for cross-border workers from France, Belgium and Germany You learn the ..."
+        },
+        "lb": {
+          "title": "Lëtzebuerger zu Lëtzebuerg, nämlech fir Grenzaarbechter aus Frankräich, der Belsch an Däitschland",
+          "summary": "Lëtzebuerger zu Lëtzebuerg, nämlech fir Grenzaarbechter aus Frankräich, der Belsch an Däitschland Dir léiert d'..."
         }
       }
     },
@@ -11142,7 +11877,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "🇱🇺 Luxemburg: Vereinfachte Einwanderungs- und Arbeitsgenehmigungen für Nicht-EU-Ausländer | 2027",
+          "summary": "🇱🇺 Luxemburg vereinfacht die berufliche Einwanderung für Nicht-EU-Arbeitnehmer. Entdecken Sie die neuen Regeln für die Arbeit in Luxemburg im Jahr 2027 ..."
+        },
+        "lb": {
+          "title": "🇱🇺 Lëtzebuerg: Vereinfacht Immigratioun an Aarbechtsgenehmegunge fir Net-EU Auslänner | 2027",
+          "summary": "🇱🇺 Lëtzebuerg vereinfacht berufflech Immigratioun fir Net-EU Aarbechter. Entdeckt déi nei Regele fir 2027 zu Lëtzebuerg ze schaffen ..."
+        },
+        "fr": {
+          "title": "🇱🇺 Luxembourg : Permis d'immigration et de travail simplifiés pour les étrangers hors UE | 2027",
+          "summary": "🇱🇺 Le Luxembourg simplifie l'immigration professionnelle pour les travailleurs extra-communautaires. Découvrez les nouvelles règles pour travailler au Luxembourg en 2027..."
+        }
+      }
     },
     {
       "id": "857d2fe93b5af97c36a88489c4cbd68a1ae75cc0",
@@ -11193,7 +11941,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Éischt Kéier zu Lëtzebuerg | Entdeckt de Stadzentrum an eenzegaarteg Architektur 🇱🇺",
+          "summary": "Arrivée an der Stad Lëtzebuerg..."
+        },
+        "de": {
+          "title": "Zum ersten Mal in Luxemburg | Erkundung des Stadtzentrums und der einzigartigen Architektur 🇱🇺",
+          "summary": "Ankunft in Luxemburg-Stadt..."
+        },
+        "en": {
+          "title": "First Time in Luxembourg | Exploring the City Center & Unique Architecture 🇱🇺",
+          "summary": "Arrival in Luxembourg City..."
+        },
+        "fr": {
+          "title": "Première fois au Luxembourg | Explorer le centre-ville et l'architecture unique 🇱🇺",
+          "summary": "Arrivée à Luxembourg-Ville..."
+        }
+      }
     },
     {
       "id": "1a8eddb34457988f55e50675ce4c554e12510ea8",
@@ -12626,7 +13391,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Camembert Kéismaart zu Lëtzebuerg 2026",
+          "summary": ""
+        },
+        "de": {
+          "title": "Camembert-Käsemarkt in Luxemburg 2026",
+          "summary": ""
+        },
+        "en": {
+          "title": "Camembert cheese market in Luxembourg 2026",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché du camembert au Luxembourg 2026",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "920bf6389a441f88b446dc9f944f5905a3458301",
@@ -12933,7 +13715,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Wie das kleine Luxemburg überlebte #shorts",
+          "summary": "Kleiner als Rhode Island und zwischen Riesen eingezwängt. Wie hat Luxemburg überlebt? \\n\\nErzähl es mir unten ..."
+        },
+        "lb": {
+          "title": "Wéi Tiny Luxembourg iwwerlieft #Shorts",
+          "summary": "Méi kleng wéi Rhode Island a gepresst tëscht Risen. Also wéi huet Lëtzebuerg iwwerlieft? \\n\\nSot mir hei drënner..."
+        },
+        "fr": {
+          "title": "Comment le petit Luxembourg a survécu #shorts",
+          "summary": "Plus petit que Rhode Island et coincé entre des géants. Alors, comment le Luxembourg a-t-il survécu ? \\n\\nDites-moi ci-dessous..."
+        }
+      }
     },
     {
       "id": "ca5b4df5b98303fcdb2fc95644ed011e31094191",
@@ -18229,7 +19024,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "So ist das Leben in LUXEMBURG: Ist es das perfekteste Land der Welt? | 4K-Dokumentarfilm",
+          "summary": "In Luxemburg überqueren jeden Morgen 230.000 Menschen die Grenze, um zur Arbeit zu gehen – und gehen abends wieder weg. So ist das Leben in Luxemburg..."
+        },
+        "lb": {
+          "title": "This Is Life in LUXEMBOURG: Ass et dat perfektste Land op der Welt? | 4K Dokumentarfilm",
+          "summary": "Zu Lëtzebuerg kommen all Moien 230.000 Leit iwwer d'Grenz, fir op d'Aarbecht ze goen...an an der Nuecht fort. Dat ass d'Liewen zu Lëtzebuerg..."
+        },
+        "en": {
+          "title": "This Is Life in LUXEMBOURG: Is It the Most Perfect Country in the World? | 4K Documentary",
+          "summary": "In Luxembourg, 230,000 people cross the border every morning to go to work… and leave at night. This is life in Luxembourg..."
+        },
+        "fr": {
+          "title": "C'est ça la vie au LUXEMBOURG : est-ce le pays le plus parfait au monde ? | Documentaire 4K",
+          "summary": "Au Luxembourg, 230.000 personnes traversent la frontière chaque matin pour aller travailler… et repartent le soir. C'est la vie au Luxembourg..."
+        }
+      }
     },
     {
       "id": "da99030a553d6c08408e9d5b671b9e286a50beae",
@@ -33075,7 +33887,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuergesch Bëschbrand Kaart",
+          "summary": ""
+        },
+        "de": {
+          "title": "Karte der Waldbrände in Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg wildfire map",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Carte des incendies de forêt au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6b6a44b7a66f7c1411e64cf11288294daa34c00b",
@@ -36577,7 +37406,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "War et weder eng Revolutioun nach e Krich? Lëtzebuerg, e Land dat e wierklech onofhängegt Land gouf wéinst dem Gesetz dat gesot huet \"Dir kënnt et net well Dir eng Fra sidd\"",
+          "summary": "Haut ass Lëtzebuerg e klengt europäescht Land mat dem héchsten Akommes pro Awunner op der Welt. Awer fir dëst klengt, räich Land als voll souverän Natioun ze stoen ..."
+        },
+        "de": {
+          "title": "War es weder eine Revolution noch ein Krieg? Luxemburg, ein Land, das zu einem wirklich unabhängigen Land wurde, weil es ein Gesetz gab, das besagte: „Du darfst es nicht tun, weil du eine Frau bist.“",
+          "summary": "Heute ist Luxemburg ein kleines europäisches Land mit dem höchsten Pro-Kopf-Einkommen der Welt. Aber damit dieses kleine, wohlhabende Land als völlig souveräne Nation bestehen kann ..."
+        },
+        "en": {
+          "title": "Was it neither a revolution nor a war? Luxembourg, a country that became a truly independent country because of the law that said 'you can't do it because you're a woman'",
+          "summary": "Today, Luxembourg is a small European country with the highest per capita income in the world. But for this small, wealthy country to stand as a fully sovereign nation..."
+        },
+        "fr": {
+          "title": "N'était-ce ni une révolution ni une guerre ? Le Luxembourg, un pays devenu véritablement indépendant grâce à la loi qui disait \"tu ne peux pas le faire parce que tu es une femme\".",
+          "summary": "Aujourd'hui, le Luxembourg est un petit pays européen avec le revenu par habitant le plus élevé au monde. Mais pour que ce petit pays riche soit une nation pleinement souveraine..."
+        }
+      }
     },
     {
       "id": "154102df5ede9a8df52d6f96ad2564a1e57f14de",
@@ -37756,7 +38602,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Song Contest 2027: Den 8. Januar ginn déi aacht Kandidatelidder eraus!",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxembourg Song Contest 2027: Am 8. Januar werden die acht Kandidatenlieder veröffentlicht!",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Song Contest 2027: On January 8, the eight candidate songs are released!",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg Song Contest 2027 : Le 8 janvier, les huit chansons candidates sont dévoilées !",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5d3723509fc66b7df6d1faa2c8d660b86e9dc31f",
@@ -40038,6 +40901,102 @@
       }
     },
     {
+      "id": "3dbe6d050c9307bc30e4340c42ff9b00f3848851",
+      "title": "Why Spend ₹40 Lakhs Studying Abroad When This Country Exists? Study In Luxembourg 🇱🇺",
+      "url": "https://www.youtube.com/watch?v=g6h55q4iVKc",
+      "source": "Flying Abroad",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-04T06:37:40.747Z",
+      "summary": "Study In The World's Richest Country - Luxembourg !! Send Fee FREE MONEY Transfer Using Our Wise Link:- ...",
+      "imageUrl": "https://i.ytimg.com/vi/g6h55q4iVKc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXc7urKphsYNaxTZTO5mnFl866Rg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Warum 40 Lakhs für ein Studium im Ausland ausgeben, wenn es dieses Land gibt? Studieren Sie in Luxemburg 🇱🇺",
+          "summary": "Studieren Sie im reichsten Land der Welt – Luxemburg!! Senden Sie eine gebührenfreie Geldüberweisung über unseren klugen Link: - ..."
+        },
+        "lb": {
+          "title": "Firwat £ 40 Lakhs ausginn am Ausland ze studéieren wann dëst Land existéiert? Etude Zu Lëtzebuerg 🇱🇺",
+          "summary": "Etude Am Räichste Land vun der Welt - Lëtzebuerg !! Schéckt Gebühr GRATIS SUEN Iwwerweisung Mat eisem Wise Link: - ..."
+        },
+        "fr": {
+          "title": "Pourquoi dépenser 40 Lakhs ₹ pour étudier à l'étranger alors que ce pays existe ? Étudier au Luxembourg 🇱🇺",
+          "summary": "Étudiez dans le pays le plus riche du monde - le Luxembourg !! Envoyez des frais de transfert d'argent GRATUIT en utilisant notre lien Wise : - ..."
+        }
+      }
+    },
+    {
+      "id": "6c8aa1f227135f9bfed2e30efad5e0d00107bd73",
+      "title": "Canada SIGNS Its Defence Bank In Luxembourg, And Washington Isn't In It",
+      "url": "https://www.youtube.com/watch?v=x_1dI8RJjJM",
+      "source": "Canada Next",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "nl",
+      "publishedAt": "2026-12-04T06:37:40.312Z",
+      "summary": "Canada just signed a defence bank into existence in Luxembourg, and neither Washington nor London is in the room.",
+      "imageUrl": "https://i.ytimg.com/vi/x_1dI8RJjJM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDkX47nrTOidbDEG_RJ8R8Z2KjyoA",
+      "topics": [
+        "finance"
+      ],
+      "translations": {
+        "de": {
+          "title": "Kanada unterzeichnet seine Verteidigungsbank in Luxemburg, und Washington ist nicht dabei",
+          "summary": "Kanada hat gerade die Gründung einer Verteidigungsbank in Luxemburg unterzeichnet, und weder Washington noch London sind im Raum."
+        },
+        "lb": {
+          "title": "Kanada SCHREIFT Seng Verteidegungsbank zu Lëtzebuerg, A Washington ass net dran",
+          "summary": "Kanada huet just eng Verteidegungsbank zu Lëtzebuerg ënnerschriwwen, a weder Washington nach London sinn am Raum."
+        },
+        "en": {
+          "title": "Canada SIGNS Its Defense Bank In Luxembourg, And Washington Isn't In It",
+          "summary": "Canada just signed a defense bank into existence in Luxembourg, and neither Washington nor London is in the room."
+        },
+        "fr": {
+          "title": "Le Canada signe sa banque de défense au Luxembourg, et Washington n’en fait pas partie",
+          "summary": "Le Canada vient de signer la création d’une banque de défense au Luxembourg, et ni Washington ni Londres ne sont présents."
+        }
+      }
+    },
+    {
+      "id": "aa84355db8f69329a8708199b91e5fc7eb75a3c0",
+      "title": "EU Budget Still Not Good Enough! Luc Frieden Pushes Back Against New Taxes! #MFF",
+      "url": "https://www.youtube.com/watch?v=bcIEJLT6xwE",
+      "source": "EU Debates | eudebates.tv",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "de",
+      "publishedAt": "2026-12-04T06:37:40.149Z",
+      "summary": "European Union leaders leave Brussels without an agreement on the next long-term budget, as Luxembourg Prime Minister Luc ...",
+      "imageUrl": "https://i.ytimg.com/vi/bcIEJLT6xwE/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARgbICwofzAP&rs=AOn4CLD8jkcI0Q0VhdgU-e63qgMpW5jwCA",
+      "topics": [
+        "politics",
+        "finance",
+        "eu"
+      ],
+      "translations": {
+        "lb": {
+          "title": "EU-Budget nach ëmmer net gutt genuch! De Luc Frieden dréckt sech géint nei Steieren zréck! #MFF",
+          "summary": "Europäesch Unioun Cheffen verloossen Bréissel ouni Accord iwwert den nächste laangfristeg Budget, wéi de Lëtzebuerger Premier Luc ..."
+        },
+        "en": {
+          "title": "EU Budget Still Not Good Enough! Luc Frieden Pushes Back Against New Taxes! #MFF",
+          "summary": "European Union leaders leave Brussels without an agreement on the next long-term budget, as Luxembourg Prime Minister Luc ..."
+        },
+        "fr": {
+          "title": "Le budget de l’UE n’est toujours pas suffisant ! Luc Frieden s'oppose à de nouveaux impôts ! #MFF",
+          "summary": "Les dirigeants de l'Union européenne quittent Bruxelles sans accord sur le prochain budget à long terme, comme le Premier ministre luxembourgeois Luc ..."
+        }
+      }
+    },
+    {
       "id": "cc1bc9875bb21ad3e43d2731870d87c5484de2d5",
       "title": "Bernard , 65 ans . Les investisseurs ne sont plus soutenus dans le système locatif : Bernard Maia , homme daffaires en France et au Luxembourg",
       "url": "https://www.ledauphine.com/elections/2026/12/04/les-investisseurs-ne-sont-plus-soutenus-dans-le-systeme-locatif-bernard-maia-homme-d-affaires-en-france-et-au-luxembourg",
@@ -40813,7 +41772,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ich fahre von Luxemburg in den Irak (Folge 1)",
+          "summary": "In dieser ersten Folge verlassen mein Hund Ketchup und ich Luxemburg und beginnen unser Überlandabenteuer durch Europa in Richtung Irak."
+        },
+        "lb": {
+          "title": "Ech fuere vu Lëtzebuerg an den Irak (Ep.1)",
+          "summary": "An dësem éischten Episod verloossen ech an mäin Hond Ketchup Lëtzebuerg a fänken eis Iwwerland-Aventure duerch Europa Richtung Irak un."
+        },
+        "en": {
+          "title": "I drive from Luxembourg to Iraq (Ep.1)",
+          "summary": "In this first episode, my dog Ketchup and I leave Luxembourg and begin our overland adventure through Europe toward Iraq."
+        },
+        "fr": {
+          "title": "Je conduis du Luxembourg à l'Irak (Ep.1)",
+          "summary": "Dans ce premier épisode, mon chien Ketchup et moi quittons le Luxembourg et commençons notre aventure terrestre à travers l'Europe vers l'Irak."
+        }
+      }
     },
     {
       "id": "1ff526e4d1bf8e40b4157cedcc2ad43298f5feb1",
@@ -40830,7 +41806,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ich habe 24 Stunden in Luxemburg verbracht – hat sich das gelohnt?",
+          "summary": "Ist Luxemburg tatsächlich eine Reise wert? Ich habe 24 Stunden damit verbracht, Luxemburg-Stadt zu erkunden, um es selbst herauszufinden. Von der historischen Altstadt..."
+        },
+        "lb": {
+          "title": "Ech hunn 24 Stonnen zu Lëtzebuerg verbruecht - War et derwäert?",
+          "summary": "Ass Lëtzebuerg eigentlech derwäert ze besichen? Ech hunn 24 Stonnen d’Stad entdecken fir selwer erauszefannen. Vun der historescher Al..."
+        },
+        "en": {
+          "title": "I Spent 24 Hours in Luxembourg — Was It Worth It?",
+          "summary": "Is Luxembourg actually worth visiting? I spent 24 hours exploring Luxembourg City to find out for myself. From the historic Old..."
+        },
+        "fr": {
+          "title": "J'ai passé 24 heures au Luxembourg : est-ce que ça valait le coup ?",
+          "summary": "Le Luxembourg vaut-il vraiment le détour ? J'ai passé 24 heures à explorer la ville de Luxembourg pour le découvrir par moi-même. Du vieux quartier historique..."
+        }
+      }
     },
     {
       "id": "9a9fefbefc46b2bb505617cb9cab339b4da7ca3e",
@@ -41086,7 +42079,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Vun Produktioun bis Ambassade Invitatioun?!😮 Hannert de Kulisse vum Lidd 〈Luxembourg〉💥 [Immortal Songs 2 Singing the Legend/Immortal Songs 2] | Iwwerdroung op KBS 261128",
+          "summary": "Vun Produktioun bis Ambassade Invitatioun?! Hannert de Kulissen am Lidd 〈Lëtzebuerg〉 Copyright c KBS. All Rechter reservéiert. Reproduktioun, Ëmverdeelung an ..."
+        },
+        "de": {
+          "title": "Von der Produktion bis zur Botschaftseinladung?!😮 Hinter den Kulissen des Liedes „Luxembourg“💥 [Immortal Songs 2 Singing the Legend/Immortal Songs 2] | Ausstrahlung auf KBS 261128",
+          "summary": "Von der Produktion bis zur Botschaftseinladung?! Hinter den Kulissen des Liedes „Luxembourg“ Copyright c KBS. Alle Rechte vorbehalten. Reproduktion, Weiterverbreitung und..."
+        },
+        "en": {
+          "title": "From production to embassy invitation?!😮 Behind the scenes of the song 〈Luxembourg〉💥 [Immortal Songs 2 Singing the Legend/Immortal Songs 2] | Broadcast on KBS 261128",
+          "summary": "From production to embassy invitation?! Behind the scenes in the song 〈Luxembourg〉 Copyright c KBS. All rights reserved. Reproduction, redistribution and..."
+        },
+        "fr": {
+          "title": "De la production à l'invitation à l'ambassade ?!😮 Dans les coulisses de la chanson 〈Luxembourg〉💥 [Immortal Songs 2 Singing the Legend/Immortal Songs 2] | Diffusé sur KBS 261128",
+          "summary": "De la production à l’invitation à l’ambassade ?! Dans les coulisses de la chanson 〈Luxembourg〉 Copyright c KBS. Tous droits réservés. Reproduction, redistribution et..."
+        }
+      }
     },
     {
       "id": "b276a24642df9377f70cc151448a2f72363c80dc",
@@ -44773,7 +45783,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Wang Yi begrüßt Luxemburg, die „China-Chance 2.0“ zu nutzen und die Zusammenarbeit in aufstrebenden Bereichen aktiv auszubauen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Wang Yi begréisst Lëtzebuerg fir \"China Opportunity 2.0\" ze gräifen an d'Zesummenaarbecht an opkomende Felder aktiv auszebauen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Wang Yi welcomes Luxembourg to seize \"China Opportunity 2.0\" and actively expand cooperation in emerging fields",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Wang Yi invite le Luxembourg à saisir « l'opportunité chinoise 2.0 » et à élargir activement sa coopération dans les domaines émergents",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "cca1f1da7aa968df51f5811149fb45f58dad602d",
@@ -45152,7 +46179,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ding Xuexiang wird am Internationalen Kooperationsforum Zhengzhou-Luxemburg „Aerial Silk Road“ 2026 im Inland teilnehmen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Den Ding Xuexiang wäert um 2026 Zhengzhou-Luxembourg \"Aerial Silk Road\" International Cooperation Forum Domestic deelhuelen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Ding Xuexiang will attend the 2026 Zhengzhou-Luxembourg “Aerial Silk Road” International Cooperation Forum Domestic",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Ding Xuexiang participera au Forum de coopération internationale Zhengzhou-Luxembourg « Route de la soie aérienne » 2026",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "a32fe79f84986c308eedfaf5dd9d5e91a2b47439",
@@ -48680,6 +49724,40 @@
       }
     },
     {
+      "id": "9f12b54a7d2959c546ada9785c726801f96449b2",
+      "title": "Венгрия до 19 (Ж) — Люксембург до 19 (Ж): прогнозы 2 декабря 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUg5RWttVkgzYzdZeVE2LUhFOG04LUVOSGl0OTlWMk10SkY3Yi1sSFlFVDJhQTFMZWdhdHNBaEVSaHpnVkRGOGZTdk42d0lpNmVUYkZvUDE0U3dEa0ZQWXdhdjJfbjdXQkFNTFNGUlhFM0UwNWJRUkpsbE84b1VHRg?oc=5",
+      "source": "Ставка ТВ",
+      "sourceCountry": "",
+      "sourceDomain": "stavka.tv",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Ungarn U19 (F) – Luxemburg U19 (F): Vorhersagen 2. Dezember 2026",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Ungarn U19 (W) - Lëtzebuerg U19 (W): Prognosen 2. Dezember 2026",
+          "summary": ""
+        },
+        "en": {
+          "title": "Hungary U19 (W) - Luxembourg U19 (W): predictions December 2, 2026",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Hongrie U19 (F) - Luxembourg U19 (F) : pronostics 2 décembre 2026",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "b28b65690857f160b6295a8653d30d6bc4cdedf6",
       "title": "लक्ज़मबर्ग के उप-प्रधानमंत्री ने की भारत की कार्यक्षमता की जमकर तारीफ",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3dWZjdQaXRjLUZCcXF0VUF4Z0xMREluTUZfeTRCTXJ4bHBiV0oyNGpPbkd3UXFsTUk2TE5kX2lkQ3pzZEZoOFZMU05JQXdQLTE0Wk50b0RVaXB1Y1RQMHhULUFLc0VFQnFxNmttZnZlQkZtbTNYWUVka0FtWDFRcWpxMnZ0RndHZk8tZklKeWVtRWcyLVl0ZldKcGNRbmdZaDFv?oc=5",
@@ -49851,463 +50929,6 @@
         },
         "fr": {
           "title": "Hongrie vs Luxembourg 460-CHAMPIONNAT D'EUROPE FÉMININ U19 DE L'UEFA",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a210fc0d28cf71035c65e9088ecffc2af58df0f2",
-      "title": "Nine countries establish Defence Bank in Luxembourg — RMF24",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2I0NmIxVjI1dzZBMHkwV1pncURUMjBBQnNIRFhaSFJzRzlEVWdBVkJpSW5uNkJib1VjQjFxdFlHOFEyM0RPZy1xc2VoalpaV2ZJZUprd3l5QWVEeDRiWDlmV05qUHZabXp3Sm9rN3lmVXJwMzB1Q2xqNjV1RHZIaUFxTG5vRFVpeGc?oc=5",
-      "source": "UA.NEWS",
-      "sourceCountry": "",
-      "sourceDomain": "ua.news",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-01T22:28:05.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Neun Länder gründen in Luxemburg eine Verteidigungsbank – RMF24",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Néng Länner grënnen d'Defense Bank zu Lëtzebuerg - RMF24",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Neuf pays créent une Banque de Défense au Luxembourg — RMF24",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c2b0d71348693cbfa0f85246c20a916d7fa1340a",
-      "title": "Ding Xuexiang al Forum di Cooperazione Internazionale “Via della Seta Aerea” Zhengzhou-Lussemburgo 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ocm85d200aThIMF9qSkw2NDR3bU1lXzFHUWZxbHdCc0FON0ZoNFVQYXlWRmpHWVNDUkxmWHVVZzZIdzdHcWlRRmVyYTdWZW5ET0NaTWhjLV90d0o0cE5RLUtTVW8?oc=5",
-      "source": "国际在线",
-      "sourceCountry": "",
-      "sourceDomain": "italian.cri.cn",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-12-01T22:21:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Ding Xuexiang am Zhengzhou-Luxembourg 2026 \"Aerial Silk Road\" International Cooperation Forum",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ding Xuexiang beim internationalen Kooperationsforum Zhengzhou-Luxemburg 2026 „Aerial Silk Road“.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Ding Xuexiang at the Zhengzhou-Luxembourg 2026 “Aerial Silk Road” International Cooperation Forum",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Ding Xuexiang au Forum de coopération internationale Zhengzhou-Luxembourg 2026 « Route de la soie aérienne »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f577c0378bc255100c19cff635c88a10cf382804",
-      "title": "Девять стран учредили Банк обороны в Люксембурге — RMF24",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWmdXNzJDX3dKVlY4T0lNUks4cFhrQldrWXZ6TDdHZnZqVjFHQXlJUFdWWm1aN1ZmbTBNMFRRVl8xNU90RlAyTWduMHhWQ3NiZzN0Y0JrVFMwU1VzVWt5bld1cUdsME1vUV9Rb3l5Uk5UODdPTmFDb0VEVFM4RE82NjJUcURkT0sxU2c?oc=5",
-      "source": "UA.NEWS",
-      "sourceCountry": "",
-      "sourceDomain": "ua.news",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-01T22:20:53.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Néng Länner hunn eng Defense Bank zu Lëtzebuerg gegrënnt - RMF24",
-          "summary": ""
-        },
-        "de": {
-          "title": "Neun Länder haben in Luxemburg eine Verteidigungsbank gegründet – RMF24",
-          "summary": ""
-        },
-        "en": {
-          "title": "Nine countries have established a Defense Bank in Luxembourg – RMF24",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Neuf pays ont créé une Banque de Défense au Luxembourg – RMF24",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f880e12d3b9a074e612aa31d486be1d3ea537e3d",
-      "title": "丁薛祥副総理 鄭州—ルクセンブルク「空のシルクロード」国際協力フォーラムに出席",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83R0pNdTBzZENMWjlsdkg1bzlCaGthbFhzTnVvbi1IR09iSFhHV2w2V3k3NmFxQmVMVGtiYmlXSFRhbTByem5jQzQ3RkZfRlNCYVduM2FIR3VWNVZNYkdlZ29PV1NfZw?oc=5",
-      "source": "CGTN Japanese",
-      "sourceCountry": "",
-      "sourceDomain": "japanese.cri.cn",
-      "type": "article",
-      "lang": "ja",
-      "publishedAt": "2026-12-01T21:15:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Vizepremier Ding Xuexiang nimmt am internationalen Kooperationsforum „Sky Silk Road“ zwischen Zhengzhou und Luxemburg teil",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Vize Premier Ding Xuexiang ass op Zhengzhou-Lëtzebuerg \"Sky Silk Road\" international Kooperatiounsforum",
-          "summary": ""
-        },
-        "en": {
-          "title": "Vice Premier Ding Xuexiang attends Zhengzhou-Luxembourg \"Sky Silk Road\" international cooperation forum",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre Ding Xuexiang participe au forum de coopération internationale Zhengzhou-Luxembourg « Sky Silk Road »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "73e8f6880e9efaf93fc7f988d2c362297e5e80d9",
-      "title": "Judecătoare originară din Gorj reprezintă România la finala competiției europene THEMIS 2026 de la Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcTVhNEFOSlpiLVlrakNIekRLY3FPTmZaMHpEWGxKYkVqaTRkdDlrdE5Gek5PSmtEdUVQcUdreVQtcVVEdTAzRkM1WXpoXzcwckRTRzVzc3d0QktLV3J5X0M1ejZSclhnUlZ0TUh5d083RmFtd0JDVEktOF9pNVpwT1dRSlFaSDBBcEE2MEE5RU1qNE51SGpGOEZCMU94ZHp3ZEs0elUyWXpXUG1aUkxkOVp6c3B6UE1GRHNCdzBQN0w4ZG5hb0ttSy1zV0hXTWwt?oc=5",
-      "source": "GorjOnline",
-      "sourceCountry": "",
-      "sourceDomain": "gorjonline.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-01T21:12:09.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der aus Gorj stammende Richter vertritt Rumänien beim Finale des europäischen Wettbewerbs THEMIS 2026 in Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Gorj-Riichter representéiert Rumänien bei der Finale vum THEMIS 2026 europäesche Concours zu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "The judge originally from Gorj represents Romania at the finals of the THEMIS 2026 European competition in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le juge originaire de Gorj représente la Roumanie à la finale du concours européen THEMIS 2026 au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ff0c24cc274c99f80a08b21a0fb27c28a9e020ef",
-      "title": "LUXEMBOURG BY REGION: Stereotypes, local habits, and life in a small but very rich country",
-      "url": "https://www.youtube.com/watch?v=Ih4bDvkn4ic",
-      "source": "DeniLine",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ru",
-      "publishedAt": "2026-12-01T21:03:55.477Z",
-      "summary": "What lies behind the banks, castles, and high salaries of Luxembourg? In this video, we travel through the cantons of this ...",
-      "imageUrl": "https://i.ytimg.com/vi/Ih4bDvkn4ic/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVudKL7taLG8KUVYVFi2R1WB37Gw",
-      "topics": [
-        "finance",
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "LËTZEBUERG NA REGION: Stereotypen, lokal Gewunnechten a Liewen an engem klengen awer ganz räiche Land",
-          "summary": "Wat stécht hannert de Banken, Schlässer an héije Gehälter vu Lëtzebuerg? An dësem Video reese mir duerch d'Kantone vun dëser..."
-        },
-        "de": {
-          "title": "LUXEMBURG NACH REGIONEN: Stereotypen, lokale Gewohnheiten und das Leben in einem kleinen, aber sehr reichen Land",
-          "summary": "Was steckt hinter den Banken, Schlössern und hohen Gehältern Luxemburgs? In diesem Video reisen wir durch die Kantone dieser..."
-        },
-        "en": {
-          "title": "LUXEMBOURG BY REGION: Stereotypes, local habits, and life in a small but very rich country",
-          "summary": "What lies behind the banks, castles, and high salaries of Luxembourg? In this video, we travel through the cantons of this..."
-        },
-        "fr": {
-          "title": "LUXEMBOURG PAR RÉGION : Stéréotypes, habitudes locales et vie dans un pays petit mais très riche",
-          "summary": "Que se cache-t-il derrière les banques, les châteaux et les salaires élevés du Luxembourg ? Dans cette vidéo, nous parcourons les cantons de cette..."
-        }
-      }
-    },
-    {
-      "id": "fe619316b1eeb1e6aa556d03ea4149eb2aaae302",
-      "title": "Banque de défense à 100 milliards au Luxembourg : neuf pays signent sans Paris ni Berlin",
-      "url": "https://www.youtube.com/watch?v=ycMbtmgeFoA",
-      "source": "Contrepoids — Histoires d’actualité",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-12-01T20:55:52.736Z",
-      "summary": "Lundi 30 novembre 2026 au Luxembourg, neuf pays — l'Albanie, la Belgique, le Canada, la Grèce, la Lettonie, le Luxembourg, ...",
-      "imageUrl": "https://i.ytimg.com/vi/ycMbtmgeFoA/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLD9vBzDv-sO-8Zl3jxg75QZ3R4PyA",
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "100 Milliarde Verdeedegungsbank zu Lëtzebuerg: néng Länner ënnerschreiwen ouni Paräis oder Berlin",
-          "summary": "Méindeg 30. November 2026 zu Lëtzebuerg, néng Länner - Albanien, Belsch, Kanada, Griicheland, Lettland, Lëtzebuerg, ..."
-        },
-        "en": {
-          "title": "100 billion defense bank in Luxembourg: nine countries sign without Paris or Berlin",
-          "summary": "Monday November 30, 2026 in Luxembourg, nine countries — Albania, Belgium, Canada, Greece, Latvia, Luxembourg, ..."
-        },
-        "de": {
-          "title": "100-Milliarden-Verteidigungsbank in Luxemburg: Neun Länder unterzeichnen ohne Paris oder Berlin",
-          "summary": "Montag, 30. November 2026 in Luxemburg, neun Länder – Albanien, Belgien, Kanada, Griechenland, Lettland, Luxemburg, ..."
-        }
-      }
-    },
-    {
-      "id": "2468cf664455c4a878b962d004e67b8abe466cc5",
-      "title": "ABL Texcell Diagnostics : ABL Luxembourg va acquérir l'intégralité de la participation d'Alumni Capi...",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRGFKOVZDcXU1dXduZVBNZ2NMclM5SXZSNWl5TnhnZENEWnNmTGlGblFqWjhXb3lUNjNCa3B6a0UwMnVTUFdOYkVvZEdoUTVLYjEwTkxWeXlFR3F4dWJaSzB2VUNmQXdkRzRiT3NveXdVLVhON1pDdHhmNFppOW55TUEtcC1YcmRIYVVESGp0YlZpM3pub1RYdlAzVDNfZU1zaXY2MW9rZmYwdVgzYTJBS0haOEVlN0FOZjk1Rzg4dlAybUl0MlpBZHA1aXRxRlJfemNNWHhnRlduTmxoa1V3ZdIB5gFBVV95cUxNejM2bnQ3TjllMnJZQmtXR2FwR2hMY01IUGFOM21MelFGcW1nNzVnOGgxVlRtWDdEVlBPQ05DdmtyZW9JSUpjSU5QVlM5OVV2d0hBSWlJcHpGWnZPcjlLYy1idkk5SF9MYTdZYTF6UVhjNlBoT0FUd2pLVUhFZXAwQm1CLXVvM0lidDgyYU1oZlhWVVhORUNwTkpHbmJlYkU1U2x1SVcxdmprZ0t4NG12NllBRlNVSlRuRVB4TVFOOGJJZzg0MlY4cTZrYlNaQ2MtVE1Wel92Q0NqYXNlSTBVWkoxakkydw?oc=5",
-      "source": "Fortuneo",
-      "sourceCountry": "",
-      "sourceDomain": "bourse.fortuneo.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-01T20:54:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "ABL Texcell Diagnostics: ABL Luxembourg iwwerhëlt de ganzen Deel vun Alumni Capi...",
-          "summary": ""
-        },
-        "en": {
-          "title": "ABL Texcell Diagnostics: ABL Luxembourg will acquire the entire stake of Alumni Capi...",
-          "summary": ""
-        },
-        "de": {
-          "title": "ABL Texcell Diagnostics: ABL Luxembourg übernimmt den gesamten Anteil von Alumni Capi...",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7aad228a356fcfb67bc5407c51249e09894d4be9",
-      "title": "Lucembursko – soupiska 2018: hráči, čísla dresů a statistiky v Kvalifikace MS – Evropa | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDTGQ0YlRnS25sbzdIR1lHZkJwOFYtUjJoTkE0XzRUT1VJZEZVUDhPREpCb0FKN1dOZHhudVJ6Q3lpU1FLcWxONEhjakJNbG45WndfR3d1YS1tdw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "cs",
-      "publishedAt": "2026-12-01T20:39:09.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg - Roster 2018: Spiller, Shirt Zuelen & Statistiken an der Weltmeeschterschaft Qualifikatiounen - Europa | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg – Kader 2018: Spieler, Trikotnummern und Statistiken in der WM-Qualifikation – Europa | AllFootball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg - Roster 2018: Players, Shirt Numbers & Statistics in World Cup Qualifiers - Europe | AllFootball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg - Roster 2018 : Joueurs, numéros de maillot et statistiques lors des éliminatoires de la Coupe du Monde - Europe | ToutFootball",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9f1bfc71b89bdf8090d8b6b0ba26790612efb2be",
-      "title": "Украина и ещё 8 стран учредили оборонный банк на €100 млрд",
-      "url": "https://www.youtube.com/watch?v=zjNO2DyCgyM",
-      "source": "Фокус Новостей 24",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ru",
-      "publishedAt": "2026-12-01T19:05:35.056Z",
-      "summary": "Украина и ещё 8 стран учредили оборонный банк на €100 млрд (Люксембург, Украина) #новости #мировыеновости ...",
-      "imageUrl": "https://i.ytimg.com/vi/zjNO2DyCgyM/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgB3gSAArgIigIMCAAQARg7IE8ocjAP&rs=AOn4CLBoqD_QEONV9usJdzfnEZU5VgM19w",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Ukrain an 8 aner Länner hunn eng Verteidegungsbank am Wäert vun 100 Milliarden Euro gegrënnt",
-          "summary": "D'Ukrain an 8 aner Länner hunn eng Verteidegungsbank fir 100 Milliarden Euro gegrënnt (Lëtzebuerg, Ukraine) #news #worldnews ..."
-        },
-        "de": {
-          "title": "Die Ukraine und acht weitere Länder haben eine Verteidigungsbank im Wert von 100 Milliarden Euro gegründet",
-          "summary": "Die Ukraine und 8 weitere Länder haben eine Verteidigungsbank für 100 Milliarden Euro gegründet (Luxemburg, Ukraine) #news #worldnews ..."
-        },
-        "en": {
-          "title": "Ukraine and 8 other countries have established a defense bank worth €100 billion",
-          "summary": "Ukraine and 8 other countries have established a defense bank for €100 billion (Luxembourg, Ukraine) #news #worldnews ..."
-        },
-        "fr": {
-          "title": "L'Ukraine et 8 autres pays ont créé une banque de défense d'une valeur de 100 milliards d'euros",
-          "summary": "L'Ukraine et 8 autres pays ont créé une banque de défense de 100 milliards d'euros (Luxembourg, Ukraine) #news #worldnews ..."
-        }
-      }
-    },
-    {
-      "id": "12b6fd60f965be86f0558cfdfd66e0f31a1f2707",
-      "title": "Packed with care: how Amazon volunteers in Luxembourg are helping neighbours in need this winter",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaEU2UVg0cThYQnMtMEN5MzM2UFQ4RmxqeGNTeEd2RjllSXF6X0RqbnFNSW03a0lmTkw0ak5NWEx3VTRtMDBGRXpzbXZGRTFBUnpsWEdfV1NqN3Npclk3ekNwalRtaHlPNEh5WDVhU3h2akZsdFc3Q1BJUjVydlQwOWNUNnhzT1c2Q05ZTk9oMFBFUWJXQm1kR1pOS2E3US1BZ2liUkdHelF1WWRadG1kUlRzQkFkdkFoa1NBRGp0VGJwaTFmTUxWVVpCLXNBelVmeXJKWE9BRQ?oc=5",
-      "source": "About Amazon Europe",
-      "sourceCountry": "",
-      "sourceDomain": "aboutamazon.eu",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-01T18:42:25.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Gepackt mat Suergfalt: wéi Amazon Fräiwëlleger zu Lëtzebuerg dëse Wanter den Noperen an Nout hëllefen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Sorgfältig verpackt: Wie Amazon-Freiwillige in Luxemburg diesen Winter bedürftigen Nachbarn helfen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Emballé avec soin : comment les bénévoles d'Amazon au Luxembourg aident les voisins dans le besoin cet hiver",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fe169f6cef8f6bf9250f018294842034191378e9",
-      "title": "ABL Luxembourg buys out Alumni Capital's ABL stake for €87,200",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTNmX1c4YkVfMVdRalJ0VzY4dW1FVzlEcXJwRDAwYlJwR0Y3bHpVX3BxRTJWSnNfeklLdmdrcGlGYTN3dGVkMGIxNWNJTDlTZTRFSmtONnhwMk9wMXhBY1RtSDdPOFZRM19TZlRVWGVTeUk5UzJNY3lNTHc0cW82bmdkSGNrd0hkSTNYT0g2WVROczhVN2NHbTFlWQ?oc=5",
-      "source": "Dealroom",
-      "sourceCountry": "",
-      "sourceDomain": "app.dealroom.co",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-01T18:30:25.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "ABL Luxembourg kaaft d'ABL-Akte vum Alumni Capital fir 87.200 € aus",
-          "summary": ""
-        },
-        "de": {
-          "title": "ABL Luxembourg kauft den ABL-Anteil von Alumni Capital für 87.200 €",
-          "summary": ""
-        },
-        "fr": {
-          "title": "ABL Luxembourg rachète la participation d'Alumni Capital dans ABL pour 87.200 €",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c5b2b1d0d7b751935cf32e88f27244bd8a3760c6",
-      "title": "Vice-premiê chinês participará do Fórum \"Rota da Seda Aérea\" Zhengzhou-Luxemburgo para a Cooperação Internacional 2026",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjeDdZaThyUEJxdWw4SVVkQkVnb2Z5SXJtd0YxdklxX2JSdVhjVnNKVDRYNlhxZ1BSZEVnQ3JQUk5fbWJrUGpXT3pTcnV1ZDFwczM4d1FMbFJRYlJaSlZsYTFMM0xtVU5z?oc=5",
-      "source": "CGTN",
-      "sourceCountry": "",
-      "sourceDomain": "portuguese.cri.cn",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-01T18:29:17.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Chinesesch Vizepremier fir Zhengzhou-Lëtzebuerg \"Aerial Silk Road\" Forum fir International Zesummenaarbecht 2026 deelzehuelen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Chinesischer Vizepremier wird am „Aerial Silk Road“-Forum für internationale Zusammenarbeit 2026 zwischen Zhengzhou und Luxemburg teilnehmen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Chinese Vice Premier to Attend Zhengzhou-Luxembourg \"Aerial Silk Road\" Forum for International Cooperation 2026",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre chinois participera au Forum Zhengzhou-Luxembourg sur la « Route aérienne de la soie » pour la coopération internationale 2026",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "d7add157507bc4e23bffe8ae564203c1ca749006",
-      "title": "Lüksemburg 1. Ligi 2023/24 4. hafta maç sonuçları",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FS0ZmOWVYeHQwZS1Fd2N4Y2pGWWVFTjI0SG01Z2JTYzFtWG95YzJfRVJZd0tYUDBOVXQzM0c3c3g4a3phX2dsbDBuSXB2NU55M1E?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-01T18:23:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg 1. Liga 2023/24 4. Woch Match Resultater",
-          "summary": ""
-        },
-        "de": {
-          "title": "Spielergebnisse der 4. Spielwoche der 1. Liga Luxemburg 2023/24",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg 1st League 2023/24 4th week match results",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultats des matchs de la 4ème journée de la Ligue luxembourgeoise 2023/24",
           "summary": ""
         }
       }
