@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:30:01.831Z",
+  "generatedAt": "2026-12-19T22:12:26.644Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -764,7 +764,7 @@
       },
       "n.yam.com": {
         "feed": null,
-        "checkedAt": "2026-12-05T19:16:26.055Z"
+        "checkedAt": "2026-12-19T22:12:07.667Z"
       },
       "histoiresroyales.fr": {
         "feed": "https://histoiresroyales.fr/feed/",
@@ -2401,6 +2401,18 @@
       "rankiapro.com": {
         "feed": null,
         "checkedAt": "2026-12-19T18:29:08.279Z"
+      },
+      "autogear.pt": {
+        "feed": "https://autogear.pt/feed/",
+        "checkedAt": "2026-12-19T22:12:07.667Z"
+      },
+      "infrasite.nl": {
+        "feed": null,
+        "checkedAt": "2026-12-19T22:12:07.667Z"
+      },
+      "bonn.de": {
+        "feed": null,
+        "checkedAt": "2026-12-19T22:12:07.667Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2408,6 +2420,40 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "4f015f3f20a66d90b97ccfb3047ee7ec48ab092e",
+      "title": "Flughafen Luxemburg: Mehr als eine Milliarde für Ausbau",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGpEYlJ1LUhBNjVBcU8wZTZ3T25WSXBZTUFZVS1wOUc1QmVsZmJ1WXNNcHRONW5rdEVzZjBaVkt2TVlOTHlZTmFNbEFkcGhyR0Z1bjNoZjEySlhmWDczU21jV3JyOHB6aWpjNEtpZnRiWldRbXN3ZnNiYlFkTEhRNmVGZExiUdIBiwFBVV95cUxOOEJWSUhESDdudENQUlVFQmtRaW1uOUZJVUhjZ3p1YWVOS2tfOEFMNXV2Y1Bjb3NIZjgxdHNkc1VnWVJLRmN3cnY2alVrT21xZ244Z2NnZEdhZWprVmNXaktWcFl6NC1IdnhoRl9vdld4UU1nbVVTQVhnNmxjaFcycFpyOXFPT3VxZnBz?oc=5",
+      "source": "saarnews",
+      "sourceCountry": "",
+      "sourceDomain": "saarnews.com",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-19T19:07:34.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "4e171eaf76865ad44475118a0f42ebbf494e172b",
+      "title": "Le foot luxembourgeois en direct",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFM0b3NlZWpuYzk1YU5IWVBCdDNGd3BscHBWVlpXLWw3SFJZMUw0YjZod3JtcXluNDgtY2wwR2JMQUtqTVlPbFh4ZEI4NndHZVA3U1F3dUZuMk5XanhmeVFWWXAxdy1wcmFseGVuVkd4cWRoc1FOcEVNSlAwZVhnOFNXY0Y3UThISjFpU0txQlB6MVJ3VXV1Vm5XUkc4R2VaTE9OVkR3bVUtZ041cUhvcU5IT0VVOWVCZGdSR2tn?oc=5",
+      "source": "L'Avenir",
+      "sourceCountry": "",
+      "sourceDomain": "lavenir.net",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
     {
       "id": "83696d9c7ab666d73c8d75fe85fab2637be0055e",
       "title": "Luxemburgo apoya a familias hondureñas que perdieron sus cosechas por la sequía",
@@ -2475,6 +2521,23 @@
           "summary": "Il est plus petit que Goa, complètement enclavé et ne possède pas de rampe de lancement de fusées. Pourtant, Luxembourg (Luxembourg) est l'un des..."
         }
       }
+    },
+    {
+      "id": "f0910432ee1c8c732792a659bcc379de6d27e7af",
+      "title": "Luxemburgo: 97,6% dos postos mostram o estado em tempo real, a maior proporção da Europa",
+      "url": "https://autogear.pt/luxemburgo-estado-tempo-real-carregamento-autogreen/",
+      "source": "Auto Gear",
+      "sourceCountry": "",
+      "sourceDomain": "autogear.pt",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "summary": "Esta notícia aparece primeiro no AutoGear, em autogear.pt: Luxemburgo: 97,6% dos postos mostram o estado em tempo real, a maior proporção da Europa. No Luxemburgo, 97,6% dos 1.893 pontos de carregamento comunicavam o estado em tempo real na AutoGreen, a maior proporção da Europa. Veja os números. L…",
+      "imageUrl": "https://autogear.pt/wp-content/uploads/2026/12/luxemburgo-estado-tempo-real-carregamento-autogreen-1024x576.webp",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "94daa472d78cf240c87fa813e76a9a40deb25828",
@@ -2776,6 +2839,23 @@
       }
     },
     {
+      "id": "6af1ec15b0065a4c72821ee9c468fa7446d32799",
+      "title": "Luxembourg Backs a 4-Day Week… of 10-Hour Days ⏰ #work",
+      "url": "https://www.youtube.com/watch?v=Qf0n64-MSzI",
+      "source": "Allocologist",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-19T11:11:44.628Z",
+      "summary": "Luxembourg's government approved a draft bill on December 11, 2026 that would let the 40-hour week be spread over four ...",
+      "imageUrl": "https://i.ytimg.com/vi/Qf0n64-MSzI/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhjIGMoYzAP&rs=AOn4CLCCjUwqQdnLiHdXSecYaPcfmTiHOA",
+      "topics": [
+        "politics"
+      ],
+      "translations": {}
+    },
+    {
       "id": "dce886f327687d37a197628ea5c223b1d5673a91",
       "title": "Ein Tag im Zwei-Sterne-Restaurant Atama: Techno in der Küche, Kaviar auf dem Teller – wie Sternekoch Martin Stopp mit steifer Etikette bricht",
       "url": "https://www.saarbruecker-zeitung.de/saarland/atama-in-st-ingbert-das-erfolgsgeheimnis-von-martin-stopp-und-seinem-restaurant_aid-160025233",
@@ -2942,6 +3022,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "d90ed5de9be05dd151d6bc5f439085f60f351ed4",
+      "title": "Diebstahl an Tankstelle und Unfälle unter Alkohol in Luxemburg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGJiTE92eUVOZ3dCUVV2Z280Y1I3X3F3OEpQMUxTTENfSkVlc2xGWmhMX0thdzFjR1ZxUUJUWkRTRUdJX0ExNVUtODlZWU5jWTV5TUtZRElUa2xldE45U0FjN2xBandYNmE4eDloenA3RkRIc0JpenRIOHdwc09yT0FpS1c3Qlc3aG9teHc0QVRIallRRlVrcXo1UFM5UQ?oc=5",
+      "source": "lokalo.de",
+      "sourceCountry": "",
+      "sourceDomain": "lokalo.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-19T09:12:50.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "7f42e75b9d10395a33db1866e52c4004bd811847",
@@ -3291,6 +3388,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "09dfa6085ef402c5e4511b079b0dcae5f73c6bd9",
+      "title": "«Картини, що говорять»: шедеври 1400–1800 років із Національного музею Люксембургу",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHN5SUJmV2RSSjJvYnpkOXhHbFV3Mzl0T3RpVFdzMGlTNzhkUUdOcG5QQ2M2UF9jSUxiam50dmVPMnJhWlZRWG5uajBocm95dlMtQWxfTWhLWHgzRkdsd3ZpRVltY3RJdkVodTNPRlRuYkR1aUdGVnkzU3ZTTXpkdnFTcTB2U19EMTZRa3QtSHd6Si16V1NtUXF6amNhSTBYT3pCdTd6WmRkb3EyODZudzFYZS1famFuQWZEckFHZzNzVXo4N0pyeXNqWWlCcGVyeGdtQ1F4S2tHRGtBNFd1Y1BMUWlnOFdTUTU4QlUzNU1PNXMyZnI4?oc=5",
+      "source": "bonn.de",
+      "sourceCountry": "",
+      "sourceDomain": "bonn.de",
+      "type": "article",
+      "lang": "uk",
+      "publishedAt": "2026-12-19T03:13:16.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "a63abd27dfda803974591a1071d789b89d63ca87",
@@ -8493,6 +8607,23 @@
       }
     },
     {
+      "id": "995f9e60c0be7159a87460ccacfb971c1df624e1",
+      "title": "Avrupa Vaka Çözümleme Çalıştayı Lüksemburg’da Gerçekleştirildi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUF92czN0ZzNIT0xxY0JybUhRWS1MU2NrNWdGUjk4amJMekQxVFRpM2ZKdG9QcENuTk11OGR2TGVRZHIwSUdSXzVQSUxibHNtbjJLbklVbGtCT1FJeFozU3Y4NklOS3lLRXVZMGRJT3JoSklpZTZzLVZRajFSaUQwdERqUWk2NzFEMEhlUVMxOFpkU0thNF9wMWtKek14UXM?oc=5",
+      "source": "Kişisel Verileri Koruma Kurumu (KVKK)",
+      "sourceCountry": "",
+      "sourceDomain": "kvkk.gov.tr",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2026-12-17T17:30:10.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "59c0187bbe10ad25b87e10baea96888a6d2ed04d",
       "title": "Luxembourg’s amended Pillar Two Law adds safe harbors and simplifications",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHk4SGh3V0UyVWJycThHV1ZQbDh0T0NpdWx2czhaVG9EbE4ydUtQSUlFQ0hNaWQ3NDZyUlRfcjNhRUlRN2JHNTkyQU9zbXJGZjM5ZTgyNTc2WHMxRnRWOXdtek85T1BrUVhOVHpaZkhQUUx1TGV4TGFnc3hfV25ZRHc4V016dDFRQzZOaTBlOURIY3R6VGE0Q1dzQThVTXAxanRCVk9IdzRvUUZqOXNNc0MzUTBwZ1d0YU1ncUgwby04Z2ZwaHBzaVVVOEdOSkNZ?oc=5",
@@ -10947,6 +11078,23 @@
           "summary": "ESI souhaitait annuler les paiements effectués à Pharol en février 2014, à l'échéance des billets de trésorerie émis par ESI, et que Pharol restitue ces montants. Le tribunal de commerce a jugé que Pharol n’avait pas…"
         }
       }
+    },
+    {
+      "id": "51605b265b14d18d22d1ba063aea38acffe4b085",
+      "title": "Keep Your Home in Korea and Get Your Kids a European Passport? Luxembourg Immigration, Permanent ...",
+      "url": "https://www.youtube.com/watch?v=EJO9GIrGIr0",
+      "source": "Sammy The Nomad",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ko",
+      "publishedAt": "2026-12-16T22:11:45.609Z",
+      "summary": "The parents of a family who have lived in Luxembourg for five years received an approval letter for EU long-term permanent ...",
+      "imageUrl": "https://i.ytimg.com/vi/EJO9GIrGIr0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAGsheegMqzzLIMhQr_bZMFN6AoA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "242a97e5c07f0cd46e1b23122775fb76e84bc5d6",
@@ -42055,6 +42203,23 @@
       }
     },
     {
+      "id": "d47f0f38a3e4c89d4f52eedc35230b3a980c7283",
+      "title": "I WILL TAKE YOU TO THE BEAUTIFUL CITY OF REMICH LUXEMBOURG #travel #beautifulnature ",
+      "url": "https://www.youtube.com/watch?v=baBwaw9hxR8",
+      "source": " Unofficial: Roosje Vlog 🇾🇪",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-05T22:11:45.149Z",
+      "summary": "Remich is one of the nicest, most peaceful places to visit in Luxembourg. I would recommend it, especially if you enjoy beautiful ...",
+      "imageUrl": "https://i.ytimg.com/vi/baBwaw9hxR8/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLDQ6h2lAbXS2srtkWalDRHrhWjK-Q",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
       "id": "2dc7d4ce260a143ec38ba328acf7463bf1d28fd6",
       "title": "Люксембург — страна огромных зарплат! 🇱🇺 #Люксембург #Факты #европа",
       "url": "https://www.youtube.com/watch?v=YejeMJjGJFo",
@@ -48739,6 +48904,23 @@
       }
     },
     {
+      "id": "aaaf4112c8cf1ddace4ba1b7608c04c01fb71260",
+      "title": "Haberler | Lüksemburg Büyükelçisi Cruz’dan İzmir’e iş birliği mesajı",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelFTaUpMSWVRWUhQZVdSdW9rbHR1VXgyTEhwRTEzeUJIcXlhakNKYlk0cWFsLWhkdmJEb29pR05VbE5GWUVvd1dLNXdHM1BUa21Eb0xlUHBGRHZyTm9xemJheDF5YjBpaVQ5eURkbEliMjdnZUtha0hBNFdOSkxKdTR0LXVxYm42eVM1bTctSExoeG85SU1YYXVZMmZiSHh1R2hzQ1A5VQ?oc=5",
+      "source": "İzmir Büyükşehir Belediyesi",
+      "sourceCountry": "",
+      "sourceDomain": "izmir.bel.tr",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "7857c72caf0f24c8a14009b2878e29410e05f04e",
       "title": "Bolt Launches Level 4 Autonomous Driving Operations in Luxembourg",
       "url": "https://electriccarsreport.com/2026/12/bolt-launches-level-4-autonomous-driving-operations-in-luxembourg/",
@@ -50821,331 +51003,6 @@
         },
         "fr": {
           "title": "Rolfö après Luxembourg : « Encombré et difficile »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6b558de91d32f0d78b9888a60a62edca399ccc32",
-      "title": "Tanken im Nachbarland: Spritpreise in Luxemburg steigen vor dem Wochenende",
-      "url": "https://www.volksfreund.de/region/luxemburg/spritpreise-in-luxemburg-steigen-vor-dem-wochenende_aid-78116137",
-      "source": "Trierischer Volksfreund – Region",
-      "sourceCountry": "DE",
-      "sourceDomain": "volksfreund.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-03T18:06:00.000Z",
-      "summary": "Welche Spritpreise gelten an den Tankstellen in Luxemburg? Hier finden Sie die aktuelle Übersicht für Super 95, Super 98 und Diesel. Die Maximalpreise werden staatlich festgelegt.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/1/4/5/4/1/5/6/8/3/tok_9fa11edac06190d5404a9b23fc969043/w950_h950_x1639_y1082_MBS_mc_01BADE0047C98F67-24eac9ea657ae3ef.jpg",
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Tanken am Nopeschland: De Bensinpräisser zu Lëtzebuerg klammen virum Weekend",
-          "summary": "Wéi eng Brennstoffpräisser gëllen op Tankstellen zu Lëtzebuerg? Hei fannt Dir den aktuellen Iwwerbléck fir Super 95, Super 98 an Diesel. Déi maximal Präisser gi vum Staat festgeluecht."
-        },
-        "fr": {
-          "title": "Faire le plein dans le pays voisin : Les prix des carburants au Luxembourg augmentent avant le week-end",
-          "summary": "Quels prix du carburant s'appliquent dans les stations-service au Luxembourg ? Vous trouverez ici l'aperçu actuel des Super 95, Super 98 et Diesel. Les prix maximaux sont fixés par l'État."
-        },
-        "en": {
-          "title": "Refueling in the neighboring country: Fuel prices in Luxembourg are rising before the weekend",
-          "summary": "What fuel prices apply at gas stations in Luxembourg? Here you will find the current overview for Super 95, Super 98 and Diesel. The maximum prices are set by the state."
-        }
-      }
-    },
-    {
-      "id": "26cc7c5e3eeae862c765385fdb86ec4984be3b44",
-      "title": "Mário Lourenço Barbosa — статистика у Люксембург: Національний дивізіон 2008/2009: скільки голів та передач",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3lwNFctRDloRVZZTHhPaFNNWUlUXzE1R1AxRm5jTkhXa1dkU3E1V25uVUxvd21pbWJMUFFuRE9TdVhzeUFlUjN5TGxqdU1rRkxLUjRLelhMenVISVZFX2hUVVVLWExfSVBMbzBFX21WR2hCSjdkR1otdnZhVHhyNzNNUkJ5NmFIcC1HQXRibzVKcEhzbjZHVW9CdzFVTWliZkZVVUJHR3RQTEtoSFE?oc=5",
-      "source": "Tribuna UA",
-      "sourceCountry": "",
-      "sourceDomain": "ua.tribuna.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-03T17:55:09.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Mário Lourenço Barbosa - Statistiken zu Lëtzebuerg: Nationaldivisioun 2008/2009: wéivill Goler an Assists",
-          "summary": ""
-        },
-        "de": {
-          "title": "Mário Lourenço Barbosa - Statistik in Luxemburg: Nationale Division 2008/2009: wie viele Tore und Assists",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Mário Lourenço Barbosa - statistiques au Luxembourg: Division Nationale 2008/2009: combien de buts et de passes décisives",
-          "summary": ""
-        },
-        "en": {
-          "title": "Mário Lourenço Barbosa - statistics in Luxembourg: National Division 2008/2009: how many goals and assists",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f4af861d71ada649c59eea03b46d688b2744a0d8",
-      "title": "Luxembourg City Winter Tour 2026 ✨ Christmas🎄 Markets & Sightseeing🎄🎅🦌4K HDR",
-      "url": "https://www.youtube.com/watch?v=2wu1OYHiAak",
-      "source": "SOULBOUND DREAMSCAPE ",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "de",
-      "publishedAt": "2026-12-03T17:47:49.362Z",
-      "summary": "Join me on a winter trip from Germany to Luxembourg City during the magical Winterlights 2026 festival! ✨ From exploring ...",
-      "imageUrl": "https://i.ytimg.com/vi/2wu1OYHiAak/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCqbG5kX208zvWgCCSxnuC_RvWFmw",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Luxembourg City Winter Tour 2026 ✨ Chrëschtdag🎄 Mäert & Sightseeing🎄🎅🦌4K HDR",
-          "summary": "Maacht mat op eng Wanterrees aus Däitschland an d'Stad beim magesche Winterlights 2026 Festival! ✨ Vun der Entdeckung..."
-        },
-        "en": {
-          "title": "Luxembourg City Winter Tour 2026 ✨ Christmas🎄 Markets & Sightseeing🎄🎅🦌4K HDR",
-          "summary": "Join me on a winter trip from Germany to Luxembourg City during the magical Winterlights 2026 festival! ✨ From exploring..."
-        },
-        "fr": {
-          "title": "Luxembourg City Winter Tour 2026 ✨ Noël🎄 Marchés et visites touristiques🎄🎅🦌4K HDR",
-          "summary": "Rejoignez-moi pour un voyage hivernal de l'Allemagne à la ville de Luxembourg lors du festival magique Winterlights 2026 ! ✨ De l'exploration..."
-        }
-      }
-    },
-    {
-      "id": "a345c61d416e725aafa3308b70029eed8a4da07b",
-      "title": "🚨 Allerta truffa sui visti di lavoro in Lussemburgo 2026 | Attenzione a chi cerca lavoro in India...",
-      "url": "https://www.youtube.com/watch?v=j2NbYs2K_Ns",
-      "source": "AD ABROAD",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "it",
-      "publishedAt": "2026-12-03T17:47:48.758Z",
-      "summary": "🚨 Allerta truffa visti di lavoro in Lussemburgo 2026 | Attenzione a chi cerca lavoro in India, Bangladesh e Nepal! 🚨 ALLERTA ...",
-      "imageUrl": "https://i.ytimg.com/vi/j2NbYs2K_Ns/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARh_IBcoEzAP&rs=AOn4CLA8mMvgS6wxae_oMZ_ACvzNmZtHpQ",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "🚨 Warnung vor Arbeitsvisum-Betrug in Luxemburg 2026 | Aufmerksamkeit für diejenigen, die Arbeit in Indien suchen...",
-          "summary": "🚨 Warnung vor Arbeitsvisum-Betrug in Luxemburg 2026 | Achtung Arbeitssuchende in Indien, Bangladesch und Nepal! 🚨 ALARM..."
-        },
-        "lb": {
-          "title": "🚨 Aarbecht Visa Scam Alarm zu Lëtzebuerg 2026 | Opgepasst op déi, déi no Aarbecht an Indien sichen ...",
-          "summary": "🚨 Aarbecht Visa Scam Alarm zu Lëtzebuerg 2026 | Opgepasst Aarbechtssicher an Indien, Bangladesch an Nepal! 🚨 ALERT..."
-        },
-        "en": {
-          "title": "🚨 Work visa scam alert in Luxembourg 2026 | Attention to those looking for work in India...",
-          "summary": "🚨 Work visa scam alert in Luxembourg 2026 | Attention job seekers in India, Bangladesh and Nepal! 🚨 ALERT..."
-        },
-        "fr": {
-          "title": "🚨 Alerte arnaque au visa de travail au Luxembourg 2026 | Attention à ceux qui cherchent du travail en Inde...",
-          "summary": "🚨 Alerte arnaque au visa de travail au Luxembourg 2026 | Attention aux demandeurs d’emploi en Inde, au Bangladesh et au Népal ! 🚨 ALERTE..."
-        }
-      }
-    },
-    {
-      "id": "a163aa5c9628c2351a1277c97315197a9aedd476",
-      "title": "Lüksemburg Büyükelçisi da Cruz’dan İzmir’e övgü: “Güçlü bir girişimcilik ruhu var”",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzRHUkJsNHlaQ3NHTF9mY3hOY2pTVXFoeVIzaVZRZk5BU3o1SW8zVlhxeTlKOV90czY0Y25VZVo0dk5YR0prWEQzSmpqUUlXN1R1ZElWTndVUTQ3N0RKZkc3RENnTS1aQTlJbWZYRWQ1T2xZNEhNWlBINzVrc0JHUF9XcS15QlFMNDB6MWw0Y3RZYkF3aGNySHhIb0tCTG9wZWN1SDVYbXQ5RlNKV1hXNXVpNThfNzhQOHNHZTJvMHVKTkE?oc=5",
-      "source": "Yenigün Gazetesi",
-      "sourceCountry": "",
-      "sourceDomain": "gazeteyenigun.com.tr",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-03T17:44:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Luef fir Izmir vum Lëtzebuerger Ambassadeur da Cruz: \"Et gëtt e staarken Entrepreneursgeescht\"",
-          "summary": ""
-        },
-        "de": {
-          "title": "Lob für Izmir vom luxemburgischen Botschafter da Cruz: „Es gibt einen starken Unternehmergeist“",
-          "summary": ""
-        },
-        "en": {
-          "title": "Praise for Izmir from Luxembourg Ambassador da Cruz: \"There is a strong entrepreneurial spirit\"",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Éloge d'Izmir de la part de l'ambassadeur luxembourgeois da Cruz : \"Il y a un fort esprit d'entreprise\"",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "5f9ba419371d7929f694d32a92dfa4efcb04b3dc",
-      "title": "Voici les marchés de Noël prévus dans le Sedanais et les Portes du Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcnhSaTUzR0g4OTlZSnNDam1tSDJSNVpFanhFSHMwVG10Z1Z5cGw4Njc5eGxiZWl1VzVJYkpUSEFKT1dTR1d1R1hGa24xNWo3Y2ZfcFh6VUxhMktHMURPcmlrTjU4czdBTmVfOGZVMUF1M2Fxbkh2bGJpTV9nMkJFSGlndjBwTXVMQUM3SlRCMFdfMUVkWDJ0UFhRLV91VE8ydDhSdnR0cUZyWm1CTF9YZnE4eXpvTWhJQVIxdkMyWnhFdHp4WkpGODM3WQ?oc=5",
-      "source": "L'Ardennais",
-      "sourceCountry": "",
-      "sourceDomain": "lardennais.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-03T17:36:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Hier sind die Weihnachtsmärkte in Sedanais und Portes du Luxembourg geplant",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Hei sinn d'Chrëschtmäert, déi zu Sedanais a Portes du Luxembourg geplangt sinn",
-          "summary": ""
-        },
-        "en": {
-          "title": "Here are the Christmas markets planned in Sedanais and Portes du Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "eae5f6a4c2f7a8b433cd62353c80dbc5c2d4e142",
-      "title": "La Comisión aprueba una ayuda estatal de 2.100 millones de euros de Alemania, Luxemburgo y Austria para combustibles sintéticos de aviación",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxONmVzM3ZnWjBGWXVlVUhnR1Fla01nOXRTWF80MGdpRjRQZGRyN0o1RFhzdlJSVFdGRVZaaEh0WHJhQkNOamRtZ29YMjhxTG1RejlmRW8tWUxTTVk0eUc0a2hDcVhNQ0ZBV2NRZjREZ0ZCUlhxQWdocFFOUmdIWnhlSXhHdS1IZjB5MTZBdUE0cm9nb2kxSXl0VmZlYUxTMVZqQ3JQekV2SjRyZERuVWNuOVVTVzZEWmRwQldZaVRoTXBzelZTRHFSLTk5YlBzRFVHQ1VQRnA4MmFWV0lGaHB0X2VWSDEzdWpRYUV1R2JfM0YyMm9kWUNILXk5QmhwWXFxMVJFeG1UbTk1Ynh3WlMzaklpVzJmdkZhMmNJUnYzQ1lmTVNQeXlhajBvaHo4ZDdv?oc=5",
-      "source": "Data Portuaria",
-      "sourceCountry": "",
-      "sourceDomain": "dataportuaria.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-03T17:10:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Kommissioun stëmmt 2,1 Milliarden Euro Staatshëllef aus Däitschland, Lëtzebuerg an Éisträich fir synthetesch Loftbrennstoffer gutt",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kommission genehmigt staatliche Beihilfen von Deutschland, Luxemburg und Österreich in Höhe von 2,1 Milliarden Euro für synthetische Flugkraftstoffe",
-          "summary": ""
-        },
-        "en": {
-          "title": "Commission approves €2.1 billion state aid from Germany, Luxembourg and Austria for synthetic aviation fuels",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Commission autorise une aide d'État de 2,1 milliards d'euros de l'Allemagne, du Luxembourg et de l'Autriche en faveur des carburants synthétiques pour l'aviation",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f2f226e778a6a9eafba5c00a24f8b9b21620d3ce",
-      "title": "Nacido en Londres y criado en Luxemburgo: así es Madjo, el Lukaku de 17 años que pule Unai Emery",
-      "url": "https://www.mundodeportivo.com/futbol/internacional/20261203/1004258877/nacido-londres-criado-luxemburgo-asi-madjo-lukaku-17-anos-pule-unai-emery.html",
-      "source": "Mundo Deportivo",
-      "sourceCountry": "",
-      "sourceDomain": "mundodeportivo.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-03T17:09:03.000Z",
-      "summary": "Brian Madjo, de 17 años, empieza a hacerse un nombre en la Premier League. El delantero del Aston Villa, que ya había llamado la atención por sus condiciones físicas y su enorme potencial, se estrenó como goleador en la competición inglesa con un tanto decisivo ante el Everton.",
-      "imageUrl": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b119edd38c46.r_d.561-365-0.jpeg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Gebuer zu London an opgewuess zu Lëtzebuerg: dat ass de Madjo, de 17 Joer ale Lukaku deen den Unai Emery poléiert",
-          "summary": "De Brian Madjo, 17, fänkt un e Numm fir sech an der Premier League ze maachen. Den Aston Villa Stiermer, dee scho fir säi kierperlecht Zoustand an enorme Potenzial opmierksam gemaach huet, huet säin Debut als Scorer an der ..."
-        },
-        "de": {
-          "title": "In London geboren und in Luxemburg aufgewachsen: Das ist Madjo, der 17-jährige Lukaku, den Unai Emery aufpoliert",
-          "summary": "Der 17-jährige Brian Madjo beginnt, sich in der Premier League einen Namen zu machen. Der Stürmer von Aston Villa, der bereits durch seine körperliche Verfassung und sein enormes Potenzial aufgefallen war, gab sein Debüt als Torschütze in der…"
-        },
-        "en": {
-          "title": "Born in London and raised in Luxembourg: this is Madjo, the 17-year-old Lukaku that Unai Emery polishes",
-          "summary": "Brian Madjo, 17, is starting to make a name for himself in the Premier League. The Aston Villa striker, who had already attracted attention for his physical condition and enormous potential, made his debut as a scorer in the…"
-        },
-        "fr": {
-          "title": "Né à Londres et élevé au Luxembourg : voici Madjo, le Lukaku de 17 ans qu'Unai Emery peaufine",
-          "summary": "Brian Madjo, 17 ans, commence à se faire un nom en Premier League. L'attaquant d'Aston Villa, qui avait déjà attiré l'attention pour sa condition physique et son énorme potentiel, a fait ses débuts en tant que buteur dans le…"
-        }
-      }
-    },
-    {
-      "id": "7a39f23a317a9e2370e0d706511b1f7364c41f16",
-      "title": "Fixem. « Partir de zéro, c’est hyper dur » : elle ferme sa bergerie faute de revenus",
-      "url": "https://www.republicain-lorrain.fr/economie/2026/12/03/partir-de-zero-c-est-hyper-dur-elle-ferme-sa-bergerie-faute-de-revenus",
-      "source": "Le Républicain Lorrain",
-      "sourceCountry": "FR",
-      "sourceDomain": "republicain-lorrain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "summary": "Clara Stranieri, 25 ans, a tenu une bergerie pendant cinq ans à Fixem. Prise en étau entre des prix non négociables et des charges qui augmentent sans cesse, elle ferme son exploitation et part travailler au Luxembourg. Témoignage.",
-      "imageUrl": "https://cdn-s-www.republicain-lorrain.fr/images/FE4BD0F8-3C2F-4936-A98B-20A54153A0E2/FB1200/photo-1796320282.jpg",
-      "topics": [
-        "culture"
-      ],
-      "enrichedAt": "2026-12-03T18:12:43.230Z",
-      "translations": {
-        "de": {
-          "title": "Fixem. „Bei Null anzufangen ist super schwer“: Sie schließt ihren Schafstall aus Mangel an Einkommen",
-          "summary": "Clara Stranieri, 25, betrieb fünf Jahre lang einen Schafstall in Fixem. Gefangen zwischen nicht verhandelbaren Preisen und ständig steigenden Kosten, schließt sie ihren Bauernhof und geht nach Luxemburg, um dort zu arbeiten.…"
-        },
-        "lb": {
-          "title": "Fixem. \"Vun Null unzefänken ass super schwéier\": Si mécht säi Schofshaus zou wéinst Mangel u Akommes",
-          "summary": "D'Clara Stranieri, 25, huet 5 Joer zu Fixem e Schofstall gelaf. Gefaang tëscht onverhandelbare Präisser a stänneg Erhéijung vun de Käschten, mécht si hire Bauerenhaff zou a geet op Lëtzebuerg fir ze schaffen..."
-        },
-        "en": {
-          "title": "Fixem. “Starting from zero is super hard”: she closes her sheepfold for lack of income",
-          "summary": "Clara Stranieri, 25, ran a sheepfold for five years in Fixem. Caught between non-negotiable prices and constantly increasing costs, she closes her farm and leaves to work in Luxembourg.…"
-        }
-      }
-    },
-    {
-      "id": "7f30cfb6c243a768ad75836b690e9d6a4a239f90",
-      "title": "Liechtenstein vs Luxemburgo de 460-CAMPEONATO EUROPEO FEMENINO SUB-19 DE LA UEFA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYS1BYk1ISHNIQ2tTUzEyNm1NbXJCaVVyZFd0czBpaTU1VzFRSXFSY1lRcWhhQjR5SGxtQ3R1bURKZWdRUU8yYWhwSHZOeEdHZ2J6NHgzMHlsN2U2dldqVlJEbllJanZfYkFrOERxTzJuSkhHSzhfTm05Sl9KUmlIUGc3Ri16Y2J6bFl4ZXd5UnJEbmFFWU1LRGYwZ3M?oc=5",
-      "source": "Futbolme",
-      "sourceCountry": "",
-      "sourceDomain": "futbolme.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-03T16:59:29.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "eu"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Liechtenstein vs Luxembourg 460-UEFA DAME'S U19 EUROPEAN CHAMPIONSHIP",
-          "summary": ""
-        },
-        "de": {
-          "title": "Liechtenstein vs. Luxemburg 460 – UEFA-U19-EUROPAMEISTERSCHAFT DER FRAUEN",
-          "summary": ""
-        },
-        "en": {
-          "title": "Liechtenstein vs Luxembourg 460-UEFA WOMEN'S U19 EUROPEAN CHAMPIONSHIP",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Liechtenstein vs Luxembourg 460-CHAMPIONNAT D'EUROPE FÉMININ U19 DE L'UEFA",
           "summary": ""
         }
       }
