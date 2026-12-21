@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:26:23.488Z",
+  "generatedAt": "2026-12-21T02:09:11.754Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -2465,6 +2465,22 @@
       "bnr.nl": {
         "feed": null,
         "checkedAt": "2026-12-20T22:26:04.289Z"
+      },
+      "fr.uefa.com": {
+        "feed": null,
+        "checkedAt": "2026-12-21T02:08:51.538Z"
+      },
+      "lawandtrends.com": {
+        "feed": null,
+        "checkedAt": "2026-12-21T02:08:51.538Z"
+      },
+      "vandaagenmorgen.nl": {
+        "feed": null,
+        "checkedAt": "2026-12-21T02:08:51.538Z"
+      },
+      "nrc.nl": {
+        "feed": "https://www.nrc.nl/rss/",
+        "checkedAt": "2026-12-21T02:08:51.538Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2472,6 +2488,23 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "0e22ef5cdc0dbe84aa24af947c61b73bc4d3dece",
+      "title": "Interinos: Veintisiete años para llegar a Luxemburgo, y sin multa - Law & Trends",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0lnUU5pal9NMTVHdUZVUjI4MXo1d21adlViQ3BROVRWUjltT2U2YkVZR0xyb1ZVelA2MGtjLWRqOGRyend3VXRUeExZaldVeGxSUmxvNjlqck93NTlhc2FpUlJaa1Fic0lLa3RNYnNLNjh2MzVlQVVScjlPZmstNEhzbmhPa2VVZ0Vwb1hNTXlGYlE3bHM4YUpVVjBIanFiWjJ0U0JkbTNXc0kwSzhWXzl4ZUJpT0U?oc=5",
+      "source": "Law &amp; Trends",
+      "sourceCountry": "",
+      "sourceDomain": "lawandtrends.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-21T00:26:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
     {
       "id": "cf1fc277a9ddab176e342e7aa2a3be636614fd3f",
       "title": "Waarom is Luxemburg zo rijk? Bijna de helft van de werknemers woont in het buitenland.",
@@ -2659,6 +2692,23 @@
       ],
       "translations": {},
       "enrichedAt": "2026-12-20T18:25:42.585Z"
+    },
+    {
+      "id": "d50b91c42161ff06d328b83c6d299d23de643128",
+      "title": "Luxembourg-Israël | EURO des moins de 17 ans de l’UEFA 2028",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LY2R4dWNsVGF6MTJ1cGF2dWU2V3NLblE4QWlad3RLV1RYS1NHbFM5N0M2cDFOSDJjY3VoV2hnWVprTUpSRmhyTDRRdmtCNHFOY2FBVmNuejZITnMwTTNEN0daNmRZUTVjLURfdkRxZjJlZw?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "fr.uefa.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-20T13:12:23.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "e3cc62ddbb62bce591c867f0b29be6350d0fdd50",
@@ -2877,6 +2927,40 @@
       "publishedAt": "2026-12-20T03:15:14.000Z",
       "summary": "",
       "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2cef1db5e4ddfa6aa75a6bb285052fb81abd6a2d",
+      "title": "Why Is Luxembourg So Rich? 🇱🇺 | One Day in Luxembourg City",
+      "url": "https://www.youtube.com/watch?v=PnYkugmNeqw",
+      "source": "Nomadic Notes",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T02:08:29.816Z",
+      "summary": "At the end of 2025, 47% of employees in Luxembourg lived across the border. What does that mean for a country famous for its ...",
+      "imageUrl": "https://i.ytimg.com/vi/PnYkugmNeqw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfL5zRHK_Q5npYyPZpyFwCxpT26A",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "1f0f297102f6c3d3eed03ac075172a45018e5943",
+      "title": "Macro Diario | Banca March Sicavs se llevan 2.600M a Lux: ¿Qué pasa?",
+      "url": "https://www.youtube.com/watch?v=oR8Vcz3pKdM",
+      "source": "Macro Diario",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-20T02:08:29.305Z",
+      "summary": "Banca March fusiona sus tres históricas Sicavs y traslada más de 2.600 millones a Luxemburgo para consolidar su estrategia ...",
+      "imageUrl": "https://i.ytimg.com/vi/oR8Vcz3pKdM/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBzgWAAoAKigIMCAAQARhyIFUoPjAP&rs=AOn4CLD4XwjLxafZjxubH9TOnoc7U_90iA",
       "topics": [
         "other"
       ],
@@ -4141,6 +4225,23 @@
       }
     },
     {
+      "id": "3e34c2e35bbb677b3651fe58da6d0d72e2d31b5e",
+      "title": "Boskalis vertrekt uit Nederland naar Luxemburg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbWRaaVRBN0E4c05tWEZNdEZoMlRvSER0c0ppRm5aQ3dRU2dyc0xLMERaeTRqTDRDcmJDX0NxXzdncHdBLXVGTi1fQmRpU1I0TmJqc21QN1BEY001NXAzRktBX1FUMGJxa1UxUFBaMUt4dWxtVERMQlluYmJzUTlJLXJ4UzduNDBtRXVBa1o4OVVIanRZ?oc=5",
+      "source": "Vandaagenmorgen.nl",
+      "sourceCountry": "",
+      "sourceDomain": "vandaagenmorgen.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-19T03:19:57.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "a029a16037eba5396f83d9d1d30708a0b9718c97",
       "title": "La otra batalla contra el peaje del Huerna que se libra en el Supremo: un expediente confidencial reclamado y Luxemburgo como gran baza",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTJya2xQVzM2WGNoQW0wQUt3SlRKVTB2b0VkTXFhQnlrRG5IWUU5cDVzUTRpckp0ZU15VzcwaFk3SjFob3czUDhJUGdrRjNLcFJtOXRjemMwUXNWa1lRM3RfbUhKTjNxclVtd3pZZURNOE1XaXk3a0ZkdHFiVDVPV0dRTlVoUm1mdXgxTGpjMnMwUdIBlwFBVV95cUxNYTNTWVZiRU9aYkI4OVh5WEtyZkUtcUtYbTdWNjVzc1RSUlpTajB1T01aMkRFMW83Z0pta0RPYXFxR3ZsUXBQWnk4ZDBVejNDZ0tXZnBHeFNZb0QwTll0NTRXZFFWR0xmaHhXSk1NZXduUXZIVW0xUEdKLTh2T0gzeTJ3OGp4bVhUSy1ZZlhwZEczTlplYlBJ?oc=5",
@@ -4186,6 +4287,23 @@
       "publishedAt": "2026-12-19T03:13:16.000Z",
       "summary": "",
       "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "8cd6875e75f06a50866186f29a7043f01179cd69",
+      "title": "전 국민 연봉 최소 1억! 대중교통은 무료인 세계 최고 부자 나라 룩셈부르크 🇱🇺",
+      "url": "https://www.youtube.com/watch?v=4r-nEMO_I-c",
+      "source": "청춘행보 walk of youth",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ko",
+      "publishedAt": "2026-12-19T02:08:30.452Z",
+      "summary": "유럽여행 #룩셈부르크 #물가 연봉 1위 국가의 살벌한 물가를 직접 경험하고 왔습니다. Insta : le_on94 Equip : I phone13 PRO MAX, ...",
+      "imageUrl": "https://i.ytimg.com/vi/4r-nEMO_I-c/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgA96gGT5Z3uHFUyMsvxQ13h4zcA",
       "topics": [
         "other"
       ],
@@ -7575,6 +7693,23 @@
       "enrichedAt": "2026-12-18T13:55:37.409Z"
     },
     {
+      "id": "db3cd32a24a39b5254c8c76207eb46b08777155f",
+      "title": "Boskalis verplaatst op papier naar Luxemburg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdkQtUmFuNTloNUREbllhdHhxSDZyMFNPeExhUFBhRFNrQkRQZV9sUjdhaFVDT3VoRFl1V3BnRXBldERWbUlQYXVvM3BTOWRxNnNjLXRRbVd1REIyMW41NGtxUDlQVE5KanZwSzJ0SFhDdm1aYUwtanZqNUVfenVmMjYtU3FUVDI1MlluR2NOOF9lSlpy?oc=5",
+      "source": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+      "sourceCountry": "",
+      "sourceDomain": "nrc.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-18T10:17:13.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "88ecb5d298724adee83ebf902b00a204db1866b2",
       "title": "Baggerreus Boskalis verlegt hoofdkantoor naar Luxemburg na Shell en Unilever",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDZIQ2pUanZMOVVicEpmS1ZMdGJnVWdkcEF0Q1d5MkhDN1YxT0tHOG04bU5oS1I3emxJeGpXRnhDeDZ4LUZvX0RwQml4MEY3eUNaUjE3MzN6WVJRM3Jua2RUZHI3dXdmSDdkUG9BenNnYkxQdFpKeFQzZ2djOXdvNUxzSUIxSnB5cHFJUEZBcTdxTnpvenY0dVEwNk4ybjA?oc=5",
@@ -8690,6 +8825,23 @@
           "summary": "Ceci est mon seul numéro : +971586773686. Pour bénéficier de mes services, veuillez d'abord avoir une conversation appropriée par appel vidéo. Soyez attentif à..."
         }
       }
+    },
+    {
+      "id": "5e5f2b02e605a2599ff4b902e4925d9bed1b41c8",
+      "title": "룩셈부르크 탐험: 유럽에서 가장 부유한 작은 나라",
+      "url": "https://www.youtube.com/watch?v=tRN_yZloejQ",
+      "source": "한국의 만물박사",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ko",
+      "publishedAt": "2026-12-18T02:08:30.452Z",
+      "summary": "세계에서 가장 작은 주권 국가이지만, 전 세계 수억 명의 신앙과 역사를 움직이는 곳! 오늘 영상에서는 이탈리아 로마 한가운데 ...",
+      "imageUrl": "https://i.ytimg.com/vi/tRN_yZloejQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBB9DYyi5r3CigUgFiQl1rBUdXZwg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "9c70953e51fe57fff165a10916d8b04aee86470c",
@@ -23418,6 +23570,23 @@
       }
     },
     {
+      "id": "51eef966b3a24a18afd8c769652f653640be6795",
+      "title": "Luxembourg. As always, we managed (or didn't manage) to see it all! What are the prices and trans...",
+      "url": "https://www.youtube.com/watch?v=sHkKAFTYspU",
+      "source": "Пара налегке ",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ru",
+      "publishedAt": "2026-12-12T02:08:29.773Z",
+      "summary": "In this video, we... honestly, I'm not sure anyone reads the description, so just tune in and enjoy, or don't enjoy 😅 Don't ...",
+      "imageUrl": "https://i.ytimg.com/vi/sHkKAFTYspU/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDodWyv1NDHMXctCpgGlKUU9XJ_Zg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "70af21b8f9f59c623078c235fe85d68bc6c0202f",
       "title": "Swift Hesperange vs Atert Bissen: avsparkstid, tv-kanal, form, möten och skador | BGL Ligue (Luxemburg) | All Football",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CVEJUQ2FjUkZHZW5rUU1BeVhHYVk2RUUzc1kwRWtIM2VfN1lHcnZ0RGw1cm9xaTcwdHVTckxtODM5a3VibUVCWlg0QWFMVGJCNTlZV0lVZw?oc=5",
@@ -29665,6 +29834,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "7999f16a8035b37878b96641db0e1bc0885b4481",
+      "title": "盧森堡將加密企業列爲高洗錢風險實體",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N01wcjIwVXZHaGRsMFJackZqN1BzMVhFT19kMk9jVVBaTFpJdXdMWEFQTHJNNzVlYkZOWGxDVXVFYkxfRnAxUm1qcFptT2NUc0FycWtuMmM2TWI0bkNfYjhnb0JQUQ?oc=5",
+      "source": "TradingView",
+      "sourceCountry": "",
+      "sourceDomain": "br.tradingview.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-09T08:36:28.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "a65702355d87c8ab3ffec9b103634e5b97351eb7",
@@ -40050,6 +40236,23 @@
       }
     },
     {
+      "id": "8966a2809582141ca2b8b1b0c86ce135acfb80fb",
+      "title": "嬴彻科技CEO会晤卢森堡副首相，中西部总部落户郑州航空港，助力郑州--卢森堡\"空中丝绸之路\"",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VdExjYzZDbllMbnVzNVlDay1xb3lDUVBJVjNIMHJaOHJfWDJURElSLXNBSXN2d1R0YjdENVRWSVk0YkJvSGhuWmd2VWJpWDRMT0k5Uks3cw?oc=5",
+      "source": "美通社",
+      "sourceCountry": "",
+      "sourceDomain": "prnasia.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-07T03:45:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "fcfd9a8c127168d57e7dc6219a57e5e23082c1a2",
       "title": "Indian Envoy Pranay Verma Celebrates Diwali With Community in Luxembourg",
       "url": "https://www.youtube.com/watch?v=bxpMeKAgMqk",
@@ -40146,6 +40349,24 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "6c8aa1f227135f9bfed2e30efad5e0d00107bd73",
+      "title": "Canadá FIRMA su banco de defensa en Luxemburgo y Washington no está incluido",
+      "url": "https://www.youtube.com/watch?v=x_1dI8RJjJM",
+      "source": "Canada Next",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-07T02:08:29.305Z",
+      "summary": "Canadá acaba de crear un banco de defensa en Luxemburgo, sin la participación de Washington ni Londres. Nueve países firmaron ...",
+      "imageUrl": "https://i.ytimg.com/vi/x_1dI8RJjJM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDkX47nrTOidbDEG_RJ8R8Z2KjyoA",
+      "topics": [
+        "finance",
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "c9298ac7aaac0f8b8f83c7e61a6906155091efa4",
@@ -49386,397 +49607,6 @@
         },
         "fr": {
           "title": "Résultats Luxembourg U21 2017 : tous les matchs et résultats finaux | ToutFootball",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7a194d021731a1198768c9bb74bfabb95fe3dc63",
-      "title": "Commission approves €2.1 billion State aid from Germany, Luxembourg and Austria for synthetic aviation fuel",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdzlwS1czdV9xdUcwYzdoRENUaW1ocUkxd3hvTlNKOEVydlBYTUNvcmhYUnI1WFIxa1kwejZpeXY0R0tGZmMtdzBNQ3BUY3U0dElHOW1PZl9EMFFBeDg2VlkxNzY0Q2tfYUdMWlR4Z0hUS2JoQkNiYVhXTXB1R1JXNGlFNHRrYW1WajFoc1pzR0YyTzZOR0lzeEpZVi1wNUZYOEJfcHZzVkd3QnlUcHl4ZXBoNWdtaXZRLXVaRGNZeG9lRDVwWkxsc2lsRWN4SmhCR2pidDFDY0dHaUczWHAxc2czUjlnbzV2UXFwdWZBMjE1YjdHQ1pkSXVYOHhoLUd3UFBsZ2c5Z1htTEJtOVpvU2pLRU1hUkFOMHpPNEVIOEc?oc=5",
-      "source": "Représentation de la Commission Européenne au Luxembourg",
-      "sourceCountry": "",
-      "sourceDomain": "luxembourg.representation.ec.europa.eu",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-04T09:23:35.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Kommissioun stëmmt 2,1 Milliarden Euro Staatshëllef vun Däitschland, Lëtzebuerg an Éisträich fir syntheteschen Loftbrennstoff gutt",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kommission genehmigt staatliche Beihilfen von Deutschland, Luxemburg und Österreich in Höhe von 2,1 Milliarden Euro für synthetischen Flugkraftstoff",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Commission autorise une aide d'État de 2,1 milliards d'euros de l'Allemagne, du Luxembourg et de l'Autriche en faveur du carburant synthétique pour l'aviation",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9d9198ab68a8ef34636f9d7b689e8b126b2e6ea2",
-      "title": "Alemania, Luxemburgo y Austria destinarán 2.100 M€ a impulsar la producción de SAF sintético",
-      "url": "https://www.hosteltur.com/180427_alemania-luxemburgo-y-austria-destinaran-2100-meur-a-impulsar-la-produccion-de-saf-sintetico.html",
-      "source": "Hosteltur",
-      "sourceCountry": "",
-      "sourceDomain": "hosteltur.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-04T09:21:28.000Z",
-      "summary": "La Comisión Europea (CE) ha autorizado un programa conjunto de ayudas públicas de Alemania, Luxemburgo y Austria por valor de 2.100 millones de euros para impulsar la producción de combustible sostenible de aviación sintético (eSAF) en el Espacio Económico Europeo. La iniciativa busca facilitar las…",
-      "imageUrl": "https://static.hosteltur.com/app/public/uploads/img/articles/2026/12/04/L_101109_bruselas-autoriza-2100-m-en-ayudas-de-tres-paises-para-producir-saf-sinteti.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Däitschland, Lëtzebuerg an Éisträich wäerten 2,1 Milliarden Euro zouginn fir d'Produktioun vu syntheteschen SAF ze stäerken",
-          "summary": "D'Europäesch Kommissioun (EC) huet e gemeinsame ëffentlechen Hëllefsprogramm aus Däitschland, Lëtzebuerg an Éisträich am Wäert vun 2,1 Milliarden Euro autoriséiert fir d'Produktioun vun nohaltege Loftbrennstoff ze stäerken ouni ..."
-        },
-        "de": {
-          "title": "Deutschland, Luxemburg und Österreich werden 2,1 Milliarden Euro bereitstellen, um die Produktion von synthetischem SAF anzukurbeln",
-          "summary": "Die Europäische Kommission (EK) hat ein gemeinsames öffentliches Hilfsprogramm von Deutschland, Luxemburg und Österreich im Wert von 2,1 Milliarden Euro genehmigt, um die Produktion von nachhaltigem Flugtreibstoff ohne... anzukurbeln."
-        },
-        "en": {
-          "title": "Germany, Luxembourg and Austria will allocate €2.1 billion to boost the production of synthetic SAF",
-          "summary": "The European Commission (EC) has authorized a joint public aid program from Germany, Luxembourg and Austria worth €2.1 billion to boost the production of sustainable aviation fuel without..."
-        },
-        "fr": {
-          "title": "L’Allemagne, le Luxembourg et l’Autriche alloueront 2,1 milliards d’euros pour stimuler la production de SAF synthétique",
-          "summary": "La Commission européenne (CE) a autorisé un programme d'aide publique conjoint de l'Allemagne, du Luxembourg et de l'Autriche d'un montant de 2,1 milliards d'euros pour stimuler la production de carburant d'aviation durable sans..."
-        }
-      },
-      "enrichedAt": "2026-12-04T09:43:12.337Z"
-    },
-    {
-      "id": "204d16b586bc83869593376b625383d297d4c780",
-      "title": "UNESCO recognises mining traditions shared by Poland, Austria and Luxembourg",
-      "url": "https://notesfrompoland.com/2026/12/04/unesco-recognises-mining-traditions-shared-by-poland-austria-and-luxembourg/",
-      "source": "Notes From Poland",
-      "sourceCountry": "",
-      "sourceDomain": "notesfrompoland.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-04T09:19:59.000Z",
-      "summary": "Those practices centre around celebrations of St Barbara, the patron saint of miners.",
-      "imageUrl": "https://notesfrompoland.com/wp-content/uploads/2023/07/support.png",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'UNESCO erkennt Biergbau Traditiounen, déi vu Polen, Éisträich a Lëtzebuerg gedeelt ginn",
-          "summary": "Dës Praktiken zentréieren ronderëm d'Feierde vum St Barbara, dem Patréiner vun de Miner."
-        },
-        "de": {
-          "title": "Die UNESCO würdigt die gemeinsame Bergbautradition Polens, Österreichs und Luxemburgs",
-          "summary": "Im Mittelpunkt dieser Praktiken stehen die Feierlichkeiten zu Ehren der Heiligen Barbara, der Schutzpatronin der Bergleute."
-        },
-        "fr": {
-          "title": "L'UNESCO reconnaît les traditions minières partagées par la Pologne, l'Autriche et le Luxembourg",
-          "summary": "Ces pratiques sont centrées sur les célébrations de Sainte Barbe, la patronne des mineurs."
-        }
-      }
-    },
-    {
-      "id": "97993c2dbfe393d709674da0b4e4a445c1995603",
-      "title": "Lüksemburg Büyükelçisi Cruz’dan İzmir’e iş birliği mesajı",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdRRmVfQVJCZVNkV2l6LXUzbjRlcjZNUjRSZE82S0NGckVBeGFtWk5YbmlUMzgwNFNrQUptNGN3eW91TFpUQ1BXdGFzTll5V3RjdDFvUU9DZVBEOVRnaFZDMjdQcXpPU0p2dkJOQmFTeG1oanFJajBKMmpfbHpULVdZMGhWOTdKRzVuWV9HUFhNZnJKSnc?oc=5",
-      "source": "Erhan Gülenç",
-      "sourceCountry": "",
-      "sourceDomain": "erhangulenc.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-04T09:15:46.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Kooperationsbotschaft des luxemburgischen Botschafters Cruz in Izmir",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Message vun Zesummenaarbecht vum Lëtzebuerger Ambassadeur Cruz zu Izmir",
-          "summary": ""
-        },
-        "en": {
-          "title": "Message of cooperation from Luxembourg Ambassador Cruz to Izmir",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Message de coopération de l'ambassadeur luxembourgeois Cruz à Izmir",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1478dbd19dbba74abbba181149cd4b3b542b64d3",
-      "title": "İzmir’de Türkiye-Lüksemburg diplomatik ilişkilerinin 80. yılı kutlandı",
-      "url": "https://www.yeniizmir.com/izmirde-turkiye-luksemburg-diplomatik-iliskilerinin-80-yili-kutlandi",
-      "source": "Yeni İzmir Haber",
-      "sourceCountry": "",
-      "sourceDomain": "yeniizmir.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-04T09:01:00.000Z",
-      "summary": "Lüksemburg Ege Bölgesi ve Eskişehir Fahri Konsolosu Feyhan Yaşar, Lüksemburg Büyükelçisi Daniel Da Cruz ve eşini Yaşar Müzesi’nde düzenlenen resepsiyonda ağırladı.",
-      "imageUrl": "https://yeniizmircom.teimg.com/crop/1280x720/yeniizmir-com/uploads/2026/12/mehmet-aktas-feyhan-yasar-daniel-da-cruz-mehmet-marasli-arzu-guleryuz-marasli-nastalija-da-cruz.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "In Izmir wurde der 80. Jahrestag der diplomatischen Beziehungen zwischen der Türkei und Luxemburg gefeiert",
-          "summary": "Feyhan Yaşar, Honorarkonsul von Luxemburg in der Ägäisregion und Eskişehir, empfing den luxemburgischen Botschafter Daniel Da Cruz und seine Frau beim Empfang im Yaşar-Museum."
-        },
-        "lb": {
-          "title": "80. Anniversaire vun der Tierkei-Lëtzebuerger diplomatescher Bezéiung gouf zu Izmir gefeiert",
-          "summary": "De Feyhan Yaşar, Éierekonsul vu Lëtzebuerg an der Ägäisregioun an Eskişehir, huet de Lëtzebuerger Ambassadeur Daniel Da Cruz a seng Fra bei der Receptioun am Yaşar Musée gehost."
-        },
-        "en": {
-          "title": "80th anniversary of Türkiye-Luxembourg diplomatic relations was celebrated in Izmir",
-          "summary": "Feyhan Yaşar, Honorary Consul of Luxembourg to the Aegean Region and Eskişehir, hosted Luxembourg Ambassador Daniel Da Cruz and his wife at the reception held at Yaşar Museum."
-        },
-        "fr": {
-          "title": "Le 80e anniversaire des relations diplomatiques turco-luxembourgeoises a été célébré à Izmir",
-          "summary": "Feyhan Yaşar, consul honoraire du Luxembourg auprès de la région égéenne et d'Eskişehir, a accueilli l'ambassadeur luxembourgeois Daniel Da Cruz et son épouse lors de la réception organisée au musée Yaşar."
-        }
-      }
-    },
-    {
-      "id": "88a7ea11dcb2aa6f09a4614c1b2a50c092bfbaf5",
-      "title": "İzmir ile Lüksemburg Arasında Yeni İş Birliği Fırsatları",
-      "url": "https://rayhaber.com/2026/12/izmir-ile-luksemburg-arasinda-yeni-is-birligi-firsatlari/",
-      "source": "RayHaber",
-      "sourceCountry": "",
-      "sourceDomain": "rayhaber.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-04T08:55:36.000Z",
-      "summary": "İzmir Büyükşehir Belediye Başkanı Dr. Cemil Tugay, Lüksemburg’un Ankara Büyükelçisi Daniel Da Cruz’u ağırladı. Görüşmede ekonomik ve kültürel ilişkilerin geliştirilmesi, uluslararası finansman olanakları ve sürdürülebilir kent yatırımları ele alındı. İzmir’in 🚆",
-      "imageUrl": "https://rayhaber.com/wp-content/uploads/2026/12/Izmir-ile-Luksemburg-Arasinda-Yeni-Is-Birligi-Firsatlari.webp",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Neue Kooperationsmöglichkeiten zwischen Izmir und Luxemburg",
-          "summary": "Der Bürgermeister der Stadt Izmir, Dr. Cemil Tugay, empfing den luxemburgischen Botschafter in Ankara, Daniel Da Cruz. Bei dem Treffen wurden die Entwicklung der wirtschaftlichen und kulturellen Beziehungen, internationale Finanzierungsmöglichkeiten und nachhaltige Entwicklung erörtert."
-        },
-        "lb": {
-          "title": "Nei Kooperatiounsméiglechkeeten Tëscht Izmir a Lëtzebuerg",
-          "summary": "Izmir Metropolitan Gemeng Buergermeeschter Dr. Cemil Tugay huet de Lëtzebuerger Ambassadeur zu Ankara, Daniel Da Cruz gehost. D'Versammlung huet d'Entwécklung vu wirtschaftlechen a kulturelle Bezéiungen, international Finanzéierungsméiglechkeeten an nohalteg Entwécklung diskutéiert."
-        },
-        "en": {
-          "title": "New Cooperation Opportunities Between Izmir and Luxembourg",
-          "summary": "Izmir Metropolitan Municipality Mayor Dr. Cemil Tugay hosted Luxembourg's Ambassador to Ankara, Daniel Da Cruz. The meeting discussed the development of economic and cultural relations, international financing opportunities and sustainable development."
-        },
-        "fr": {
-          "title": "Nouvelles opportunités de coopération entre Izmir et le Luxembourg",
-          "summary": "Le maire de la municipalité métropolitaine d'Izmir, Dr. Cemil Tugay, a reçu l'ambassadeur du Luxembourg à Ankara, Daniel Da Cruz. La réunion a discuté du développement des relations économiques et culturelles, des opportunités de financement international et du développement durable."
-        }
-      },
-      "enrichedAt": "2026-12-04T09:43:12.337Z"
-    },
-    {
-      "id": "19ca9b0f2dd1e5f77a974f18793f00581e285174",
-      "title": "Germany, Luxembourg and Austria cleared to spend €2.1 billion on eSAF",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmwwcHlmc2ZTVmlnejdCd0VHaWNLM1JsZ3lsTnhuQ0tkdUEzdmtERkRHZGFWc29ITGZ5ZTVsUHpfQTFOYVBVU2l0R2xzMHZmdEJZUzBJR0lua05td0htS2R6ZHIxbkE3b0xaRjhwTGZKYk5XYzFQRDlGN1Z1QTIyZnBlTHBPRVY2WGlzdjFMSlM4MUlVOHBZ?oc=5",
-      "source": "energynews.pro",
-      "sourceCountry": "",
-      "sourceDomain": "energynews.pro",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-04T08:46:51.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Däitschland, Lëtzebuerg an Éisträich hu kloer gemaach fir 2,1 Milliarden Euro fir eSAF auszeginn",
-          "summary": ""
-        },
-        "de": {
-          "title": "Deutschland, Luxemburg und Österreich haben die Genehmigung erteilt, 2,1 Milliarden Euro für eSAF auszugeben",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L’Allemagne, le Luxembourg et l’Autriche autorisés à consacrer 2,1 milliards d’euros à l’eSAF",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9d86b9f2eabd34879ecfc2ac61b9df692e6497e3",
-      "title": "L'Allemagne, le Luxembourg et l'Autriche autorisés à consacrer 2,1 milliards d'euros à l'eSAF",
-      "url": "https://energynews.pro/lallemagne-le-luxembourg-et-lautriche-autorises-a-consacrer-21-milliards-deuros-a-lesaf",
-      "source": "energynews.pro",
-      "sourceCountry": "",
-      "sourceDomain": "energynews.pro",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-04T08:46:51.000Z",
-      "summary": "",
-      "imageUrl": "https://img.energynews.pro/articles/bc229ffec496f8b2.webp",
-      "topics": [
-        "other"
-      ],
-      "enrichedAt": "2026-12-04T09:43:12.337Z",
-      "translations": {
-        "de": {
-          "title": "Deutschland, Luxemburg und Österreich dürfen 2,1 Milliarden Euro für eSAF ausgeben",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Däitschland, Lëtzebuerg an Éisträich hunn autoriséiert 2,1 Milliarden Euro fir eSAF auszeginn",
-          "summary": ""
-        },
-        "en": {
-          "title": "Germany, Luxembourg and Austria authorized to spend 2.1 billion euros on eSAF",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "57d0746e6c2143f3a2caebb8a0a3ae19b37ef11c",
-      "title": "Германия взяла на себя обслуживание эмиссий облигаций Израиля после отказа Ирландии и Люксембурга - NEWSru.co.il",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xZUt0Q3FNSzFlQzVqSm0yaXJRTEFjcGdtMGtTYlJNYWFDbWt0OTNESk1hLXREdU4tOUFuTFBMVjJDY3hmellGNkY3ZHYzR0lXcFM3dUVabGoxOWpXZER0dXo1U1VtQmZY0gFvQVVfeXFMT3FoVG1PT09DQkFqbG5IbFRyZlJRRmRPczRwQTlydm5MRUdWc28yYjA3c3lNaXBrN2x2QWJLeHRTY3hlaHM2OUQ1Q0xrSUNlSWM5RC1IMjczYjFkLXl4WWJrWWNoUkNXWkw3WS1BUUZR?oc=5",
-      "source": "NEWSru.co.il",
-      "sourceCountry": "",
-      "sourceDomain": "newsru.co.il",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-04T08:44:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Däitschland huet de Service vun israelesche Obligatiounen iwwerholl nodeems Irland a Lëtzebuerg refuséiert hunn - NEWSru.co.il",
-          "summary": ""
-        },
-        "de": {
-          "title": "Deutschland übernahm die Bedienung israelischer Anleiheemissionen, nachdem Irland und Luxemburg sich weigerten – NEWSru.co.il",
-          "summary": ""
-        },
-        "en": {
-          "title": "Germany took over servicing of Israeli bond issues after Ireland and Luxembourg refused - NEWSru.co.il",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'Allemagne a pris en charge le service des émissions obligataires israéliennes après le refus de l'Irlande et du Luxembourg - NEWSru.co.il",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1ffee86f2ff7899a2da30a14ed4574202cd0023a",
-      "title": "\"100 000 € par an pour 4 personnes dans le bus\" : la ligne TEC 83 Virton-Luxembourg va être supprimée, Marbehan-Luxembourg aussi !",
-      "url": "https://www.dhnet.be/regions/luxembourg/2026/12/04/100-000-par-an-pour-4-personnes-dans-le-bus-la-ligne-tec-83-virton-luxembourg-va-etre-supprimee-marbehan-luxembourg-aussi-TYT5ZXW6WZEH7PUW44TSGYQEIU/",
-      "source": "DHnet",
-      "sourceCountry": "",
-      "sourceDomain": "dhnet.be",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-04T08:35:00.000Z",
-      "summary": "Les Bus de LETEC 83 et 84 vers Luxembourg au départ de Virton et Marbehan supprimés au 1er janvier 2027. Irrévocable selon LETEC vu le coût et la fréquentation de ces lignes, malgré la mobilisation de navetteurs qui ont adressé une lettre à la direction. ...",
-      "imageUrl": "https://www.dhnet.be/resizer/v2/RABIYDRK4BGCDKQQC3BILJGTTM.jpg?auth=1cce516842baceab3e95145b62627c0929ded24868bee6cd1f582c2f6e632771&smart=true&width=1200&height=800",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "„100.000 € pro Jahr für 4 Personen im Bus“: Die Linie TEC 83 Virton-Luxemburg wird gestrichen, auch Marbehan-Luxemburg!",
-          "summary": "Die LETEC-Busse 83 und 84 von Virton und Marbehan nach Luxemburg wurden am 1. Januar 2027 gestrichen. Laut LETEC angesichts der Kosten und des Andrangs auf diesen Linien unwiderruflich, trotz der Mobilisierung von Pendlern, die…"
-        },
-        "lb": {
-          "title": "\"100.000€ d'Joer fir 4 Persounen am Bus\": D'Streck TEC 83 Virton-Lëtzebuerg gëtt annuléiert, och Marbehan-Lëtzebuerg!",
-          "summary": "LETEC Bussen 83 an 84 op Lëtzebuerg vu Virton a Marbehan goufen den 1. Januar 2027 annuléiert. Irrevocable laut LETEC wéinst de Käschten an d'Präsenz vun dëse Linnen, trotz der Mobiliséierung vu Pendler déi ..."
-        },
-        "en": {
-          "title": "“€100,000 per year for 4 people on the bus”: the TEC 83 Virton-Luxembourg line will be canceled, Marbehan-Luxembourg too!",
-          "summary": "LETEC Buses 83 and 84 to Luxembourg from Virton and Marbehan canceled on January 1, 2027. Irrevocable according to LETEC given the cost and attendance of these lines, despite the mobilization of commuters who…"
-        }
-      }
-    },
-    {
-      "id": "062a2c3cad149b9aaf811cab5f7f6d8549a0d4b2",
-      "title": "Soğuk hava Almanya-Lüksemburg'da toptan elektrik fiyatını 558,05 avroya çıkardı",
-      "url": "https://www.sondakika.com/ekonomi/haber-soguk-hava-almanya-luksemburg-da-toptan-elektrik-f-20490458/",
-      "source": "Son Dakika",
-      "sourceCountry": "",
-      "sourceDomain": "sondakika.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-04T08:31:11.000Z",
-      "summary": "Avrupa'da soğuk hava ve düşük rüzgar üretimi elektrik talebini artırınca toptan elektrik fiyatları son 4 yılın zirvesine çıktı. Almanya-Lüksemburg ortak piyasasında megavatsaat fiyatı 3 Aralık'ta 558,05 avroya yükselirken bu seviye 1 Eylül 2022'den bu yana en yüksek fiyat oldu.",
-      "imageUrl": "https://foto.sondakika.com/haber/2026/12/04/almanya-luksemburg-da-toptan-elektrik-fiyati-20490443_osd.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Durch die kalte Witterung stieg der Großhandelspreis für Strom in Deutschland-Luxemburg auf 558,05 Euro",
-          "summary": "Da das kalte Wetter und die geringe Winderzeugung in Europa die Stromnachfrage erhöhten, erreichten die Großhandelspreise für Strom den höchsten Stand seit vier Jahren. Der Megawattstundenpreis im deutsch-luxemburgischen Gemeinsamen Markt steigt am 3. Dezember auf 558,05 Euro…"
-        },
-        "lb": {
-          "title": "Kaal Wieder huet de Grousshandel Stroumpräis an Däitschland-Lëtzebuerg op 558,05 Euro erhéicht",
-          "summary": "Wéi kale Wieder a geréng Wandgeneratioun an Europa d'Elektrizitéitsfuerderung erhéicht hunn, hunn d'Groussstroumpräisser den héchsten Niveau an de leschte 4 Joer erreecht. Den 3. Dezember klëmmt de Megawatt-Stonnepräis um däitsch-lëtzebuerger gemeinsame Maart op 558,05 Euro…"
-        },
-        "en": {
-          "title": "Cold weather increased the wholesale electricity price in Germany-Luxembourg to 558.05 euros",
-          "summary": "As cold weather and low wind generation in Europe increased electricity demand, wholesale electricity prices reached the highest level in the last 4 years. The megawatt hour price in the German-Luxembourg common market will rise to 558.05 euros on December 3…"
-        },
-        "fr": {
-          "title": "Le froid a fait monter le prix de gros de l'électricité en Allemagne-Luxembourg à 558,05 euros",
-          "summary": "Alors que le temps froid et la faible production éolienne en Europe ont accru la demande d’électricité, les prix de gros de l’électricité ont atteint leur plus haut niveau au cours des quatre dernières années. Le prix du mégawattheure sur le marché commun germano-luxembourgeois passera à 558,05 euros le 3 décembre…"
-        }
-      }
-    },
-    {
-      "id": "898662be299cb869ea9b1c576a0f10609c0b13c8",
-      "title": "लक्ज़मबर्ग के उप-प्रधानमंत्री ज़ेवियर बेटेल भारत पहुंचे, विदेश मंत्री डॉ. एस. जयशंकर से होगी अहम मुलाकात",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN1doTlp6WU9WVmZRY2hfWkpXemJSX3lOcmZNSkZQMVRmd0c2YWVQRE9HV3hVVW9TTDVjU1BRNm05VElLV3NpMTEySllpaDFVU2NaQ0RWSVN6TEN6a19Fb1A3a3pUeXdNRDVRN1YzWl9Va0dObHhFV3FDNWFmemZYbXZQbXBIRUpacUtnRXoxRjY?oc=5",
-      "source": "DD News",
-      "sourceCountry": "",
-      "sourceDomain": "ddnews.gov.in",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-04T08:28:15.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier Xavier Bettel ass an Indien ukomm, den Ausseminister Dr. S. Et gëtt eng wichteg Reunioun mam Jaishankar",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburgs Vizepremierminister Xavier Bettel traf in Indien ein, Außenminister Dr. S. Es wird ein wichtiges Treffen mit Jaishankar geben",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg's Deputy Prime Minister Xavier Bettel arrived in India, Foreign Minister Dr. S. There will be an important meeting with Jaishankar",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois Xavier Bettel est arrivé en Inde, le ministre des Affaires étrangères Dr. S. Il y aura une réunion importante avec Jaishankar",
           "summary": ""
         }
       }
