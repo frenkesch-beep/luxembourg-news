@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:05:53.661Z",
+  "generatedAt": "2026-12-23T17:21:12.939Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -2717,6 +2717,38 @@
       "agefi.fr": {
         "feed": "https://www.agefi.fr/index.rss",
         "checkedAt": "2026-12-23T10:05:06.944Z"
+      },
+      "wildbeimwild.com": {
+        "feed": "https://wildbeimwild.com/feed/",
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "escxtra.com": {
+        "feed": "https://escxtra.com/feed/",
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "biometricupdate.com": {
+        "feed": "https://www.biometricupdate.com/feed",
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "artemperor.tw": {
+        "feed": null,
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "dattelner-morgenpost.de": {
+        "feed": "https://www.dattelner-morgenpost.de/feed/",
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "transfermarkt.pl": {
+        "feed": null,
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "gunaydintrabzon.com.tr": {
+        "feed": "https://gunaydintrabzon.com.tr/rss.xml",
+        "checkedAt": "2026-12-23T17:20:37.400Z"
+      },
+      "life.tw": {
+        "feed": "https://life.tw/siteMap/newsRead",
+        "checkedAt": "2026-12-23T17:20:37.400Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2724,6 +2756,500 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "6c5bd886526a09b9310cddf75acf7f57c26e676a",
+      "title": "Luxembourg’s EUDI Wallet awaits legislative approval as EU deadline looms",
+      "url": "https://www.biometricupdate.com/202612/luxembourgs-eudi-wallet-awaits-legislative-approval-as-eu-deadline-looms",
+      "source": "Biometric Update",
+      "sourceCountry": "",
+      "sourceDomain": "biometricupdate.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-23T17:13:00.000Z",
+      "summary": "Luxembourg is unlikely to meet the December 24 deadline to make a certified European Digital Identity (EUDI) Wallet available, but a launch is planned as soon as the draft law is adopted. The country has decided on a name for its EUDI Wallet: Walletz. Luxembourg’s Ministry for Digitalization, the G…",
+      "imageUrl": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/23121146/walletz.png",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Das luxemburgische EUDI-Wallet wartet auf die gesetzgeberische Genehmigung, da die EU-Frist immer näher rückt",
+          "summary": "Es ist unwahrscheinlich, dass Luxemburg die Frist vom 24. Dezember einhalten wird, um ein zertifiziertes EUDI-Wallet (European Digital Identity) zur Verfügung zu stellen. Eine Einführung ist jedoch geplant, sobald der Gesetzesentwurf verabschiedet ist. Das Land hat sich für eine na… entschieden."
+        },
+        "lb": {
+          "title": "De Lëtzebuerger EUDI Portemonnaie waart op Legislativ Genehmegung wéi d'EU-Deadline dréit",
+          "summary": "Lëtzebuerg ass onwahrscheinlech den Deadline vum 24. Dezember fir en zertifizéierten European Digital Identity (EUDI) Portemonnaie zur Verfügung ze stellen, awer e Start ass geplangt soubal de Gesetzesprojet ugeholl gëtt. D'Land huet decidéiert eng na…"
+        },
+        "fr": {
+          "title": "Le portefeuille EUDI du Luxembourg attend l’approbation législative à l’approche de la date limite de l’UE",
+          "summary": "Il est peu probable que le Luxembourg respecte la date limite du 24 décembre pour mettre à disposition un portefeuille certifié d'identité numérique européenne (EUDI), mais un lancement est prévu dès que le projet de loi sera adopté. Le pays a décidé d'une na…"
+        }
+      }
+    },
+    {
+      "id": "105182f7aba70e5406fd03b9f744ff8d7f28ae28",
+      "title": "Luxemburger Unternehmen will Häuser selbst verwalten: Nach Ärger in Datteln und Waltrop",
+      "url": "https://www.dattelner-morgenpost.de/datteln/luxemburger-eigentuemer-verwalten-haeuser-in-datteln-waltrop-immobilien-wirtschaft-w1290035-7001499666/",
+      "source": "Dattelner Morgenpost",
+      "sourceCountry": "",
+      "sourceDomain": "dattelner-morgenpost.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-23T16:30:00.000Z",
+      "summary": "Nach etlichen Mieter-Beschwerden möchte ein Unternehmen aus Luxemburg, das in Datteln und Waltrop circa 300 Wohnungen besitzt, die Häuser selbst verwalten. Der Beitrag Luxemburger Unternehmen will Häuser selbst verwalten: Nach Ärger in Datteln und Waltrop erschien zuerst auf Dattelner Morgenpost.",
+      "imageUrl": "https://www.dattelner-morgenpost.de/wp-content/uploads/2026/12/23/07/630_0900_7331979_-320x160.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Firma wëll Haiser selwer geréieren: No Ierger zu Datteln a Waltrop",
+          "summary": "No sëlleche Locataire-Reklamatioune wëll eng Lëtzebuerger Firma, déi ronn 300 Appartementer zu Datteln a Waltrop besëtzt, d'Haiser selwer geréieren. Den Artikel Lëtzebuerger Firma wëll Haiser selwer geréieren..."
+        },
+        "en": {
+          "title": "Luxembourg company wants to manage houses itself: After trouble in Datteln and Waltrop",
+          "summary": "After numerous tenant complaints, a company from Luxembourg that owns around 300 apartments in Datteln and Waltrop would like to manage the houses itself. The article Luxembourg company wants to manage houses itself..."
+        },
+        "fr": {
+          "title": "Une entreprise luxembourgeoise veut gérer elle-même ses maisons : après des ennuis à Datteln et Waltrop",
+          "summary": "Après de nombreuses plaintes de locataires, une entreprise luxembourgeoise propriétaire d'environ 300 appartements à Datteln et Waltrop souhaite gérer elle-même les maisons. L'article Une entreprise luxembourgeoise veut gérer elle-même les maisons..."
+        }
+      }
+    },
+    {
+      "id": "ccca30253ff63f555f318c68bf9b834440b79ecf",
+      "title": "Carnaval au Luxembourg : la Fuesent, ses cavalcades, ses beignets et ses grands feux",
+      "url": "https://www.info-lux.com/carnaval-luxembourg-fuesent-traditions-cavalcades/pays/luxembourg-belgique/",
+      "source": "Info-lux.com",
+      "sourceCountry": "",
+      "sourceDomain": "info-lux.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-23T14:33:37.000Z",
+      "summary": "Contenue > Info-lux.com > Cavalcades de Diekirch et Pétange, Stréimännchen de Remich, Nonnefäscht, Buergbrennen : comment le Grand-Duché fête le carnaval, et quand en 2027. L’article Carnaval au Luxembourg : la Fuesent, ses cavalcades, ses beignets et ses grands feux est apparu en premier sur info-…",
+      "imageUrl": "https://www.info-lux.com/wp-content/uploads/2025/03/Esch-calcalcade202500012.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Karneval in Luxemburg: der Fuesent, seine Umzüge, seine Donuts und seine großen Freudenfeuer",
+          "summary": "Inhalt > Info-lux.com > Kavalkaden von Diekirch und Pétange, Stréimännchen von Remich, Nonnefäscht, Buergbrennen: Wie das Großherzogtum den Karneval feiert und wann im Jahr 2027. Der Artikel Karneval in Luxemburg: der Fuesent,…"
+        },
+        "lb": {
+          "title": "Fuesent zu Lëtzebuerg: de Fuesent, seng Kavalkaden, seng Donuts a seng grouss Feierdeeg",
+          "summary": "Inhalt > Info-lux.com > Cavalcades Dikrech a Péiteng, Réimech Stréimännchen, Nonnefäscht, Buergbrennen: wéi de Grand-Duché Karneval feiert, a wéini 2027. Den Artikel Karneval zu Lëtzebuerg: de Fuesent,..."
+        },
+        "en": {
+          "title": "Carnival in Luxembourg: the Fuesent, its cavalcades, its donuts and its big bonfires",
+          "summary": "Content > Info-lux.com > Cavalcades of Diekirch and Pétange, Stréimännchen of Remich, Nonnefäscht, Buergbrennen: how the Grand Duchy celebrates Carnival, and when in 2027. The article Carnival in Luxembourg: the Fuesent,…"
+        }
+      },
+      "enrichedAt": "2026-12-23T17:20:47.422Z"
+    },
+    {
+      "id": "ace39f7ad300810336a9e348d1c1ce219a17ddc4",
+      "title": "Luxembourg Salaries 🇱🇺 | How Much Do 15 Professions Really Earn? #shorts",
+      "url": "https://www.youtube.com/watch?v=foS0zwo3j1k",
+      "source": "FLYABROADWITHJASKIRAT",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-23T14:20:09.855Z",
+      "summary": "How much can you earn in Luxembourg? Discover the gross salary, estimated tax deductions and monthly in-hand salary across ...",
+      "imageUrl": "https://i.ytimg.com/vi/foS0zwo3j1k/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIGUoPjAP&rs=AOn4CLAHF3p26cuGP7ojn7nusjIcEkJ9_w",
+      "topics": [
+        "finance"
+      ],
+      "translations": {
+        "de": {
+          "title": "Gehälter in Luxemburg 🇱🇺 | Wie viel verdienen 15 Berufe wirklich? #shorts",
+          "summary": "Wie viel kann man in Luxemburg verdienen? Entdecken Sie das Bruttogehalt, die geschätzten Steuerabzüge und das monatliche Gehalt in ganz ..."
+        },
+        "lb": {
+          "title": "Lëtzebuerg Gehälter 🇱🇺 | Wéi vill verdéngen 15 Beruffer wierklech? #Shorts",
+          "summary": "Wéi vill kënnt Dir zu Lëtzebuerg verdéngen? Entdeckt d'Bruttopai, geschätzte Steierabzug a monatlecht In-Hand Pai iwwer ..."
+        },
+        "fr": {
+          "title": "Salaires à Luxembourg 🇱🇺 | Combien gagnent réellement 15 professions ? #shorts",
+          "summary": "Combien peut-on gagner au Luxembourg ? Découvrez le salaire brut, les déductions fiscales estimées et le salaire mensuel en main sur l'ensemble..."
+        }
+      }
+    },
+    {
+      "id": "69518a0fd31122e09f60e1196da0122f9e307c3e",
+      "title": "Luxembourg : les compagnies à bas coût s'imposent au Findel avec 1,3 million de voyageurs",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczU2T1hpQ2NNUVRGRWlZVnhrSngwMmlwZDlMU0diWkNaS3FJZUJ3dWNZekRPd0U4ZE0wN2xSZmpEdWFiR05JenVDWk1WWXdtd0U1T25Lc3ZzeE42WjlkeDhOZnRfN2dsbzlYUlN2RGhPMHdLRTNkMUJ0dDlKVXRxdVdSOGpKeFpZdnpoM29IbExYbnNhb0FTandLaFcxWkZSUkpkdk5WSDh2NlJLWWc5S0dETUhOQWhXSkxvVQ?oc=5",
+      "source": "L'Avenir",
+      "sourceCountry": "",
+      "sourceDomain": "lavenir.net",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-23T14:16:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburg: Billigflieger dominieren Findel mit 1,3 Millionen Reisenden",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg: Bëlleg Fluchgesellschaften dominéieren de Findel mat 1,3 Millioune Reesender",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg: low-cost airlines dominate Findel with 1.3 million travelers",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "d95ef18ea0348e4c71993aac2540c12d8c18e59c",
+      "title": "Les pensions au Luxembourg augmenteront de 2,3% début janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWkZzbDdQWGpvTWozZjBybnJCSXUzZXNOZzZVRmdvbHVaVV8zQk1PQnNUSnRoTEU1Xy1uTGlrWmZXNG5uS2tnQWNENmlQak93SHJTMVhVUmNaVGJYWnZEdVZTa2ZuOTdIbzdhT0FDbng1S2Mwd2tSU0V3alJWZG9jUHRUOUJmX2dmdUhjWk80ZHIwdjliVjhWZkN0alBkMXJFeDBKMVlsbTRSZFBLZnczRjc3X3U5VHZhbl8wUQ?oc=5",
+      "source": "L'Avenir",
+      "sourceCountry": "",
+      "sourceDomain": "lavenir.net",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-23T14:16:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Die Renten in Luxemburg werden Anfang Januar 2027 um 2,3 % steigen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "D’Pensiounen zu Lëtzebuerg klammen Ufank Januar 2027 ëm 2,3 Prozent",
+          "summary": ""
+        },
+        "en": {
+          "title": "Pensions in Luxembourg will increase by 2.3% at the start of January 2027",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "028240627118aa851cc0da12a85216a0f1bb5807",
+      "title": "Captives written into EIOPA reporting guidelines that Luxembourg will apply from January",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOejFUNGsxenRJZWJRVzd2OG5VS09wbUhieVhpYlRTOUdCZHpBazc2cXA1U3lxLUxlSGtfeGduQVBSRzBTWnJHOGhNSVM5anlreUk4Mi1sNWZ5Sm5zNzNQbDFVVzNNSkVXNGlLLTktaVA0UjZGVUVEUlh3VU9QQ2EtT0g1c0xFQTZmdWYxVC12YzZZLUtoQktqd0Y1c0VqWTNleHBSZUs3Q3FuWVFUOHAtTnJsZEphaWdmSktQZ3lISzVwMjlOUjhFSUFyeU02RXJVVGFSU05pNXJzVG1qUDVRQ2hDVjVHNWg1ellz?oc=5",
+      "source": "Captive Insurance Times",
+      "sourceCountry": "",
+      "sourceDomain": "captiveinsurancetimes.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-23T13:51:18.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Captives wurden in die Melderichtlinien der EIOPA aufgenommen, die Luxemburg ab Januar anwenden wird",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Captives geschriwwen an EIOPA Berichterstattungsrichtlinnen déi Lëtzebuerg ab Januar gëlle wäert",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Captives inscrites dans les lignes directrices de reporting de l'EIOPA que le Luxembourg appliquera à partir de janvier",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "289b518642f5a693afa1d843a7291c6d5c41a959",
+      "title": "Luxembourg 2001 Securities Law: key amendments explained - A&O Shearman",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ3F3YWstOTlXN2IxVU9WQTQweWNGd2VmSXNhcVkzOVl1dFdnSDZObHZjdVB1Vm0yRy03NHl4d3NMRm5MRjA3MzRBRUJkSGtQUGJHWXVYZUN2eXl0bGtvUDBob052eEUta1E2NC1CRkJCU3NFcUE2RjlHenU3XzJDNGVST2l4LVdnbm1BbVBYU0Z6R2hTX2g4WUZMdl9KUXV6WF8tcS1ZektCX3A2WHZDRUl4aDNReDRKVDVnaHVxOVZpZFJ1QWVaY1hXSEI5Ukc3YTdxSVRCLVF5bkk?oc=5",
+      "source": "A&amp;O Shearman",
+      "sourceCountry": "",
+      "sourceDomain": "aoshearman.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-23T13:33:38.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburger Wertpapiergesetz von 2001: Erläuterung der wichtigsten Änderungen – A&O Shearman",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Luxembourg 2001 Securities Law: Schlëssel Ännerungen erkläert - A&O Shearman",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Loi luxembourgeoise sur les valeurs mobilières de 2001 : explication des principales modifications - A&O Shearman",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "73a3092c9165b4edbb9a4440a949ced974faa29e",
+      "title": "Weniger Asylbewerber: Dobrindt lockert die Grenzkontrollen – was sich für Luxemburg-Pendler ändert",
+      "url": "https://www.volksfreund.de/region/rheinland-pfalz/luxemburg-grenzkontrollen-vor-dem-aus-was-ab-maerz-wird_aid-160521145",
+      "source": "Volksfreund",
+      "sourceCountry": "",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-23T13:25:00.000Z",
+      "summary": "Ab Januar sollen die Grenzkontrollen gelockert werden. Statt stationärer Kontrollen gibt es mehr mobile Fahndungen. Verschwinden damit die Kontrollstellen an der A64 und der A60?",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/2/7/9/2/5/1/9/tok_50b5135b0bd6e4c0f7cc5fc08168c507/w950_h950_x960_y525_DPA_dpa_zkurruebhm-v6-ax-s2048-ef0b40078c399bea.jpeg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Manner Asylanten: Dobrindt entspaant d'Grenzkontrolle - wat ännert sech fir d'Lëtzebuerger Pendler",
+          "summary": "D'Grenzkontrolle sollen ab Januar entspaant ginn. Amplaz vu stationäre Schecken ginn et méi mobil Sichen. Heescht dat, datt d'Kontrollpunkten op der A64 an A60 verschwannen?"
+        },
+        "en": {
+          "title": "Fewer asylum seekers: Dobrindt is relaxing border controls - which changes for Luxembourg commuters",
+          "summary": "Border controls are to be relaxed from January. Instead of stationary checks, there are more mobile searches. Does this mean that the checkpoints on the A64 and A60 will disappear?"
+        },
+        "fr": {
+          "title": "Moins de demandeurs d'asile: Dobrindt assouplit les contrôles aux frontières - ce qui change pour les navetteurs luxembourgeois",
+          "summary": "Les contrôles aux frontières doivent être assouplis à partir de janvier. Au lieu de contrôles fixes, il existe davantage de recherches mobiles. Cela signifie-t-il que les points de contrôle sur l’A64 et l’A60 vont disparaître ?"
+        }
+      }
+    },
+    {
+      "id": "4dd0f807985cbfce11fdba50f12664eae09f931f",
+      "title": "RTL confirms voting system for Luxembourg Song Contest 2027",
+      "url": "https://escxtra.com/2026/12/23/rtl-confirms-voting-system-for-luxembourg-song-contest-2027/",
+      "source": "ESCXTRA.com -",
+      "sourceCountry": "",
+      "sourceDomain": "escxtra.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-23T12:58:24.000Z",
+      "summary": "RTL the national broadcaster of Luxembourg has revealed the multi-layered voting system of the upcoming Luxembourg Song Contest 2027 taking place on January 30. 🇱🇺 RTL makes big changes to voting in Luxembourg Song Contest 2027 Since their Eurovision comeback in 2024, RTL have used the Luxembourg…",
+      "imageUrl": "https://i0.wp.com/escxtra.com/wp-content/uploads/616972235_855104757389880_578138632986553762_n.jpg?fit=2048%2C1152&ssl=1",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "RTL bestätigt Abstimmungssystem für den Luxembourg Song Contest 2027",
+          "summary": "RTL, der nationale Sender Luxemburgs, hat das vielschichtige Abstimmungssystem des kommenden Luxembourg Song Contest 2027 enthüllt, der am 30. Januar stattfindet. 🇱🇺 RTL nimmt große Änderungen an der Abstimmung im Luxembourg Song Contest vor…"
+        },
+        "lb": {
+          "title": "RTL confirméiert de Wahlsystem fir de Lëtzebuerger Song Contest 2027",
+          "summary": "RTL Lëtzebuerger Sender huet de Multi-Layer Wahlsystem vum nächste Luxembourg Song Contest 2027, deen den 30. Januar stattfënnt, verroden."
+        },
+        "fr": {
+          "title": "RTL confirme le système de vote pour le Luxembourg Song Contest 2027",
+          "summary": "RTL, la chaîne nationale luxembourgeoise, a révélé le système de vote à plusieurs niveaux du prochain Luxembourg Song Contest 2027 qui aura lieu le 30 janvier. 🇱🇺 RTL apporte de grands changements au vote au Luxembourg Song Co…"
+        }
+      },
+      "enrichedAt": "2026-12-23T17:20:47.422Z"
+    },
+    {
+      "id": "9f903aa415f230283d5f76b1c5df55b879071dff",
+      "title": "Luxembourg's fox hunting ban: the record since 2015",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KYlc1R3ZrNDlGNnBzanRBYmhBMk9JOHRHQThuUkJDZHRST0lJVmI3N2JGOXNXU0JHSnBNd0ZrQThWTGNnaloxbVRYLXhUbFM0emZ4UXAteGYtRzMxMmJHQ3BaWENjem9DZDA5OVNfeHNXN0s3Wmd1blphc18?oc=5",
+      "source": "Wild beim Wild",
+      "sourceCountry": "",
+      "sourceDomain": "wildbeimwild.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-23T12:51:17.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburger Fuchsjagdverbot: der Rekord seit 2015",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerger Fuussjuegdverbuet: de Rekord zënter 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Interdiction de chasser le renard au Luxembourg : le record depuis 2015",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "d56364c87a07e532b04dbb7ed116edf813ab9a9c",
+      "title": "Divieto di caccia alla volpe in Lussemburgo: il bilancio dal 2015",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3RRcFk1M0JXSDZWcWh2QUdQblQxUlRxcUZWSWxkbkhINktyZWwtQ1puaEk3SlVOSTZ0VXhVbFhRVEZ1RFQ0VjhwUjNOVU90YUtia0dsb1NMbDVQVXdfS1hHRnVmRG5BVWdIRkJJNnNyMlBya0NfenFRTTFRVnZ0VmRrSjdoZ2N4bDdR?oc=5",
+      "source": "Wild beim Wild",
+      "sourceCountry": "",
+      "sourceDomain": "wildbeimwild.com",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-23T12:51:17.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Fuussjuegdverbuet zu Lëtzebuerg: de Bilan zënter 2015",
+          "summary": ""
+        },
+        "de": {
+          "title": "Fuchsjagdverbot in Luxemburg: die Bilanz seit 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "Fox hunting ban in Luxembourg: the balance since 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Interdiction de la chasse au renard au Luxembourg : le bilan depuis 2015",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "5d69647b410deadfc6a840fa3debdd11cff562a4",
+      "title": "Vossenjachtverbod Luxemburg: de balans sinds 2015",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsQWhhUmhoVFNYZ0JkNFJQT2hqMk8zb1pvSU1TT1JBejhwTGNWZXI1Y2FVYk41d3JucmZPMm9waWE2ckRIQzJfVkhfYUdXbVUzX0ZxQm5NWTJNRG9JUU13STBNa0dhNklCc1VKY1c4NWwxa1JZeS10Rw?oc=5",
+      "source": "Wild beim Wild",
+      "sourceCountry": "",
+      "sourceDomain": "wildbeimwild.com",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-23T12:51:17.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Fuussjuegdverbuet zu Lëtzebuerg: de Bilan zënter 2015",
+          "summary": ""
+        },
+        "de": {
+          "title": "Fuchsjagdverbot in Luxemburg: die Bilanz seit 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "Fox hunting ban in Luxembourg: the balance since 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Interdiction de la chasse au renard au Luxembourg : le bilan depuis 2015",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "5045e9be3f684f58875addc7a97dca1016db78aa",
+      "title": "Ligne Arlon-Luxembourg : 2027, l'année de tous les chantiers",
+      "url": "https://www.dhnet.be/regions/luxembourg/2026/12/24/ligne-arlon-luxembourg-2027-lannee-de-tous-les-chantiers-QGVKVR4MPRHXDGJY7NI64JBKBM/",
+      "source": "DHnet",
+      "sourceCountry": "",
+      "sourceDomain": "dhnet.be",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "summary": "Cinq semaines sans train entre Arlon et Luxembourg, huit autres de fermeture partielle : les trajets en train vers le Luxembourg seront lourdement touchés l’an prochain. ...",
+      "imageUrl": "https://www.dhnet.be/resizer/v2/UXZPZPZYOJFK3PEC4BRTSYFWDM.jpg?auth=6fe3083482d9cda92a571c8ce1e669eb05242ac07c2f277dbffcb6588cdcc182&smart=true&width=1200&height=800",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Linie Arlon-Luxemburg: 2027, das Jahr aller Baustellen",
+          "summary": "Fünf Wochen ohne Zug zwischen Arel und Luxemburg, weitere acht Wochen Teilschließung: Zugreisen nach Luxemburg werden im nächsten Jahr stark beeinträchtigt. ..."
+        },
+        "lb": {
+          "title": "Linn Arel-Lëtzebuerg: 2027, d'Joer vun alle Chantiere",
+          "summary": "Fënnef Woche ouni Zuch tëscht Arel a Lëtzebuerg, nach aacht deelweis Zoumaache: Zuchreesen op Lëtzebuerg wäerten d'nächst Joer staark betraff sinn. ..."
+        },
+        "en": {
+          "title": "Arlon-Luxembourg line: 2027, the year of all construction sites",
+          "summary": "Five weeks without a train between Arlon and Luxembourg, eight more of partial closure: train journeys to Luxembourg will be heavily affected next year. ..."
+        }
+      }
+    },
+    {
+      "id": "4b411e09f70fd0b3400a6cc85fde12f284a9f6cf",
+      "title": "Avec plus de 400 domaines viticoles, la Belgique rattrape le Luxembourg : le moment d'oser le vin belge pour les fêtes",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaTFTRG5UY1g4dWxwN2I1MU9yYkN2WV9GOTF3YW96T3hra1NOdUcteEZFclJGbWhKdzI2TDhQWTQweFctdTVtU1ZxZnJCVTk0SlpVQ25nbWp6SFlDNURBa2steVh0dlNHazVEZlFqVUx1cEhISWF0bjFnd2M5WWF5cXdJZTNOMmZlOHpFR2JfaFlCMlBXaWREQlo3MWdJdzJaWXZrQmRtdkdOTllHUHBUc1k2TFVkSEIzMGtXU1pscnVXWjVOQTdIdmhZYUMwWlE1UnJ4Q3VYenlzRVAyRXBaSVBaVkg1aW8?oc=5",
+      "source": "RTBF",
+      "sourceCountry": "",
+      "sourceDomain": "rtbf.be",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-23T10:55:27.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Mit mehr als 400 Weingütern schließt Belgien zu Luxemburg auf: Es ist die Zeit, sich an den Feiertagen an belgischen Wein zu gewöhnen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Mat méi wéi 400 Wäistänn hëlt d'Belsch Lëtzebuerg an: Zäit fir sech mam belsche Wäin fir d'Feierdeeg ze trauen",
+          "summary": ""
+        },
+        "en": {
+          "title": "With more than 400 wine estates, Belgium is catching up with Luxembourg: the time to dare with Belgian wine for the holidays",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "4c6e9eaeae069e5b16477d93d06a97398da4ac87",
+      "title": "Το Λουξεμβούργο είναι ο αναπάντεχος προορισμός στην καρδιά της Ευρώπης",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmdDdVM5eEllZzZtX0dldEJxb2lkVm11aU1XRW8tRDM3ekhlWHVCN3ZyREJSWDlXN0U3ajZmV0N1YnJ6V1ZXLThUbEM5c1NXWFlvdDhxeGVsMHVQZkw0RDlYOVBWbmhlZHhHNHJadzl6eVpDWGpVcEZYTGl3NklDSDEyZEQ5b1hxRTd1VWgtU20za1NmSEdJM0I1U2tRS2I1akJmWnZFaTltNkpzRFlMTXBweV9BT1BPU1Fj?oc=5",
+      "source": "Newsbeast",
+      "sourceCountry": "",
+      "sourceDomain": "newsbeast.gr",
+      "type": "article",
+      "lang": "el",
+      "publishedAt": "2026-12-23T09:41:27.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg ass déi onerwaart Destinatioun am Häerz vun Europa",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg ist das unerwartete Reiseziel im Herzen Europas",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg est la destination inattendue au cœur de l’Europe",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg is the unexpected destination in the heart of Europe",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "b0a894e8f8148396c630cbac89f67c6accd60787",
       "title": "Vous comptez faire vos courses de Noël de l'autre côté de la frontière ? La douane rappelle les règles à respecter",
@@ -2785,6 +3311,28 @@
       }
     },
     {
+      "id": "adf0d4f0e728724f256f29b226a5836bd4788172",
+      "title": "Avrupa’nın en yüksek asgari ücreti Lüksemburg’da",
+      "url": "https://www.gunaydintrabzon.com.tr/haber/29384588/avrupanin-en-yuksek-asgari-ucreti-luksemburgda",
+      "source": "Günaydın Trabzon",
+      "sourceCountry": "",
+      "sourceDomain": "gunaydintrabzon.com.tr",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2026-12-23T09:18:00.000Z",
+      "summary": "Türkiye’de 2027 yılı için net asgari ücret 36 bin 521 lira olarak açıklanırken dünya ülkelerindeki ücretler de merak konusu oldu. Avrupa’da en yüksek asgari ücret Lüksemburg’da ödeniyor.",
+      "imageUrl": "https://static.daktilo.com/sites/1702/uploads/2026/12/23/large/22-104-tl-asgari-ucret-avrupa-nin-neresindeyiz.webp",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Den héchste Mindestloun an Europa ass zu Lëtzebuerg",
+          "summary": "Wärend den Netto Mindestloun fir 2027 an der Tierkei als 36 Tausend 521 Lira ugekënnegt gouf, waren d'Léin an anere Länner och eng Saach vu Virwëtz. Den héchste Mindestloun an Europa gëtt zu Lëtzebuerg bezuelt."
+        }
+      }
+    },
+    {
       "id": "ac7c9c55ffa1632dd594e040ff25dc63a4fa247b",
       "title": "Le low cost a pris son envol au Findel, l'aéroport de Luxembourg : six fois plus de passagers qu'en 2015",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRENBbHFLSktiaGdYRHRLa01SNTVwcVRYSlFvOWNqeGhJb1BUQWc3RFVGb3d1bVp3Y2I3RHExSTZwblZFb3pTQlpTTmJXTXZpbWRfNGQ0eXQ1SlBBYk93Rk15RFdPaDZnQTRMYVNpUXA2QlR0N2VobUZuMmxBR2JzYWQzWm1GSjV0OFFNdHNHRkMxU1RTMWJZNkdRUW5PR2Jvc1hvTjBzNGJHZXFLeGl2STU4ZGpmLXJmRFFFbUZrU0hhVzlBWGN3RGVsOUoyWGFtb0FndEk5ZVBqWDlrZDVTUllDMFp1b0N6RmNva1BqbnlodHNIZ2dwR25Kd3BOSUh6UnFJUXV0MFpqbkJjNGc?oc=5",
@@ -2810,6 +3358,40 @@
         },
         "en": {
           "title": "Low cost has taken off at Findel, Luxembourg airport: six times more passengers than in 2015",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "d686a6ea5c76e2b64fdad77b0507920db3deee47",
+      "title": "Opinie: ‘Het vertrek van baggerbedrijf Boskalis naar Luxemburg zegt veel over het bedrijf zelf’",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1BLWWVKa0VYbkNwdlBEbXprZkdHdGEyRjlBWmNwclNnOE9sYUJiZC1ST282b1dXZ2JDRy1QZVpVbjNwU0FVV2hJMTJBWTROYkljMHMxd3d3T19PdnJqWmMzTlRxX2FiMzBBOENVQzJhVTV6OEozWUhiT2ZBTDIwVWhoU2tQRlVVY3MzZjMzSFBmc3ZZLTlTTGhndXJXVDgtLTN3anRsZTN5OERZSl8zUmd0RHhYdmRiMU5QRFZjbU1aVFhlRkE?oc=5",
+      "source": "AD.nl",
+      "sourceCountry": "",
+      "sourceDomain": "ad.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-23T09:00:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Meenung: 'Den Depart vun der Baggerfirma Boskalis op Lëtzebuerg seet vill iwwert d'Firma selwer'",
+          "summary": ""
+        },
+        "de": {
+          "title": "Meinung: „Der Weggang des Baggerunternehmens Boskalis nach Luxemburg sagt viel über das Unternehmen selbst aus“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Opinion: 'The departure of dredging company Boskalis to Luxembourg says a lot about the company itself'",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Opinion: «Le départ de l'entreprise de dragage Boskalis au Luxembourg en dit long sur l'entreprise elle-même»",
           "summary": ""
         }
       }
@@ -3094,6 +3676,36 @@
       }
     },
     {
+      "id": "a0cbdaeb578f065ed6317decd7ebce31467eff90",
+      "title": "Tanken in Luxemburg: Das sind die aktuellen Spritpreise am Mittwoch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2Z0VGFqQWJlYUxqOV9nTzlqMm9RQ0J2Z05ROWk1eTFXZ3I0X0VVVG82Q2VaTm1RMTBxWDl5UFZnUHdrT2hvX3hqRWpSSzhhWXgweUVxYW5mR2h0TndrWGExRGVjMmdFSFpuM2dnZlYxMHdNX3ZDMnVGNUx0Rm5zV2o4bWpjMzlNQWNhMTViSmNUV3g5NDBsQVdyN2xLTXZjTVVBMUM2YjlYZzFncFE?oc=5",
+      "source": "SOL.DE",
+      "sourceCountry": "",
+      "sourceDomain": "sol.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-23T06:05:28.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Tanken zu Lëtzebuerg: Dat sinn déi aktuell Brennstoffpräisser um Mëttwoch",
+          "summary": ""
+        },
+        "en": {
+          "title": "Refueling in Luxembourg: These are the current fuel prices on Wednesday",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Faire le plein au Luxembourg : Voici les prix actuels des carburants mercredi",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "91648fc614bb369eea9a56a79bc69dde604fd6ed",
       "title": "Préservatifs et tests de dépistage gratuits au Luxembourg dès 2027",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGt6eVVRejl2RWFJaDNqWkF2cldiUEprbm9Jb0RkeVdwSlhrTjVoM1VGQjdHLTdTQmF3RnlvLW5SQ2czOHJ0SVREUUdvQ2U4dkdQN0VMOVJhbTNwb25RdXpNcWl6Z3NveUNCQXlEbjZTWGVpWDNmbWRNRTlRYUJHUlJsLU90WFEycXI0R2l0ODBrdw?oc=5",
@@ -3122,6 +3734,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "9cc0f136b8c3cd866964b743a741d8c70372a75c",
+      "title": "精子＆大便離開身體之後：透過女性視角看 2026威尼斯雙年展丹麥館與盧森堡館",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oc0ljU1l5X0lLRF9Ec3dncnBJckJmTFpPZ2M2UGwwMGFpTHNRSVYyZnpFM1J4MjlGTEtjM1VLR0t2T3hmbHlr?oc=5",
+      "source": "非池中藝術網",
+      "sourceCountry": "",
+      "sourceDomain": "artemperor.tw",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T04:18:33.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "06bba4e55db163eaded100a54eafba1fd8860c79",
@@ -3290,6 +3919,36 @@
       }
     },
     {
+      "id": "20492ba6a26f537c5b7750a2553cf46ee5f14bb9",
+      "title": "Luxembourg Names 30 Countries Exempted From Residence Permits For Foreign Salaried Workers",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUp2SVByVE42RzBiS00yMk54VldKeGdZVVhzYlQzZUtXZkdlZXFQOXNPWjZWSlE0NmFGcmt6T0N0WDhZN0pxbC13RFZQeXV4X2pOS0FKcmhzUWFmbGVqVEZkWmNxZXNtMXdaWS1xdjJHdl8yX3F6Yksxc2d3S1JNS1p1TjE3SDhxYzYweVA2TFJTQVdyZ0pGZVBZMlBCY1laSUlfYXJIb19oTV9OdGxVZ09VclVsOHd2?oc=5",
+      "source": "Legit.ng",
+      "sourceCountry": "",
+      "sourceDomain": "legit.ng",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-22T22:52:37.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburg nennt 30 Länder, die von der Aufenthaltserlaubnis für ausländische Arbeitnehmer befreit sind",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg nennt 30 Länner, déi vun Openthaltserlaabnes fir auslännesch Salariéen befreit sinn",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg nomme 30 pays exemptés de permis de séjour pour les travailleurs salariés étrangers",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "ca5992ceda957dfa61a59e45d899699fb72e0727",
       "title": "Henri Bossi — статистика тренера 2026/2027 у турнірі Люксембург: Національний дивізіон на Tribuna.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGt4YTJQTU0wYXF5VlR1bkJCdjVSWHNBUW1LS3R0ZE9mM29jODkyWDJVMWQ4bTRaR1lVdDJPSnE4WVp3bWczdXpfSlNWcmdINkJycDRmWGptczkwWUFZcXc3NTdzUTFnRXo4eVNMQmphc29aWi1sZTBVd3NxSndURTliMzNuYWRUNUNpY0loNmVmSXBidWxUc1dtUU5XOUVIbWJ1WnBPRzNJV2c?oc=5",
@@ -3322,6 +3981,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "1249210ec8224114ed69054a8aac4fc039df9d67",
+      "title": "Luksemburg U19",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sdnlIbzN4ZWlUamhGTmo2UXItS3N3Z0F1dXctcEpsTnVDRm8xWGhTN3lCN1hpRDlpN3Nlamd3UVlpa3lWaWstT2l1MDM2aDcxMGxrV3dINEZkbmpOS005ZThXTkJqSXNFb3dtRTVrQmkwMnhwWkFZM2pDWQ?oc=5",
+      "source": "Transfermarkt",
+      "sourceCountry": "",
+      "sourceDomain": "transfermarkt.pl",
+      "type": "article",
+      "lang": "pl",
+      "publishedAt": "2026-12-22T21:52:45.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "4b240e085b826ac6cd66468ed8a77ca8087dbed0",
@@ -3414,6 +4090,40 @@
         "fr": {
           "title": "Eurovision 2027 : TVP n’arrête pas de faire monter la tension ! Plus d'informations sur les présélections polonaises mercredi. Et cette fois ? • La Roumanie annonce ses sélections. Même les Polonais peuvent postuler ! • Le Luxembourg propose une nouvelle façon de procéder au vote télévisé",
           "summary": "TVP annonce des cartes révélatrices ! 🇵🇱 Mercredi, la télévision polonaise dévoilera les prochaines cartes concernant la présélection polonaise. On pense donc automatiquement aux \"wild cards\" dont l'expéditeur dispose encore à hauteur de deux..."
+        }
+      }
+    },
+    {
+      "id": "13bcd55eb992ffb151d437f323893b3e49d33448",
+      "title": "In Lussemburgo mi hanno chiesto l’atto integrale di matrimonio italiano. Lo devo legalizzare?",
+      "url": "https://www.youtube.com/watch?v=sAMJT9pXuBk",
+      "source": "MultiLex - La Burocrazia Gentile",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-12-22T17:20:09.906Z",
+      "summary": "Ti sei fatto rilasciare la copia integrale di un atto di matrimonio registrato in Italia e adesso ti chiedi se debba essere legalizzata ...",
+      "imageUrl": "https://i.ytimg.com/vi/sAMJT9pXuBk/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLDBYBPLKZs8cSEDii4tO8RdF1_H0Q",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Zu Lëtzebuerg hu si mech fir de kompletten italienesche Bestietnes Zertifikat gefrot. Muss ech et legaliséieren?",
+          "summary": "Dir hutt eng voll Kopie vun engem Bestietnes Zertifikat kritt an Italien registréiert an elo frot Dir Iech ob et legaliséiert soll ginn ..."
+        },
+        "de": {
+          "title": "In Luxemburg verlangte man von mir die vollständige italienische Heiratsurkunde. Muss ich es legalisieren?",
+          "summary": "Sie haben eine vollständige Kopie einer in Italien registrierten Heiratsurkunde erhalten und fragen sich nun, ob diese legalisiert werden sollte ..."
+        },
+        "en": {
+          "title": "In Luxembourg they asked me for the full Italian marriage certificate. Do I have to legalize it?",
+          "summary": "You have received a full copy of a marriage certificate registered in Italy and now you are wondering whether it should be legalised..."
+        },
+        "fr": {
+          "title": "Au Luxembourg, on m'a demandé l'acte de mariage italien complet. Dois-je le légaliser ?",
+          "summary": "Vous avez reçu une copie complète d'un acte de mariage enregistré en Italie et vous vous demandez maintenant s'il faut le légaliser..."
         }
       }
     },
@@ -4715,6 +5425,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "11bbdfc074124f1addd2d46ecc9482b92442a6fa",
+      "title": "【画像】両陛下 デンマークとルクセンブルク訪問で調整",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13RVUtbEJoZmd1SHByb3VxNTRoazdrXzN1YWl5Mk1ORUFraWZQX09OZ3Y0Nzd3eWVNRzB2SHp5em1yWGVkVy11Uy1SV0RGRWhrVzhWVnZ6R3ZWRGV6OWE2My03bmgxcXZIN3JqRlRKUkR6MWJsT3lHUS1ST0w?oc=5",
+      "source": "ライブドアニュース",
+      "sourceCountry": "",
+      "sourceDomain": "news.livedoor.com",
+      "type": "article",
+      "lang": "ja",
+      "publishedAt": "2026-12-22T08:55:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "cf56615c59356e62ba12d405164fe5f1d5d0be5e",
@@ -6313,6 +7040,36 @@
         "fr": {
           "title": "Les Pays-Bas s'effondrent à cause de la fuite d'un symbole commercial néerlandais traditionnel vers le Luxembourg",
           "summary": "L'entreprise néerlandaise Boskalis, l'un des symboles économiques néerlandais par excellence, transfère son siège social au Luxembourg. Boskalis est-il le canari dans la mine de charbon de la détérioration du climat des affaires dans notre..."
+        }
+      }
+    },
+    {
+      "id": "4e8fd6732e00938d871f8284d74918bea0c8da9e",
+      "title": "Why Is Tiny Luxembourg So Rich? 🇱🇺 #Shorts",
+      "url": "https://www.youtube.com/watch?v=a0d4iDHn00I",
+      "source": "closinglesson",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:20:09.855Z",
+      "summary": "Luxembourg's GDP per person was $137782 in 2024, more than double Belgium ($56582) and Germany ($56104) The ...",
+      "imageUrl": "https://i.ytimg.com/vi/a0d4iDHn00I/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARg9IFsocjAP&rs=AOn4CLC7syb3QOWcemzDCs03IL5uoaHYPw",
+      "topics": [
+        "economy"
+      ],
+      "translations": {
+        "de": {
+          "title": "Warum ist das kleine Luxemburg so reich? 🇱🇺 #Shorts",
+          "summary": "Das Pro-Kopf-BIP Luxemburgs betrug im Jahr 2024 137782 US-Dollar, mehr als das Doppelte Belgiens (56582 US-Dollar) und Deutschlands (56104 US-Dollar)."
+        },
+        "lb": {
+          "title": "Firwat ass Tiny Luxembourg sou räich? 🇱🇺 #Shorts",
+          "summary": "De Lëtzebuerger PIB pro Persoun war 2024 $137782, méi wéi duebel Belsch ($56582) an Däitschland ($56104)"
+        },
+        "fr": {
+          "title": "Pourquoi le petit Luxembourg est-il si riche ? 🇱🇺 #Shorts",
+          "summary": "Le PIB par personne du Luxembourg était de 137 782 dollars en 2024, soit plus du double de celui de la Belgique (56 582 dollars) et de l'Allemagne (56 104 dollars)."
         }
       }
     },
@@ -16544,6 +17301,23 @@
       }
     },
     {
+      "id": "1a5e0213b73b62835f3551c6fc2fec1f41698a45",
+      "title": "Luxembourg Beyond the City | Vianden Castle and the Mullerthal Trail",
+      "url": "https://www.youtube.com/watch?v=aPdDK9uHY4s",
+      "source": "Adventure Josh",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "pl",
+      "publishedAt": "2026-12-17T17:20:11.146Z",
+      "summary": "If I'd seen the size of the gap I was going to have to squeeze through in the woods, I might have made some different decisions at ...",
+      "imageUrl": "https://i.ytimg.com/vi/aPdDK9uHY4s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkSy-XFglfbhY9KCc3L1aFGeagLQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "59c0187bbe10ad25b87e10baea96888a6d2ed04d",
       "title": "Luxembourg’s amended Pillar Two Law adds safe harbors and simplifications",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHk4SGh3V0UyVWJycThHV1ZQbDh0T0NpdWx2czhaVG9EbE4ydUtQSUlFQ0hNaWQ3NDZyUlRfcjNhRUlRN2JHNTkyQU9zbXJGZjM5ZTgyNTc2WHMxRnRWOXdtek85T1BrUVhOVHpaZkhQUUx1TGV4TGFnc3hfV25ZRHc4V016dDFRQzZOaTBlOURIY3R6VGE0Q1dzQThVTXAxanRCVk9IdzRvUUZqOXNNc0MzUTBwZ1d0YU1ncUgwby04Z2ZwaHBzaVVVOEdOSkNZ?oc=5",
@@ -19528,6 +20302,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "f07fe198102068375dde6a7a399df2a0bd094c21",
+      "title": "Living in Luxembourg | How People Live in a Tiny Nation With Enormous Wealth",
+      "url": "https://www.youtube.com/watch?v=OvtX_-p2c8E",
+      "source": "Travel 95",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-16T17:20:10.619Z",
+      "summary": "Would living in Luxembourg make you feel wealthy? You can ride the tram for free, but the price of a home can send workers ...",
+      "imageUrl": "https://i.ytimg.com/vi/OvtX_-p2c8E/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6U6XmhR_-eXtcVfenctG2C-Kb3w",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
     },
     {
       "id": "164c747ec2ce766023279fde5525a6f96bf0df1f",
@@ -36440,6 +37231,83 @@
       }
     },
     {
+      "id": "72e7b4f3c8f82c9ccdd1e2540d3a498588b66f55",
+      "title": "LUXEMBOURG: Is a day trip worth it?",
+      "url": "https://www.youtube.com/watch?v=wkAxw_RnADo",
+      "source": "Amintiri din vacanță",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ko",
+      "publishedAt": "2026-12-09T17:20:10.950Z",
+      "summary": "After the chaos of Amsterdam and the hustle and bustle of Brussels, we’ve reached the end of our trilogy: Luxembourg — the ...",
+      "imageUrl": "https://i.ytimg.com/vi/wkAxw_RnADo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-VYVxDuRYgfBm4_rLEymdJ0IUMA",
+      "topics": [
+        "eu"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "53b8dd53e357991ff56ca757ea54d8aa5cb197c8",
+      "title": "40 Min Walking Tour: Luxembourg City Winterlights & Christmas Markets 2026",
+      "url": "https://www.youtube.com/watch?v=X7CI2xTY2Ys",
+      "source": "Aarti's Clicks",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "de",
+      "publishedAt": "2026-12-09T17:20:10.539Z",
+      "summary": "Take a relaxing 40-minute walking tour through the magical Christmas markets and festive decorations of Luxembourg City during ...",
+      "imageUrl": "https://i.ytimg.com/vi/X7CI2xTY2Ys/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBGRopHI2q5kNO2_SxTCUPE99gD1g",
+      "topics": [
+        "culture"
+      ],
+      "translations": {
+        "lb": {
+          "title": "40 Min Walking Tour: Luxembourg City Winter Lights & Christmas Markets 2026",
+          "summary": "Maacht e relaxen Trëppeltour vun 40 Minutten duerch déi magesch Chrëschtmäert a feierlech Dekoratioune vun der Stad Lëtzebuerg während..."
+        },
+        "en": {
+          "title": "40 Min Walking Tour: Luxembourg City Winter Lights & Christmas Markets 2026",
+          "summary": "Take a relaxing 40-minute walking tour through the magical Christmas markets and festive decorations of Luxembourg City during..."
+        },
+        "fr": {
+          "title": "Visite à pied de 40 minutes : lumières d'hiver et marchés de Noël de la ville de Luxembourg 2026",
+          "summary": "Faites une promenade relaxante de 40 minutes à travers les marchés de Noël magiques et les décorations festives de la ville de Luxembourg pendant..."
+        }
+      }
+    },
+    {
+      "id": "d366f050f0a01d2567774a1271be549ecd64b903",
+      "title": "First 90 Days in Luxembourg: Exile, a New HQ, and the KGB",
+      "url": "https://www.youtube.com/watch?v=4ReOKjdvlhc",
+      "source": "INSIDE RUSSIA",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-09T17:20:10.518Z",
+      "summary": "It has been exactly 90 days since we arrived in Luxembourg —and starting over in exile has been anything but quiet. From real ...",
+      "imageUrl": "https://i.ytimg.com/vi/4ReOKjdvlhc/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDcPKZIkRi7lGdnhmo_T5dvYCWF9w",
+      "topics": [
+        "culture"
+      ],
+      "translations": {
+        "de": {
+          "title": "Die ersten 90 Tage in Luxemburg: Exil, ein neues Hauptquartier und der KGB",
+          "summary": "Genau 90 Tage sind seit unserer Ankunft in Luxemburg vergangen – und der Neuanfang im Exil verlief alles andere als ruhig. Von echt..."
+        },
+        "lb": {
+          "title": "Éischt 90 Deeg zu Lëtzebuerg: Exil, en neit HQ, an de KGB",
+          "summary": "Et si genee 90 Deeg hier, datt mer zu Lëtzebuerg ukomm sinn - an am Exil unzefänken war alles anescht wéi roueg. Vun real ..."
+        },
+        "fr": {
+          "title": "90 premiers jours au Luxembourg : l'exil, un nouveau QG et le KGB",
+          "summary": "Cela fait exactement 90 jours que nous sommes arrivés au Luxembourg et le recommencement en exil a été tout sauf calme. Du réel..."
+        }
+      }
+    },
+    {
       "id": "b077931d54228d04c020851afbe5ba435fcabbe4",
       "title": "#260 🥾 WHAT A BEAUTIFUL HIKE! 😍 Consdorf – Mullerthal in #luxembourg 🇱🇺",
       "url": "https://www.youtube.com/watch?v=XZBhHLpZCBQ",
@@ -50324,1029 +51192,6 @@
         },
         "fr": {
           "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2BA2)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4eebd78f353c8454eaae47e89a217215069a833b",
-      "title": "Reportáž ze zápasu US Hostert - Racing FC Luxembourg: statistiky, reportáž",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXFNRTMzRHRfSmhqeDZNNlVVdmNrZ1lDbFh5cks1bzFPeVF0NHBnS2FHeFlhOUJiRk5pMm95OXpPNXhSMmgyMU4zd0RiUEZta1NkTWluTEljMlJBOEpzLVNHQ0E1Vlp2TERDd3MyeDhoRkMwTWJhZENSOTV5VnVqZG9DT3E5Z3lpWmFhYldaS1Z2bVpIa1Bqdy1qMnRNWFFXNXA1SjdIUFZWTGtUcjNwcDRCVHFibjh2YWZONkdBR3otZw?oc=5",
-      "source": "Eurofotbal",
-      "sourceCountry": "",
-      "sourceDomain": "eurofotbal.cz",
-      "type": "article",
-      "lang": "cs",
-      "publishedAt": "2026-12-06T17:01:08.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Bericht vom Spiel US Hostert - Racing FC Luxembourg: Statistik, Bericht",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Bericht vum Match US Hostert - Racing FC Lëtzebuerg: Statistiken, Bericht",
-          "summary": ""
-        },
-        "en": {
-          "title": "Report from the match US Hostert - Racing FC Luxembourg: statistics, report",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Rapport du match US Hostert - Racing FC Luxembourg: statistiques, rapport",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8ee9ed59995f4936d3779f5050d3181f583f19a2",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2MQ2) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkh2cUtUa09KdF80QTd6MXRJcEFlQTluME1BY2U2VGhTRklmdDFJVm9QeGRGS2ZlQ0diVDJkeHNnQ2JNd2FId243MFN3dDJ4NEdBMEJNLXJoa0hjTnk2UjRKRlFER29zUHhhN0hzc1g0RFNEMF9VVmt1ZExqaUJFM0ZqXzlhZ2hOODFHZG4ya2RKZmQyZlpqdElrbk54MG9sQ2RfS2kxRjY?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-06T16:58:33.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2MQ2) Obligatioun Präis an Devis",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2MQ2) Anleihepreis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2MQ2)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "53e472addbf4d618c0dfd6e2dd8c75d1bc7b516c",
-      "title": "Αζερμπαϊτζάν-Λουξεμβούργο",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZG1NVGxNU1JnNHVGNUdSLWZfellPT3A2LUlZMTFYNUVtelVjbnFWQTNhczJLSGhac0FzSUxQM21KVy1VNnJFeHkybFlJcTZUaThwOFkzeVd1TDFuVzVNUnhESEZuRm9mMV9pMnNfZnk?oc=5",
-      "source": "www.sport-fm.gr",
-      "sourceCountry": "",
-      "sourceDomain": "sport-fm.gr",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-12-06T16:22:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Aserbaidschan-Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Aserbaidschan-Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Azerbaijan-Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Azerbaïdjan-Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "93bc5e860cf60c56605f30f99b9f7d6b8490cb0d",
-      "title": "Un pamplonés de 22 años que audita bancos desde Luxemburgo: \"Me ha sorprendido lo fácil que es todo aquí\"",
-      "url": "https://www.diariodenavarra.es/noticias/navarra/2026/12/06/pamplones-22-anos-audita-bancos-luxemburgo-me-sorprendido-facil-dnexclusivo-844588-15.html",
-      "source": "Diario de Navarra",
-      "sourceCountry": "",
-      "sourceDomain": "diariodenavarra.es",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-06T16:21:28.000Z",
-      "summary": "Álvaro Gil Glaría se mudó después de verano a Luxemburgo para trabajar en Deloitte, una de las Big Four, y relata cómo ha sido su adaptación en el país europeo",
-      "imageUrl": "https://imagenes.diariodenavarra.es/files/og_thumbnail/uploads/2026/12/02/6b1064ac1c478.png",
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "En 22 Joer ale Pamplona deen d'Banke vu Lëtzebuerg iwwerpréift: \"Ech war iwwerrascht wéi einfach alles hei ass\"",
-          "summary": "Den Álvaro Gil Glaría ass nom Summer op Lëtzebuerg geplënnert fir bei Deloitte ze schaffen, ee vun de Big Four, a erzielt wéi seng Adaptatioun am europäesche Land war."
-        },
-        "de": {
-          "title": "Ein 22-Jähriger aus Pamplona, der Banken aus Luxemburg prüft: „Ich war überrascht, wie einfach hier alles ist“",
-          "summary": "Álvaro Gil Glaría zog nach dem Sommer nach Luxemburg, um bei Deloitte, einem der Big Four, zu arbeiten, und erzählt, wie seine Anpassung an das europäische Land war."
-        },
-        "en": {
-          "title": "A 22-year-old from Pamplona who audits banks from Luxembourg: \"I was surprised by how easy everything is here\"",
-          "summary": "Álvaro Gil Glaría moved to Luxembourg after the summer to work at Deloitte, one of the Big Four, and tells how his adaptation in the European country has been."
-        },
-        "fr": {
-          "title": "Un jeune de Pampelune de 22 ans qui audite des banques luxembourgeoises : \"J'ai été surpris par la facilité avec laquelle tout est ici\"",
-          "summary": "Álvaro Gil Glaría a déménagé au Luxembourg après l'été pour travailler chez Deloitte, l'un des Big Four, et raconte comment s'est déroulée son adaptation dans le pays européen."
-        }
-      },
-      "enrichedAt": "2026-12-07T08:32:22.510Z"
-    },
-    {
-      "id": "649a6f1eff6fe89bf59318e27bd145b5c4170834",
-      "title": "非遗技艺焕彩“空中丝路”（空中桥梁 2026年郑州—卢森堡“空中丝绸之路”国际合作论坛）",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnRvSWpNT293LVlUQXJWdXlDbEYyWEI2WW5JZ0tFVEozRXdfMXlaUzlDcHJEcDBON3V4RWxrc0VIV1BHdVhqRy1fZlFTMi1lRkRkTmQweEFISE9Pa0NlTmppLXVhdDdtVk5rRUxxWmRJX3R4ZDVUS2FQRmUxV1RmTHBSWFdKa2Q5dUw1Rw?oc=5",
-      "source": "Sohu",
-      "sourceCountry": "",
-      "sourceDomain": "m.sohu.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-06T16:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Fähigkeiten im Bereich des immateriellen Kulturerbes strahlen „Aerial Silk Road“ aus (Internationales Kooperationsforum „Aerial Silk Road“ der Luftbrücke 2026 Zhengzhou-Luxemburg)",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Immateriellt kulturelle Patrimoine Fäegkeeten ausstrahlen \"Aerial Silk Road\" (Air Bridge 2026 Zhengzhou-Luxembourg \"Aerial Silk Road\" International Cooperation Forum)",
-          "summary": ""
-        },
-        "en": {
-          "title": "Intangible cultural heritage skills radiate \"Aerial Silk Road\" (Air Bridge 2026 Zhengzhou-Luxembourg \"Aerial Silk Road\" International Cooperation Forum)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Les compétences en matière de patrimoine culturel immatériel rayonnent sur la « Route aérienne de la soie » (Forum de coopération internationale sur le pont aérien 2026 Zhengzhou-Luxembourg « Route aérienne de la soie »)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e731dd64ae15c3d272405a0c96688fc3645b1a58",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1LD9) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdU1aanh2N1FDUUVqYjNRVjBTSThFeGlVRW1FYkliS1BwOURsUUstTkdERUo3NTZfeU9pYy1NM1lRMnZPdXItMUhKWUhIMUtCY3FZam1xcks5Q2Y0dGZ4dVgxWGVNdUNPUzZ0LTdKWDJKUm1xbHdDVE1qdGt4czdaV19ISU54UEZqdjRiWENseWRva20zOGQzemllekF6RUplU2ZZdHJ6VDY?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-06T15:59:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1LD9) Obligatioun Präis an Devis",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1LD9) Anleihepreis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1LD9)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6b002168b3807235a45b27b8f1c4594315881570",
-      "title": "FC Differdange 03 गोल आंकड़े 2022/23 (लक्ज़मबर्ग नेशनल डिवीज़न): 2.5 से ऊपर, BTTS और क्लीन शीट | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VX0h5dkhyODl1RVgyMjZ5NzVxZjhvUWt6cThrakFKNE1ZTVllcXh3VW1fTDBtUEFaTlFGRXFTTUdPSkdjV3FCNDhJd3JEeERWRzZBUjA5UUhwd3BEcHJXamJWaw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T15:37:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "FC Déifferdeng 03 Goalstatistiken 2022/23 (Lëtzebuerger Nationaldivisioun): iwwer 2,5, BTTS a propper | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "FC Differdange 03 Torstatistik 2022/23 (Luxemburgische Nationaldivision): über 2,5, BTTS und Gegentreffer | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "FC Differdange 03 goals statistics 2022/23 (Luxembourg National Division): over 2.5, BTTS and clean sheets | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques de buts du FC Differdange 03 2022/23 (Division Nationale Luxembourgeoise) : plus de 2,5, BTTS et clean sheet | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4441f4b45f266a9b1523689bb6418e56706f14df",
-      "title": "US Hostert vs Racing Union Luxemburg प्रेडिक्शन मार्केट – हां/नहीं कॉन्ट्रैक्ट की सही कीमत और रणनीति | All Football",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pa3J0Y3dsSDdaZnJ6dC1xN0Jfc1FSaUt4bTFVWFhoMGNyUGFKV1dxc1BWbFNrVWJVb1FDVW5QTW5SRUttNi1HV1VKWF91aFV4Ni1rNE8tQ1ZwaXhMYjM4Wi11cThmZmg5cmVVNA?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T15:13:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "US Hostert vs Racing Union Luxemburg Prediction Market – Richteg Präis a Strategie fir Jo/Nee Kontrakter | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "US Hostert vs. Racing Union Luxemburg Prognosemarkt – Korrekter Preis und richtige Strategie für Ja/Nein-Verträge | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "US Hostert vs Racing Union Luxemburg Prediction Market – Correct Price and Strategy for Yes/No Contracts | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Marché de prédiction US Hostert vs Racing Union Luxembourg – Prix et stratégie corrects pour les contrats oui/non | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "83855e0ac55de73407367c784af60a9f3a51579f",
-      "title": "霍斯特尔特vs卢森堡竞赛联欧赔：平均4.66/4.20/1.50，8家初盘即时盘｜卢森甲",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IQ0xMVm5NZDFHbDRpV2ROM0JIejMzWDFISW1ueXZxaFZ4dC1kNDl6Q0E2Q3o2eUYxZXhwTllid2VyTmRfT2tPS1F5Ty1KVDA?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Hostert vs Luxembourg, United European Odds: Moyenne 4.66/4.20/1.50, 8 real-time initial discs | Lëtzebuerger Éischt Divisioun",
-          "summary": ""
-        },
-        "de": {
-          "title": "Hostert vs. Luxembourg, United European Quoten: Durchschnitt 4,66/4,20/1,50, 8 Echtzeit-Erstscheiben | Luxemburger Erste Division",
-          "summary": ""
-        },
-        "en": {
-          "title": "Hostert vs. Luxembourg, United European Odds: average 4.66/4.20/1.50, 8 real-time initial discs | Luxembourg First Division",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Hostert contre Luxembourg, United European Cotes : moyenne 4,66/4,20/1,50, 8 disques initiaux en temps réel | Première Division luxembourgeoise",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "03d2b5740d2f4897cd6ec1aad9a6407519c80f4f",
-      "title": "Moldova vs Lüksemburg maç sonucu (1-1) – UEFA Uluslar Ligi: ilk 11'ler ve istatistikler | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KWnJCUmlYRzhDOVRXWXY3ZVFmbGVwRjRlVW5OMURlbXpVbmhidndoQV9DWlJaVkFFV284NnpvRHN6UDRyS05DYjg1QXVYbFQxNl9J?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-06T14:55:15.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Moldawien vs Lëtzebuerg Match Resultat (1-1) – UEFA Nations League: Start 11s a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Spielergebnis Moldawien vs. Luxemburg (1-1) – UEFA Nations League: Startelf und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Moldova vs Luxembourg match result (1-1) – UEFA Nations League: starting 11s and statistics | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultat du match Moldavie vs Luxembourg (1-1) – UEFA Nations League : 11 de départ et statistiques | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c011977cc9134849dd542f023f2009150da26e3a",
-      "title": "Lucembursko – statistiky gólů 2026 (Kvalifikace MS – Evropa): Over 2,5, BTTS a čistá konta | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkRzBwNEZtWTk4NWx5Zk5TN0JMdzZGd3p1eDBiM2NteUZYWG93ek5OdXB0ek5JV2RKM21uOE1RR08xeHd4dTQ5RFlNLUt5Y1ZiTW12WHRQSjNQRF9tZ0h3NkdBMA?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "cs",
-      "publishedAt": "2026-12-06T14:09:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg – Torstatistik 2026 (WM-Qualifikation – Europa): Über 2,5, BTTS und Gegentreffer | AllFootball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg - Goalstatistiken 2026 (WM Qualifikatiounen - Europa): Iwwer 2,5, BTTS a propper | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg - goal stats 2026 (WC Qualifiers - Europe): Over 2.5, BTTS and clean sheets | AllFootball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg - Statistiques de buts 2026 (Éliminatoires Coupe du Monde - Europe) : Plus de 2,5, BTTS et feuilles blanches | ToutFootball",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4e5802a81f27890659188eff0440aedabc4bf484",
-      "title": "卢森堡欧预赛抽签在即 施特拉瑟盼五队小组_足球新闻",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRzVIeWVXN245MjNoeFBvVmRDSXpxQWxRQ0VVTXBOWjE4ZC1aMWRSSkpTRXJfWDA2czF1ZDlnd2RCc2JtdXlFakJlLVNOUQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-06T13:51:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Lëtzebuerger Europa-Qualifikatiounsauslousung steet virun der Dier, Strasser freet sech op d'Fënnef-Equipe-Grupp_Football News",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Auslosung der europäischen Qualifikation für Luxemburg steht kurz bevor, Strasser freut sich auf die Fünfergruppe_Football News",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg's European qualifying draw is about to take place, Strasser looks forward to the five-team group_Football News",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le tirage au sort des qualifications européennes du Luxembourg est sur le point d'avoir lieu, Strasser attend avec impatience le groupe de cinq équipes_Football News",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6da48ee211cdc40614a1afb47669b3b65f6ad216",
-      "title": "Статистика голів Люксембург 2024/25 (Ліга націй УЄФА): ТБ 2,5, Обидві заб'ють і сухі матчі | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wXzZBRVdGMGtzeE9VZUtOSkpzQzgtX2pwS1RWVDNIZ0JJMUlvWlRZa1hqVlBLLTRaYm9fX1Q1b2RCZWlvMWR6WlJnUzdNSlVkME1MSXpsbVNUcU1UeFRKNnQ0RQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-06T13:30:14.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Goal Stats Luxembourg 2024/25 (UEFA Nations League): TB 2.5, Souwuel fir Score wéi och dréchen Matcher | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Torstatistiken Luxemburg 2024/25 (UEFA Nations League): TB 2,5, sowohl Tor- als auch Trockenspiele | Alles Fußball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques des buts Luxembourg 2024/25 (UEFA Nations League) : TB 2.5, à la fois pour marquer et pour des matchs secs | Tout le foot",
-          "summary": ""
-        },
-        "en": {
-          "title": "Goal Stats Luxembourg 2024/25 (UEFA Nations League): TB 2.5, Both to Score and Dry Matches | All Football",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9997cac63d16294212f5a599409c44ff199d3c79",
-      "title": "Suivez le football luxembourgeois en direct",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVZVdW13QUVsWXRaWld1SHNYZDNSdnZQNkpad2ZGMU9jb3dLU2xKRjdHX01ZYmRoR0phNlFmME1EcDNfTUh5RnNxOW9DYkh5TlhqVXpydlV4OU4yQ0JHUFQxMTJ1eVVPeGRVRmktNXR3ajJYTmp6VnNDdmNoaWNfNGl2aFkxN1Z4R1BTeFBLVlJ3LXlLOEdXRDVZaWdfSndtUnhEbS1lYlFfN2Jjcmd4elNuOWVYTk9KUE9nc0o1RUR4ejg5SHZoNHQ1NEM?oc=5",
-      "source": "L'Avenir",
-      "sourceCountry": "",
-      "sourceDomain": "lavenir.net",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-06T13:27:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Follegt de Lëtzebuerger Fussball live",
-          "summary": ""
-        },
-        "de": {
-          "title": "Verfolgen Sie den luxemburgischen Fußball live",
-          "summary": ""
-        },
-        "en": {
-          "title": "Follow Luxembourg football live",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "0740e88d7ea3d90bddf60c2999472bf220659651",
-      "title": "Результат Шотландія vs Люксембург (7-0) – Відбір на жіночий ЧС – Європа: склади і статистика | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKQ3Y4Sl8zSHJUWGlIamF0VElBZTdXRUJxN0FyOU1mYVpKUEs3c1d4eDVMRWt3NmwzQlkyT0VoWDNmbE1xNTdHeDduaVlJb1lyTUJJ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-06T13:25:05.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Resultat Schottland vs Lëtzebuerg (7-0) - Dammen Weltmeeschterschaft Qualifikatioun - Europa: Kader a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ergebnis Schottland vs. Luxemburg (7-0) – Qualifikation zur Frauen-WM – Europa: Kader und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultat Ecosse vs Luxembourg (7-0) - Eliminatoires Coupe du Monde Féminines - Europe : effectifs et statistiques | Tout le foot",
-          "summary": ""
-        },
-        "en": {
-          "title": "Result Scotland vs Luxembourg (7-0) - Women's World Cup Qualifying - Europe: squads and statistics | All Football",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fcae6d0815cd82e7006f0070a62d49845f0836d7",
-      "title": "Результат Швеція vs Люксембург (8-0) – Жіночий Євро: склади і статистика | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tYXA5ZENDRTFhSTk0cXRUTFhzQ1VRdTk4WmFJcEVLMFIxa0xvU1BTeWZpUFVlZ0h3REFLYUFIM0ZBOXExbXNKLUxHaFluNV9ESUdz?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-06T13:16:48.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Schweden vs Lëtzebuerg Resultat (8-0) – Dammen Euro: Kader a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ergebnis Schweden vs. Luxemburg (8:0) – Frauen-Europameisterschaft: Kader und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultat Suède vs Luxembourg (8-0) – Euro féminin : effectifs et statistiques | Tout le foot",
-          "summary": ""
-        },
-        "en": {
-          "title": "Sweden vs Luxembourg result (8-0) – Women's Euro: squads and statistics | All Football",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ffb28e4d26806d50ff343fa77812c6b56eafd031",
-      "title": "प्रति मैच फाउल्स - UEFA Nations League C 2024/2025 के लिए लक्ज़मबर्ग के आंकड़े",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHBVN3pIVm1HVldYTEM5T2xEVXkwYnVoRU1vaUZoRmFxdC1JNlJDcU1kUmI5czhBNWJnamhPdGNSNjQ3eENIT0NsMnRYSUZLNDlXNjNTdlVSMnhfVF9pMm44WU00V1dtQTlhejFnSVh4cFlkMzhrUENuVXIxclNORGF1cVY5ZklDWVZ2WjlZcDNFSXhJRUwyS3NEeWxJZGxrZ2Y2Zw?oc=5",
-      "source": "FotMob",
-      "sourceCountry": "",
-      "sourceDomain": "fotmob.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T12:48:30.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Fouls pro Match - Lëtzebuerger Statistik fir UEFA Nations League C 2024/2025",
-          "summary": ""
-        },
-        "de": {
-          "title": "Fouls pro Spiel – Luxemburg-Statistiken für die UEFA Nations League C 2024/2025",
-          "summary": ""
-        },
-        "en": {
-          "title": "Fouls per match - Luxembourg statistics for UEFA Nations League C 2024/2025",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Fautes par match - Statistiques luxembourgeoises pour l'UEFA Nations League C 2024/2025",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "2eeb92eaf4261018e2265539fbb46722ddaea6d9",
-      "title": "İzmir Haberleri - Türkiye-Lüksemburg dostluğunda 80 yıl - Yerel Haberler",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb1dwb253R0k3akxmMDUwTTFvY0RBdWNBRk5WeVFoaVIyS1d5UkdNME83Zmh2QUJwZU9fczRDTHpQS2lHOGRsU3c3OEhVV2NlakRvTllsX3ROVFV3ZEEzdjhJQ2N0UnZDMGRIRXIyY1dsOEE2Yk9MYVEydVpCSzF2SHJlM1VWS1lBYjhkUWZ5RXhpZFFpdGtLSXJBaw?oc=5",
-      "source": "Hürriyet",
-      "sourceCountry": "",
-      "sourceDomain": "hurriyet.com.tr",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-06T12:29:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Izmir News - 80 Joer Tierkei-Lëtzebuerger Frëndschaft - Lokal Neiegkeeten",
-          "summary": ""
-        },
-        "de": {
-          "title": "Izmir News – 80 Jahre türkisch-luxemburgische Freundschaft – Lokale Nachrichten",
-          "summary": ""
-        },
-        "en": {
-          "title": "Izmir News - 80 years of Türkiye-Luxembourg friendship - Local News",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Izmir News - 80 ans d'amitié Turquie-Luxembourg - Actualités locales",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "0751a374f6fac3aec4098597f9463feeb89ba0f6",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1VL6) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWmtLU1JZRmNyVEw4SjcwNGtCY3V0OVJEa2VWUHlxWFRsR25NOG84MU9TRXlibEtCLWJnVE0tNDgtT200WVFnQWQ4T05KSlRreE1HNm9QVkdSZEJrSmk1ZTM4MlltZmJKX3NuMUE1WmxxZGhsblhkWG9vUTVhdDE0SnNCbC1yYmlBTDhuMVJFeGVvX3NRSTRZYzN6UUkyYTZyUWNoUEtMeWY?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-06T12:00:17.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1VL6) Obligatiounspräis an Zitat",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1VL6) Anleihepreis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1VL6)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6352f62dab6d79ff190be11335e3b66464cb3639",
-      "title": "Luxembourg > Stand-up comedy > Daniel Moutinho à Cessange – Stand-up comedy « Maintenant c’est drôle",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTmVHVnlBYXNDNU5xbkpGUU9ILWc3M3A4dWdQaFZraWRIM0VLR3dERUZneU15aHoyS0RpNUkwWnJhMzNMQ1cxZ2tLaVBkMUNIZHM4M1h4NkFwdmpDQWRpcDNmUGVtTnBlSHJPTnVZdlFaVlc5MjZKREp4TFZxWnZHdjNaV2s0bGxuZ09QQ1FkODhsbHJLMHdGS0ZXNG1KV21QcmJjNkRfdzd2SVozY2tGU3h2bXppeXpoSjVKOXZWR1VTSFhzOVRkdG9Yc3MyeW9DQ0EtU3FXZ285QQ?oc=5",
-      "source": "Info-lux.com",
-      "sourceCountry": "",
-      "sourceDomain": "info-lux.com",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-06T11:29:31.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg > Stand-up Comedy > Daniel Moutinho zu Zéisseng – Stand-up Comedy \"Elo ass et witzeg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg > Stand-up-Comedy > Daniel Moutinho in Cessange – Stand-up-Comedy „Jetzt ist es lustig",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg > Stand-up comedy > Daniel Moutinho in Cessange – Stand-up comedy “Now it’s funny",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "896e9668e580e6771913ac372648279d79e18d1d",
-      "title": "Statistici goluri Racing Union Luxemburg 2023/24: peste 2,5, BTTS și meciuri fără gol primit",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nQ3NqcU43R1ZjVVFvMmRWWWgyaHF1el9xOE5acEQ2MXZiME0wOS1QbGZxc1pWTGV3MmZMOUNUVFhCRXpvOFAzWGp4SmpwWjM0S0NyT0p4dVdZeUhqczZEMmVRQQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-06T11:11:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Racing Union Lëtzebuerg Goalstatistiken 2023/24: iwwer 2,5, BTTS a Matcher ouni Gol gefall",
-          "summary": ""
-        },
-        "de": {
-          "title": "Racing Union Luxembourg Torstatistik 2023/24: über 2,5, BTTS und Spiele ohne Gegentor",
-          "summary": ""
-        },
-        "en": {
-          "title": "Racing Union Luxembourg goals statistics 2023/24: over 2.5, BTTS and matches without a goal conceded",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques de buts du Racing Union Luxembourg 2023/24 : plus de 2,5, BTTS et matchs sans but encaissé",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "cbe0a77c20e7ca08f5f70f3744a26db4dc257f19",
-      "title": "लक्ज़मबर्ग U21 गोल आंकड़े 2019 (यूईएफए यूरो U-21): 2.5 से ऊपर, BTTS और क्लीन शीट | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Qbzd1R19jLUdOMHBVeEw0QVN2bW01ZkVodk9DRHhVSFVkSEN6M1FaNFd6QS1CV2RwLXY3akFDVTAtaXpuVTQ2RUZodzhxaXFGMGdVVVhGUzdkM0FrSDlnTEt3?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T11:10:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg U21 Goal Stats 2019 (UEFA Euro U-21): Iwwer 2,5, BTTS & Clean Sheets | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Torstatistik der U21 von Luxemburg 2019 (UEFA Euro U-21): Über 2,5, BTTS und Gegentreffer | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg U21 Goals Stats 2019 (UEFA Euro U-21): Over 2.5, BTTS & Clean Sheets | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques des buts du Luxembourg U21 2019 (UEFA Euro U-21) : plus de 2,5, BTTS et feuilles blanches | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "2701a2e2b15b29d4eb31ae023586ca7fdd4a33d0",
-      "title": "लक्ज़मबर्ग नेशनल डिवीज़न शीर्ष स्कोरर 2025/26: गोल, असिस्ट और अंतिम स्थिति | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqdV9uaTlZeFhCNnV0Tk03NlJheVBjTkxYdDg1MmNJbzh2STZIWHlucG9iSGpMMGl1Mmh3Qm16cFJqdzZ6eG42YzF0WHVCMWxuRk52Wndvbw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T11:02:10.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Die besten Torschützen der Luxembourg National Division 2025/26: Tore, Assists und Endstand | Alles Fußball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerger Nationaldivisioun Topscorer 2025/26: Goaler, Assists an Finale Stand | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg National Division Top Scorers 2025/26: Goals, Assists and Final Standings | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Meilleurs buteurs de la Division Nationale luxembourgeoise 2025/26 : buts, passes décisives et classement final | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b08f228fa14a1b49e4ab07750a763dff2e3c09d8",
-      "title": "लक्ज़मबर्ग नेशनल डिवीज़न शीर्ष स्कोरर 2021/22: गोल, असिस्ट और अंतिम स्थिति | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFenZXU3J4V2toT2ZaeGk3NjREOGQ0TkQzOXBsN3NMR2h4cDAxeG1VX01Gc3ptN1ZkWEZWWThKNDFHN3J6RXl6MW5IRXJ0aURFZmVBVlBCYw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T11:02:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Nationaldivisioun Topscorer 2021/22: Goaler, Assists an Finale Stand | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die besten Torschützen der Luxembourg National Division 2021/22: Tore, Assists und Endstand | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg National Division Top Scorers 2021/22: Goals, Assists and Final Standings | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Meilleurs buteurs de la Division Nationale luxembourgeoise 2021/22 : buts, passes décisives et classement final | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "32431c8c0b90a288ddfc5a832a5b9de598ea13e6",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1BC4) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdklnbVN3TDdVMFZpQ1lPYzl3OGpMY2Jsd2hFM0ZjUkgybDExWmtpQ1lhc21hWVJMUkx5NkN1ZUNGTHlWRnotbE5iYW51QTBPV0pzZ0RJMlhrWlNDcHF3WUVVR3dBQmtReUZpZHpySDRKT0pLSVdqWHFHM2NieGZ6T1drbmxjNHJIeGtiOWRCek01MXgxLW5TRFZOS3ZVc0hFdDdlQU4zM3Y?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-06T10:25:42.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1BC4) Obligatioun Präis an Devis",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1BC4) Anleihepreis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (1BC4)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "37b1d4c84332ab626e50a7ccb56d96c892f1e8c2",
-      "title": "Luxembourg's Deputy PM calls for stronger ties, win-win cooperation with China",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2JvSzFhY3dpQ1JMNmZaVkZVZnlVRGtYUlpJVXprd2N0VnNyT0V4UUJYYXo4a3B4ZUFwemRyUDhZdWdXTU9fODZhenNWNGVKcXlxQm5WZE5KRDYtWlpLeV90OWd0d01YeHA4R0NwMU9LY2ZLazZJUW11eTU3MUhiTmRTZ25IZzFKMmF0U21NNktLa0ZRaHNYcjlUQ3pRdU9qcm41M1VvNW5tV2taSzJXbEstRHJES0xHTDlBTW1EYVAzY3lWbEZF?oc=5",
-      "source": "巴士的報",
-      "sourceCountry": "",
-      "sourceDomain": "bastillepost.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-06T10:19:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Lëtzebuerger Vize-PM fuerdert méi staark Bezéiungen, Win-Win Zesummenaarbecht mat China",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois appelle à des liens plus forts et à une coopération gagnant-gagnant avec la Chine",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburgs stellvertretender Ministerpräsident fordert stärkere Beziehungen und eine Win-Win-Kooperation mit China",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ad5dd167a9c71e9c4b58e91de7606242c0b98fb6",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (5JO2) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcW1jcnpQX2JOWF9BZ0RiNHl2cXdBNmQzRDhtSUtvQXRjTXVqQXB0SU1Gb05idGFJamVPV2hYV0VxaFBZVE5IX0htcE1zb3dUNE1kOXhWTFE3MzUxT2lLVGVsSXR2TFN6V19VcUNXbEhjbjc2ay1kNm9mcHMwc3RkMlc0cUFMcnY5N3dhbWtQNklJbHpJU0Rndkw1VFdGWHI0UHlTa2dsQ2o?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-06T10:05:02.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (5JO2) Obligatioun Präis an Devis",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (5JO2)",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (5JO2) Anleihepreis und Angebot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6aa2bff1085310cfab4ec5d00fb4d92a2bd1b106",
-      "title": "लक्ज़मबर्ग नेशनल डिवीज़न शीर्ष स्कोरर 2026/27: गोल्डन बूट दौड़, असिस्ट और आंकड़े | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqVC1MaVNBSFlxSFdrTmFvWnRWOU9xQVFUd1pGT0dfMXNFV0piNXF4YlhCSnk0di1ud2xYN3I4MzJ2WTJjYlZxV3hpYWdIRzR6T0lBemhCMA?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T10:01:26.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Nationaldivisioun Topscorer 2026/27: Gëlle Stiwwelen, Assists a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die besten Torschützen der Luxembourg National Division 2026/27: Gewinn des Goldenen Schuhs, Assists und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg National Division Top Scorers 2026/27: Golden Boot haul, assists and statistics | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Meilleurs buteurs de la Division Nationale luxembourgeoise 2026/27 : Soulier d'Or, passes décisives et statistiques | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8cae208cb6bab303753aaa4d9e6225ec4f19079f",
-      "title": "Walferdange गोल आंकड़े 2026/27 (लक्ज़मबर्ग नेशनल डिवीज़न): 2.5 से ऊपर, BTTS और क्लीन शीट | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PX2xNelNnWmVvanBwZlJOaTliQUNmaVZqNFA4M0VrdjhzU2ZrVW95amg5SDhIYUJQUUI3M0k0RHlzZW5lS0VHR2FTTVFRc2VfZGRQWWhsYUxIUzFZeXR4UFNHUQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T09:50:30.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Walfer Goalstatistik 2026/27 (Lëtzebuerger Nationaldivisioun): iwwer 2,5, BTTS a propper | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Walferdingen-Torstatistik 2026/27 (Nationale Division Luxemburg): über 2,5, BTTS und Gegentreffer | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Walferdange goal statistics 2026/27 (Luxembourg National Division): over 2.5, BTTS and clean sheets | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques de buts de Walferdange 2026/27 (Division Nationale Luxembourgeoise) : plus de 2,5, BTTS et clean sheet | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1b91d868d4969bb2cd770e7ac90992e022e91e68",
-      "title": "盧森堡副首相貝泰爾訪鄭州 籲深化對華合作實現共贏",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQcHhkZGkwLTRGOWVsNW43TWlxZGxjeWEyZEFPMnJtVUZtc09RMEhTd1hyVXZSUFNJMTFtTVo4M2NDRU5lTzhud053d1c1RDJXTFBQc1czXzZmaFlqekR6ZFZtcUQxS3h1dE14MXZfMHhWcFA0cnBJekxBVkJyV204RURNeG5oRmxJR0RfSkFkNnc4dV9fQ25JMVNMZk01eV9CcGhtcXMzaEFlT2Z4eFJmMmhhbjIxcWl4S0RGOGhueFQzMWhNbmkyaXVpRHlhWFJIWjk3U1liOVhYUWhScTN5aHg0RS1TSTZhNzFXZFhSbEVQakF0dUlWY3lVUEp0UmU0eHhLZ3g5U2RDb1JMWDA1UmY4VlRHN0U3ZzB0SXNaeXoyRnRZenJGamVkRHEtWUVLWFByUVdpeFQ4NnBicEtHSk5EM2tnOUdSdC13QzEtNlhrdV83TkJDbVFPS1U2T3hJMy1wM1QzWk5RcndtOVdZ?oc=5",
-      "source": "巴士的報",
-      "sourceCountry": "",
-      "sourceDomain": "bastillepost.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-06T09:50:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der stellvertretende luxemburgische Ministerpräsident Bertel besucht Zhengzhou und fordert eine Vertiefung der Zusammenarbeit mit China, um Win-Win-Ergebnisse zu erzielen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Lëtzebuerger Vizepremier Bertel besicht Zhengzhou a fuerdert d'Zesummenaarbecht mat China ze verdéiwen fir win-win Resultater z'erreechen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Deputy Prime Minister Bertel visits Zhengzhou and calls for deepening cooperation with China to achieve win-win results",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le vice-Premier ministre luxembourgeois Bertel se rend à Zhengzhou et appelle à approfondir la coopération avec la Chine pour obtenir des résultats gagnant-gagnant",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "bb6eccae6b7965149b17afb7d4fd13968b84170c",
-      "title": "लक्ज़मबर्ग नेशनल डिवीज़न शीर्ष स्कोरर 2022/23: गोल, असिस्ट और अंतिम स्थिति | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kMDF5QkpjZUpwaUJHUU1YaXk3ZkNmRGJzVVBibFM5SnJ2Q0JuUlFxRXRQX2FCRFE4SDdrNnRoV042YXRyb1VrQnlHUVBmeHp2Y3g3ZTN0WQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-06T09:42:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Nationaldivisioun Topscorer 2022/23: Goaler, Assists an Finale Stand | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die besten Torschützen der Luxembourg National Division 2022/23: Tore, Assists und Endstand | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg National Division Top Scorers 2022/23: Goals, Assists and Final Standings | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Meilleurs buteurs de la Division Nationale luxembourgeoise 2022/23 : buts, passes décisives et classement final | Tout le foot",
           "summary": ""
         }
       }
