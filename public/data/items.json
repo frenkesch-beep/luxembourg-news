@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:49:34.709Z",
+  "generatedAt": "2026-12-25T22:58:27.478Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -2889,6 +2889,14 @@
       "tubantia.nl": {
         "feed": "https://www.tubantia.nl/home/rss.xml",
         "checkedAt": "2026-12-25T17:48:32.174Z"
+      },
+      "steady.page": {
+        "feed": null,
+        "checkedAt": "2026-12-25T22:58:06.331Z"
+      },
+      "blaulichtreport-saarland.de": {
+        "feed": "https://blaulichtreport-saarland.de/feed/",
+        "checkedAt": "2026-12-25T22:58:06.331Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2896,6 +2904,91 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "b86b62370cfd30f81ba30b672110017f858d78d0",
+      "title": "Grão-Duque Guilherme do Luxemburgo falou português na mensagem de Natal",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbW1MQjFLSDV2bkVTanJTTTZKY09oVHRFaUkxMkR3d2RqaC01Q1JvRkpMV01lWXdlb09zbHU0blRfNlJ1MDZ5dHJuakRoWE53ajJfWkxpYXUwSXpyZVZjTzJfWDVDSVdrSGs2VmU2dFNXb1hEcTRrYm9PamdaT193SzZNRW02TnZpQ1J2ODVFNzVnRzZa?oc=5",
+      "source": "BOM DIA - Portugal no Mundo",
+      "sourceCountry": "",
+      "sourceDomain": "bomdia.eu",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-25T22:21:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "5bdecf9f2593a8878cc5a28f9b4a95a7e1ae89ee",
+      "title": "SOLO TRAVEL BEGINS! 🎄💌 alone in luxembourg, christmas markets + an honest update 🫶",
+      "url": "https://www.youtube.com/watch?v=_SkSfBS3zZs",
+      "source": "Savannah Blewden",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:57:42.851Z",
+      "summary": "Hello everyone and welcome to the first travel vlog of my Europe winter trip!! I've got 3 weeks of exciting travel coming up, and ...",
+      "imageUrl": "https://i.ytimg.com/vi/_SkSfBS3zZs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpu1vMwc3h13kIQ7OI5Tf-Ka9bFw",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "88fbd632721c9cf16c2a0191dffddcbcbcd3f116",
+      "title": "8 Best IPTV Subscription Providers In Luxembourg - 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yazh5VmFvTUZuRUxJaHNMaG9xS1JNMkFBSVp1aEFfVmxlRGxUUGRBRXM4UUxKWjFCVk5GVkd5a1VibFY4ZVdPOEtjTGdDRElBZ01EemVkWUllRkF3M2RuQmgzZFpNOTFJNXgtTmJfSFN3dzYxaUU4WnBwVHJTZw?oc=5",
+      "source": "Steady",
+      "sourceCountry": "",
+      "sourceDomain": "steady.page",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:56:23.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "9b3828564ebb33e12279690e076405431e455da2",
+      "title": "Best IPTV Luxembourg Service Providers List",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOdXF3bXB2ZnplNUJJR081REROSC1KUjRuSjQzMGdNV1dzYzJoVE5nTjVnRi04b1BWX3FYTlRqMnV1czZyY1RNNk8xSmVhNDhScWloZV9vbmJoQ08wS0pXWUF0RTdiZDI3V1BTNTl2bUEyMDVqY001MGExZldqUQ?oc=5",
+      "source": "Steady",
+      "sourceCountry": "",
+      "sourceDomain": "steady.page",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:56:23.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "73105d7ca224ba47126c3c5c912c03cc0e50502a",
+      "title": "Weihnachtsdeko vor Haus demoliert: Mehrere Randalierer in Luxemburg",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTXZsYm90bFJ3ZFJ3Z3pkc2ZqUFJGVmhPNTNpYmJpYXZoa1k5UElhUkVnalF4SXNYZmQ3OGt0Z0lfOHdsWmIyUjNlTHJ6ZXdGMUpnYzRqam9PRFdRNEpSQlc2Q1JGS2ZDaFltZzJwaXhpS0lPZlVHcVZuNTdoSmpaWGgyRHNyY1lJbGQzaThMYWt2cXgzWlFKbFpfQ1cwZE9OU1E?oc=5",
+      "source": "lokalo.de",
+      "sourceCountry": "",
+      "sourceDomain": "lokalo.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-25T13:43:59.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
     {
       "id": "42c2a10089f56059228308fc81507537d8e903b2",
       "title": "Lüksemburg Başbakanı Frieden: Finlandiya ile tam dayanışma içindeyiz",
@@ -3061,32 +3154,19 @@
     {
       "id": "a7a8737ffbe315349b0992cc60850f3c7a79a25f",
       "title": "Wohnungsbrand in Luxemburg: 29 Menschen evakuiert – Feuerwehr rettet zwei Personen",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXpJNDl6UG1KSkhjekdNNkhHMlEzNHZNOVNlcmYxRVdpaWNKZ2VsUmhaTjFVZVVRY2VTUTh4bC03bDBpRno5NWs2bnVrQnFWakJpYUt1MHpKdmthS01IVXNBQjRRaTlBZkM5dFgxcnVTenlmRF8xNE51T1MzblBEM2cyb2d0WkZreHdIZVRFYTVBTXZ0azlOV0ZJLWVSdmJSeW4tVWtjVV9KendPVFhleU1LZ2hhT25Mb3BPMkppMFA2QQ?oc=5",
+      "url": "https://blaulichtreport-saarland.de/2026/12/wohnungsbrand-in-luxemburg-29-menschen-evakuiert-feuerwehr-rettet-zwei-personen/",
       "source": "Blaulichtreport-Saarland.de",
       "sourceCountry": "",
       "sourceDomain": "blaulichtreport-saarland.de",
       "type": "article",
       "lang": "de",
       "publishedAt": "2026-12-25T10:13:33.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "Dramatischer Feuerwehreinsatz an Heiligabend im luxemburgischen Düdelingen: In einem Wohngebäude bricht am Nachmittag ein Feuer aus. Die Flammen breiten sich im zweiten Obergeschoss aus. Zahlreiche Bewohner müssen das Haus verlassen, zwei Menschen werden von den Einsatzkräften gerettet. Düdelingen…",
+      "imageUrl": "https://blaulichtreport-saarland.de/wp-content/uploads/2026/12/brs-41c1e201c860ed80a4bf9955c2bf3b06-original2.jpg",
       "topics": [
         "other"
       ],
-      "translations": {
-        "lb": {
-          "title": "Appartementsbrand zu Lëtzebuerg: 29 Leit evakuéiert - Pompjeeën rett 2 Persounen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Apartment fire in Luxembourg: 29 people evacuated - fire brigade saves two people",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Incendie d'un appartement au Luxembourg : 29 personnes évacuées - les pompiers sauvent deux personnes",
-          "summary": ""
-        }
-      }
+      "translations": {}
     },
     {
       "id": "912f7307f5fcb3c8149252f8c5168802244fb007",
@@ -5318,6 +5398,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "b5548953e662b466ac0c6eb836e9d2f02369ff8b",
+      "title": "台南紅龍果首度外銷比利時、盧森堡 黃偉哲拓展歐洲精品通路再創農產外銷新頁",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hVEx2elZCeThfOThtNmFXRW9TWnNUXzMtYmdDQk1ZNWowRWpsUjl5WGh5ak9oblFxbEFXM2l3S21acFhCY3pxWFZQeWJCVXFyTUpnRzk5YkI4ZjNVOVFnT0MycjBIejB3NTdpSHd3?oc=5",
+      "source": "臺南市政府全球資訊網",
+      "sourceCountry": "",
+      "sourceDomain": "tainan.gov.tw",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T04:13:12.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "77ffacc87e9dc4b30804f1884b5e23790d930cdb",
@@ -9933,6 +10030,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "62dd27303ec990cee305fe7f305285a2d58c431e",
+      "title": "룩셈부르크 잡채 시장 2026: 무역 데이터·동향",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nd1oyMFhRSHFEc2Zmanp0MzBBZmF3QlViUWY0MnZULW50OXd2YkpaazlaSTRKc2UwUkRnQjhDVmpidEd2dmROWXYzSlJKX0pUR1hNakdLcHkxanJKTjlrRTVn?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "292a27cdb927dea7cdba08dc692a872d6e7fef4f",
@@ -30636,6 +30750,23 @@
       }
     },
     {
+      "id": "44e3c2fecf4d57100381f887efe65bf2aa7af8be",
+      "title": "Luxembourg ou Suisse : avantages et limites de l'assurance-vie",
+      "url": "https://www.youtube.com/watch?v=Ad30rjx6KqU",
+      "source": "Le Rempart Financier | Alexandre Pollet",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "fr",
+      "publishedAt": "2026-12-14T22:57:42.080Z",
+      "summary": "Investir au Luxembourg : atouts réels, limites bien concrètes. Luxembourg ou Suisse ? Je réagis ici à une vidéo qui compare les ...",
+      "imageUrl": "https://i.ytimg.com/vi/Ad30rjx6KqU/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoSzAP&rs=AOn4CLANxzBNqIrKjwuKs8Pv_jbHMESQBA",
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
       "id": "3f08065d7386673e132b703cc3f609365596f077",
       "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (3RS6) Bond Price and Quote",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnFxbUdPV0Y2c0lvajY5WFZkRHRPNFJSOFVVaS14Z0dfczRCWTFRMFJnSEVtMklNbXZoYmNtX3lHeFFhSjJQak9QZngzZmxxMU1rZWh0MGJLMWhSamhMckRucXl0MkVSMEcxMENjSkpyODluRU9Rd0FHdG1YRThFaFBWa083Y0lLR0lFd0JxRExUbGNDVmpTZEl2YXJjUUtHd3M3ZGdVdFU?oc=5",
@@ -50280,6 +50411,23 @@
       }
     },
     {
+      "id": "02e2c25e936984fdadb8d785b678bc3132ced9fc",
+      "title": "Luxembourg: continue positive developments and further strengthen independent monitoring of care homes for older persons",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUmVsRi01d2VQVjluQ09TNzlILWc2eTB0b0JBS3pEcmxoV2tDb2w0aG9fRG03czV1clNqaXdqTzBjY2dkN0c4WmJvbFM5QlkzR0N5MHVHNnRhT2gyM09XT0ZuZzJjalM2dFZ6c2NLQlIwRDRSck1teVJSRllRbG9JU1d4V2FRUVd2OUdQaGJ6ekZabmloNWJneXpKSXZPZ1FZMVY4MWo3MVVPWmF0c2gzMko4a0cwVFJmM0dLSV92OVczOUdYdUNkbkFwRXpjcXE2WUt2dmw3ZGktbmoydGluZU8xUUFNRzFnc1A1NTc5by1oNFU?oc=5",
+      "source": "coe.int",
+      "sourceCountry": "",
+      "sourceDomain": "coe.int",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-07T21:55:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "3fdaf55bfef5aec243c0567873985c93573a02aa",
       "title": "Luxembourg vs. Lithuania (Mar 26, 2027) Live Score",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVYnA5QVJNc0loTU9na25NanpDZEtmR181Z0F0T1BXbm5CY0RaU0VCeExWREptOGdqd1hHTHpkc2oxdC1WT1M4V1ZOQmJORnVIWFFUS3J1TkJSdGc3MVF2Zm1HY3UzVU5IeU1JNFpWY3NscmV2YjZNUmVZY2FiUQ?oc=5",
@@ -51142,297 +51290,6 @@
         "en": {
           "title": "Condé-sur-Noireau. A second place in Luxembourg for French rider Julien Baran",
           "summary": ""
-        }
-      }
-    },
-    {
-      "id": "926235f50c0c8beabd31aad04408cf17f238d4d0",
-      "title": "BGL Ligue (Luksemburg) – statystyki rzutów rożnych i kartek 2023/24 | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wakxKdHFseUw2c09tSEZQUm92eFNnQjl4b09PLUU1ZmYyaGtjdVBDaVNZSzRuNEF1b2JEVG0tUjNkZFExOS1sc0xUQzVFTUZRczl5MTdFQUxvQQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "pl",
-      "publishedAt": "2026-12-07T16:09:31.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport",
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "BGL Ligue (Lëtzebuerg) – Corner a Kaartestatistiken 2023/24 | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "BGL Ligue (Luxemburg) – Eckball- und Kartenstatistik 2023/24 | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "BGL Ligue (Luxembourg) – corner kicks and cards statistics 2023/24 | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "BGL Ligue (Luxembourg) – statistiques sur les corners et les cartons 2023/24 | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c56e0f031dec911a0448a1d2f6a671844e4c85aa",
-      "title": "Luxembourg Urged to Strengthen Care Home Monitoring",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlZnekNlXzhwakdId1J5TXlSM0pPVVpTRC13VXl3YkdzbmlFUmNab29qQk55UWx5UDBXOTJ0dzlUSHRIa2ZIRlQ2UWZYNWpBclVCNUUyTnpVaUQxcWwxbGYweldtREx0bnB6Y0NYT1VvYktFZERXYlkwa0F5MlhUNHd3?oc=5",
-      "source": "Mirage News",
-      "sourceCountry": "",
-      "sourceDomain": "miragenews.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:01:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg gëtt opgefuerdert d’Iwwerwaachung vum Fleegeheem ze stäerken",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg wird aufgefordert, die Überwachung von Pflegeheimen zu stärken",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Luxembourg est invité à renforcer la surveillance des maisons de retraite",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "209e2e28c4c6c1265cfd2559fec6e75b01f7a8ed",
-      "title": "Luxembourg City Film Festival 2027 : près de 200 films du 4 au 14 mars",
-      "url": "https://www.cinealliance.fr/196689-luxembourg-city-film-festival-2027-dates-17e-edition-luxfilmfest.html",
-      "source": "CineAlliance",
-      "sourceCountry": "",
-      "sourceDomain": "cinealliance.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-07T15:35:00.000Z",
-      "summary": "Le Luxembourg City Film Festival 2027 aura lieu du 4 au 14 mars pour sa 17e édition. Programme Jeune Public, billetterie et Immersive Pavilion.",
-      "imageUrl": "https://www.cinealliance.fr/wp-content/uploads/2026/12/luxfilmfest-2027-save-the-date-zd169.jpg",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Luxembourg City Film Festival 2027: Vum 4. bis de 14. Mäerz bal 200 Filmer",
-          "summary": "De Luxembourg City Film Festival 2027 fënnt vum 4. bis de 14. Mäerz fir seng 17. Editioun statt. Young Audience Programm, Ticketen an Immersive Pavillon."
-        },
-        "de": {
-          "title": "Luxembourg City Film Festival 2027: fast 200 Filme vom 4. bis 14. März",
-          "summary": "Das Luxembourg City Film Festival 2027 findet vom 4. bis 14. März zum 17. Mal statt. Programm für junges Publikum, Ticketverkauf und Immersive Pavilion."
-        },
-        "en": {
-          "title": "Luxembourg City Film Festival 2027: nearly 200 films from March 4 to 14",
-          "summary": "The Luxembourg City Film Festival 2027 will take place from March 4 to 14 for its 17th edition. Young Audience Program, ticketing and Immersive Pavilion."
-        }
-      }
-    },
-    {
-      "id": "34967c8118d6976cbe151e969a1145a416c034ce",
-      "title": "Tokenisierung Von Investmentfonds In Luxemburg: Die CSSF Legt Erstes FAQ Vor",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUZGd0ZMckxIdllpcDE0bm1jZUJCaUhSdmJjVk9WRTBrd1RLa1RLX2hkYmVqbmJrUUhKbEZLb29RUU9YNDZrWHc4T1dKTk1hR3lHaFFrVGNyVFpzWEJxSm1OUjdBVDdYQU1KTEhXSngwUk5yTUN1N3hfdVhVaVBNNmhmUnZsRTBNUWRVYkU3T3NORWFHWi1LRXdnVWZaUENhNmNrNkltMjdRSU5ESE9ZNEgxbHZCUE1CXzBELTBKZHZmZXdRenpBekpUdHYyUGFRLU11M2tjTzE4ZGww?oc=5",
-      "source": "Legal 500",
-      "sourceCountry": "",
-      "sourceDomain": "legal500.com",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-07T15:24:29.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Tokenization vun Investitiounsfongen zu Lëtzebuerg: D'CSSF presentéiert éischt FAQ",
-          "summary": ""
-        },
-        "en": {
-          "title": "Tokenization of Investment Funds in Luxembourg: The CSSF Presents First FAQ",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Tokenisation des fonds d’investissement au Luxembourg : la CSSF présente sa première FAQ",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "be0ec933faf9bc1044c07fa411ccd905a23d27fe",
-      "title": "Die Luxemburger Fondsindustrie _ News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY05tVlVheFh0VzhKZEYzc2NrdEpYNjNRekdwQW1aV3oyUFVaVTR2bGw3WVlZZnVEZW10N0h6blcySHVaVk5OZVRxenE1U19qemhHdGFnOHJBZVVSaE5QTmpRaWJtbERsQWVidlR2bzZRUENfZ2htcFE0WUNMWVJ6VTU5NFV5ODl1WWNWT2FOU2hWNFlKY3d1Q2NHbFlackFWRkZzT0s2RQ?oc=5",
-      "source": "Legal 500",
-      "sourceCountry": "",
-      "sourceDomain": "legal500.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:24:12.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Die Luxemburger Fondsindustrie _ News",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Luxemburger Fondsindustrie _ News",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Die Luxemburger Fondsindustrie _ Actualités",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9546da406bc542c88226b3f7d6e4c94e3730be35",
-      "title": "Coinbase pasa a su filial de Luxemburgo las cuentas en euros: ¿tengo que hacer algo y quién supervisa mi dinero?",
-      "url": "https://www.rankia.com/blog/blockchain-criptomonedas-bitcoin-ethereum/7581566-coinbase-cuentas-euros-luxemburgo",
-      "source": "Rankia",
-      "sourceCountry": "",
-      "sourceDomain": "rankia.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-07T15:20:16.000Z",
-      "summary": "Coinbase trasladará las cuentas en euros de sus clientes europeos de su filial irlandesa a la luxemburguesa, donde ya custodia las criptomonedas. Te explicamos qué cambia, qué no, por qué llega ahora y qué marco legal se aplica.",
-      "imageUrl": "https://d31dn7nfpuwjnm.cloudfront.net/images/valoraciones/0078/7245/vista-de-la-ciudad-de-luxemburgo-desde-las-murallas-con-el-barrio-del-grund-en-82d1984e61ab_grande.jpg?1796656294",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase iwwerweist Eurokonten op seng Lëtzebuerger Duechtergesellschaft: muss ech eppes maachen a wien iwwerwaacht meng Suen?",
-          "summary": "Coinbase iwwerweist d'Eurokonten vun hiren europäesche Clienten vun hirer irescher Duechtergesellschaft op seng Lëtzebuerger Duechtergesellschaft, wou se scho Krypto-Währungen späichert. Mir erkläre wat ännert, wat net, firwat et elo kënnt a wéi ee legale Kader ass..."
-        },
-        "de": {
-          "title": "Coinbase überträgt Euro-Konten an seine Luxemburger Tochtergesellschaft: Muss ich etwas tun und wer überwacht mein Geld?",
-          "summary": "Coinbase wird die Euro-Konten seiner europäischen Kunden von seiner irischen Tochtergesellschaft auf seine luxemburgische Tochtergesellschaft übertragen, wo es bereits Kryptowährungen speichert. Wir erklären, was sich ändert, was nicht, warum es jetzt kommt und welche rechtlichen Rahmenbedingungen es gibt..."
-        },
-        "en": {
-          "title": "Coinbase transfers euro accounts to its Luxembourg subsidiary: do I have to do anything and who supervises my money?",
-          "summary": "Coinbase will transfer the euro accounts of its European clients from its Irish subsidiary to its Luxembourg subsidiary, where it already stores cryptocurrencies. We explain what changes, what doesn't, why it arrives now and what legal framework is..."
-        },
-        "fr": {
-          "title": "Coinbase transfère les comptes en euros vers sa filiale luxembourgeoise : dois-je faire quelque chose et qui supervise mon argent ?",
-          "summary": "Coinbase va transférer les comptes en euros de ses clients européens de sa filiale irlandaise vers sa filiale luxembourgeoise, où elle stocke déjà des cryptomonnaies. Nous expliquons ce qui change, ce qui ne change pas, pourquoi cela arrive maintenant et quel est le cadre juridique..."
-        }
-      }
-    },
-    {
-      "id": "1d51e29d991aa67f11e333fe75ecc97f3d9f6524",
-      "title": "코인베이스, 암호화폐 이어 유로 현금 서비스도 룩셈부르크로…이전 시점·계좌 수는 비공개",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nREJrU3RMMDNuZ3dBMkw4elZ3WFozTGllM0g0V1BDRmVsQlIza2RsM0Q3ckJIZ2dUdDByQWdWNm0wMG82WEwzNllOVmZEVHU0UDlDM2ZB?oc=5",
-      "source": "위키트리",
-      "sourceCountry": "",
-      "sourceDomain": "wikitree.co.kr",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-07T15:05:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase, no cryptocurrency, bitt och Euro boer Service zu Lëtzebuerg ... Den Timing vun Transfert an Zuel vun de Konte sinn vertraulech.",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase bietet nach der Kryptowährung auch Euro-Bargelddienste für Luxemburg an... Der Zeitpunkt der Überweisung und die Anzahl der Konten sind vertraulich.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase, following cryptocurrency, also provides Euro cash service to Luxembourg... The timing of transfer and number of accounts are confidential.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase, à la suite de la crypto-monnaie, fournit également un service d'argent liquide en euros au Luxembourg... Le moment du transfert et le nombre de comptes sont confidentiels.",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c0537359a7c78d9ff8e7ece891c5931cf72d4389",
-      "title": "ルクセンブルクへ無料で移住：外国人を採用する政府の新しいプログラム3選",
-      "url": "https://www.youtube.com/watch?v=YPs24aUm6Hc",
-      "source": "Clara Immigration",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ja",
-      "publishedAt": "2026-12-07T14:54:05.464Z",
-      "summary": "🇱🇺 ルクセンブルクは、あなたの次のヨーロッパでのキャリアの拠点になるかもしれません。 ルクセンブルクはEUの中でも給与水準の高い国の一つで、全国的 ...",
-      "imageUrl": "https://i.ytimg.com/vi/YPs24aUm6Hc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcb1l6_b6gtvnsQ4S78HJw0GYqhg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Plënneren gratis op Lëtzebuerg: 3 nei Regierungsprogrammer fir Auslänner astellen",
-          "summary": "🇱🇺 Lëtzebuerg kéint Är nächst europäesch Karriärbasis sinn. Lëtzebuerg ass ee vun de Länner mat den héchste Gehälter an der EU, an déi national..."
-        },
-        "de": {
-          "title": "Kostenlos nach Luxemburg ziehen: 3 neue staatliche Programme zur Einstellung von Ausländern",
-          "summary": "🇱🇺 Luxemburg könnte Ihr nächster europäischer Karrierestandort sein. Luxemburg ist eines der Länder mit dem höchsten Gehaltsniveau in der EU, und die nationale..."
-        },
-        "en": {
-          "title": "Move to Luxembourg for free: 3 new government programs to hire foreigners",
-          "summary": "🇱🇺 Luxembourg could be your next European career base. Luxembourg is one of the countries with the highest salary levels in the EU, and the national..."
-        },
-        "fr": {
-          "title": "S'installer gratuitement au Luxembourg : 3 nouveaux programmes gouvernementaux pour embaucher des étrangers",
-          "summary": "🇱🇺 Le Luxembourg pourrait être votre prochaine base de carrière européenne. Le Luxembourg est l'un des pays où les salaires sont les plus élevés de l'UE et le pays..."
-        }
-      }
-    },
-    {
-      "id": "64020e77e6c52534fbec814ca703b25885c17ccf",
-      "title": "رئيس وزراء لوكسمبورغ: الشجاعة مطلوبة منّا للدفاع عن الإنسانية",
-      "url": "https://www.youtube.com/watch?v=ZjNd_OK590k",
-      "source": "AlMamlaka TV - قناة المملكة",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ar",
-      "publishedAt": "2026-12-07T14:54:05.222Z",
-      "summary": "رئيس وزراء لوكسمبورغ: الشجاعة مطلوبة منّا للدفاع عن الإنسانية #الأردن #لوكسمبورغ #صون_الإنسانية_في_الحرب #هنا_المملكة ...",
-      "imageUrl": "https://i.ytimg.com/vi/ZjNd_OK590k/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIF8oNjAP&rs=AOn4CLAbP7CEYOQoaA2snkFi5WcqDf1gww",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Premier: Courage gëtt vun eis gefuerdert fir d'Mënschheet ze verteidegen",
-          "summary": "Premier Minister vu Lëtzebuerg: Courage gëtt vun eis gefuerdert fir d'Mënschheet ze verteidegen #Jordan #Lëtzebuerg #Mënschheet_am_Krich erhalen #Hei_ass_d'Kinnekräich..."
-        },
-        "de": {
-          "title": "Premierminister von Luxemburg: Wir brauchen Mut, um die Menschheit zu verteidigen",
-          "summary": "Premierminister von Luxemburg: Wir brauchen Mut, um die Menschheit zu verteidigen #Jordanien #Luxemburg #Erhaltung_der_Menschlichkeit_im_Krieg #Hier_ist_das_Königreich..."
-        },
-        "en": {
-          "title": "Prime Minister of Luxembourg: Courage is required of us to defend humanity",
-          "summary": "Prime Minister of Luxembourg: Courage is required of us to defend humanity #Jordan #Luxembourg #Preserving_humanity_in_war #Here_is_the_kingdom..."
-        },
-        "fr": {
-          "title": "Premier ministre du Luxembourg : Il nous faut du courage pour défendre l’humanité",
-          "summary": "Premier Ministre du Luxembourg : Il nous faut du courage pour défendre l'humanité #Jordanie #Luxembourg #Preserving_humanity_in_war #Here_is_the_kingdom..."
         }
       }
     },
