@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:37:48.282Z",
+  "generatedAt": "2026-12-25T17:49:34.709Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -1260,10 +1260,6 @@
       },
       "dailybizon.com": {
         "feed": "https://cdn.dailybizon.com/rss/gn_rss_allArticle.xml",
-        "checkedAt": "2026-12-09T05:49:08.759Z"
-      },
-      "blaulichtreport-saarland.de": {
-        "feed": "https://blaulichtreport-saarland.de/feed/",
         "checkedAt": "2026-12-09T05:49:08.759Z"
       },
       "liveresult.ru": {
@@ -2889,6 +2885,10 @@
       "sabahnews.net": {
         "feed": null,
         "checkedAt": "2026-12-25T10:37:22.682Z"
+      },
+      "tubantia.nl": {
+        "feed": "https://www.tubantia.nl/home/rss.xml",
+        "checkedAt": "2026-12-25T17:48:32.174Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2896,6 +2896,134 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "42c2a10089f56059228308fc81507537d8e903b2",
+      "title": "Lüksemburg Başbakanı Frieden: Finlandiya ile tam dayanışma içindeyiz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnN3VHN3el9sdW5NUWpYd2IzVWprTjVuX28xMUZiLXNSSFJNa2drTDFSN0ZIMjdrZ0tYMS1jTmlkclAxWC1BX0UwVXA3Ql9mdktESTl6SlU1bE5udVBiTWFTNHhuTS1JRWFkS3dHNkpmZFhyWlE2elBteGpmTXdYa3FsdUNaLW1YczJqa1pPNDRwelB2cjd6ZA?oc=5",
+      "source": "hibya.com",
+      "sourceCountry": "",
+      "sourceDomain": "hibya.com",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2026-12-25T12:19:27.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Premier Frieden: Mir si voller Solidaritéit mat Finnland",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburgs Premierminister Frieden: Wir sind in voller Solidarität mit Finnland",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Prime Minister Frieden: We are in full solidarity with Finland",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Frieden, Premier ministre luxembourgeois : Nous sommes pleinement solidaires de la Finlande",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "5280dd5b6f309248cd8e0f7888d7fad17d7939d8",
+      "title": "Albert (84) en Ria (80) uit Eibergen vieren 60 jaar liefde na een busreis naar Luxemburg: ‘Liefde op het eerste gezicht’",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ2o2Vk1Vc3UxVUI1QVlEQ3cwQllUeERwMGJpWDhPcTRJUkF2Vlh0N3J1eEtxWlRWRHZGa09HMHJsWWQ0RzY5bm1HNDdoakdPbnJGMTl5QllfbGRhNjdJUnI3NDl2Nnc0cGpvaFZtRWQ5MVdkLWhzbmcydmJXbmZJYkUtMUJ4MjRuTmFsYi1kSl9OS3NhUUFjUEhSNlhSbzh6NFZwN3FBNk0tMTNjWWJKQ2lqTndkM0p6UjZVNFB2QS1uVkZCejRpQkNKSHctbWI3S1JscHBWUGhMMVFfZGJwTEhGaU9zUW95TVhLTk5Ucw?oc=5",
+      "source": "Tubantia",
+      "sourceCountry": "",
+      "sourceDomain": "tubantia.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-25T12:01:24.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Den Albert (84) an d'Ria (80) vun Eibergen feieren no enger Busrees op Lëtzebuerg 60 Joer Léift: 'Love at first sight'",
+          "summary": ""
+        },
+        "de": {
+          "title": "Albert (84) und Ria (80) aus Eibergen feiern nach Busfahrt nach Luxemburg 60 Jahre Liebe: „Liebe auf den ersten Blick“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Albert (84) and Ria (80) from Eibergen celebrate 60 years of love after a bus trip to Luxembourg: 'Love at first sight'",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Albert (84 ans) et Ria (80 ans) d'Eibergen célèbrent 60 ans d'amour après un voyage en bus au Luxembourg : « Coup de foudre »",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "dec2a9f68a1747c713672e82e189b603f59ccc16",
+      "title": "Armenia SRL vs Luxembourg SRL on 25 Dec, 13:00 in Simulated Reality League SRL International Friendlies | Football.com Nigeria Live Betting",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPejdjUzk2RDlTZ1dnYkI1T2RjTDFpSWNmRkRUNW9xeWlmdkktRWxiYUJRY2E3bTludnoxYTlXWkFoZGpFUWV1dW1PQ2JVUVFnQzFUOXVkMWVIZHp5d3BTU0FwSmtrQWU3b1pNajJjNHJpTmV3Ty1WUzFHSW4yRF93YW53dU11MmFndm9HRUVNZno5WFZFVTZaWWMxQmFTY05ROFM5NjlaUHo2ckxVaXZxT1hqdHBobkdnS29OdndUVTNzb3dsTHplcTl1Nml4UndaNG5NOVhaQ0pjdC1w?oc=5",
+      "source": "Football.com",
+      "sourceCountry": "",
+      "sourceDomain": "football.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-25T11:53:52.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Armenia SRL vs Luxembourg SRL den 25. Dez, 13:00 an der Simulated Reality League SRL International Frëndschaftsmatcher | Football.com Nigeria Live Wetten",
+          "summary": ""
+        },
+        "de": {
+          "title": "Armenia SRL gegen Luxembourg SRL am 25. Dezember, 13:00 Uhr in der Simulated Reality League SRL International Friendlies | Football.com Nigeria Live-Wetten",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Arménie SRL vs Luxembourg SRL le 25 décembre, 13h00 dans Simulated Reality League SRL Matchs amicaux internationaux | Football.com Nigéria Paris en direct",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "7da565a219d28726c41102eaffe2bd1e328627fc",
+      "title": "Armenia SRL vs Luxembourg Srl on 25 Dec, 13:00 in Simulated Reality League SRL International Friendlies | Football.com Ghana Live Betting",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjJjRXctVjV6UWVrNllmam1KNXVZbmJiOVpwX1BLamN2c1o1R1ZnbkppUVVnU1dNd3k1U3R0cmY3TnpKeGZDZnZPdUhETmY0eGc5MVA3ZmhfbXFQRVhjSzAwcXp6a2pNVWEzaUhsVndYUE9ReTdNekhQVlRJTkxSU2dRMXhUWE5RY2QwRFlVTVpVb2JQTm1NbUhCSTZKMjVsVXdrX21aVG4yVEN6UWx4LS0wei1YQURRZWR4SzVYc1FsekhwSk9zbUs1YTlRSkt4VUFZQVdRM2dnMHhv?oc=5",
+      "source": "Football.com",
+      "sourceCountry": "",
+      "sourceDomain": "football.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-25T11:46:58.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Armenia SRL vs Luxembourg Srl den 25. Dez, 13:00 an der Simulated Reality League SRL International Frëndschaftsmatcher | Football.com Ghana Live Wetten",
+          "summary": ""
+        },
+        "de": {
+          "title": "Armenia SRL gegen Luxembourg Srl am 25. Dezember, 13:00 Uhr in der Simulated Reality League SRL International Friendlies | Football.com Ghana Live-Wetten",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Arménie SRL vs Luxembourg Srl le 25 décembre, 13h00 dans Simulated Reality League SRL Matchs amicaux internationaux | Football.com Ghana Paris en direct",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "59636dffabe2dc27da923982a7232f7a79f05dc7",
       "title": "Filósofo António de Castro Caeiro apresenta “Sobre os sentimentos” no Luxemburgo",
@@ -2911,7 +3039,54 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Philosoph António de Castro Caeiro presentéiert zu Lëtzebuerg \"On feelings\".",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Philosoph António de Castro Caeiro präsentiert „Über Gefühle“ in Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Philosopher António de Castro Caeiro presents “On feelings” in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le philosophe António de Castro Caeiro présente « Sur les sentiments » au Luxembourg",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "a7a8737ffbe315349b0992cc60850f3c7a79a25f",
+      "title": "Wohnungsbrand in Luxemburg: 29 Menschen evakuiert – Feuerwehr rettet zwei Personen",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXpJNDl6UG1KSkhjekdNNkhHMlEzNHZNOVNlcmYxRVdpaWNKZ2VsUmhaTjFVZVVRY2VTUTh4bC03bDBpRno5NWs2bnVrQnFWakJpYUt1MHpKdmthS01IVXNBQjRRaTlBZkM5dFgxcnVTenlmRF8xNE51T1MzblBEM2cyb2d0WkZreHdIZVRFYTVBTXZ0azlOV0ZJLWVSdmJSeW4tVWtjVV9KendPVFhleU1LZ2hhT25Mb3BPMkppMFA2QQ?oc=5",
+      "source": "Blaulichtreport-Saarland.de",
+      "sourceCountry": "",
+      "sourceDomain": "blaulichtreport-saarland.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-25T10:13:33.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Appartementsbrand zu Lëtzebuerg: 29 Leit evakuéiert - Pompjeeën rett 2 Persounen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Apartment fire in Luxembourg: 29 people evacuated - fire brigade saves two people",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Incendie d'un appartement au Luxembourg : 29 personnes évacuées - les pompiers sauvent deux personnes",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "912f7307f5fcb3c8149252f8c5168802244fb007",
@@ -2928,7 +3103,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Boskalis fort op Lëtzebuerg, ass dat e Rucksak?",
+          "summary": "Boskalis ass eng ganz erfollegräich Firma ginn, deelweis wéinst dem gënschtege Geschäftsklima an Holland. Loosst eis ..."
+        },
+        "de": {
+          "title": "Boskalis geht nach Luxemburg, ist das ein Idiot?",
+          "summary": "Boskalis hat sich zu einem sehr erfolgreichen Unternehmen entwickelt, was unter anderem auf das günstige Geschäftsklima in den Niederlanden zurückzuführen ist. Lasst uns..."
+        },
+        "en": {
+          "title": "Boskalis is leaving for Luxembourg, is that a jerk move?",
+          "summary": "Boskalis has become a very successful company, partly due to the favorable business climate in the Netherlands. Let's..."
+        },
+        "fr": {
+          "title": "Boskalis part au Luxembourg, c'est un coup de connard ?",
+          "summary": "Boskalis est devenue une entreprise très prospère, en partie grâce au climat économique favorable aux Pays-Bas. Allons..."
+        }
+      }
     },
     {
       "id": "cee50eff0cc203ad3eb208e90cc88bf667e3463f",
@@ -2945,7 +3137,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Vu Maricá op Lëtzebuerg: wéi null Tariffer op den ëffentlechen Transport schaffen a wien d'Rechnung bezilt",
+          "summary": ""
+        },
+        "de": {
+          "title": "Von Maricá nach Luxemburg: Wie der Nulltarif im öffentlichen Nahverkehr funktioniert und wer die Rechnung bezahlt",
+          "summary": ""
+        },
+        "en": {
+          "title": "From Maricá to Luxembourg: how zero fares on public transport work and who pays the bill",
+          "summary": ""
+        },
+        "fr": {
+          "title": "De Maricá à Luxembourg : comment fonctionne le tarif zéro dans les transports publics et qui paie la facture",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "68be22cb6a421c2ac9b113bc7eb94af0f6e9b4ec",
@@ -2962,7 +3171,24 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg ënnersicht d'Roll vu Vapes mat syntheteschen Cannabinoiden no der Hospitalisatioun vun dräi Studenten",
+          "summary": "Dräi Lëtzebuerger Studente sinn an d'Spidol komm, méiglecherweis wéinst Vapes mat syntheteschen Cannabinoiden. D'Resultater vum Laboratoire sinn nach net bekannt. Esou Vapes sinn och fréier an Holland an der Belsch opgetaucht ..."
+        },
+        "de": {
+          "title": "Luxemburg untersucht die Rolle von E-Zigaretten mit synthetischen Cannabinoiden nach dem Krankenhausaufenthalt von drei Studenten",
+          "summary": "Drei luxemburgische Studenten sind im Krankenhaus gelandet, möglicherweise aufgrund von E-Zigaretten, die synthetische Cannabinoide enthalten. Die Laborergebnisse sind noch nicht bekannt. Solche E-Zigaretten tauchten früher auch in den Niederlanden und Belgien auf …"
+        },
+        "en": {
+          "title": "Luxembourg investigates the role of vapes with synthetic cannabinoids after the hospitalization of three students",
+          "summary": "Three Luxembourgish students have ended up in hospital, possibly due to vapes containing synthetic cannabinoids. The laboratory results are not yet known. Such vapes also appeared earlier in the Netherlands and Belgium…"
+        },
+        "fr": {
+          "title": "Le Luxembourg étudie le rôle des vapes aux cannabinoïdes synthétiques après l'hospitalisation de trois étudiants",
+          "summary": "Trois étudiants luxembourgeois se sont retrouvés à l'hôpital, probablement à cause de vapes contenant des cannabinoïdes de synthèse. Les résultats du laboratoire ne sont pas encore connus. De telles vapes sont également apparues plus tôt aux Pays-Bas et en Belgique…"
+        }
+      },
       "enrichedAt": "2026-12-25T10:37:37.909Z"
     },
     {
@@ -2980,7 +3206,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Von Homer bis Christopher Nolan: Wilhelm von Luxemburg lässt sich für seine Weihnachtsrede von Odysseus inspirieren",
+          "summary": "In seiner zweiten Weihnachtsbotschaft als Staatsoberhaupt verteidigt der Großherzog den Wert der Unterschiede und warnt vor denen, die die Ängste der Bevölkerung ausnutzen"
+        },
+        "lb": {
+          "title": "Vum Homer bis Christopher Nolan: De Wëllem vu Lëtzebuerg inspiréiert sech vum Ulysses fir seng Chrëschtriede",
+          "summary": "A sengem zweete Chrëschtmessage als Staatschef betount de Grand-Duc de Wäert vun den Ënnerscheeder a warnt virun deenen, déi d'Angscht vun der Bevëlkerung ausnotzen."
+        },
+        "en": {
+          "title": "From Homer to Christopher Nolan: William of Luxembourg draws inspiration from Ulysses for his Christmas speech",
+          "summary": "In his second Christmas message as head of state, the Grand Duke vindicates the value of differences and warns against those who exploit the fears of the population"
+        },
+        "fr": {
+          "title": "D'Homère à Christopher Nolan : Guillaume de Luxembourg s'inspire d'Ulysse pour son discours de Noël",
+          "summary": "Dans son deuxième message de Noël en tant que chef de l'Etat, le Grand-Duc revendique la valeur des différences et met en garde contre ceux qui exploitent les peurs de la population."
+        }
+      }
     },
     {
       "id": "973e34763d1ab3f0acf39eff29ef7ddc4899a7b2",
@@ -2997,7 +3240,20 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Fir eis ass et Léift op den éischte Bléck\": Luxushotel op der Saar mécht neie Spa op",
+          "summary": "Am Grenzdräieck vun Däitschland, Frankräich a Lëtzebuerg feiert en neie Luxusresort op der Saar d'Ouverture vum neie Wellnessberäich."
+        },
+        "en": {
+          "title": "“For us it’s love at first sight”: Luxury hotel on the Saar opens new spa",
+          "summary": "In the border triangle of Germany, France and Luxembourg, a new luxury resort on the Saar is celebrating the opening of the new wellness area."
+        },
+        "fr": {
+          "title": "«Pour nous, c'est le coup de foudre»: un hôtel de luxe en Sarre ouvre un nouveau spa",
+          "summary": "Dans le triangle frontalier Allemagne-France-Luxembourg, un nouveau complexe de luxe en Sarre célèbre l'ouverture d'un nouvel espace bien-être."
+        }
+      }
     },
     {
       "id": "83191c056d24de9cddbb2ce9836e307ea5a56754",
@@ -3014,7 +3270,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg ënner Feier: Wéi den Transportkommunismus an der Ukraine op Käschte vun engem aneren ugekënnegt gouf",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg unter Beschuss: Wie in der Ukraine auf Kosten anderer der Transportkommunismus verkündet wurde",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg under fire: how transport communism was announced in Ukraine at someone else's expense",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg sous le feu des critiques : comment le communisme des transports a été annoncé en Ukraine aux dépens de quelqu'un d'autre",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c6e8e90c69a403f7f2bd60401557d39300f91eb8",
@@ -3032,7 +3305,84 @@
         "culture"
       ],
       "enrichedAt": "2026-12-25T10:37:37.909Z",
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Musel. Dëse Restaurateur vu Petite-Rosselle invitéiert Leit an Nout op säin Dësch: \"Mir sinn an enger Zäit vum Deelen\"",
+          "summary": "Eng ausgestreckt Hand, e Geste vu Solidaritéit an en Dësch fir ronn fofzéng Leit zu Petite-Rosselle um Sonnenopgang vun de Feierdeeg. Dat huet de Mike Luxembourger a sengem Rossellois-Etablissement op „..."
+        },
+        "en": {
+          "title": "Moselle. This restaurateur from Petite-Rosselle invites people in need to his table: “We are in a time of sharing”",
+          "summary": "An outstretched hand, a gesture of solidarity and a table set for around fifteen people in Petite-Rosselle at the dawn of the end-of-year holidays. This is what Mike Luxembourger proposed in his Rossellois establishment on “…"
+        },
+        "de": {
+          "title": "Mosel. Dieser Gastronom aus Petite-Rosselle lädt Menschen in Not an seinen Tisch: „Wir leben in einer Zeit des Teilens“",
+          "summary": "Eine ausgestreckte Hand, eine Geste der Solidarität und ein gedeckter Tisch für etwa fünfzehn Personen in Petite-Rosselle zu Beginn der Feiertage zum Jahresende. Dies ist, was Mike Luxembourger in seinem Rossellois-Etablissement am „…“ vorgeschlagen hat."
+        }
+      }
+    },
+    {
+      "id": "9cb12f32549230e49e28995acbc7506a3b22a550",
+      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6IP4) Bond Price and Quote",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWXRpOTY3aktOMG1JMTF5dFhOX2lqQ3lXWEt2eTdKZEd3dDJGcVNYU1RZMnZScHBsSmVzSFJpU3VkN3k0OE5iXzNZY1NnRzM0eDZzcEYxSThQdE1pUFVaSmZCbllEemlWdnE4Y0s4QVE4dGN0aHk4X3pWZW14ZjlpTWx3Q2ZGQ242dExyc2o4QXRhRkFoQlNyMFcweVdxdHNyTFRHQWVUc28?oc=5",
+      "source": "London Stock Exchange",
+      "sourceCountry": "",
+      "sourceDomain": "londonstockexchange.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-25T02:50:20.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {
+        "lb": {
+          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6IP4) Bond Präis an Devis",
+          "summary": ""
+        },
+        "de": {
+          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6IP4) Anleihepreis und Angebot",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6IP4)",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "db4a21313077080b5080c6a20fef8d82c7eb8fce",
+      "title": "صاحبة السمو الملكي الأميرة للا سلمى تحضر في اللوكسمبورغ حفل عشاء أقامته عائلة الدوق الأكبر | Page 39 | MAP",
+      "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxOWnM4dzVOaWJxVUgyWG1NNktKTVVlMkFhNFhuWEFJVzFzeGE0b0VwSW5TbjgyVDRvcTk0YlFUUzBkTXAyak9xR0JnR0czd0F4T1B1a1ZPVlhSNjlzRDgxSlJscE8tSEZVQ3dBNFJUOVFEdlF6b1kyUnBDZVd0RFFOeXRoT1NKT3Q0S1p5R3lRUmltaGJfbDB4WVk5R2Q4Rml0U1Y5ZXlFR3NhR1B5dXF2d1NHdzBCSFM0cEI2alhnWnkxajIzeTc1TXcxQlVLb19peEhwM043bXF5VXZFMEtyeHlfREQyX0FpMWNCbnJPend2Y0dPbXRQdUprMmtqMnZPRG91VWw5TVlxdV9ZVHZwYW5tVnZseHM4RkRIcnFabThFTzdZc2JBc2o4TWFFbUJuUVJtTzNBYjdwZG1ncmhOUndzakszeWR4TjRSRVFSdTR5NDBOMWFTZnB4QmhUX1J0LS1CaTVleGZESkdfcmVCZ2RYZGg3NEhVRlFKRmpJV010di0zeXJZdzhQT0lTS3JhWU1aU0FMMGRoakxqQmhxa1FGb1ZkZ0thaEdOX25yc19UOElOclQzMDk3dEt6RGV4a0gtR2dFLXBZS1J6dURaVEpqb1NMZWFxZk5XRktfVGlFdWltOXBUTWxoU1JYNkViZnd4R01wZ1ozNUkya3VqYlZvWEx4NXp5RTdaT0tCdUNzVXZ4dnV2Sm5RUm9MTjdIMnRYRDJUZndrYW5pbVk5SjRHMzRxckNHZU52X0pfVjhTT3RBbjJTLVV6aGZybUZaTTV3aUlfejhmSW9odWZMTDBraXR5N1kyWC0wV0poTDhmRFNSczdNaTdwMmNkMjhG?oc=5",
+      "source": "| MapNews",
+      "sourceCountry": "",
+      "sourceDomain": "mapnews.ma",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-25T02:20:11.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Hir Royal Highness Prinzessin Lalla Salma ass bei engem Dinner Party vun der Famill vum Groussherzog zu Lëtzebuerg Säit 39 | KAART",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ihre Königliche Hoheit Prinzessin Lalla Salma nimmt an einer Dinnerparty der Familie des Großherzogs in Luxemburg teil Seite 39 | KARTE",
+          "summary": ""
+        },
+        "en": {
+          "title": "Her Royal Highness Princess Lalla Salma attends a dinner party hosted by the Grand Duke's family in Luxembourg Page 39 | MAP",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Son Altesse Royale la Princesse Lalla Salma participe à un dîner offert par la famille du Grand-Duc à Luxembourg. Page 39 | CARTE",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4fa27bb6fc115ac198c3b063e3bfeac6f4299823",
@@ -3049,7 +3399,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Hir Royal Highness Prinzessin Lalla Salma ass bei engem Dinner Party vun der Famill vum Groussherzog zu Lëtzebuerg Säit 12 | KAART",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ihre Königliche Hoheit Prinzessin Lalla Salma nimmt an einer Dinnerparty der Familie des Großherzogs in Luxemburg teil Seite 12 | KARTE",
+          "summary": ""
+        },
+        "en": {
+          "title": "Her Royal Highness Princess Lalla Salma attends a dinner party hosted by the Grand Duke's family in Luxembourg Page 12 | MAP",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Son Altesse Royale la Princesse Lalla Salma participe à un dîner offert par la famille du Grand-Duc à Luxembourg. Page 12 | CARTE",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ed43ad5db6b70098f7a292620fcb6bb879d65b29",
@@ -3066,7 +3433,20 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Doro bréngt Wantermagie zu Lëtzebuerg",
+          "summary": "DORO + MADAME MAYHEM – Rockhal Club, Esch-sur-Alzette, Luxembourg – Mëttwoch, de 16. Dezember 2026 Et gëtt eppes liicht absurds, a liichtschwaache wonnerbar, an der Mëtt vum Dezember op eng Heavy Metal Show zu L…"
+        },
+        "de": {
+          "title": "Doro bringt Winterzauber nach Luxemburg",
+          "summary": "DORO + MADAME MAYHEM – Rockhal Club, Esch-sur-Alzette, Luxemburg – Mittwoch, 16. Dezember 2026 Es hat etwas leicht Absurdes und ein wenig Wunderbares, mitten im Dezember in L… zu einer Heavy-Metal-Show zu gehen…"
+        },
+        "fr": {
+          "title": "Doro apporte la magie hivernale au Luxembourg",
+          "summary": "DORO + MADAME MAYHEM – Rockhal Club, Esch-sur-Alzette, Luxembourg – mercredi 16 décembre 2026 Il y a quelque chose de légèrement absurde, et de légèrement merveilleux, à aller à un concert de heavy metal en plein mois de décembre à L…"
+        }
+      },
       "enrichedAt": "2026-12-24T22:58:18.507Z"
     },
     {
@@ -3084,7 +3464,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Ganz Dierfer an eng Stad stoungen ënner Waasser: wéi e Reservoir an der Ukraine entstanen ass, méi fir Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ganze Dörfer und eine Stadt standen unter Wasser: Wie in der Ukraine ein Stausee entstand, mehr für Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Entire villages and a city were under water: how a reservoir was created in Ukraine, more for Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Des villages entiers et une ville étaient sous les eaux : comment un réservoir a été créé en Ukraine, plus pour le Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "9d5149b56bd71d10187abe0cad946c543a9b44ba",
@@ -3101,7 +3498,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Déi gréng Hand setzt säi Virbereedungsprogramm fir d'WM 2027 mat engem externe Camp a Mazedonien a Lëtzebuerg weider.",
+          "summary": "Dammam - Hammoud Al-Zahrani Déi éischt saudesch Handballequipe fäerdeg säi Virbereedungsprogramm fir un der 30. Weltmeeschterschaft fir Männer deelzehuelen, andeems en externe Camp während der Period vum 26. Dezember 2026 AD bis den 10."
+        },
+        "de": {
+          "title": "Green Hand setzt sein Vorbereitungsprogramm für die Weltmeisterschaft 2027 mit einem externen Camp in Mazedonien und Luxemburg fort.",
+          "summary": "Dammam – Hammoud Al-Zahrani Die erste saudische Handballmannschaft schließt ihr Vorbereitungsprogramm für die Teilnahme an der 30. Weltmeisterschaft der Männer ab, indem sie im Zeitraum vom 26. Dezember 2026 n. Chr. bis 10. Januar 2027 n. Chr. ein externes Camp abhält, das zwei Vorbereitungsstationen in Mazedonien umfasst…"
+        },
+        "en": {
+          "title": "Green Hand continues his preparation program for the 2027 World Cup with an external camp in Macedonia and Luxembourg.",
+          "summary": "Dammam - Hammoud Al-Zahrani The first Saudi handball team is completing its preparatory program to participate in the 30th World Championship for Men, by holding an external camp during the period from December 26, 2026 AD to January 10, 2027 AD, which includes two preparatory stations in Macedonia…"
+        },
+        "fr": {
+          "title": "Green Hand poursuit son programme de préparation à la Coupe du Monde 2027 avec un camp extérieur en Macédoine et au Luxembourg.",
+          "summary": "Dammam - Hammoud Al-Zahrani La première équipe saoudienne de handball achève son programme préparatoire pour participer au 30e Championnat du monde masculin, en organisant un camp externe pendant la période du 26 décembre 2026 au 10 janvier 2027 après JC, qui comprend deux stations préparatoires en Macédoine…"
+        }
+      }
     },
     {
       "id": "1376cda7b746713c4287e616ab86702e3d0393a5",
@@ -3118,7 +3532,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "14 Leeschtungen: Zhengzhou-Lëtzebuerger Seid Strooss Schëlder Neien Accord - Thema Observatioun - Wangbao",
+          "summary": ""
+        },
+        "de": {
+          "title": "14 Erfolge: Zhengzhou-Luxemburg-Seidenstraße unterzeichnet neues Abkommen – Themenbeobachtung – Wangbao",
+          "summary": ""
+        },
+        "en": {
+          "title": "14 Achievements: Zhengzhou-Luxembourg Silk Road Signs New Agreement - Topic Observation - Wangbao",
+          "summary": ""
+        },
+        "fr": {
+          "title": "14 Réalisations : La Route de la Soie Zhengzhou-Luxembourg signe un nouvel accord - Observation thématique - Wangbao",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8d20aaa0d0e1f359823a9acda24dca0ef229ed26",
@@ -3135,7 +3566,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D’Pensiounen zu Lëtzebuerg klammen ab Januar 2027 ëm 2,3 Prozent",
+          "summary": "D’Lëtzebuerger Rentner fänken 2027 mat enger Erhéijung vun de Renten un. D'Regierung huet bestätegt datt d'Pensiounsgeld vum 1. Januar ëm 2,3% eropgeet, eng Moossnam déi Beneficiairen vum allgemenge Regime ofdeckt ..."
+        },
+        "de": {
+          "title": "Ab Januar 2027 werden die Renten in Luxemburg um 2,3 % steigen",
+          "summary": "Luxemburger Rentner beginnen das Jahr 2027 mit einer Rentenerhöhung. Die Regierung bestätigte, dass die Rentenleistungen ab dem 1. Januar um 2,3 % steigen werden, eine Maßnahme, die auch Begünstigte des allgemeinen Systems betrifft."
+        },
+        "en": {
+          "title": "Pensions in Luxembourg will increase by 2.3% from January 2027",
+          "summary": "Luxembourg retirees will start 2027 with an increase in pensions. The Government confirmed that retirement benefits will increase by 2.3% from January 1st, a measure that covers beneficiaries of the general regime…"
+        },
+        "fr": {
+          "title": "Les retraites au Luxembourg augmenteront de 2,3% à partir de janvier 2027",
+          "summary": "Les retraités luxembourgeois débuteront 2027 avec une augmentation des pensions. Le Gouvernement a confirmé que les prestations de retraite augmenteront de 2,3% à partir du 1er janvier, une mesure qui couvre les bénéficiaires du régime général…"
+        }
+      }
     },
     {
       "id": "effbfca2494a5020f81ce16942c3d87769d707f1",
@@ -3152,7 +3600,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Lëtzebuerger Walletz-Start waart op de Gesetzesprojet",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Einführung von Walletz in Luxemburg wartet auf die Genehmigung des Gesetzentwurfs",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le lancement de Walletz au Luxembourg attend l'approbation du projet de loi",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5d19b96cad16dcbc0c10ce9c61dded1d9a7c35a9",
@@ -3169,8 +3630,55 @@
       "topics": [
         "culture"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg plangt seng Walletz App am Joer 2027 unzefänken mat Online Umeldungen",
+          "summary": "Dem Lëtzebuerger neien digitale Identitéits-Portemonnaie gëtt den Awunner e Wee fir sech bei de Regierungsservicer vun hiren Telefonen unzemellen ier se se benotze kënnen […]"
+        },
+        "de": {
+          "title": "Luxemburg plant die Einführung seiner Walletz-App im Jahr 2027, beginnend mit Online-Anmeldungen",
+          "summary": "Mit der neuen digitalen Identitätsbrieftasche Luxemburgs können sich Einwohner von ihrem Telefon aus bei Regierungsdiensten anmelden, bevor sie damit […]"
+        },
+        "fr": {
+          "title": "Le Luxembourg prévoit de lancer son application Walletz en 2027, en commençant par les connexions en ligne",
+          "summary": "Le nouveau portefeuille d’identité numérique du Luxembourg permettra aux résidents de se connecter aux services gouvernementaux depuis leur téléphone avant de pouvoir l’utiliser pour […]"
+        }
+      },
       "enrichedAt": "2026-12-24T22:58:18.507Z"
+    },
+    {
+      "id": "ab79cc818639206cb9a807aa5f1c01926a6ff5e7",
+      "title": "討論牆 | 台南紅龍果首度外銷比利時、盧森堡 拓展歐洲精品通路再創農產外銷新頁",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tZmo3VUhQNHM5TEdmdHhzV2pONXo5Z3pESEh5eWJxLXNjVEVCcXBiNXU3a2NDMEEwZ1d3VEE0aUJFZjl3RVlqQ3lHNzUzME5YeWgwQnFidXAxTHExamFLVWE4Zzk?oc=5",
+      "source": "LINE TODAY",
+      "sourceCountry": "",
+      "sourceDomain": "today.line.me",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T17:42:17.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Diskussioun Mauer | Tainan Red Dragon Fruucht gëtt fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert, d'europäesch Qualitéitskanäl erweidert an eng nei Säit fir landwirtschaftlech Exporter erstallt",
+          "summary": ""
+        },
+        "de": {
+          "title": "Diskussionswand | Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert, wodurch die europäischen Qualitätskanäle erweitert und eine neue Seite für landwirtschaftliche Exporte geschaffen werden",
+          "summary": ""
+        },
+        "en": {
+          "title": "Discussion Wall | Tainan red dragon fruit is exported to Belgium and Luxembourg for the first time, expanding European quality channels and creating a new page for agricultural exports",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Mur de discussion | Le fruit du dragon rouge de Tainan est exporté pour la première fois vers la Belgique et le Luxembourg, élargissant les chaînes de qualité européennes et créant une nouvelle page pour les exportations agricoles",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c692a49ae09034ed146987911f131fc6bf66b4a8",
@@ -3187,7 +3695,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Gréng Hand\" setzt seng Virbereedungen a Mazedonien a Lëtzebuerg weider.. 5 Frëndschaftsmatcher virun der Weltmeeschterschaft an Däitschland",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Grüne Hand“ setzt seine Vorbereitungen in Mazedonien und Luxemburg fort. 5 Freundschaftsspiele vor der Weltmeisterschaft in Deutschland",
+          "summary": ""
+        },
+        "en": {
+          "title": "“Green Hand” continues its preparations in Macedonia and Luxembourg.. 5 friendlies preceding the World Cup in Germany",
+          "summary": ""
+        },
+        "fr": {
+          "title": "« Main Verte » poursuit ses préparatifs en Macédoine et au Luxembourg. 5 matches amicaux avant la Coupe du Monde en Allemagne",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f1af536f61535e81a592e5640efd183db03a8acc",
@@ -3204,7 +3729,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg vergläicht de Ronaldinho mam Pelé a seet, hie misst et just wëllen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg vergleicht Ronaldinho mit Pelé und sagt, er müsse es einfach wollen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg compares Ronaldinho to Pelé and says he just needed to want it",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg compare Ronaldinho à Pelé et dit qu'il avait juste besoin de le vouloir",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "e8aa368b6441d1059b107ac80adfeeb9e6d7b8a6",
+      "title": "討論牆 | 台南紅龍果首度進軍比利時、盧森堡(圖)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZ1d4ZlZ0SG9NYkVDRG9Ia1hoaFN0ZTRqNmdhMzRLaWJwR2d2Q25DSG1uNDZQWW1Uc1N2VDdNWGFXSDlRR1l5U3VZMWdHYXFjUEdyZ1ZEMjJ3NjI0a3lzZndiWDc?oc=5",
+      "source": "LINE TODAY",
+      "sourceCountry": "",
+      "sourceDomain": "today.line.me",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T16:59:46.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Diskussioun Mauer | Tainan Red Dragon Fruit kënnt fir d'éischte Kéier an d'Belsch a Lëtzebuerg (Foto)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Diskussionswand | Tainan Red Dragon Fruit kommt zum ersten Mal nach Belgien und Luxemburg (Foto)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Discussion Wall | Tainan Red Dragon Fruit enters Belgium and Luxembourg for the first time (photo)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Mur de discussion | Tainan Red Dragon Fruit entre pour la première fois en Belgique et au Luxembourg (photo)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "091e4d9bd5d9af4c0128a3879e5d561bba8a920f",
@@ -3221,7 +3797,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Mazedonien a Lëtzebuerg preparéieren sech op d'WM 2027",
+          "summary": "Déi éischt saudesch Handballequipe schléisst hire Virbereedungsprogramm fir un der 30. Weltmeeschterschaft bei de Männer matzemaachen, andeems se an der Period vum 26. Dezember 2026 bis den 10. Januar 2027 en externe Camp ofhalen, deen zwou Virbereedungsstatiounen a Mazedonien a Lëtzebuerg enthält, als Virbereedung op…"
+        },
+        "de": {
+          "title": "Mazedonien und Luxemburg bereiten sich auf die Weltmeisterschaft 2027 vor",
+          "summary": "Die erste saudische Handballmannschaft vervollständigt ihr Vorbereitungsprogramm für die Teilnahme an der 30. Weltmeisterschaft der Männer, indem sie im Zeitraum vom 26. Dezember 2026 bis 10. Januar 2027 ein externes Camp abhält, das zwei Vorbereitungsstationen in Mazedonien und Luxemburg umfasst, zur Vorbereitung auf…"
+        },
+        "en": {
+          "title": "Macedonia and Luxembourg prepare for the 2027 World Cup",
+          "summary": "The first Saudi handball team is completing its preparatory program to participate in the 30th World Championship for Men, by holding an external camp during the period from December 26, 2026 to January 10, 2027, which includes two preparatory stations in Macedonia and Luxembourg, in preparation for…"
+        },
+        "fr": {
+          "title": "La Macédoine et le Luxembourg se préparent pour la Coupe du monde 2027",
+          "summary": "La première équipe saoudienne de handball achève son programme préparatoire pour participer au 30e Championnat du monde masculin, en organisant un camp externe pendant la période du 26 décembre 2026 au 10 janvier 2027, qui comprend deux stations préparatoires en Macédoine et au Luxembourg, en préparation pour…"
+        }
+      }
     },
     {
       "id": "7d3afed005b3152eebd477f567e0e003af6d89ad",
@@ -3238,7 +3831,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Mir fäerten, datt Lëtzebuerg am Virdeel vu politeschen Accorden op d'Säit komm ass\": CGSP an CSC Suergen ëm Provënzagenten",
+          "summary": ""
+        },
+        "en": {
+          "title": "“We fear that Luxembourg will be sidelined for the benefit of political agreements”: CGSP and CSC worried about provincial agents",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Wir befürchten, dass Luxemburg zugunsten politischer Vereinbarungen ins Abseits gedrängt wird“: CGSP und CSC machen sich Sorgen um Provinzagenten",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3cfec5f9c8ae62471b6934494ec893dff1700d7f",
@@ -3255,7 +3861,20 @@
       "topics": [
         "tech"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "i-ESG Ausgewielt fir LHoFT AI Experience Center zu Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "i-ESG für LHoFT AI Experience Center in Luxemburg ausgewählt",
+          "summary": ""
+        },
+        "fr": {
+          "title": "i-ESG sélectionné pour le LHoFT AI Experience Center au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d16fb4b183da71e54a5a74d5a4c62d6221588ee4",
@@ -3272,7 +3891,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "SIOG schéckt d'Saison Gréiss a Virschau seng 2027 Educatioun a Lëtzebuerger Konferenz",
+          "summary": "International Society of Geriatric Oncology (SIOG) gedeelt op LinkedIn: \"Irgendwou dëst Joer gouf eng 82 Joer al Fra mat Kriibs gefrot wat fir hatt wichteg ass ier iergendeen iwwer d'Behandlung diskutéiert huet. Eppes wollt […]"
+        },
+        "de": {
+          "title": "SIOG sendet Weihnachtsgrüße und gibt eine Vorschau auf seine Bildungs- und Luxemburg-Konferenz 2027",
+          "summary": "Die International Society of Geriatric Oncology (SIOG) teilte auf LinkedIn mit: „Irgendwo in diesem Jahr wurde eine 82-jährige Frau mit Krebs gefragt, was ihr wichtig sei, bevor irgendjemand über die Behandlung sprach. Jemand wollte […]"
+        },
+        "fr": {
+          "title": "Le SIOG présente ses vœux de fin d’année et présente en avant-première sa conférence 2027 sur l’éducation et le Luxembourg",
+          "summary": "La Société internationale d'oncologie gériatrique (SIOG) a partagé sur LinkedIn : \"Cette année, on a demandé à une femme de 82 ans atteinte d'un cancer ce qui comptait pour elle avant que quiconque ne parle de traitement. Quelqu'un voulait […]"
+        }
+      }
     },
     {
       "id": "9cbdef39e126abe5cdc7f4825225b19c906649aa",
@@ -3289,7 +3921,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De pakistaneschen Ambassadeur-Designéierten an der Belsch, Lëtzebuerg an der EU Nabeel Munir bezilt Äddi fir den Ishaq Dar",
+          "summary": ""
+        },
+        "de": {
+          "title": "Nabeel Munir, designierter pakistanischer Botschafter in Belgien, Luxemburg und der EU, stattet Ishaq Dar einen Abschiedsbesuch ab",
+          "summary": ""
+        },
+        "fr": {
+          "title": "L'ambassadeur désigné du Pakistan en Belgique, au Luxembourg et dans l'UE, Nabeel Munir, rend une visite d'adieu à Ishaq Dar",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "444bcbdb1f4f24b0064d15582f0f991605ab88e1",
@@ -3306,7 +3951,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Diskussioun Mauer | Tainan Red Dragon Fruit Erweidert an d'Belsch a Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Diskussionswand | Tainan Red Dragon Fruit wird nach Belgien und Luxemburg ausgeweitet",
+          "summary": ""
+        },
+        "en": {
+          "title": "Discussion Wall | Tainan Red Dragon Fruit Expanded to Belgium and Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Mur de discussion | Tainan Red Dragon Fruit étendu à la Belgique et au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4f61fabe5d1cf15754b3263ea5b14cca9c39b0b0",
@@ -3323,7 +3985,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Den Dar krut de Munir, deen als Ambassadeur vun der Belsch a Lëtzebuerg ernannt gouf",
+          "summary": ""
+        },
+        "de": {
+          "title": "Dar empfing Munir, der zum Botschafter Belgiens und Luxemburgs ernannt wurde",
+          "summary": ""
+        },
+        "en": {
+          "title": "Dar received Munir, who was appointed as the Ambassador of Belgium and Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Dar a reçu Munir, nommé ambassadeur de Belgique et du Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ad957cf315d940737ea61db68fb90d124962d638",
@@ -3340,7 +4019,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg vergläicht de Ronaldinho mam Pelé: \"Hien ass net ukomm well hien net wollt\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg vergleicht Ronaldinho mit Pelé: „Er ist nicht gekommen, weil er nicht wollte“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg compares Ronaldinho to Pelé: \"He didn't arrive because he didn't want to\"",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg compare Ronaldinho à Pelé : \"Il n'est pas arrivé parce qu'il ne voulait pas\"",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3ba34a1fd32304ff16a3aed114d45936e2e0d98b",
@@ -3357,7 +4053,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Vu Kokomo op Lëtzebuerg: De fréiere Hoop-Standout Hampton huet e puer Joer an Europa gespillt",
+          "summary": ""
+        },
+        "de": {
+          "title": "Von Kokomo nach Luxemburg: Der ehemalige Basketball-Star Hampton hat mehrere Jahre in Europa gespielt",
+          "summary": ""
+        },
+        "fr": {
+          "title": "De Kokomo au Luxembourg : Hampton, ancien joueur vedette du cerceau, a joué plusieurs années en Europe",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "e79f84509016c42bf1717dad7fa37c4aafae8a80",
@@ -3374,7 +4083,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Chagall an Amerika Ausstellung am Lëtzebuerger Musée",
+          "summary": ""
+        },
+        "en": {
+          "title": "Chagall and America exhibition at the Luxembourg Museum",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ausstellung „Chagall und Amerika“ im Luxemburger Museum",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7e6a6579125440cdf6625db23d0f5cabc2e8188e",
@@ -3391,7 +4113,54 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Aggressiv Chauffer: Police-Operatioun: Verfollegt vu Lëtzebuerg an Däitschland",
+          "summary": "Fir d'éischt gëtt et e Problem bei de Luuchten, duerno verhält sech e Chauffeur aggressiv vis-à-vis vun engem Taxichauffer an da fuert just weider. Dëst huet eng Policeaktioun ausgeléist, déi zu enger Verfollegung op der A1 gefouert huet."
+        },
+        "en": {
+          "title": "Aggressive driver: Police operation: chase from Luxembourg to Germany",
+          "summary": "First there is a problem at the traffic lights, then a driver behaves aggressively towards a taxi driver and then just keeps driving. This triggered a police operation that resulted in a chase on the A1."
+        },
+        "fr": {
+          "title": "Conducteur agressif : Opération policière : course-poursuite du Luxembourg vers l'Allemagne",
+          "summary": "Il y a d’abord un problème aux feux tricolores, puis un chauffeur se comporte de manière agressive envers un chauffeur de taxi et continue ensuite de rouler. Cela a déclenché une opération de police qui s'est soldée par une course-poursuite sur l'A1."
+        }
+      }
+    },
+    {
+      "id": "ea6e3c1b4f39a64fa0c9e17a7aef1104d9606133",
+      "title": "臺南紅龍果首度外銷比利時、盧森堡",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONERRLV9UTjhDaEZ2Mm9NcGZLVXFTNk15aThPRXZTWDVVX2JZZjVNNzk1MGRuQnV4c2dGeU1XV3NvZ05EUnNORFZjQ1o2LVZhMWRSTDl1OGprRjlqWGRWdzdMTmpQbmhCelNsTlhjZTFsMkpTLVI1b1FkajR1aHN3ZjZFalhzVGFzMXVOU253WFFCLU9DY2EyaXlxckFGNU5hTDVUUlhCcERiTHpTSWlNOG1jeFVzWDY0RElRZ3hCWEwyeVRSczV2aU9EYV9LY25RUFJUdGZZWE42T2swSW9HU0k4RDRrSFNIT3lYRElIQXZPT05ndDVPRUlQMzBMVFZvRzkxMGFPUmM?oc=5",
+      "source": "Yahoo新聞",
+      "sourceCountry": "",
+      "sourceDomain": "tw.news.yahoo.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T12:58:20.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit exported to Belgium and Luxembourg for the first time",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan exporté pour la première fois vers la Belgique et le Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "97d60be68f75523c51458c390d79c5dcb4d925be",
@@ -3408,7 +4177,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Eine Kerze in Luxemburg und eine weitere in China zu kaufen",
+          "summary": "Die nordamerikanische Initiative wird am Ende des Monats nicht ablehnen und darauf warten, dass die Justizverwaltung alles beschleunigt"
+        },
+        "lb": {
+          "title": "Eng Käerz zu Lëtzebuerg an eng aner a China fir ze kafen",
+          "summary": "D'Nordamerikanesch Initiativ wäert um Enn vum Mount net erofgoen, waart op de Justizverwalter fir alles ze beschleunegen"
+        },
+        "en": {
+          "title": "A candle in Luxembourg and another in China to buy",
+          "summary": "The North American initiative will not decline at the end of the month, waiting for the judicial administrator to speed up everything"
+        },
+        "fr": {
+          "title": "Une bougie au Luxembourg et une autre en Chine à acheter",
+          "summary": "L'initiative nord-américaine ne reculera pas à la fin du mois, en attendant que l'administrateur judiciaire accélère tout"
+        }
+      }
     },
     {
       "id": "4d7f395c8982e880bdbbd887cc9ad129b79cb0fa",
@@ -3425,7 +4211,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg vergläicht dem Atlético säin Idol mam Pelé: \"Hien ass net ukomm well hien net wollt\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg vergleicht Atléticos Idol mit Pelé: „Er ist nicht gekommen, weil er nicht wollte“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg compares Atlético's idol to Pelé: 'He didn't arrive because he didn't want to'",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg compare l'idole de l'Atlético à Pelé : \"Il n'est pas arrivé parce qu'il ne voulait pas\"",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d841c0d53ff84ebb9b62a7d2d092ef4cf3f809cd",
@@ -3442,7 +4245,24 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Firwat schmiert de Westen ëmmer erëm Tibet? En Artikel vun engem Lëtzebuerger Tibetolog erzielt d'Motiver a Routine hannert de Kulissen | D'Wourecht",
+          "summary": "Den Ettinger, e bekannte Lëtzebuerger Wëssenschaftler an Tibetolog, huet viru kuerzem e Kommentarartikel \"Vun \"Zerstéierung\" bis \"Assimilatioun\", d'Evolutioun vum westlechen Discours iwwer d'ethnesch Politik vu China, publizéiert, deen déi falsch Propaganda-Methoden, déi vun der westlecher ëffentlecher Meenung benotzt goufen, systematesch analyséiert hunn, fir déi ethnesch Politik vu China ze diskreditéieren."
+        },
+        "de": {
+          "title": "Warum verunglimpft der Westen Tibet immer wieder? Ein Artikel eines luxemburgischen Tibetologen enthüllt die Motive und Routinen hinter den Kulissen | Die Wahrheit",
+          "summary": "Ettinger, ein bekannter luxemburgischer Gelehrter und Tibetologe, veröffentlichte kürzlich einen Kommentarartikel „Von „Zerstörung“ zu „Assimilation“, die Entwicklung des westlichen Diskurses über Chinas ethnische Politik“, in dem er systematisch die falschen Propagandamethoden analysierte, mit denen die westliche öffentliche Meinung Chinas ethnische Politik diskreditierte."
+        },
+        "en": {
+          "title": "Why does the West repeatedly smear Tibet? An article by a Luxembourg Tibetologist reveals the motives and routines behind the scenes | The truth",
+          "summary": "Ettinger, a well-known Luxembourg scholar and Tibetologist, recently published a commentary article \"From \"Destruction\" to \"Assimilation\", the Evolution of Western Discourse on China's Ethnic Policies\", which systematically analyzed the false propaganda methods used by Western public opinion to discredit China's ethnic policies."
+        },
+        "fr": {
+          "title": "Pourquoi l’Occident calomnie-t-il le Tibet à plusieurs reprises ? Un article d'un tibétologue luxembourgeois révèle les motivations et les routines en coulisses | La vérité",
+          "summary": "Ettinger, un érudit luxembourgeois et tibétologue bien connu, a récemment publié un article de commentaire « De la « destruction » à « l'assimilation », l'évolution du discours occidental sur les politiques ethniques de la Chine », qui analysait systématiquement les fausses méthodes de propagande utilisées par l'opinion publique occidentale pour discréditer les politiques ethniques de la Chine."
+        }
+      },
       "enrichedAt": "2026-12-24T17:47:05.557Z"
     },
     {
@@ -3460,7 +4280,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan roude Draach Uebst erweidert Belsch a Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wurde nach Belgien und Luxemburg ausgeweitet",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit expanded to Belgium and Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan étendu à la Belgique et au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d4cb66a8eb4432a290c8d73d6453d6840da6204e",
@@ -3477,7 +4314,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "An d'Galerie Maria Teresa + Henri von Luxemburg: Idyllesch Feierdeeg Gréiss vum Berg Schlass",
+          "summary": ""
+        },
+        "en": {
+          "title": "To the Maria Teresa + Henri von Luxemburg gallery: Idyllic holiday greetings from Berg Castle",
+          "summary": ""
+        },
+        "fr": {
+          "title": "À la galerie Maria Teresa + Henri von Luxemburg : Salutations de vacances idylliques du château de Berg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "47b7e015edee27814e2e4a5fde57ee73e3773aff",
@@ -3494,7 +4344,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Verfollegt vu Lëtzebuerg an Däitschland - Auto flücht virun der Police",
+          "summary": ""
+        },
+        "en": {
+          "title": "Chase from Luxembourg to Germany – car flees from police",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Poursuite du Luxembourg vers l’Allemagne – une voiture fuit la police",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "a8782783ccd674a6bf6a76ea3b67d57257ee483f",
@@ -3511,7 +4374,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Maria Teresa + Henri vu Lëtzebuerg: Idyllesch Feierdeeggréiss vum Berg Schlass",
+          "summary": ""
+        },
+        "en": {
+          "title": "Maria Teresa + Henri of Luxembourg: Idyllic holiday greetings from Berg Castle",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Maria Teresa + Henri de Luxembourg : Salutations idylliques du Château de Berg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "07cffdbc56e2f67a99b32b7a6edba2ef5dd302f8",
@@ -3528,7 +4404,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ist Luxemburg wirklich 2,4× reicher als Deutschland? #Shorts",
+          "summary": "Luxemburg: 131.000 € pro Person gegenüber 54.000 € in Deutschland. Aber Grenzgänger erbringen Leistung, ohne als ... zu gelten."
+        },
+        "lb": {
+          "title": "Ass Lëtzebuerg wierklech 2,4× méi räich wéi Däitschland? #Shorts",
+          "summary": "Lëtzebuerg: 131000€ pro Persoun géint 54000€ an Däitschland. Awer grenziwwerschreidend Pendler produzéieren Output ouni als ..."
+        },
+        "en": {
+          "title": "Is Luxembourg really 2.4× richer than Germany? #Shorts",
+          "summary": "Luxembourg: €131000 per person against €54000 in Germany. But cross-border commuters produce output without counting as ..."
+        },
+        "fr": {
+          "title": "Le Luxembourg est-il vraiment 2,4 fois plus riche que l’Allemagne ? #Shorts",
+          "summary": "Luxembourg : 131 000 € par personne contre 54 000 € en Allemagne. Mais les frontaliers produisent une production sans compter pour..."
+        }
+      }
     },
     {
       "id": "013f65f00ff98e930201bba830a648eecb465d33",
@@ -3546,7 +4439,24 @@
         "politics",
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Der Anruf von Ronald Reagan, der sein Leben veränderte #Shorts",
+          "summary": "Während seines Urlaubs in Venedig nahm John Dolibois einen Anruf von Präsident Ronald Reagan entgegen. Es machte ihn zum US-Botschafter in Luxemburg in ..."
+        },
+        "lb": {
+          "title": "Den Telefonsgespréich vum Ronald Reagan dat säi Liewen geännert huet #Shorts",
+          "summary": "An der Vakanz zu Venedeg huet den John Dolibois en Uruff vum President Ronald Reagan geholl. Et huet hien den US-Ambassadeur zu Lëtzebuerg am ..."
+        },
+        "en": {
+          "title": "The phone call from Ronald Reagan that changed his life #Shorts",
+          "summary": "On holiday in Venice, John Dolibois took a call from President Ronald Reagan. It made him US Ambassador to Luxembourg in ..."
+        },
+        "fr": {
+          "title": "L'appel téléphonique de Ronald Reagan qui a changé sa vie #Shorts",
+          "summary": "En vacances à Venise, John Dolibois a répondu à un appel du président Ronald Reagan. Cela l'a nommé ambassadeur des États-Unis au Luxembourg en ..."
+        }
+      }
     },
     {
       "id": "17e5c0985559ada4e6dc565667a4f80813be7bd5",
@@ -3564,7 +4474,24 @@
         "finance",
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wéi Lëtzebuerg 1988 gewonnen huet",
+          "summary": "1988 ass Lëtzebuerg fir d'éischt geplënnert. Et war dat éischt Land, dat Europa seng nei Fondsregelen (UCITS) a Gesetz gesat huet, an dee Virsprong ..."
+        },
+        "de": {
+          "title": "Wie Luxemburg 1988 gewann",
+          "summary": "Im Jahr 1988 zog Luxemburg als Erster um. Es war das erste Land, das die neuen europäischen Fondsregeln (UCITS) in Kraft setzte, und dieser Vorsprung ..."
+        },
+        "en": {
+          "title": "How Luxembourg Won in 1988",
+          "summary": "In 1988, Luxembourg moved first. It was the first country to put Europe's new fund rules (UCITS) into law, and that head start ..."
+        },
+        "fr": {
+          "title": "Comment le Luxembourg a gagné en 1988",
+          "summary": "En 1988, le Luxembourg a été le premier à agir. Il a été le premier pays à promulguer les nouvelles règles européennes sur les fonds (OPCVM), et cette longueur d'avance..."
+        }
+      }
     },
     {
       "id": "8fc58479ccdde8a1e6c968cdbaedb8740a787fa5",
@@ -3581,7 +4508,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Fruucht geet fir d'éischte Kéier an d'Belsch a Lëtzebuerg an ass elo an de Butteker an Hoteler verfügbar",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan kommt erstmals nach Belgien und Luxemburg und ist jetzt in Kaufhäusern und Hotels erhältlich",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit enters Belgium and Luxembourg for the first time and is now available in department stores and hotels",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan arrive pour la première fois en Belgique et au Luxembourg et est désormais disponible dans les grands magasins et les hôtels",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "2bb72c0f662201ebbd50ea08ba867f129c1d7de1",
@@ -3598,7 +4542,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "🇱🇺 Regele fir de Lëtzebuerger Song Contest 2027 opgedeckt",
+          "summary": ""
+        },
+        "de": {
+          "title": "🇱🇺 Regeln für den Luxembourg Song Contest 2027 bekannt gegeben",
+          "summary": ""
+        },
+        "fr": {
+          "title": "🇱🇺 Le règlement du Luxembourg Song Contest 2027 dévoilé",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "0dc16db67815c7062176b07a1b6edc726dcc1c98",
@@ -3615,7 +4572,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Den Iroko Atlas mécht d'Dieren zu Lëtzebuerg op",
+          "summary": ""
+        },
+        "en": {
+          "title": "Iroko Atlas opens the doors to Luxembourg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Iroko Atlas öffnet die Türen nach Luxemburg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "0d62ef65a7971e544d4a99b14658e1c50f88c55b",
@@ -3632,7 +4602,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg at Christmas: Magical Walking Tour in Esch-sur-Alzette (4K UHD)",
+          "summary": "Erlieft d'Magie vu Chrëschtdag zu Esch-Uelzecht, der zweetgréisster Stad Lëtzebuerg! Huelt e festen, immersive 4K Owend ..."
+        },
+        "de": {
+          "title": "Luxemburg zu Weihnachten: Magischer Rundgang in Esch-sur-Alzette (4K UHD)",
+          "summary": "Erleben Sie den Weihnachtszauber in Esch-sur-Alzette, der zweitgrößten Stadt Luxemburgs! Erleben Sie einen festlichen, fesselnden 4K-Abend ..."
+        },
+        "en": {
+          "title": "Luxembourg at Christmas: Magical Walking Tour in Esch-sur-Alzette (4K UHD)",
+          "summary": "Experience the magic of Christmas in Esch-sur-Alzette, Luxembourg's second-largest city! Take a festive, immersive 4K evening..."
+        },
+        "fr": {
+          "title": "Le Luxembourg à Noël : visite à pied magique à Esch-sur-Alzette (4K UHD)",
+          "summary": "Vivez la magie de Noël à Esch-sur-Alzette, la deuxième plus grande ville du Luxembourg ! Offrez-vous une soirée 4K festive et immersive..."
+        }
+      }
     },
     {
       "id": "2d8907b8c9c44757e69e071d188618ce9780d55b",
@@ -3649,7 +4636,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan rout Draach Fruucht mécht seng Jongfraen Rees an Europa, geet an d'Belsch a Lëtzebuerg an erweidert gläichzäiteg op de franséische Maart",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan macht ihre Jungfernfahrt nach Europa, gelangt nach Belgien und Luxemburg und expandiert gleichzeitig auf den französischen Markt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit makes its maiden voyage to Europe, enters Belgium and Luxembourg, and simultaneously expands into the French market",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan effectue son premier voyage en Europe, entre en Belgique et au Luxembourg et se développe simultanément sur le marché français",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c4e9b627c98b1d8ef20b9893bbe5fc59ec459742",
@@ -3666,7 +4670,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Dragon Fruit Debut an der Belsch a Lëtzebuerg, verkaaft op NT $ 710 jee; Huang Wei-che dréckt Exporter um leschte Dag am Büro",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Tainan-Drachenfrucht kommt erstmals in Belgien und Luxemburg zum Preis von 710 NT$ pro Stück auf den Markt; Huang Wei-che treibt am letzten Tag seiner Amtszeit die Exporte voran",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Tainan Dragon Fruit fait ses débuts en Belgique et au Luxembourg, vendu à 710 NT$ chacun ; Huang Wei-che encourage les exportations lors de son dernier jour de mandat",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "01e1876a1a8ebc1fa569dff660d67430e468576c",
@@ -3683,7 +4700,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst gëtt et fir d'éischte Kéier an der Belsch a Lëtzebuerg. Eng Uebst verkeeft fir 710 Yuan. Den Huang Weizhe beméit sech nach ëmmer um Export um leschten Dag vu senger Mandat.",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht von Tainan ist erstmals in Belgien und Luxemburg erhältlich. Eine Frucht kostet 710 Yuan. Huang Weizhe strebt auch am letzten Tag seiner Amtszeit immer noch nach dem Export.",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit is available in Belgium and Luxembourg for the first time. One fruit sells for 710 yuan. Huang Weizhe still strives for export on the last day of his term.",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan est disponible pour la première fois en Belgique et au Luxembourg. Un fruit se vend 710 yuans. Huang Weizhe s'efforce toujours d'exporter le dernier jour de son mandat.",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "34bf7d66edc1d064756075ad4e330550f9129f33",
@@ -3700,7 +4734,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "In Tainan produzierte Drachenfrüchte werden zum ersten Mal in Belgien für jeweils 710 NT$ verkauft und der luxemburgische Bürgermeister Huang Weizhe arbeitet an seinem letzten Tag im Amt weiterhin hart daran, die Exporte zu steigern",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Dragon Uebst produzéiert zu Tainan gëtt fir NT $ 710 all fir d'éischte Kéier an der Belsch verkaaft an de Lëtzebuerger Buergermeeschter Huang Weizhe schafft weider haart fir den Export op sengem leschten Dag am Amt auszebauen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Dragon fruit produced in Tainan is sold for NT$710 each for the first time in Belgium and Luxembourg Mayor Huang Weizhe continues to work hard to expand exports on his final day in office",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon produit à Tainan est vendu pour la première fois en Belgique à 710 NT$ pièce et le maire du Luxembourg, Huang Weizhe, continue de travailler dur pour développer ses exportations lors de son dernier jour de mandat.",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "9f061fb252fc07e84242039ca146c300b66c77ca",
@@ -3717,7 +4768,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst gëtt fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert, déi europäesch héichqualitativ Channels op eng nei Säit erweidert",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert und erweitert damit die europäischen Qualitätskanäle auf eine neue Seite",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit is exported to Belgium and Luxembourg for the first time, expanding European high-quality channels to a new page",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan est exporté pour la première fois vers la Belgique et le Luxembourg, élargissant ainsi les filières européennes de haute qualité vers une nouvelle page",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "54f342e554c94b9c186a701824cc3164a496996c",
@@ -3734,7 +4802,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst trefft d'Belsch a Lëtzebuerg fir d'éischte Kéier! Eng Pille verkeeft fir bis zu 25 Euro zu Paräis, Huang Weizhe annoncéiert gutt Neiegkeet ier hien de Büro verléisst",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan ist zum ersten Mal in Belgien und Luxemburg erhältlich! Eine Pille wird in Paris für bis zu 25 Euro verkauft, Huang Weizhe verkündet vor seinem Ausscheiden aus dem Amt gute Nachrichten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit hits Belgium and Luxembourg for the first time! One pill sells for up to 25 euros in Paris, Huang Weizhe announces good news before leaving office",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan arrive pour la première fois en Belgique et au Luxembourg ! Une pilule se vend jusqu'à 25 euros à Paris, Huang Weizhe annonce une bonne nouvelle avant de quitter ses fonctions",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5c3d5d380ffffe29d89463346bceee0290f8757d",
@@ -3751,7 +4836,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg adoptéiert Budget 2027: Schlëssel Steierännerungen fir Geschäfter, Investisseuren a Patronen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg verabschiedet den Haushalt 2027: Wichtige Steueränderungen für Unternehmen, Investoren und Arbeitgeber",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg adopte le budget 2027 : principales modifications fiscales pour les entreprises, les investisseurs et les employeurs",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "200c5ba8a139f1f3e03f7aebc682ea927bc47c4f",
@@ -3768,7 +4866,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Dës Plattform huet nei bäigefüügt 2 Niveauen vum \"UBS (Luxembourg) Global Income Equity Fund (USD)\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "Diese Plattform hat neu zwei Ebenen von „UBS (Luxembourg) Global Income Equity Fund (USD)“ hinzugefügt.",
+          "summary": ""
+        },
+        "en": {
+          "title": "This platform has newly added 2 levels of \"UBS (Luxembourg) Global Income Equity Fund (USD)\"",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Cette plateforme a récemment ajouté 2 niveaux de « UBS (Luxembourg) Global Income Equity Fund (USD) »",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "df0f441c35e3ccff90a854099bd27839a48f52d5",
@@ -3785,7 +4900,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Stade Dudelange, Luxembourg: Matchs - Terykon - Football and Sport of Ukraine",
+          "summary": ""
+        },
+        "de": {
+          "title": "Stade Dudelange, Luxemburg: Spiele - Terykon - Fußball und Sport der Ukraine",
+          "summary": ""
+        },
+        "en": {
+          "title": "Stade Dudelange, Luxembourg: Matches - Terykon - Football and Sport of Ukraine",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Stade Dudelange, Luxembourg : Matches - Terykon - Football et Sport en Ukraine",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d7c4ff99cb6571dccd51f38e7783d1c690c9f3d3",
@@ -3802,7 +4934,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Stellantis, Bolt, and Pony.ai lancéiere selwer fueren Mobilitéit Pilotprojet zu Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Stellantis, Bolt und Pony.ai starten Pilotprojekt für selbstfahrende Mobilität in Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Stellantis, Bolt, and Pony.ai launch self-driving mobility pilot project in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Stellantis, Bolt et Pony.ai lancent un projet pilote de mobilité autonome au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7ec0e48362ac17b0b6421eca0f6f173cb88a9b03",
@@ -3819,7 +4968,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan rout Draach Uebst gëtt fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert, fir all iwwer 10 Euro ze verkafen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert und für mehr als 10 Euro pro Stück verkauft",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit is exported to Belgium and Luxembourg for the first time, selling for more than 10 euros each",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan est exporté pour la première fois vers la Belgique et le Luxembourg, vendu à plus de 10 euros pièce",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "963196f3af565220ab52d4d8f3fd79d90374bcf5",
@@ -3836,7 +5002,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Der Radiosender RTL enthüllt das luxemburgische Wahlsystem…",
+          "summary": ""
+        },
+        "lb": {
+          "title": "RTL Radiosender weist de Lëtzebuerger Wahlsystem...",
+          "summary": ""
+        },
+        "en": {
+          "title": "The RTL radio station reveals the Luxembourg voting system…",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La radio RTL dévoile le système de vote luxembourgeois…",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "836cd49ceaee9d0f2b5f5e8cd7787ebaaa848991",
@@ -3853,7 +5036,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Fruucht kënnt fir d'éischte Kéier an d'Belsch a Lëtzebuerg (Foto)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Rote Drachenfrucht aus Tainan kommt zum ersten Mal nach Belgien und Luxemburg (Foto)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit enters Belgium and Luxembourg for the first time (photo)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan entre pour la première fois en Belgique et au Luxembourg (photo)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "da03f46f027dff1d549c7067a36348d8677c18c5",
@@ -3870,7 +5070,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst kënnt fir d'éischte Kéier an de Regaler vun de Geschäfter an der Belsch a Lëtzebuerg | Plaz",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan kommt zum ersten Mal in die Regale der Kaufhäuser in Belgien und Luxemburg | Platz",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit enters department store shelves in Belgium and Luxembourg for the first time | Place",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan arrive pour la première fois dans les rayons des grands magasins en Belgique et au Luxembourg | Lieu",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "1fbfb8504e1a1510d601b554ff68bdc1c432c082",
@@ -3887,7 +5104,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Fruucht gëtt fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert, d'europäesch Qualitéitskanäl erweidert an eng nei Säit fir landwirtschaftlech Exporter erstallt - Lokal",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert, wodurch die europäischen Qualitätskanäle erweitert und eine neue Seite für landwirtschaftliche Exporte geschaffen wird – lokal",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit is exported to Belgium and Luxembourg for the first time, expanding European quality channels and creating a new page for agricultural exports - Local",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan est exporté pour la première fois vers la Belgique et le Luxembourg, élargissant les filières de qualité européennes et créant une nouvelle page pour les exportations agricoles - Local",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "72763e0377b2c917b842edc110a5dfff5fddd743",
@@ -3904,7 +5138,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Concours: Gewannt e Wellness-Openthalt am Mondorf Domaine Thermal zu Lëtzebuerg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Competition: win a wellness stay at Mondorf Domaine Thermal, in Luxembourg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Gewinnspiel: Gewinnen Sie einen Wellnessaufenthalt im Mondorf Domaine Thermal in Luxemburg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f409db14a9f218698a8bf4330a0a41c5b1b011b7",
@@ -3921,7 +5168,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst gëtt fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert. Den Huang Weizhe hofft den europäesche Qualitéitskanal weider auszebauen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert. Huang Weizhe hofft, den europäischen Qualitätskanal weiter ausbauen zu können",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit is exported to Belgium and Luxembourg for the first time. Huang Weizhe hopes to continue to expand the European quality channel",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan est exporté pour la première fois vers la Belgique et le Luxembourg. Huang Weizhe espère continuer à élargir la chaîne européenne de qualité",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "114adf9b8542aebf8d25820b0af0618a98592fa6",
@@ -3938,7 +5202,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Blue Card 2026: 3 Schecken, 65.652 € Gehalt",
+          "summary": "Luxembourg Blue Card 2026: 3 Chèques, 65652 € Pai Eng héichqualifizéiert Aarbecht zu Lëtzebuerg ugebueden? Run dës 3 Kontrollen ier ..."
+        },
+        "de": {
+          "title": "Luxembourg Blue Card 2026: 3 Schecks, 65.652 € Gehalt",
+          "summary": "Luxembourg Blue Card 2026: 3 Schecks, 65.652 € Gehalt Ihnen wurde ein hochqualifizierter Job in Luxemburg angeboten? Führen Sie diese 3 Prüfungen durch, bevor ..."
+        },
+        "fr": {
+          "title": "Carte Bleue Luxembourgeoise 2026 : 3 chèques, salaire de 65 652 €",
+          "summary": "Carte Bleue Luxembourgeoise 2026 : 3 chèques, 65652 € Salaire Un emploi hautement qualifié vous a été proposé au Luxembourg ? Exécutez ces 3 vérifications avant..."
+        }
+      }
     },
     {
       "id": "c16a4881e9ed2df75db7ed33f58e3a9f918baa8a",
@@ -3955,7 +5232,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan Red Dragon Uebst gëtt fir d'éischte Kéier an d'Belsch a Lëtzebuerg exportéiert. Huang Weizhe hofft weider europäesch Qualitéitskanäl auszebauen an eng nei Säit fir landwirtschaftlech Exporter ze kreéieren.",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht aus Tainan wird zum ersten Mal nach Belgien und Luxemburg exportiert. Huang Weizhe hofft, die europäischen Qualitätskanäle weiter auszubauen und eine neue Seite für Agrarexporte zu schaffen.",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit is exported to Belgium and Luxembourg for the first time. Huang Weizhe hopes to continue to expand European quality channels and create a new page for agricultural exports.",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan est exporté pour la première fois vers la Belgique et le Luxembourg. Huang Weizhe espère continuer à élargir les canaux de qualité européens et créer une nouvelle page pour les exportations agricoles.",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7b5ca76ffbde9cf2c0d1e5ad3aa4eae6a65ce478",
@@ -3972,7 +5266,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Hir Royal Highness Prinzessin Lalla Salma ass bei engem Dinner Party vun der Famill vum Groussherzog zu Lëtzebuerg Säit 22 | KAART",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ihre Königliche Hoheit Prinzessin Lalla Salma nimmt an einer Dinnerparty der Familie des Großherzogs in Luxemburg teil Seite 22 | KARTE",
+          "summary": ""
+        },
+        "en": {
+          "title": "Her Royal Highness Princess Lalla Salma attends a dinner party hosted by the Grand Duke's family in Luxembourg Page 22 | MAP",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Son Altesse Royale la Princesse Lalla Salma participe à un dîner offert par la famille du Grand-Duc à Luxembourg. Page 22 | CARTE",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "9d01c9b68481cb23a7f6b7bc6b32835bedd9e474",
@@ -3989,7 +5300,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Banca March treibt ihre internationale Strategie mit der Fusion ihrer institutionellen SICAVs in Luxemburg voran",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Banca March fiert seng international Strategie mat der Fusioun vun hiren institutionnelle SICAVen zu Lëtzebuerg vir",
+          "summary": ""
+        },
+        "en": {
+          "title": "Banca March advances its international strategy with the merger of its institutional SICAVs in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Banca March poursuit sa stratégie internationale avec la fusion de ses SICAV institutionnelles au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "77ffacc87e9dc4b30804f1884b5e23790d930cdb",
@@ -4006,7 +5334,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Antisemitismus zu Lëtzebuerg",
+          "summary": "Geziilt fir jiddesch ze sinn, a souwisou héich ze stoen. 💙 Wéi e Grupp vu jonke Judden zu Lëtzebuerg ugekënnegt gouf a gesot huet \"Free ..."
+        },
+        "de": {
+          "title": "Antisemitismus in Luxemburg",
+          "summary": "Gezielt, weil er Jude ist und trotzdem aufrecht steht. 💙 Als eine Gruppe junger Juden in Luxemburg angesprochen und gesagt wurde: „Kostenlos ...“"
+        },
+        "fr": {
+          "title": "L'antisémitisme au Luxembourg",
+          "summary": "Ciblé parce qu’il est juif et qu’il est de toute façon grand. 💙 Lorsqu'un groupe de jeunes juifs du Luxembourg a été approché et leur a dit \"Libérez..."
+        }
+      }
     },
     {
       "id": "6f44d8070997d730b74811fef920cdb5d2a17ba7",
@@ -4023,7 +5364,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Neiegkeeten | Den Iroko Atlas mécht d'Dieren zu Lëtzebuerg op",
+          "summary": ""
+        },
+        "en": {
+          "title": "News | Iroko Atlas opens the doors to Luxembourg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Nachrichten | Iroko Atlas öffnet die Türen nach Luxemburg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c72e3587ffd0989b16a609262165feee9d6a6eab",
@@ -4040,7 +5394,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ihre Majestäten der Kaiser und die Kaiserin werden uns besuchen! Wer sind die Mitglieder der königlichen Familie von Dänemark und Luxemburg?",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Hir Majestéiten de Keeser an d'Keeserin wäerte besichen! Wien sinn d'Membere vun der kinneklecher Famill vun Dänemark a Lëtzebuerg?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Their Majesties the Emperor and Empress will visit! Who are the members of the Royal Family of Denmark and Luxembourg?",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Leurs Majestés l'Empereur et l'Impératrice seront en visite ! Qui sont les membres de la famille royale du Danemark et du Luxembourg ?",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4d8e6a4dcd1f7c2a01ede46644f7ab19bcf91493",
@@ -4057,7 +5428,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Frankräich, d'Belsch a Lëtzebuerg erënneren algeresch Datume vu Mäert wéinst gëftege Substanz",
+          "summary": "Frankräich, d'Belsch a Lëtzebuerg ruffen algeresch Datumen aus dem Marché wéinst engem gëftege Stoff! #Frankräich #Belsch..."
+        },
+        "de": {
+          "title": "Frankreich, Belgien und Luxemburg rufen algerische Datteln wegen giftiger Substanzen vom Markt zurück",
+          "summary": "Frankreich, Belgien und Luxemburg rufen algerische Datteln wegen einer giftigen Substanz vom Markt zurück! #Frankreich #Belgien..."
+        },
+        "en": {
+          "title": "France, Belgium, and Luxembourg Recall Algerian Dates from Markets Due to Toxic Substance",
+          "summary": "France, Belgium, and Luxembourg are recalling Algerian dates from the market due to a toxic substance! #France #Belgium..."
+        },
+        "fr": {
+          "title": "La France, la Belgique et le Luxembourg rappellent des dattes algériennes des marchés en raison d'une substance toxique",
+          "summary": "La France, la Belgique et le Luxembourg rappellent du marché les dattes algériennes en raison d'une substance toxique ! #France #Belgique..."
+        }
+      }
     },
     {
       "id": "f905b28eae54db13b90c37f037068f08fe652cdc",
@@ -4074,7 +5462,24 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "⛔️ WIRKLICH? Gerade als wir LUXEMBURG betreten, verlieren wir UNSER KÜHLMITTEL 😵‍💫 | E20S9",
+          "summary": "📶 Reisen Sie verbunden mit Holafly eSIMs * Verwenden Sie den Code Caminaelmundo für 5 % Rabatt auf eSIMs und 10 % Rabatt auf Pläne Rabatt..."
+        },
+        "lb": {
+          "title": "⛔️ wirklech? Direkt wéi mer zu LËTZEBUERG erakommen, verléiere mir EISEN COOLANT 😵‍💫 | E20S9",
+          "summary": "📶 Rees verbonne mat Holafly eSIMs * Benotzt de Code Caminaelmundo fir eng 5% Remise op eSIMs an 10% Rabatt op Pläng Remise ..."
+        },
+        "en": {
+          "title": "⛔️ REALLY? Right as we enter LUXEMBOURG, we lose OUR COOLANT 😵‍💫 | E20S9",
+          "summary": "📶 Travel connected with Holafly eSIMs * Use the code Caminaelmundo for a 5% discount on eSIMs and 10% off plans Discount..."
+        },
+        "fr": {
+          "title": "⛔️ VRAIMENT ? Dès notre entrée au LUXEMBOURG, nous perdons NOTRE LIQUIDE DE REFROIDISSEMENT 😵‍💫 | E20S9",
+          "summary": "📶 Voyagez connecté avec les eSIM Holafly * Utilisez le code Caminaelmundo pour bénéficier de 5% de réduction sur les eSIM et de 10% sur les forfaits Remise..."
+        }
+      }
     },
     {
       "id": "08edc5a8fa54797528344f310209470920a3a372",
@@ -4091,7 +5496,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Resultat vum Match Montenegro a Lëtzebuerg: Lëtzebuerg wënnt 2-1 an der UEFA Nations League",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ergebnis des Spiels zwischen Montenegro und Luxemburg: Luxemburg gewinnt 2:1 in der UEFA Nations League",
+          "summary": ""
+        },
+        "en": {
+          "title": "Result of the match between Montenegro and Luxembourg: Luxembourg wins 2-1 in the UEFA Nations League",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Résultat du match entre le Monténégro et le Luxembourg : le Luxembourg s'impose 2-1 en Ligue des Nations de l'UEFA",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3c460a50bb16d35accccf9cd95a33dc421fef582",
@@ -4108,7 +5530,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "GIFT City Distributeuren kënne Lëtzebuerger Fongen un Retail Investisseuren verkafen: IFSCA",
+          "summary": ""
+        },
+        "de": {
+          "title": "GIFT City-Vertriebspartner können Luxemburger Fonds an Privatanleger verkaufen: IFSCA",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les distributeurs GIFT City peuvent vendre des fonds luxembourgeois à des investisseurs particuliers : IFSCA",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4cb55d262ea95ef27ce49a125bd788e5ffcf6338",
@@ -4125,7 +5560,20 @@
       "topics": [
         "economy"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Mir kënnen net akzeptéieren datt e Kand Bauchwéi huet, well en e puer Deeg net giess huet\": de leschten Opruff fir Solidaritéit vu Viva for Life",
+          "summary": "Wéi de Sébastien d'Cassandra begéint, verléisst hie seng Aarbecht zu Lëtzebuerg fir bei hir ze kommen. Zesummen entscheeden si fir..."
+        },
+        "en": {
+          "title": "“We cannot accept that a child has a stomach ache because he has not eaten for several days”: the latest call for solidarity from Viva for Life",
+          "summary": "When Sébastien meets Cassandra, he leaves his job in Luxembourg to join her. Together, they decide to..."
+        },
+        "de": {
+          "title": "„Wir können nicht akzeptieren, dass ein Kind Bauchschmerzen hat, weil es mehrere Tage lang nichts gegessen hat“: der jüngste Solidaritätsaufruf von Viva for Life",
+          "summary": "Als Sébastien Cassandra kennenlernt, verlässt er seinen Job in Luxemburg, um sich ihr anzuschließen. Gemeinsam beschließen sie, ..."
+        }
+      }
     },
     {
       "id": "37e190467e9a6f644f52506d2127aec1d20bca65",
@@ -4142,7 +5590,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Bald völlig autonom, sobald TAD in Luxemburg implementiert ist… 😅⚡️💀",
+          "summary": "Sobald TAD in Luxemburg implementiert ist, wird es bald vollständig autonom sein … 😅⚡️💀 ⚡️ Ein Tesla Model S-Leichenwagen ▸ Gesehen …"
+        },
+        "lb": {
+          "title": "Geschwënn voll autonom wann TAD zu Lëtzebuerg ëmgesat ass... 😅⚡️💀",
+          "summary": "Et wäert geschwënn voll autonom sinn wann den TAD zu Lëtzebuerg implementéiert ass... 😅⚡️💀 ⚡️ En Tesla Model S Heesch ▸ Gesinn..."
+        },
+        "en": {
+          "title": "Soon fully autonomous once TAD is implemented in Luxembourg… 😅⚡️💀",
+          "summary": "It will soon be fully autonomous once TAD is implemented in Luxembourg… 😅⚡️💀 ⚡️ A Tesla Model S hearse ▸ Seen..."
+        },
+        "fr": {
+          "title": "Bientôt totalement autonome une fois TAD implémenté au Luxembourg… 😅⚡️💀",
+          "summary": "Elle sera bientôt totalement autonome une fois le TAD implanté au Luxembourg… 😅⚡️💀 ⚡️ Un corbillard Tesla Model S ▸ Vu..."
+        }
+      }
     },
     {
       "id": "42ba2e74145a9163cc93c8428c572e822bd343b8",
@@ -4159,7 +5624,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Haren\", Dir sidd zu Lëtzebuerg. 14 Plazen an Europa wou och Touristen net fir Rees bezuelen",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Hasen“, Sie sind in Luxemburg. 14 Orte in Europa, an denen selbst Touristen keine Reisekosten zahlen",
+          "summary": ""
+        },
+        "en": {
+          "title": "\"Hares\", you are in Luxembourg. 14 places in Europe where even tourists do not pay for travel",
+          "summary": ""
+        },
+        "fr": {
+          "title": "\"Lièvres\", vous êtes au Luxembourg. 14 endroits en Europe où même les touristes ne paient pas pour voyager",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "86458578bd1b0fbf9e106d2ac37cdcc9d38718bd",
@@ -4176,7 +5658,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Vum President vun der Luxembourg-Azerbaijan Friendship Association (LuxAz) Seymur Akhmedov",
+          "summary": "Dem President vun der Republik Aserbaidschan, Seng Exzellenz Här Ilham Aliyev Léif Här President. Am Numm vun der Lëtzebuerger Aserbaidschan Friendship Association (LuxAz) gratuléiere mir Iech fir Äre 65. Anniversaire an..."
+        },
+        "de": {
+          "title": "Vom Vorsitzenden der Luxemburgisch-Aserbaidschanischen Freundschaftsvereinigung (LuxAz) Seymur Akhmedov",
+          "summary": "An den Präsidenten der Republik Aserbaidschan, Seine Exzellenz Herr Ilham Aliyev Sehr geehrter Herr Präsident. Im Namen der Luxemburgisch-Aserbaidschanischen Freundschaftsvereinigung (LuxAz) gratulieren wir Ihnen zu Ihrem 65-jährigen Jubiläum und…"
+        },
+        "en": {
+          "title": "From the Chairman of the Luxembourg-Azerbaijan Friendship Association (LuxAz) Seymur Akhmedov",
+          "summary": "To the President of the Republic of Azerbaijan, His Excellency Mr. Ilham Aliyev Dear Mr. President. On behalf of the Luxembourg-Azerbaijan Friendship Association (LuxAz), we congratulate you on your 65th anniversary and…"
+        },
+        "fr": {
+          "title": "Du président de l'Association d'amitié Luxembourg-Azerbaïdjan (LuxAz) Seymur Akhmedov",
+          "summary": "Au Président de la République d'Azerbaïdjan, Son Excellence M. Ilham Aliyev Cher Monsieur le Président. Au nom de l'Association d'Amitié Luxembourg-Azerbaïdjan (LuxAz), nous vous félicitons pour votre 65ème anniversaire et…"
+        }
+      }
     },
     {
       "id": "6c5bd886526a09b9310cddf75acf7f57c26e676a",
@@ -4253,7 +5752,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "【4K】Luxembourg Panoramic Lift & Pfaffenthal | Stone Bridge & Festung Ruine 🇱🇺 Spadséiergank Video",
+          "summary": "Maacht mat op engem scenic 4K Trëppeltour duerch **Lëtzebuerger Stad**, ugefaange mat engem Spazéiergang an de berühmten **Pafendall Panoramic ..."
+        },
+        "de": {
+          "title": "【4K】Luxemburg Panoramaaufzug & Pfaffenthal | Steinbrücke und Festungsruinen 🇱🇺 Wandervideo",
+          "summary": "Begleiten Sie mich auf einem malerischen 4-km-Rundgang durch **Luxemburg-Stadt**, beginnend mit einem Spaziergang zum berühmten **Pfaffenthal-Panoramablick ..."
+        },
+        "en": {
+          "title": "【4K】Luxembourg Panoramic Elevator & Pfaffenthal | Stone Bridge & Fortress Ruins 🇱🇺 Walking Video",
+          "summary": "Join me on a scenic 4K walking tour through **Luxembourg City**, starting with a walk to the famous **Pfaffenthal Panoramic ..."
+        },
+        "fr": {
+          "title": "【4K】Ascenseur panoramique du Luxembourg et Pfaffenthal | Pont de pierre et ruines de la forteresse 🇱🇺 Vidéo de marche",
+          "summary": "Rejoignez-moi pour une visite panoramique à pied 4K à travers **la ville de Luxembourg**, en commençant par une promenade jusqu'au célèbre **Pfaffenthal Panoramic ..."
+        }
+      }
     },
     {
       "id": "ccca30253ff63f555f318c68bf9b834440b79ecf",
@@ -4610,7 +6126,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Verbot der Fuchsjagd in Luxemburg: die Bilanz seit 2015",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Fuussjuegdverbuet zu Lëtzebuerg: de Bilan zënter 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "Ban on fox hunting in Luxembourg: the balance since 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Interdiction de la chasse au renard au Luxembourg : le bilan depuis 2015",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5439739925459d7196ff0a8245755fe5815c183d",
@@ -4627,7 +6160,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Das Verbot der Fuchsjagd in Luxemburg: die Bilanz seit 2015",
+          "summary": ""
+        },
+        "lb": {
+          "title": "D'Verbuet vun der Fuussjuegd zu Lëtzebuerg: de Bilan zënter 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "The ban on fox hunting in Luxembourg: the balance sheet since 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "L'interdiction de la chasse au renard au Luxembourg : le bilan depuis 2015",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6cb10b287c43b1668f3b53053abe7991de64e24e",
@@ -4644,7 +6194,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Fuussjuegdverbuet zu Lëtzebuerg: de Bilan zënter 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "Fox hunting ban in Luxembourg: the balance sheet since 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Interdiction de la chasse au renard au Luxembourg : le bilan depuis 2015",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "09e5e28e9f85c2ea629f4eccf6c2ccf537b4f8f5",
@@ -4661,7 +6224,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Verbuet op Fuussjuegd zu Lëtzebuerg: d'Resultater zënter 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "Ban on fox hunting in Luxembourg: the results since 2015",
+          "summary": ""
+        },
+        "de": {
+          "title": "Verbot der Fuchsjagd in Luxemburg: die Ergebnisse seit 2015",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7dd3c416a31860ac689d0d14c41df9d1e4a3c5ba",
@@ -4678,7 +6254,54 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Fuussjuegdverbuet zu Lëtzebuerg: Iwwerpréiwung zënter 2015",
+          "summary": ""
+        },
+        "de": {
+          "title": "Fuchsjagdverbot in Luxemburg: Überprüfung seit 2015",
+          "summary": ""
+        },
+        "en": {
+          "title": "Fox hunting ban in Luxembourg: review since 2015",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Interdiction de la chasse au renard au Luxembourg : bilan depuis 2015",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "198648235bbc184b67aa3975ac650729853f6365",
+      "title": "Luxembourg is bringing out the toolkit: That matters more than it sounds",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZVZNeUxXNHJBeUNGX3dlNmFTcFdaMTNYNktlS0hRZ0VvZE1WZTV0RkluMjlhQ0pUNjIzbHlZLU1NR1AzM2NFN0xVb3ZWaE5hQzBqOW83QjJCVzVvRUkyUlRtMi1aLWM2T1NGVnVrMmotUlkxWHlHM0p2WFBiSEFGRTBZWlFKVmVmYXBHTHlUN2dyMkJvV3gxN3RhdmNmNEFrNmloRnF0cTRzSFhMSEJBUjJ3ZnBickpjeVdmRjF6MUEzQWo5WVJLODlYNk1NeDBJLU1NenpWVQ?oc=5",
+      "source": "Norton Rose Fulbright",
+      "sourceCountry": "",
+      "sourceDomain": "nortonrosefulbright.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-23T11:17:52.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg bréngt de Toolkit eraus: Dat ass méi wichteg wéi et kléngt",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg bringt das Toolkit heraus: Das ist wichtiger als es klingt",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg sort la boîte à outils : cela compte plus qu’il n’y paraît",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5045e9be3f684f58875addc7a97dca1016db78aa",
@@ -4755,7 +6378,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Gutt Nouvelle fir déi, déi eng Pensioun am Grand-Duché kréien: d'Pensioune klammen Ufank 2027",
+          "summary": ""
+        },
+        "en": {
+          "title": "Good news for those receiving a pension in the Grand Duchy of Luxembourg: pensions will increase at the start of 2027",
+          "summary": ""
+        },
+        "de": {
+          "title": "Gute Nachrichten für Rentner im Großherzogtum Luxemburg: Anfang 2027 werden die Renten erhöht",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4c6e9eaeae069e5b16477d93d06a97398da4ac87",
@@ -4870,6 +6506,18 @@
         "lb": {
           "title": "Den héchste Mindestloun an Europa ass zu Lëtzebuerg",
           "summary": "Wärend den Netto Mindestloun fir 2027 an der Tierkei als 36 Tausend 521 Lira ugekënnegt gouf, waren d'Léin an anere Länner och eng Saach vu Virwëtz. Den héchste Mindestloun an Europa gëtt zu Lëtzebuerg bezuelt."
+        },
+        "de": {
+          "title": "Den höchsten Mindestlohn Europas gibt es in Luxemburg",
+          "summary": "Während der Nettomindestlohn für 2027 in der Türkei mit 36.521 Lira angekündigt wurde, waren die Löhne in anderen Ländern ebenfalls eine Frage der Neugier. In Luxemburg wird der höchste Mindestlohn Europas gezahlt."
+        },
+        "en": {
+          "title": "Europe's highest minimum wage is in Luxembourg",
+          "summary": "While the net minimum wage for 2027 in Turkey was announced as 36 thousand 521 lira, wages in other countries were also a matter of curiosity. The highest minimum wage in Europe is paid in Luxembourg."
+        },
+        "fr": {
+          "title": "Le salaire minimum le plus élevé d'Europe se trouve au Luxembourg",
+          "summary": "Alors que le salaire minimum net pour 2027 en Turquie a été annoncé à 36 mille 521 lires, les salaires dans d'autres pays étaient également une question de curiosité. Le salaire minimum le plus élevé d'Europe est payé au Luxembourg."
         }
       }
     },
@@ -5291,7 +6939,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Nodeems Spermien & Feces de Kierper verloossen: Aus enger weiblecher Perspektiv gesinn 2026 Venedeg Biennale Dänemark Pavillon a Lëtzebuerger Pavillon",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Après que les spermatozoïdes et les excréments quittent le corps : vus d'un point de vue féminin Biennale de Venise 2026 Pavillon du Danemark et Pavillon du Luxembourg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Nachdem Sperma und Kot den Körper verlassen: Aus weiblicher Perspektive gesehen, Biennale Venedig 2026, Dänemark-Pavillon und Luxemburg-Pavillon",
+          "summary": ""
+        },
+        "en": {
+          "title": "After Sperm & Feces Leave the Body: Seen from a Female Perspective 2026 Venice Biennale Denmark Pavilion and Luxembourg Pavilion",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "04e9de2d89f6db348cec04744c7fc720fddcf988",
@@ -5309,7 +6974,20 @@
         "finance",
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wat kann d'EU vun Irland a Lëtzebuerg léieren?",
+          "summary": "Länner verantwortlech fir hiren eegene Schicksal fannen Weeër fir ze konkurréiere. De Pieter Cleppe vum Bréissel Bericht iwwer wéi Irland Steieren ofschneiden an ..."
+        },
+        "de": {
+          "title": "Was kann die EU von Irland und Luxemburg lernen?",
+          "summary": "Länder, die für ihr eigenes Schicksal verantwortlich sind, finden Wege, im Wettbewerb zu bestehen. Pieter Cleppe vom Brüsseler Bericht darüber, wie Irland Steuern senkte und ..."
+        },
+        "fr": {
+          "title": "Que peut apprendre l’UE de l’Irlande et du Luxembourg ?",
+          "summary": "Les pays responsables de leur propre destin trouvent les moyens de rivaliser. Pieter Cleppe du rapport de Bruxelles sur la manière dont l'Irlande a réduit les impôts et ..."
+        }
+      }
     },
     {
       "id": "09e3c25617a65cc4db668af5f6409f2104105975",
@@ -5326,7 +7004,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Entdeckt den Ënnergang vun de Jongbaueren zu Lëtzebuerg.",
+          "summary": "Interview mam Nora Feyder (Firma) ! D'Nora Feyder schwätzt iwwer den alarméierende Trend vu Réckgang vun der Bauerenhaff zu Lëtzebuerg iwwer ..."
+        },
+        "de": {
+          "title": "Untersuchung des Niedergangs junger Landwirte in Luxemburg.",
+          "summary": "Interview mit Nora Feyder (Unternehmen) ! Nora Feyder spricht über den alarmierenden Trend rückläufiger landwirtschaftlicher Betriebe in Luxemburg im Laufe ..."
+        },
+        "fr": {
+          "title": "Explorer le déclin des jeunes agriculteurs au Luxembourg.",
+          "summary": "Entretien avec Nora Feyder (Compagnie) ! Nora Feyder évoque la tendance alarmante du déclin du nombre d'exploitations agricoles au Luxembourg au cours des ..."
+        }
+      }
     },
     {
       "id": "06bba4e55db163eaded100a54eafba1fd8860c79",
@@ -5509,7 +7200,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "SUPER NEICHHEIT! 4 europäesch Stageméiglechkeeten | Kann Pakistaner an Indianer ufroen? | Lëtzebuerg",
+          "summary": "🇱🇺 SUPER Neiegkeeten! 4 europäesch Stageméiglechkeeten | Kann Pakistaner an Indianer ufroen? | Lëtzebuerg 🇱🇺 LUXEMBOURG & EUROPEAN ..."
+        },
+        "de": {
+          "title": "TOLLE NACHRICHTEN! 4 europäische Praktikumsmöglichkeiten | Können sich Pakistaner und Inder bewerben? | Luxemburg",
+          "summary": "🇱🇺 TOLLE NACHRICHTEN! 4 europäische Praktikumsmöglichkeiten | Können sich Pakistaner und Inder bewerben? | Luxemburg 🇱🇺 LUXEMBURG & EUROPÄISCH ..."
+        },
+        "fr": {
+          "title": "BONNE NOUVELLE ! 4 opportunités de stages européennes | Les Pakistanais et les Indiens peuvent-ils postuler ? | Luxembourg",
+          "summary": "🇱🇺 BONNE NOUVELLE ! 4 opportunités de stages européennes | Les Pakistanais et les Indiens peuvent-ils postuler ? | Luxembourg 🇱🇺 LUXEMBOURG & EUROPÉEN ..."
+        }
+      }
     },
     {
       "id": "e04c16422d026360cc1f11132ee690319b24e4b9",
@@ -5526,7 +7230,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wéi gläichzäiteg zu Lëtzebuerg an an der Belsch ze sinn?",
+          "summary": "Kënnt Dir souwuel zu Lëtzebuerg wéi an der Belsch sinn? Kuckt genau déi zwee Nimm op der Kaart. Op The Big Whys, ..."
+        },
+        "en": {
+          "title": "How to be in Luxembourg and Belgium at the same time?",
+          "summary": "Can you be in both Luxembourg and Belgium? Look closely at the two names on the card. On The Big Whys,..."
+        },
+        "de": {
+          "title": "Wie kann man gleichzeitig in Luxemburg und Belgien sein?",
+          "summary": "Können Sie sowohl in Luxemburg als auch in Belgien sein? Schauen Sie sich die beiden Namen auf der Karte genau an. Über The Big Whys,..."
+        }
+      }
     },
     {
       "id": "20492ba6a26f537c5b7750a2553cf46ee5f14bb9",
@@ -5607,7 +7324,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg U19",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg U19",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg U19",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg U19",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4b240e085b826ac6cd66468ed8a77ca8087dbed0",
@@ -5654,7 +7388,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg-Israel | UEFA Under 17 2028",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg-Israel | UEFA U17 2028",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg-Israel | UEFA Under 17 2028",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Israël | UEFA Moins de 17 ans 2028",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "200a07578478261ab8fea3f66e59ee7f3b0c6351",
@@ -5701,7 +7452,24 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Chrëschtdag zu Lëtzebuerg den 29. Dezember - loosst eis d'Vakanz halen! #Lëtzebuerg",
+          "summary": "Köln fonkelt mat Chrëschtliichter an engem feierleche Maart ✨ An den 29. Dezember kënnt Dir d'Mäerchen an ..."
+        },
+        "de": {
+          "title": "Weihnachten in Luxemburg am 29. Dezember – machen wir weiter so! #Luxemburg",
+          "summary": "Köln glänzt mit Weihnachtsbeleuchtung und einem festlichen Markt ✨ Und am 29. Dezember können Sie das Märchen in ... fortsetzen."
+        },
+        "en": {
+          "title": "Christmas in Luxembourg on December 29th — let's keep the holiday going! #Luxembourg",
+          "summary": "Cologne sparkles with Christmas lights and a festive market ✨ And on December 29th, you can continue the fairy tale in ..."
+        },
+        "fr": {
+          "title": "Noël au Luxembourg le 29 décembre : poursuivons les vacances ! #Luxembourg",
+          "summary": "Cologne scintille de lumières de Noël et d'un marché festif ✨ Et le 29 décembre, vous pourrez continuer le conte de fées en ..."
+        }
+      }
     },
     {
       "id": "99e96cc0d7e6cc0e9c9cd9dd9bdd4a15aa4a7a1d",
@@ -5718,7 +7486,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Eng hollännesch Firma flücht op Lëtzebuerg...an en neit Gesetz",
+          "summary": "Eng hollännesch Firma flücht op Lëtzebuerg... an en neit Gesetz #Marokko #nmaljaliya #Spuenien #Nederland #Marokkanesch_Gemeinschaft #Europe_News..."
+        },
+        "de": {
+          "title": "Ein niederländisches Unternehmen flieht nach Luxemburg... und ein neues Gesetz",
+          "summary": "Ein niederländisches Unternehmen flieht nach Luxemburg... und ein neues Gesetz #Marokko #nmaljaliya #Spanien #Niederlande #Marokkanische_Gemeinschaft #Europa_Nachrichten..."
+        },
+        "en": {
+          "title": "A Dutch company flees to Luxembourg... and a new law",
+          "summary": "A Dutch company flees to Luxembourg... and a new law #Morocco #nmaljaliya #Spain #Netherlands #Moroccan_Community #Europe_News..."
+        },
+        "fr": {
+          "title": "Une entreprise néerlandaise s'enfuit au Luxembourg... et une nouvelle loi",
+          "summary": "Une entreprise néerlandaise s'enfuit au Luxembourg... et une nouvelle loi #Maroc #nmaljaliya #Espagne #Pays-Bas #Communauté_marocaine #Europe_News..."
+        }
+      }
     },
     {
       "id": "507e5b5c9e270c23bc76a70a4331e67aecd83bd2",
@@ -5735,7 +7520,24 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "⚠️ Trade Republic eliminéiert Saveback zu Lëtzebuerg a Slowenien, gëtt et och un Italien?",
+          "summary": ""
+        },
+        "de": {
+          "title": "⚠️ Trade Republic eliminiert Saveback in Luxemburg und Slowenien, wird nun auch Italien an der Reihe sein?",
+          "summary": ""
+        },
+        "en": {
+          "title": "⚠️ Trade Republic eliminates Saveback in Luxembourg and Slovenia, will it also be Italy's turn?",
+          "summary": ""
+        },
+        "fr": {
+          "title": "⚠️ Trade Republic élimine Saveback au Luxembourg et en Slovénie, est-ce que ce sera aussi le tour de l'Italie ?",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7973898c519cc7bf9734459974b4f15b2ab11e81",
@@ -5752,7 +7554,20 @@
       "topics": [
         "economy"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Geheimnis: Bal d'Halschent vun hiren Aarbechter wunnen am Ausland",
+          "summary": "De Lëtzebuerger PIB pro Persoun läit bei ongeféier $148000 (IMF 2025), awer 47% vu senge Mataarbechter pendelen aus Frankräich, der Belsch a ..."
+        },
+        "de": {
+          "title": "Luxemburgs Geheimnis: Fast die Hälfte seiner Arbeitnehmer lebt im Ausland",
+          "summary": "Luxemburgs BIP pro Person beträgt etwa 148.000 US-Dollar (IWF 2025), aber 47 % der Arbeitnehmer pendeln aus Frankreich, Belgien und ..."
+        },
+        "fr": {
+          "title": "Le secret du Luxembourg : près de la moitié de ses travailleurs vivent à l'étranger",
+          "summary": "Le PIB par personne du Luxembourg est d'environ 148 000 dollars (FMI 2025), mais 47 % de ses employés viennent de France, de Belgique et..."
+        }
+      }
     },
     {
       "id": "79012facbe7c500d1b7181d72bb6c5ceecf861ba",
@@ -5769,7 +7584,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Firwat ass dat räichste Land op der Welt sou kleng? 💰🇱🇺 Lëtzebuerg",
+          "summary": "Firwat ass dat räichste Land op der Welt sou kleng? Lëtzebuerg, gepresst tëscht Frankräich, Däitschland an der Belsch, huet ..."
+        },
+        "de": {
+          "title": "Warum ist das reichste Land der Welt so klein? 💰🇱🇺 Luxemburg",
+          "summary": "Warum ist das reichste Land der Welt so klein? Luxemburg, eingeklemmt zwischen Frankreich, Deutschland und Belgien, hat ..."
+        },
+        "fr": {
+          "title": "Pourquoi le pays le plus riche du monde est-il si petit ? 💰🇱🇺Luxembourg",
+          "summary": "Pourquoi le pays le plus riche du monde est-il si petit ? Le Luxembourg, coincé entre la France, l’Allemagne et la Belgique, a..."
+        }
+      }
     },
     {
       "id": "f5157cac9adb7efcf453b99685116a00105ef34d",
@@ -5786,7 +7614,20 @@
       "topics": [
         "economy"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wéi Tiny Luxembourg säi Wee op $165.000 pro Persoun gehackt huet",
+          "summary": "Wéi Tiny Luxembourg säi Wee op $165000 pro Persoun gehackt huet #Luxembourg #EuropeanGeography #WorldEconomics."
+        },
+        "de": {
+          "title": "Wie das kleine Luxemburg 165.000 Dollar pro Person verdiente",
+          "summary": "Wie das kleine Luxemburg sich den Weg auf 165.000 US-Dollar pro Person erkämpfte #Luxemburg #EuropäischeGeographie #Weltwirtschaft."
+        },
+        "fr": {
+          "title": "Comment le petit Luxembourg a réussi à atteindre 165 000 $ par personne",
+          "summary": "Comment le petit Luxembourg a réussi à atteindre 165 000 $ par personne #Luxembourg #Géographie européenne #Économiemondiale."
+        }
+      }
     },
     {
       "id": "3ed253973889ca84c22815b31ab8d339835a59ff",
@@ -6033,7 +7874,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg schockéiert Portugal",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg schockiert Portugal",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg shocks Portugal",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg surprend le Portugal",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f99c9c75bd10df7ff13cef008b78cc6e082c7e68",
@@ -6655,7 +8513,20 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tanken zu Lëtzebuerg: Dat sinn déi aktuell Brennstoffpräisser um Donneschdeg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Refueling in Luxembourg: These are the current fuel prices on Thursday",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Faire le plein au Luxembourg: Voici les prix actuels des carburants jeudi",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "fe1bf02be7c38ccde55fd819ce988216e1dcffd9",
@@ -7204,7 +9075,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "[Bild] Ihre Majestäten nahmen während ihres Besuchs in Dänemark und Luxemburg Anpassungen vor",
+          "summary": ""
+        },
+        "lb": {
+          "title": "[Bild] Hir Majestéiten hunn Upassunge gemaach während hirer Visite an Dänemark a Lëtzebuerg",
+          "summary": ""
+        },
+        "en": {
+          "title": "[Image] Their Majesties made adjustments during their visit to Denmark and Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "[Image] Leurs Majestés ont procédé à des ajustements lors de leur visite au Danemark et au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "cf56615c59356e62ba12d405164fe5f1d5d0be5e",
@@ -7657,7 +9545,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'EIB verdeelt 60 Milliounen € fir d'Stad Eisebunnshub am Nohaltegkeets-Push",
+          "summary": ""
+        },
+        "de": {
+          "title": "EIB stellt im Rahmen der Nachhaltigkeitsoffensive 60 Millionen Euro für den Eisenbahnknotenpunkt Luxemburg-Stadt bereit",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La BEI alloue 60 millions d’euros au pôle ferroviaire de la ville de Luxembourg dans un souci de développement durable",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "868661e7b9173dddae736f0c4c0270b0868cc3e8",
@@ -7674,7 +9575,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg Frësch Tommy Atkins Mango Maart 2026: Handel Daten & Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für frische Tommy Atkins Mangos 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Fresh Tommy Atkins Mango Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois de la mangue fraîche Tommy Atkins 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "206bd503d7ddff82c72ef77001e259a8ccadbd30",
@@ -7691,7 +9609,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuergesch Tart Kiischtebléieschau Juice Maart 2026: Handel Daten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Sauerkirschsaftmarkt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Tart Cherry Juice Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois du jus de cerise acidulée 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7329cee074974b87e36e6f75be6a04cfe5044284",
@@ -7708,7 +9643,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Industrial Grade Sugarcane Melasses Market 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für Zuckerrohrmelasse in Industriequalität 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Industrial Grade Sugarcane Molasses Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois de la mélasse de canne à sucre de qualité industrielle 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ec24c9ce39bde8da6310744546b71a3e1ce3030a",
@@ -7725,7 +9677,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Multivitamin Gummy Supplements with Minerals Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für Multivitamin-Gummiergänzungsmittel mit Mineralien 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Multivitamin Gummy Supplements with Minerals Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg Suppléments gommeux multivitaminés avec minéraux Marché 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ba0f2d39f3cebebde13e8e55b34e998e4ed86430",
@@ -7742,7 +9711,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Frozen Purple Spargel Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für gefrorenen violetten Spargel 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Frozen Purple Asparagus Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des asperges violettes surgelées 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "af50a827535f205c26bf57a29def5bfa2bfe1f9c",
@@ -7759,7 +9745,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Canned Grapefruit Market 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für Grapefruitkonserven 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Canned Grapefruit Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois du pamplemousse en conserve 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "50c49897a8fc464f382e4e17afa896f474e29555",
@@ -7776,7 +9779,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Washed Arabica Coffee Green Beans (Secondary EP) Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für gewaschene Arabica-Kaffee-Grünbohnen (Sekundär-EP) 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Washed Arabica Coffee Green Beans (Secondary EP) Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché des grains verts de café Arabica lavé au Luxembourg (EP secondaire) 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "807f48c2862331c5919b64ec3b2fe6bb0f27a380",
@@ -7793,7 +9813,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Marsala Wäinmaart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Marsala-Weinmarkt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Marsala Wine Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché du vin de Marsala au Luxembourg 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "18cb8e1d064555404f0cec0bd94322919eaed641",
@@ -7810,7 +9847,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Mushroom Products Market 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für Pilzprodukte 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Mushroom Products Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des produits à base de champignons 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "80ecf7e2079ea39261cc55eb6326254e6931bd4d",
@@ -7827,7 +9881,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Beef Tendon Market 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Rindersehnenmarkt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Beef Tendon Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des tendons de bœuf 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7074bb58abffdf4833589f6a81296267d37a07f5",
@@ -7844,7 +9915,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg gedréchent Giel Erbsen Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für getrocknete gelbe Erbsen 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Dried Yellow Peas Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché des pois jaunes séchés au Luxembourg 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "292a27cdb927dea7cdba08dc692a872d6e7fef4f",
@@ -8325,7 +10413,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg - Bulgarien: Prognose fir de Match de 6. Oktober 2026, Chance: 2,50 / 3,05 / 3,10",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg - Bulgarien: Prognose für das Spiel am 6. Oktober 2026, Quote: 2,50 / 3,05 / 3,10",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg - Bulgaria: forecast for the match on October 6, 2026, odds: 2.50 / 3.05 / 3.10",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg - Bulgarie : pronostic pour le match du 6 octobre 2026, cote : 2,50 / 3,05 / 3,10",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d8dd3b158312a09b7c8d587cda6a955ba8664af8",
@@ -8735,7 +10840,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wéi Tiny Luxembourg e 6,2 Billioun Euro Finanzhub gouf 🇱🇺 #Shorts",
+          "summary": "D'Lëtzebuerger Investitiounsfongen haten Enn 2025 ongeféier 6,2 Billioun € un Nettoaktivitéiten. Wéi ass dëst klengt Land ..."
+        },
+        "de": {
+          "title": "Wie das kleine Luxemburg zu einem 6,2 Billionen Euro schweren Finanzzentrum wurde 🇱🇺 #Shorts",
+          "summary": "Luxemburgs Investmentfonds verfügten Ende 2025 über ein Nettovermögen von rund 6,2 Billionen Euro. Wie wurde dieses kleine Land ..."
+        },
+        "fr": {
+          "title": "Comment le petit Luxembourg est devenu un centre financier de 6,2 billions d'euros 🇱🇺 #Shorts",
+          "summary": "Les fonds d'investissement luxembourgeois détenaient environ 6,2 billions d'euros d'actifs nets à fin 2025. Comment ce petit pays est-il devenu ..."
+        }
+      }
     },
     {
       "id": "0ccb66d5d9ad2919f7c1aff0da426968c02f25c2",
@@ -8752,7 +10870,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg: das Land mit kostenlosen öffentlichen Verkehrsmitteln 🚋 #Shorts",
+          "summary": "In Luxemburg sind Bus, Bahn und Straßenbahn für alle, auch für Touristen, kostenlos. Kostenlose öffentliche Verkehrsmittel in Luxemburg: ..."
+        },
+        "lb": {
+          "title": "Lëtzebuerg: d'Land mam gratis ëffentlechen Transport 🚋 #Shorts",
+          "summary": "Zu Lëtzebuerg sinn de Bus, den Zuch an den Tram gratis fir jiddereen, och fir Touristen. Gratis ëffentlechen Transport zu Lëtzebuerg: ..."
+        },
+        "en": {
+          "title": "Luxembourg: the country with free public transport 🚋 #Shorts",
+          "summary": "In Luxembourg, the bus, train and tram are free for everyone, even tourists. Free public transport in Luxembourg: ..."
+        },
+        "fr": {
+          "title": "Luxembourg : le pays aux transports publics gratuits 🚋 #Shorts",
+          "summary": "Au Luxembourg, les bus, trains et trams sont gratuits pour tous, même les touristes. Transports publics gratuits au Luxembourg : ..."
+        }
+      }
     },
     {
       "id": "26f881a6f2c338ac8da65544457dac184596511e",
@@ -8769,7 +10904,20 @@
       "topics": [
         "politics"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg suspendéiert den nationale Kartéierungsportal",
+          "summary": "D'Lëtzebuerger Regierung sot, datt eng béiswëlleg Abroch Serveren an der Administration du Cadastre et de la Topography kompromittéiert..."
+        },
+        "en": {
+          "title": "Luxembourg suspends national mapping portal",
+          "summary": "Luxembourg's government said a malicious intrusion compromised servers at the Administration du cadastre et de la topography..."
+        },
+        "fr": {
+          "title": "Le Luxembourg suspend le portail national de cartographie",
+          "summary": "Le gouvernement luxembourgeois a déclaré qu'une intrusion malveillante avait compromis les serveurs de l'Administration du cadastre et de la topographie..."
+        }
+      }
     },
     {
       "id": "e224d895db45585fe3bbfb6972195a83b3c1c62e",
@@ -9726,7 +11874,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Pulse (Luxembourg) Series Funds - Pulse Income Non-Investment Grade Bond Fund Class A (USD)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Pulse (Luxembourg) Series Funds - Pulse Income Non-Investment Grade Bond Fund Catégorie A (USD)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Pulse (Luxembourg) Series Funds – Pulse Income Non-Investment Grade Bond Fund Klasse A (USD)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Pulse (Luxembourg) Series Funds - Pulse Income Non-Investment Grade Bond Fund Class A (USD)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c3d69e4e482aad60a48108e83729460a627a56d0",
@@ -10332,7 +12497,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Lëtzebuerger Geriicht deklaréiert Rio Forte Faillite",
+          "summary": ""
+        },
+        "de": {
+          "title": "Das luxemburgische Gericht erklärt Rio Forte für bankrott",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg court declares Rio Forte bankrupt",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La justice luxembourgeoise déclare Rio Forte en faillite",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f79f27e2d52f1eebdfc69a7fd372a4a6022775cc",
@@ -10795,7 +12977,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Boskalis géif Holland verloossen wéinst Regele fir verantwortlech Geschäftspraktiken. 'Ma se gëllen och zu Lëtzebuerg'",
+          "summary": ""
+        },
+        "de": {
+          "title": "Boskalis würde die Niederlande aufgrund von Regeln für verantwortungsvolle Geschäftspraktiken verlassen. „Aber sie gelten auch in Luxemburg“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Boskalis would leave the Netherlands because of rules for responsible business practices. 'But they also apply in Luxembourg'",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Boskalis quitterait les Pays-Bas en raison des règles régissant les pratiques commerciales responsables. \"Mais ils s'appliquent aussi au Luxembourg\"",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "e3cc62ddbb62bce591c867f0b29be6350d0fdd50",
@@ -12996,7 +15195,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg Frësch Turazzi Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für frische Turazzi 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Fresh Turazzi Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des Turazzi frais 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c208cb4fff996628dde33fa3bd0de2166523582c",
@@ -13013,7 +15229,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg Frësch Rohu Maart 2026: Handel Daten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für frisches Rohu 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Fresh Rohu Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois du Rohu frais 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ad4cce4411df6230669d91f1d59e62a583e56426",
@@ -13711,7 +15944,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "DWS Tokenized hätte in Luxemburg eine Zulassung erhalten",
+          "summary": ""
+        },
+        "lb": {
+          "title": "DWS Tokenized hätt Autorisatioun zu Lëtzebuerg kritt",
+          "summary": ""
+        },
+        "en": {
+          "title": "DWS Tokenized would have obtained authorization in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "DWS Tokenized aurait obtenu l'autorisation au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "72909f41523c28e179287d6d8740cf6597df450e",
@@ -15598,6 +17848,36 @@
       }
     },
     {
+      "id": "4c86e94f201c5b14898d50df5ccbe190c2cc6025",
+      "title": "Luxembourg-Israel | Groups | UEFA Under-17 2028",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGJJeTVuTjZhMHYtTHlDMTNSSzZmVDRQMGlNcXJHMmFObE4zNWQtakZSVk1kMk5qb1ViRXBOei00SUxZY3JDZ1NaZ3o1cEdBRnM1eUdxeGFCUnhYZWRkcHQxUEowa25waDF6c3dTQ2ZyMnZhQ0tVVGpfc3N3TERucw?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "uefa.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-18T14:43:40.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg-Israel | Gruppen | UEFA Under-17 2028",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg-Israel | Gruppen | UEFA U17 2028",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Israël | Groupes | UEFA Moins de 17 ans 2028",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "fdbd4f1a36bff27335afe12117c0d4143e65e5be",
       "title": "Lithuania-Luxembourg | UEFA Under-17 2028",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yM0hWWXQzMVRDbGVVZGVSQThfZnVnYkVYWDRGUjZVT0VrOXk2OVh4WDJvT25LOE1nQ0gzZ3V5Tlc5V1R6UElwLWhqQXBtVVNZZ1h0R2tEZUxpOVVmWWJxeDd6S1prQUlsenp3UTh2UkJUY21lV1lJ?oc=5",
@@ -16197,7 +18477,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg-Israel | Statistik | UEFA-U17-Europameisterschaft 2028",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg-Israel | Statistiken | UEFA Under-17 Europameeschterschaft 2028",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg-Israel | Statistics | UEFA Under-17 European Championship 2028",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Israël | Statistiques | Championnat d'Europe des moins de 17 ans de l'UEFA 2028",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "e0e950f07a89592eb8b41e48cd98dccb0ad1ac2d",
@@ -18723,7 +21020,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg-San Marino | Statistiken | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg-San Marino | Statistik | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg-San Marino | Statistics | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Saint-Marin | Statistiques | Ligue des Nations féminine de l'UEFA 2027/28",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "64b8ecb1b01814d3744891874e93a83682aafc3b",
@@ -19486,7 +21800,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg iwwer d'Stad | Schlass Veianen an de Mëllerdallswee",
+          "summary": "Wann ech d'Gréisst vun der Spalt gesinn hätt, déi ech am Bësch muss duerchpressen, hätt ech vläicht e puer aner Entscheedunge bei ..."
+        },
+        "de": {
+          "title": "Luxemburg jenseits der Stadt | Schloss Vianden und der Müllerthal-Weg",
+          "summary": "Wenn ich gesehen hätte, wie groß die Lücke war, durch die ich mich im Wald quetschen musste, hätte ich vielleicht eine andere Entscheidung getroffen ..."
+        },
+        "en": {
+          "title": "Luxembourg Beyond the City | Vianden Castle and the Mullerthal Trail",
+          "summary": "If I'd seen the size of the gap I was going to have to squeeze through in the woods, I might have made some different decisions at ..."
+        },
+        "fr": {
+          "title": "Luxembourg Au-delà de la ville | Château de Vianden et sentier Mullerthal",
+          "summary": "Si j'avais vu l'ampleur de l'écart que j'allais devoir franchir dans les bois, j'aurais peut-être pris des décisions différentes à..."
+        }
+      }
     },
     {
       "id": "59c0187bbe10ad25b87e10baea96888a6d2ed04d",
@@ -20501,7 +22832,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu Lëtzebuerg wunnen | Verstoppt Aarmut hannert dem räichste Land vun der Welt | 4K",
+          "summary": "Lëtzebuerg ass dat räichste Land an der Europäescher Unioun, mä wéi ass den Alldag fir déi Leit, déi de Räichtum net erreecht?"
+        },
+        "de": {
+          "title": "Leben in Luxemburg | Versteckte Armut hinter dem reichsten Land der Welt | 4K",
+          "summary": "Luxemburg ist das reichste Land der Europäischen Union, aber wie sieht der Alltag der Menschen aus, die der Reichtum nicht erreicht?"
+        },
+        "en": {
+          "title": "Living in Luxembourg | Hidden Poverty Behind the World's Richest Country | 4K",
+          "summary": "Luxembourg is the richest country in the European Union, but what is everyday life like for the people that wealth does not reach?"
+        },
+        "fr": {
+          "title": "Vivre au Luxembourg | Pauvreté cachée derrière le pays le plus riche du monde | 4K",
+          "summary": "Le Luxembourg est le pays le plus riche de l’Union européenne, mais à quoi ressemble le quotidien des personnes que la richesse n’atteint pas ?"
+        }
+      }
     },
     {
       "id": "557c778c1208401a0203f67725d775757746d497",
@@ -21591,7 +23939,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Capital Group Global Equity Fund (Luxembourg) B",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Capital Group Global Equity Fund (Luxembourg) B",
+          "summary": ""
+        },
+        "de": {
+          "title": "Capital Group Global Equity Fund (Luxemburg) B",
+          "summary": ""
+        },
+        "en": {
+          "title": "Capital Group Global Equity Fund (Luxembourg) B",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8fd1aabec3af8484d8a6182994a083418e344687",
@@ -22523,7 +24888,24 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Leben in Luxemburg | Wie Menschen in einer winzigen Nation mit enormem Reichtum leben",
+          "summary": "Würden Sie sich wohlhabend fühlen, wenn Sie in Luxemburg leben? Sie können kostenlos mit der Straßenbahn fahren, aber der Preis eines Hauses kann Arbeiter schicken ..."
+        },
+        "lb": {
+          "title": "Zu Lëtzebuerg wunnen | Wéi d'Leit an enger klenger Natioun mat enorme Räichtum liewen",
+          "summary": "Géif Dir Iech räich fillen wann Dir zu Lëtzebuerg wunnt? Dir kënnt gratis mam Tram fueren, awer de Präis vun engem Heem kann Aarbechter schécken ..."
+        },
+        "en": {
+          "title": "Living in Luxembourg | How People Live in a Tiny Nation With Enormous Wealth",
+          "summary": "Would living in Luxembourg make you feel wealthy? You can ride the tram for free, but the price of a home can send workers..."
+        },
+        "fr": {
+          "title": "Vivre au Luxembourg | Comment les gens vivent dans une petite nation dotée d’une énorme richesse",
+          "summary": "Est-ce que vivre au Luxembourg vous ferait vous sentir riche ? Vous pouvez prendre le tram gratuitement, mais le prix d'une maison peut envoyer des travailleurs..."
+        }
+      }
     },
     {
       "id": "164c747ec2ce766023279fde5525a6f96bf0df1f",
@@ -30942,7 +33324,24 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg 2026 | Entdeckt Europa's Hidden Gem, Pittoreske Stroossen a Chrëschtmäert 🇱🇺✨",
+          "summary": "Wëllkomm zu Lëtzebuerg! Maacht mat bei eis op eisem 2026 Rees Abenteuer wéi mir en Dagesrees aus der Belsch gemaach hunn fir ee vun de meeschte vun Europa ze entdecken ..."
+        },
+        "de": {
+          "title": "Luxemburg 2026 | Entdecken Sie Europas verborgenes Juwel, malerische Straßen und Weihnachtsmärkte 🇱🇺✨",
+          "summary": "Willkommen in Luxemburg! Begleiten Sie uns auf unserem Reiseabenteuer 2026, denn wir haben einen Tagesausflug von Belgien aus unternommen, um einen der schönsten Orte Europas zu erkunden ..."
+        },
+        "en": {
+          "title": "Luxembourg 2026 | Explore Europe's Hidden Gem, Picturesque Streets & Christmas Markets 🇱🇺✨",
+          "summary": "Welcome to Luxembourg! Join us on our 2026 travel adventure as we did a day trip from Belgium to explore one of Europe's most ..."
+        },
+        "fr": {
+          "title": "Luxembourg 2026 | Explorez les joyaux cachés de l'Europe, les rues pittoresques et les marchés de Noël 🇱🇺✨",
+          "summary": "Bienvenue au Luxembourg ! Rejoignez-nous dans notre aventure de voyage 2026 alors que nous avons fait une excursion d'une journée depuis la Belgique pour explorer l'un des pays les plus ..."
+        }
+      }
     },
     {
       "id": "857d2fe93b5af97c36a88489c4cbd68a1ae75cc0",
@@ -31280,7 +33679,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg: Dat räichste Land wou Aarbechter sech net leeschte kënnen ze liewen",
+          "summary": "Zu Lëtzebuerg wunnen: um Pabeier ass et ee vun de räichste Länner op der Äerd. Awer all Moien iwwer 200.000 Aarbechter iwwer d'..."
+        },
+        "de": {
+          "title": "Luxemburg: Das reichste Land, in dem sich Arbeiter kein Leben leisten können",
+          "summary": "Leben in Luxemburg: Auf dem Papier ist es eines der reichsten Länder der Erde. Doch jeden Morgen überqueren mehr als 200.000 Arbeiter die ..."
+        },
+        "en": {
+          "title": "Luxembourg: The Richest Country Where Workers Can't Afford to Live",
+          "summary": "Living in Luxembourg: on paper, it's one of the richest countries on Earth. Yet every morning, more than 200000 workers cross the ..."
+        },
+        "fr": {
+          "title": "Luxembourg : le pays le plus riche où les travailleurs n'ont pas les moyens de vivre",
+          "summary": "Vivre au Luxembourg : sur le papier, c'est l'un des pays les plus riches de la planète. Pourtant, chaque matin, plus de 200 000 travailleurs traversent la..."
+        }
+      }
     },
     {
       "id": "9b3f086c6879da76c34c80727bc7cd4ac9e7121c",
@@ -32524,7 +34940,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Frozen Alaska Pollock (H&G) Maart zu Lëtzebuerg 2026",
+          "summary": ""
+        },
+        "de": {
+          "title": "Markt für gefrorenen Alaska-Seelachs (H&G) in Luxemburg 2026",
+          "summary": ""
+        },
+        "en": {
+          "title": "Frozen Alaska Pollock (H&G) market in Luxembourg 2026",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché du Goberge d'Alaska surgelé (H&G) au Luxembourg 2026",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "82e3d026384d3f96beb11d79eb13a3ed3802a1be",
@@ -32541,7 +34974,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Frozen Fried Chicken Tenders Market 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Markt für Ausschreibungen für gefrorenes Brathähnchen 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Frozen Fried Chicken Tenders Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des offres de poulet frit surgelé 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "920bf6389a441f88b446dc9f944f5905a3458301",
@@ -32766,6 +35216,40 @@
         "en": {
           "title": "``If it's a proxy, it's a blank slate'' Reasons why Princess Noriko's title will not be accepted when the royal family visits Europe in 2027, and Princesses Masako and Aiko are desired without an interpreter #Imperial Family #Overseas Royal Family",
           "summary": "In preparation for the 160th anniversary of Denmark and the 100th anniversary of Luxembourg in 2027, we will unravel the essence of international rituals sought by European royal families. 2019..."
+        }
+      }
+    },
+    {
+      "id": "384c3e26ca00cdc03143a34a8288a9bf2198bc27",
+      "title": "Выступление в Палате депутатов Люксембурга, встреча с генеральным секретарём Сообщества демократий и участие в церемонии «Золотые лавры». Итоги работы Офиса Светланы Тихановской 19–25 октября",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNdlp1TDUyRDlfbWV2RXBTejRqSlFOUHNycGdNd0V0cldHQk9UbW16RDJKQThLRmt3OU9RcU5MbmJ4WVgxSGNVZm9fMVpaWjhKR1BPbm5YSTN2cU1XYVNKZV9aMmVpWWRXRlkzZG96T1g2YTBsTFUzNWh3cnZRZlhKZjc4UUJrVFlwaDAtUWJYZndwc3piMUs5NE0tSjJkWEhHZENqeldIdHJxZDU0dkNZUmplTXdfMXRrLVdyXzRsOFA3TWYzdWljUTAyM0JTdERnS2toZHYtTTdNY2RZb0pwR0RzZEZGZ0pPVUNlUG5IS1libDBocFlzN2Q3MVhfZnhGbkt6ZXRTaUNvY1FVM3RQY0NDZG9zRldLQnBDcWtmc0Eyek9TT1ZEWjJtdktwMko0blNvU3h5cHVjMVFUMlVidy1CaEE?oc=5",
+      "source": "Святлана Ціханоўская",
+      "sourceCountry": "",
+      "sourceDomain": "tsikhanouskaya.org",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-13T03:02:18.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Ried an der Chamber, Reunioun mam Generalsekretär vun der Communautéit vun Demokratien a Participatioun un der Zeremonie vun der Golden Laurel. Resultater vun der Aarbecht vum Svetlana Tikhanovskaya Büro am 19-25 Oktober",
+          "summary": ""
+        },
+        "de": {
+          "title": "Rede vor der Abgeordnetenkammer von Luxemburg, Treffen mit dem Generalsekretär der Gemeinschaft der Demokratien und Teilnahme an der Verleihung der Goldenen Lorbeeren. Ergebnisse der Arbeit des Büros von Svetlana Tikhanovskaya vom 19. bis 25. Oktober",
+          "summary": ""
+        },
+        "en": {
+          "title": "Speech at the Chamber of Deputies of Luxembourg, meeting with the Secretary General of the Community of Democracies and participation in the Golden Laurels ceremony. Results of the work of Svetlana Tikhanovskaya’s Office on October 19–25",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Discours à la Chambre des Députés du Luxembourg, rencontre avec le Secrétaire Général de la Communauté des Démocraties et participation à la cérémonie des Lauriers d'Or. Résultats des travaux du bureau de Svetlana Tikhanovskaya du 19 au 25 octobre",
+          "summary": ""
         }
       }
     },
@@ -35273,7 +37757,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Rendez-vous \"Mme Zofia's travel diary: European Capitals - Luxembourg\" zu Podgórze",
+          "summary": ""
+        },
+        "de": {
+          "title": "Treffen „Reisetagebuch von Frau Zofia: Europäische Hauptstädte – Luxemburg“ in Podgórze",
+          "summary": ""
+        },
+        "en": {
+          "title": "Meeting \"Ms. Zofia's travel diary: European capitals - Luxembourg\" in Podgórze",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Rencontre \"Carnet de voyage de Mme Zofia : Capitales européennes - Luxembourg\" à Podgórze",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8e9ae39569b22d8cd39cd425c431c125465ccb79",
@@ -36260,7 +38761,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Große Neuigkeiten! Luxemburg braucht 300.000 ausländische Arbeitskräfte – große Chance für Pakistaner!",
+          "summary": "Asslamualaikum Abonnieren Sie unseren Kanal für weitere nützliche Videos ..."
+        },
+        "lb": {
+          "title": "Grouss Neiegkeeten! Lëtzebuerg brauch 300.000 auslännesch Aarbechter Grouss Opportunitéit fir Pakistaner!",
+          "summary": "Asslamualaikum Abonnéiert eise Kanal fir méi nëtzlech Videoen ..."
+        },
+        "en": {
+          "title": "Big News! Luxembourg Needs 300,000 Foreign Workers Big Opportunity for Pakistanis!",
+          "summary": "Asslamualaikum Subscribe Our Channel for more useful Videos..."
+        },
+        "fr": {
+          "title": "Grande nouvelle ! Le Luxembourg a besoin de 300 000 travailleurs étrangers : une grande opportunité pour les Pakistanais !",
+          "summary": "Asslamualaikum Abonnez-vous à notre chaîne pour des vidéos plus utiles..."
+        }
+      }
     },
     {
       "id": "6bacc482d581abb5b85cc637fa5ca336c588b1d2",
@@ -36605,7 +39123,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "LËTZEBUERGER HISTORIE | Country Ball Animatioun Edit",
+          "summary": "Geschicht vun, luxem burger Spär exklusiv Virdeeler! Gitt haut Member zu engem bezuelbare Präis..."
+        },
+        "en": {
+          "title": "LUXEMBOURG'S HISTORY | Country Ball Animation Edit",
+          "summary": "History of, luxem burger Unlock exclusive perks! Become a member today at an affordable price..."
+        },
+        "fr": {
+          "title": "HISTOIRE DU LUXEMBOURG | Animation de bal country Modifier",
+          "summary": "Histoire du luxem burger Débloquez des avantages exclusifs ! Devenez membre aujourd'hui à un prix abordable..."
+        }
+      }
     },
     {
       "id": "0a5360381c6205ea2cee8a857f8347a04a5782ff",
@@ -38661,7 +41192,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "War et weder eng Revolutioun nach e Krich? Lëtzebuerg, e Land dat e wierklech onofhängegt Land gouf wéinst dem Gesetz dat gesot huet \"Dir kënnt et net well Dir eng Fra sidd\"",
+          "summary": "Haut ass Lëtzebuerg e klengt europäescht Land mat dem héchsten Akommes pro Awunner op der Welt. Awer fir dëst klengt, räich Land als voll souverän Natioun ze stoen ..."
+        },
+        "de": {
+          "title": "War es weder eine Revolution noch ein Krieg? Luxemburg, ein Land, das zu einem wirklich unabhängigen Land wurde, weil es ein Gesetz gab, das besagte: „Du darfst es nicht tun, weil du eine Frau bist.“",
+          "summary": "Heute ist Luxemburg ein kleines europäisches Land mit dem höchsten Pro-Kopf-Einkommen der Welt. Aber damit dieses kleine, wohlhabende Land als völlig souveräne Nation bestehen kann ..."
+        },
+        "en": {
+          "title": "Was it neither a revolution nor a war? Luxembourg, a country that became a truly independent country because of the law that said 'you can't do it because you're a woman'",
+          "summary": "Today, Luxembourg is a small European country with the highest per capita income in the world. But for this small, wealthy country to stand as a fully sovereign nation..."
+        },
+        "fr": {
+          "title": "N'était-ce ni une révolution ni une guerre ? Le Luxembourg, un pays devenu véritablement indépendant grâce à la loi qui disait \"tu ne peux pas le faire parce que tu es une femme\".",
+          "summary": "Aujourd'hui, le Luxembourg est un petit pays européen avec le revenu par habitant le plus élevé au monde. Mais pour que ce petit pays riche soit une nation pleinement souveraine..."
+        }
+      }
     },
     {
       "id": "90591b58d72c8e7387b88e76e0f764f2a9018ffc",
@@ -39586,7 +42134,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "LËTZEBUERG: Ass eng Dagesrees et derwäert?",
+          "summary": "Nom Chaos vun Amsterdam an dem Geschwëster vu Bréissel si mir um Enn vun eiser Trilogie ukomm: Lëtzebuerg - de ..."
+        },
+        "de": {
+          "title": "LUXEMBURG: Lohnt sich ein Tagesausflug?",
+          "summary": "Nach dem Chaos von Amsterdam und der Hektik von Brüssel sind wir am Ende unserer Trilogie angelangt: Luxemburg – das ..."
+        },
+        "en": {
+          "title": "LUXEMBOURG: Is a day trip worth it?",
+          "summary": "After the chaos of Amsterdam and the hustle and bustle of Brussels, we’ve reached the end of our trilogy: Luxembourg — the ..."
+        },
+        "fr": {
+          "title": "LUXEMBOURG : Une excursion d’une journée en vaut-elle la peine ?",
+          "summary": "Après le chaos d’Amsterdam et l’agitation de Bruxelles, nous arrivons à la fin de notre trilogie : Luxembourg — le ..."
+        }
+      }
     },
     {
       "id": "53b8dd53e357991ff56ca757ea54d8aa5cb197c8",
@@ -46409,7 +48974,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "World Cooking Bakery, Plaz 3 op der Welt op der ‘Luxembourg Culinary World Cup’, ee vun den Top 3 Kachconcoursen",
+          "summary": ""
+        },
+        "de": {
+          "title": "World Cooking Bakery belegte beim „Luxembourg Culinary World Cup“, einem der drei besten Kochwettbewerbe, den 3. Platz weltweit",
+          "summary": ""
+        },
+        "en": {
+          "title": "World Cooking Bakery, ranked 3rd in the world at the ‘Luxembourg Culinary World Cup’, one of the top three cooking competitions",
+          "summary": ""
+        },
+        "fr": {
+          "title": "World Cooking Bakery, classé 3ème mondial à la « Coupe du Monde Culinaire du Luxembourg », l'un des trois plus grands concours de cuisine",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "88d05aead350fa0dc646b19b56447a65182ef296",
@@ -48851,429 +51433,6 @@
         "fr": {
           "title": "Premier ministre du Luxembourg : Il nous faut du courage pour défendre l’humanité",
           "summary": "Premier Ministre du Luxembourg : Il nous faut du courage pour défendre l'humanité #Jordanie #Luxembourg #Preserving_humanity_in_war #Here_is_the_kingdom..."
-        }
-      }
-    },
-    {
-      "id": "074049e5e042bcb27234c26a74859c06c645656e",
-      "title": "Feast Day of the Holy Cathedral of Saint Nicholas of Luxembourg",
-      "url": "https://orthodoxtimes.com/feast-day-of-the-holy-cathedral-of-saint-nicholas-of-luxembourg/",
-      "source": "Orthodox Times",
-      "sourceCountry": "",
-      "sourceDomain": "orthodoxtimes.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:47:03.000Z",
-      "summary": "On Sunday, December 6, 2026, the Holy Cathedral of Saint Nicholas in Luxembourg solemnly celebrated its patronal feast. At the gracious invitation of Metropolitan Athenagoras of Belgium, the liturgical services were presided over by Bishop Ambrosios of Argyroupolis, Auxiliary Bishop of the Holy Met…",
-      "imageUrl": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front-7.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Festdag vun der Hellege Kathedral Saint-Nicolas vu Lëtzebuerg",
-          "summary": "E Sonndeg, de 6. Dezember 2026, huet d'helleg Nikloskathedral zu Lëtzebuerg feierlech hiert Patronatfest gefeiert. Op der gnäderlecher Invitatioun vum Metropolitan Athenagoras vun der Belsch, goufen d'liturgesch Servicer viru…"
-        },
-        "de": {
-          "title": "Festtag der Heiligen Kathedrale des Heiligen Nikolaus von Luxemburg",
-          "summary": "Am Sonntag, den 6. Dezember 2026, feierte die Heilige Kathedrale St. Nikolaus in Luxemburg feierlich ihr Patronatsfest. Auf großzügige Einladung des belgischen Metropoliten Athenagoras wurden die liturgischen Gottesdienste vor…"
-        },
-        "fr": {
-          "title": "Fête de la Sainte Cathédrale Saint-Nicolas de Luxembourg",
-          "summary": "Le dimanche 6 décembre 2026, la Sainte Cathédrale Saint-Nicolas de Luxembourg a célébré solennellement sa fête patronale. À la gracieuse invitation du métropolite Athénagoras de Belgique, les services liturgiques ont eu lieu…"
-        }
-      },
-      "enrichedAt": "2026-12-07T22:55:24.128Z"
-    },
-    {
-      "id": "8747620e647c1c957d51f46244a3610683347346",
-      "title": "Кыргызстан и Люксембург хотят развивать грузовые авиаперевозки",
-      "url": "https://24.kg/article/kyrgyzstan-i-lyuksemburg-hotyat-razvivat-gruzovye-aviaperevozki",
-      "source": "24.KG",
-      "sourceCountry": "",
-      "sourceDomain": "24.kg",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-07T14:41:02.000Z",
-      "summary": "Директор Государственного агентства гражданской авиации Кыргызской Республики Данияр Бостонов провел двустороннюю встречу с главой Директората гражданской…",
-      "imageUrl": "https://24.kg/assets/1796649085043-343c8de4-bc26-4a6a-b9ed-977e2c4f5bb0-9312479831615642120605085531594598783651454njpg-optimized.webp",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kirgisistan a Lëtzebuerg wëllen den Loftfrachttransport entwéckelen",
-          "summary": "Direkter vun der Staat Civil Aviation Agency vun der Kirgisesch Republik Daniyar Bostonov huet eng bilateral Reunioun mam Chef vun der Civil Aviation Directorate…"
-        },
-        "de": {
-          "title": "Kirgisistan und Luxemburg wollen den Luftfrachttransport entwickeln",
-          "summary": "Der Direktor der staatlichen Zivilluftfahrtbehörde der Kirgisischen Republik, Daniyar Bostonov, hielt ein bilaterales Treffen mit dem Leiter der Zivilluftfahrtdirektion ab…"
-        },
-        "en": {
-          "title": "Kyrgyzstan and Luxembourg want to develop air cargo transportation",
-          "summary": "Director of the State Civil Aviation Agency of the Kyrgyz Republic Daniyar Bostonov held a bilateral meeting with the head of the Civil Aviation Directorate…"
-        },
-        "fr": {
-          "title": "Le Kirghizistan et le Luxembourg veulent développer le transport aérien de fret",
-          "summary": "Le directeur de l'Agence nationale de l'aviation civile de la République kirghize, Daniyar Bostonov, a tenu une réunion bilatérale avec le chef de la Direction de l'aviation civile…"
-        }
-      }
-    },
-    {
-      "id": "a1eb1d3b18ceaf07977bceade7177f889c42989e",
-      "title": "Luxembourg: continue positive developments and further strengthen independent monitoring of care homes for older persons",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ1A5b3FwQmZZNGlKVTJ3OHhGRl9fbEpBRmJlVUl0aWJUdTNUajdvVXNXOUNDWFRRWTlIMXYtdWhKam50Qm1XMGtxLXpwenhWZkY3WGx5V0UwcEpZTE53bEJ5c1V0X1lVNWdRUFRKa0s3ZU9ORFJJSFlpOGlfbWRVX1hERFZPWUM5RWRVYWlMTzdwTk1MbXNpXzMzeGYwMlg4NjVqV2c2Tk1xbTU5Qmt1Y1h3MmZfNml3b2lycGRwM1Z6aWFpSmhOMkJ2Nk9GQjdiSHU0VEFHSnhaRF9sTmtRNHpiR1Jad1FtNEJUSWVVUV9aZmM?oc=5",
-      "source": "www.coe.int",
-      "sourceCountry": "",
-      "sourceDomain": "coe.int",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:38:39.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg: positiv Entwécklungen weiderféieren an déi onofhängeg Iwwerwaachung vun de Fleegeheemer fir eeler Leit weider stäerken",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg: Fortsetzung der positiven Entwicklung und weitere Stärkung der unabhängigen Überwachung von Pflegeheimen für ältere Menschen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg : poursuivre les évolutions positives et renforcer encore le contrôle indépendant des maisons de retraite pour personnes âgées",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "eafdbf472b18c52a1c49cb19cdd924ad4d00f399",
-      "title": "Coinbase to shift e-money customers from Ireland to Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQnBBYktrSEhOa3l2NkRBZF9OSERmOTNSYnAwS2kxQ2x3MEwtcmlXNVlucjVNVzN6a0xaLVBzNVlxSWxvcVl3SjRvdGg0T1V6TlhzUXppTGhUMl9CMUxOamk3VjlGVnV1SnZMN1hEVFZJVlVMeHk0YmIyY3VERXJKVFFMX3hEbVoxYjFwT2VTS3oxdDFWSXZ5SC1jb19RTzdXUkpJYXQzVDVlamJvQmtSSTc0cUlqRENtckUwUUNSOTA2LW5abVFaQ1RB?oc=5",
-      "source": "Irish Independent",
-      "sourceCountry": "",
-      "sourceDomain": "independent.ie",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:46:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase fir E-Money Clienten vun Irland op Lëtzebuerg ze verschécken",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase verlagert E-Geld-Kunden von Irland nach Luxemburg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase va déplacer les clients de monnaie électronique de l'Irlande vers le Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a5c1ae921c1cf051d1ad41ad4c3627080e123661",
-      "title": "룩셈부르크 감자튀김 시장 2026: 무역 데이터·동향",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YMWNrRWFRVmRUMkxyV3JjemNMSVNIb1laTHIycnVXS2ZjVjZjeHl4cHZpNjAzd1JMeEFFbl9nM0hlXzZ1WHU2MGJEaWVfUEt1LUQxcEcwNzdadzNUVGVDMXZaREE2QzNj?oc=5",
-      "source": "Tridge",
-      "sourceCountry": "",
-      "sourceDomain": "tridge.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-07T13:19:08.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Frittenmaart 2026: Handelsdaten an Trends",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburger Pommes-Frites-Markt 2026: Handelsdaten und Trends",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Marché luxembourgeois des frites 2026 : données commerciales et tendances",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg French Fries Market 2026: Trade Data and Trends",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a5aaa85dc8129ff1d464b2f5ab61c911f56033e7",
-      "title": "Northern Ireland v Luxembourg – Tuesday 16 November 2027, The Clearer Twist National Stadium at Windsor Park",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5LV9ubTQySUZmc3M2WDdtZDlYdkQ1UzVvQk1lMVlaWkJLZFVXRlhlcVN1SHZCZDZTX09STXpoUWhwbTRJVEQwUlU2M0RONGRHNnpZRlFPdENRYVNkaUlxenE4OEJSMldXSWJTMTNkcXRUNVh2MEl6Y2h3X2dEZw?oc=5",
-      "source": "LoveBelfast",
-      "sourceCountry": "",
-      "sourceDomain": "lovebelfast.co.uk",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:05:02.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Nordirland v Lëtzebuerg - Dënschdeg 16. November 2027, The Clearer Twist National Stadium am Windsor Park",
-          "summary": ""
-        },
-        "de": {
-          "title": "Nordirland – Luxemburg – Dienstag, 16. November 2027, The Clearer Twist National Stadium im Windsor Park",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Irlande du Nord contre Luxembourg – Mardi 16 novembre 2027, The Clearer Twist National Stadium à Windsor Park",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3cbf4190c3aeb120f9e3b361bd43f6389676a28d",
-      "title": "Coinbase shifts euro cash accounts to Luxembourg for European operations",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjJvTlFxLVhPQ3JNWi1DNnlJZVF5UHpzaVVHZVM0TjF4TFctS0ZHc1o5R2d4ZTdLOUFBTE1fTVl0RWtVaEdfaXdIRF81SjF4Wno3TWhwbGZrLTc5aFo5cm9TbjhHTXlpUG5keHRZaVpzOXB5QVpBX1pJd3VJOVRCenJhVXVXUW9WT2UxNkNiU1ViVnphNFI4RVFiaEpKOFVaaGhvTDVR?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase réckelt Euro boer Konten op Lëtzebuerg fir europäesch Operatiounen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase verlagert Euro-Geldkonten für europäische Geschäfte nach Luxemburg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase transfère ses comptes de trésorerie en euros au Luxembourg pour les opérations européennes",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e2604f0b530bffc6e16b0710e7723396b4fea361",
-      "title": "Coinbase trasferirà in Lussemburgo i conti di liquidità dei clienti europei",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVA3UzZVRG5rOWZSWkZzYUhWdS1oUFNyME16REJQQmIwUDdTSU41X1BBSF9DMFRVc0R6WENhQmF1R3NxbW80aUl1dl93cFZXa0ZoV2R5Y1NXRFZVaHJmZXRiQXpJVTZ5akptU0MtbFlIbFpYYm9KQ2dHc3hCc3FWSWhEMjlQZWdnNGV1bTEwT1FrZ2l5RVJrWTRnQkVXUDBPcTZLMHJjOVl6Zw?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Coinbase wird die Geldkonten europäischer Kunden nach Luxemburg verlagern",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Coinbase wäert europäesch Clienten hir Cash Konten op Lëtzebuerg plënneren",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase will move European customers' cash accounts to Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase va déplacer les comptes espèces des clients européens au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "244c85a9addda643cccc1884c2e6121b8b981dc4",
-      "title": "Coinbase перенесет денежные счета европейских клиентов в Люксембург",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTZ2REhYQXJhM1ZibWJiTHFDRFM5LU80cWo5RjZITnVvdFBSMFRodS1sVnpxdzRvc1doMF9JLVFrYmJ0SVJuY3JJdDJQNEtwdVN6Y1hNbWVjM0hrOXFid2VpWmFxUlZYeGh3ZUxvLU53QTdFTWpFMVRmZEtmbXduVzVYeC1INFE2VUJIckl6WVZTLUYtelV6TXhhcGJ3Y1VlQ3Fmb1ZvRWZidw?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase wäert europäesch Clienten hir Cash Konten op Lëtzebuerg plënneren",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase wird die Geldkonten europäischer Kunden nach Luxemburg verlagern",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase will move European customers' cash accounts to Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase va déplacer les comptes espèces des clients européens au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f0d124a22a4220cdef986f7d05834d096812d22a",
-      "title": "Coinbase перенесе грошові рахунки європейських клієнтів до Люксембургу",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDNfS1hqeGtKZWZZOU9mVTh0U0dETFkzOWJ6NkpyMEhSMmt2cUhZMHQ0aFBhb29FZkxuYlRHYTVFWC1Ec1ctbXpxSlhrMDVHUy1SRnE3ZVhwOHJUczFqSW5IT2RDbHBPeUl0anJUc2FOR0lVR3E3ckJPMGowV3YxczBkQ1lYX3BDaGpUX3QxaFVGLVFEYmFJeVQtdU9xS0xKSDNyQTJjSXhOdw?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase wäert europäesch Clienten hir Cash Konten op Lëtzebuerg plënneren",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase wird die Geldkonten europäischer Kunden nach Luxemburg verlagern",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase va déplacer les comptes espèces des clients européens au Luxembourg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase will move European customers' cash accounts to Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1ae12e7e8e7c2bb4dfb351e5b0f45ef94ec40d6d",
-      "title": "Coinbase, Avrupalı müşterilerinin nakit hesaplarını Lüksemburg’a taşıyor",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGMzbDZ1eUgzTnFYb0lWb244M2M5YldBdF8xWFZYdkJmSGxTaFczVk9maE9Qak9heDZpa1cySUUxdjE2cjFYWEY1dUxqZFZzWTlOclVvS0c3T0htUktpMjJJMXZvUTNpcXZSSmFhY0gzTHV4c2o0aDBhV1NWdVFwQ051Z01FLXU3dGdhTUYwenV3NXZIRUdmYm42V1Bpdnk5UE1MZnh5b3BCdw?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase plënnert europäesch Clienten hir Cash Konten op Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase verlegt die Geldkonten europäischer Kunden nach Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase moves European customers' cash accounts to Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase transfère les comptes espèces des clients européens au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7966958d629f5a3f4f8e5dd7487bd1ce5a94f171",
-      "title": "Coinbase تنقل الحسابات النقدية لعملائها الأوروبيين إلى لوكسمبورغ",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ3NKWGtIZzVUYllIUV9mOHpkY0NyTk9wcXpoRmpvZWJXYUp1WEc2enhDNnMxbldKdjJUOTNZVXY0cXEwUkxqX1VwNUZndC03aElDdVhHWGZQMmtVUEM5RnpOSHNfdVltM3pnYXdfMFdmcW4ySElRYnZHNmdYVUo3bXZSRnI5aXY2N180YU1qNkFFRXJGZ2lBMXF2NXdPRWZxNXJ2RHctTG5BQQ?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "ar",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase plënnert d'Keesskonte vun hiren europäesche Clienten op Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase verlegt die Geldkonten seiner europäischen Kunden nach Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase moves the cash accounts of its European customers to Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase transfère les comptes cash de ses clients européens au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ebf111a7a62e2fec73c886b1ea79e7551108e026",
-      "title": "Coinbase将把欧洲客户现金账户迁至卢森堡",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWlrUHNISDdBdEhJNFlieUFSejVoUXhsbnZFd1dKR2pkUWV5YXFKRmV3YUMyZHVKU0xObHRieldxVS1jNWVpYlRrLXo4ajNDb0xuQm9YN29IaWxURGRfWC1mMmdLMFQzYzVOS0t0Tk41SV90X0FIaUpYQWczeTZ0T3FZeXFGM3dRbE9RcEJ5MU8zZE9NeGhMZ1ctengwd053YUpBWVlJZkpFdw?oc=5",
-      "source": "Traders Union",
-      "sourceCountry": "",
-      "sourceDomain": "tradersunion.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-07T12:54:16.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase fir europäesch Cliente Cash Konten op Lëtzebuerg ze plënneren",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase verlegt Geldkonten europäischer Kunden nach Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase to move European customer cash accounts to Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase va déplacer les comptes espèces des clients européens au Luxembourg",
-          "summary": ""
         }
       }
     },
