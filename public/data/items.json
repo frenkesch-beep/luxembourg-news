@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:58:29.047Z",
+  "generatedAt": "2026-12-25T03:10:10.343Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -2849,6 +2849,18 @@
       "bookmaker-ratings.ru": {
         "feed": null,
         "checkedAt": "2026-12-24T22:57:57.520Z"
+      },
+      "noataque.com.br": {
+        "feed": "https://noataque.com.br/feed",
+        "checkedAt": "2026-12-25T03:09:47.295Z"
+      },
+      "annahar-news.com": {
+        "feed": "https://annahar-news.com/rss.xml",
+        "checkedAt": "2026-12-25T03:09:47.295Z"
+      },
+      "enn.tw": {
+        "feed": null,
+        "checkedAt": "2026-12-25T03:09:47.295Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2886,6 +2898,23 @@
       "publishedAt": "2026-12-24T20:58:00.000Z",
       "summary": "",
       "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "9d5149b56bd71d10187abe0cad946c543a9b44ba",
+      "title": "أخضر اليد يستكمل برنامجه الإعدادي لمونديال 2027 بمعسكر خارجي في مقدونيا ولوكسمبورغ",
+      "url": "https://annahar-news.com/news/single/41414",
+      "source": "صحيفة النهار السعودية",
+      "sourceCountry": "",
+      "sourceDomain": "annahar-news.com",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-24T20:53:32.000Z",
+      "summary": "الدمام-حمودالزهراني يستكمل المنتخب السعودي الأول لكرة اليد برنامجه الإعدادي للمشاركة في بطولة العالم الـ30 للرجال، بإقامة معسكر خارجي خلال الفترة من 26 ديسمبر 2026م إلى 10 يناير 2027م، يتضمن محطتين إعداديتين في مقدونيا ولوكسمبورغ، استعدادًا للمونديال المقرر إقامته في ألمانيا خلال الفترة من 13",
+      "imageUrl": "https://annahar-news.com/uploads/news/manin_41414.jpg",
       "topics": [
         "other"
       ],
@@ -2943,6 +2972,23 @@
       "translations": {}
     },
     {
+      "id": "e392afdca63f680ecad7ccf3334bee58d089e724",
+      "title": "Luxemburgo diz que ídolo do Atlético poderia ter atingido nível de Pelé: ‘Não quis’",
+      "url": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/24/luxemburgo-diz-que-idolo-do-atletico-poderia-ter-atingido-nivel-de-pele-nao-quis/",
+      "source": "No Ataque",
+      "sourceCountry": "",
+      "sourceDomain": "noataque.com.br",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-24T18:26:14.000Z",
+      "summary": "Vanderlei Luxemburgo já trabalhou junto de Ronaldinho Gaúcho e também o enfrentou nos tempos de Real Madrid",
+      "imageUrl": "https://noataque.com.br/wp-content/uploads/2025/11/FotoJet-65.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "5d19b96cad16dcbc0c10ce9c61dded1d9a7c35a9",
       "title": "Luxembourg Plans to Launch Its Walletz App in 2027, Starting With Online Sign-Ins",
       "url": "https://mobileidworld.com/luxembourg-plans-to-launch-its-walletz-app-in-2027-starting-with-online-sign-ins/",
@@ -2980,15 +3026,15 @@
     {
       "id": "f1af536f61535e81a592e5640efd183db03a8acc",
       "title": "Luxemburgo compara Ronaldinho a Pelé e diz que só faltou querer",
-      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/esportes/noticia/2026/12/24/luxemburgo-compara-ronaldinho-pele-so-faltou-querer",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGdfdHlvcXdjYnBfSktjX2QzeXl0OEZmeDVjZWxQRGJDMUh2NmtmeWpzX1RpbDA4VUI3MnI5NDd3d1Nyd25xU0FOZm1BY2czZGVQQjFmWS1iellRREtqN2RzVFBHTkgtdHpZWDhKbXV0YWxuTGpfcXRDMGN1M0xLRjZUbUxZT28zc3RNVm5iQzRCOXE1ekdIUmpCdDFpckZCYV9mdWp4X0dZZnRmaC1fb3VCdk4wRjNOaGZvaTlpVQ?oc=5",
       "source": "TV Sim Brasil",
       "sourceCountry": "",
       "sourceDomain": "tvsimbrasil.com.br",
       "type": "article",
       "lang": "pt",
       "publishedAt": "2026-12-24T17:20:20.000Z",
-      "summary": "Vanderlei Luxemburgo comparou Ronaldinho Gaúcho a Pelé em entrevista à RedeTV, dizendo que o ídolo do Atlético-MG só não chegou ao mesmo patamar porque não quis.",
-      "imageUrl": "https://api-news.tvsimbrasil.com.br/storage/articles/2acc77aa-39c1-4e43-aa0c-2fed0b123718.webp",
+      "summary": "",
+      "imageUrl": null,
       "topics": [
         "other"
       ],
@@ -3198,6 +3244,23 @@
       ],
       "translations": {},
       "enrichedAt": "2026-12-24T17:47:05.557Z"
+    },
+    {
+      "id": "53855c9d5754464e309a01457beb1fbc4c50631a",
+      "title": "台南紅龍果 拓銷比利時盧森堡",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTWlwWFdqS3A1VjF0Y1hQTEV1WTRwc0RwdkVES0MzUG1mZ3pLLWVObmRkV05jZ0ZnRm5JbVFDYk1tejZoVC0xR1pXc2JjQ3Y5eC0yaXRZZ1VNTFljVnpBVE9Tb3FxczZhY1U3RnBUaGJFcmlndE9LWXREa0hwZkptSFdwQ3RVUTFBM2JnN3MzOTdGdW80X25NNzRhM09tNF9HMGFGWjdQLWdlUWlTTXhFclptQTE2UFpadVUyMzdPcUVCOTVfVWVTUnZ0ZkJCRU50eFJRV1dCSWptM3ZQbmgxY3VoclhaNEhwcjQwdnlQd0Q?oc=5",
+      "source": "Yahoo新聞",
+      "sourceCountry": "",
+      "sourceDomain": "tw.news.yahoo.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T11:48:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "d4cb66a8eb4432a290c8d73d6453d6840da6204e",
@@ -3636,6 +3699,23 @@
       "publishedAt": "2026-12-24T04:35:00.000Z",
       "summary": "",
       "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "77ffacc87e9dc4b30804f1884b5e23790d930cdb",
+      "title": "Antisemitism in Luxembourg",
+      "url": "https://www.youtube.com/watch?v=0TtmAKxpWds",
+      "source": "StandWithUs",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-24T03:09:20.695Z",
+      "summary": "Targeted for being Jewish, and standing tall anyway. 💙 When a group of young Jews in Luxembourg was approached and told \"Free ...",
+      "imageUrl": "https://i.ytimg.com/vi/0TtmAKxpWds/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARh_IFooLTAP&rs=AOn4CLAF8M4HqjzHrqZFrMYsb6LdV4_lXQ",
       "topics": [
         "other"
       ],
@@ -46011,6 +46091,23 @@
       }
     },
     {
+      "id": "0cef5fd7ba4c9deadbc559a4a53892c05e9bb2ea",
+      "title": "세계쿠킹베이커리, 3대 요리대회 '룩셈부르크 컬리너리 월드컵'서 세계 3위",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90SUZ5eElpa0JmMk1YdDdwc0tuTVNIdFF1ZUhkTW9udWZyWkZCZ2ltX1lnQ0xabGFkSGVjaHNMVEV5VDlJaWJQQS1WT2Rfc2JyVHgzTUpMcDZrSmFqeXpROGRVMGhRc2ZmUnZlVA?oc=5",
+      "source": "데일리경제",
+      "sourceCountry": "",
+      "sourceDomain": "kdpress.co.kr",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-08T05:07:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "88d05aead350fa0dc646b19b56447a65182ef296",
       "title": "Einkaufen in Luxemburg: Als Auchan den Kirchberg besiedelte – vor 30 Jahren entstand die Shopping Mall",
       "url": "https://www.saarbruecker-zeitung.de/saarland/blickzumnachbarn/subdir/luxemburger-kirchberg-30-jahre-shopping-mall_aid-158132977",
@@ -49403,207 +49500,6 @@
           "summary": ""
         }
       }
-    },
-    {
-      "id": "5ac688e9fc672d6285ad9b5713ca7241d74e9a7f",
-      "title": "Coinbase verhuist eurorekeningen van Ierland naar Luxemburg en brengt zo zijn fiat- en cryptotak samen",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVFNZVE1LUmttYmoxZGlmaDFyV0hURmtlcjZCVnlGdXY3Q0hDbmxCbjVMd05IWFNZdGpVR1ZscXBIQlRhMW9fMTlGU2ZyT19TWUx4Ri1laU9DdzRrdnFWN193ZXkydTRpZ3JXZDAxdXd1Rzl5V1lIcEpkZnNBUFNtV2xaSEk1cXAtNGVFWGdXdlJXbFVQWnVVQXBUODBpYWZpY0JQZnJmSEtDSEVHU2lGcXdJLXdqaG5hRmlyUkZiWHpjTU9Fb0tPajFB?oc=5",
-      "source": "CoinDesk",
-      "sourceCountry": "",
-      "sourceDomain": "coindesk.com",
-      "type": "article",
-      "lang": "nl",
-      "publishedAt": "2026-12-07T12:43:01.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Coinbase verlegt Euro-Konten von Irland nach Luxemburg und fusioniert seine Fiat- und Krypto-Filialen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Coinbase plënnert Eurokonten vun Irland op Lëtzebuerg, fusionéiert seng Fiat- a Krypto-Secteuren",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase is moving euro accounts from Ireland to Luxembourg, merging its fiat and crypto branches",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase transfère les comptes en euros de l'Irlande au Luxembourg, fusionnant ses branches fiat et crypto",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7171c3f0193c5d2356b2ee27f0dee918b55042d1",
-      "title": "Coinbase переведет счета в евро из Ирландии в Люксембург, объединив фиатное и криптовалютное подразделения",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2RMNGpXNTJwR0F6SmZZaTJtbWJYNk9QakRqNnF1LTFHajdZZnZwaWpaQnlHRmNUck9xdmdUTldUb09maVJodnhNNGhSZHFUVnRGOFRXcklGWjlHU3FvOXF2dTg1akltX3UtWkJIeUgtZUdxSXlSdFVfTFlaUFBOeXA0d0ZzcUphc09RZFZtLTVWTU5Dc2tKSm9XaFdxejJGeW8xUkxRSGNkWXNzdG5uclp5NXRUTEM1cTA4N0dhOHZoNXltVEtLTFh3?oc=5",
-      "source": "CoinDesk",
-      "sourceCountry": "",
-      "sourceDomain": "coindesk.com",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-07T12:43:01.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase wäert Euro Konte vun Irland op Lëtzebuerg réckelen, Fiat- a Krypto-Währungsdivisiounen fusionéieren",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase wird Euro-Konten von Irland nach Luxemburg verlegen und dabei die Fiat- und Kryptowährungsabteilungen zusammenlegen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase will move euro accounts from Ireland to Luxembourg, merging fiat and cryptocurrency divisions",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase déplacera les comptes en euros de l'Irlande vers le Luxembourg, fusionnant les divisions fiduciaires et crypto-monnaies",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "62af84f78ec54d645833be0477d2444a43f27568",
-      "title": "Coinbase перенесе рахунки в євро з Ірландії до Люксембургу й об’єднає фіатний і криптовалютний підрозділи",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWRVcno0N21PaWJEb2tRY1BuVkJVdmVPbE52bDVUYzhZXzd5M0VDOVJ1SDRCemJlbXQ4TEMyUUhYRjR0RnFGRVRMTjFtZG1kNjlOempqdFpNai1COEdjRHBreU8wTjFrMnB5alNKRFFGQTRwMHl4T2JaRkdjaFlnS0N0eFNaNVpSVU16cklfSU5HSzZOcEtFMHo4eTJJX0gwOHdxT3dfYTJiS3lLbFNYd2pwN3Jmd1F0cDFyb1YzSjNwbWlJMGRkZGV3?oc=5",
-      "source": "CoinDesk",
-      "sourceCountry": "",
-      "sourceDomain": "coindesk.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-07T12:43:01.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase wäert Euro Konte vun Irland op Lëtzebuerg réckelen a Fiat- a Krypto-Währungsdivisiounen fusionéieren",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase wird Euro-Konten von Irland nach Luxemburg verlegen und die Fiat- und Kryptowährungsabteilungen zusammenlegen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase will move euro accounts from Ireland to Luxembourg and merge fiat and cryptocurrency divisions",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase déplacera les comptes en euros de l'Irlande vers le Luxembourg et fusionnera les divisions fiduciaires et crypto-monnaies",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7907d61cd44add46198a805103867a4f3b67865a",
-      "title": "コインベース、ユーロ建て現金口座をアイルランドからルクセンブルクへ移管 法定通貨・暗号資産部門を統合",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVlNZQi1iS3ZJZ1RPM3FnTXJ1SFV0QnNTSWRzSWNDQ1hFSERmZ0RFQnJORFpOcF9RMjVTeDBFZzZreU5BZHlSdzFJdEZYdmtUY3J0WFpxZFZLTXAwbjQ5MVY3MXpvaG5xY2lGZHJEbDNDWHh6VTNncWU1dS1sSy1GQ1VQNVRRcGlndXR2dkpfQlpkQVdiM3d6clI4V2dmQ3JsOFU2RXNtckRyaUo0T3FWMDk5bTY5Sk9CVTNEZFRsbXZEUVpab1gwc0hB?oc=5",
-      "source": "CoinDesk",
-      "sourceCountry": "",
-      "sourceDomain": "coindesk.com",
-      "type": "article",
-      "lang": "ja",
-      "publishedAt": "2026-12-07T12:43:01.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase transferéiert Euro-denominéiert Cashkonten vun Irland op Lëtzebuerg, integréiert Fiat- a Krypto Verméigen Divisiounen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase überträgt auf Euro lautende Geldkonten von Irland nach Luxemburg und integriert die Abteilungen für Fiat- und Krypto-Assets",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase transfers euro-denominated cash accounts from Ireland to Luxembourg, integrates fiat and crypto assets divisions",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase transfère des comptes de trésorerie libellés en euros de l'Irlande au Luxembourg et intègre les divisions d'actifs fiduciaires et cryptographiques",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "be4915c9b9c225cf214a17a6191ef94cf2f3f7b7",
-      "title": "코인베이스, 유로화 현금 계좌 아일랜드서 룩셈부르크로 이전…법정화폐·가상자산 사업 통합",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1lRT3hDdDNyOGo2dTRBaS1vTzlpSkFEV3NYU2h1dzNOeVBDOEd2VEcyMmxLQnhWeG9sVndVMmVyRXViVExidi1ZamxBeXlYWDRBTUlNSU1BZFF4bmhPUHNlRllrZ1ZsRjNnTVRqNi1pVDFuTFBYdS1oQzJseVNSNkZCaTFYWFEtd0ZwaFJkRUhnYVg1NjB4UC11Q2pCYVBkWmNDSmxYR3pRcFJpTFN6V1lZLWI5TGVNeVZoLXd3LTFNTHk4SmtnbnpB?oc=5",
-      "source": "CoinDesk",
-      "sourceCountry": "",
-      "sourceDomain": "coindesk.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-07T12:43:01.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase plënnert Euro-denominéierte Cashkonto vun Irland op Lëtzebuerg ... Integratioun vu Fiat-Währung a virtuelle Verméigengeschäft",
-          "summary": ""
-        },
-        "de": {
-          "title": "Coinbase verlegt auf Euro lautendes Geldkonto von Irland nach Luxemburg... Integration des Fiat-Währungs- und virtuellen Vermögensgeschäfts",
-          "summary": ""
-        },
-        "en": {
-          "title": "Coinbase moves euro-denominated cash account from Ireland to Luxembourg... Integration of fiat currency and virtual asset business",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Coinbase transfère un compte de trésorerie libellé en euros de l'Irlande au Luxembourg... Intégration de la monnaie fiduciaire et des activités d'actifs virtuels",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fd564b78d21ba3e6284c40c4a1f13d3cab3e7f42",
-      "title": "Coinbase Secures Luxembourg EMI License Extension to Consolidate European Services",
-      "url": "https://coingape.com/coinbase-secures-luxembourg-emi-license-extension-to-consolidate-european-services/",
-      "source": "CoinGape",
-      "sourceCountry": "",
-      "sourceDomain": "coingape.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-07T12:38:30.000Z",
-      "summary": "Coinbase has received an extension of its Luxembourg EMI license to include European fiat services. The Exchange will seek to consolidate its cryptocurrency and payments operations under a single, regulated unit. Ad Ad Coinbase Expands Luxembourg License to Cover Euro Payments Coinbase announced on…",
-      "imageUrl": "https://coingape.com/wp-content/uploads/2026/09/Coinbase-Stock-Price-Prediction-After.webp",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Coinbase Séchert Lëtzebuerger EMI Lizenzverlängerung fir europäesch Servicer ze konsolidéieren",
-          "summary": "Coinbase huet eng Verlängerung vu senger Lëtzebuerger EMI Lizenz kritt fir europäesch Fiat-Servicer ze enthalen. D'Austausch wäert probéieren seng cryptocurrency a bezuelt Operatiounen ënner enger eenzeger, reglementéiert Eenheet ze konsolidéieren. Annonce Annonce…"
-        },
-        "de": {
-          "title": "Coinbase sichert sich die Verlängerung der Luxemburger EMI-Lizenz zur Konsolidierung europäischer Dienste",
-          "summary": "Coinbase hat eine Erweiterung seiner luxemburgischen EMI-Lizenz erhalten, um europäische Fiat-Dienste einzubeziehen. Die Börse wird versuchen, ihre Kryptowährungs- und Zahlungsvorgänge unter einer einzigen, regulierten Einheit zu konsolidieren. Anzeige Anzeige…"
-        },
-        "fr": {
-          "title": "Coinbase obtient une extension de licence EMI luxembourgeoise pour consolider les services européens",
-          "summary": "Coinbase a reçu une extension de sa licence EMI luxembourgeoise pour inclure les services fiduciaires européens. La Bourse cherchera à consolider ses opérations de crypto-monnaie et de paiement sous une seule unité réglementée. Annonce Annonce…"
-        }
-      },
-      "enrichedAt": "2026-12-07T22:55:24.128Z"
     },
     {
       "id": "e672b4a4b04633f0cea7135cf582fe5881293c4d",
