@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:28:58.185Z",
+  "generatedAt": "2026-12-26T20:57:31.981Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -100,7 +100,7 @@
       },
       "yeeyi.com": {
         "feed": null,
-        "checkedAt": "2026-12-01T14:36:20.633Z"
+        "checkedAt": "2026-12-26T20:56:08.391Z"
       },
       "actu.fr": {
         "feed": null,
@@ -312,7 +312,7 @@
       },
       "prensamercosur.org": {
         "feed": null,
-        "checkedAt": "2026-12-01T18:06:20.416Z"
+        "checkedAt": "2026-12-26T20:56:08.391Z"
       },
       "app.dealroom.co": {
         "feed": null,
@@ -2949,6 +2949,22 @@
       "thephilbiznews.com": {
         "feed": "https://thephilbiznews.com/feed/",
         "checkedAt": "2026-12-26T16:27:24.544Z"
+      },
+      "painelpolitico.com": {
+        "feed": "https://painelpolitico.com/rss.php",
+        "checkedAt": "2026-12-26T20:56:08.391Z"
+      },
+      "elnacional.com.py": {
+        "feed": "https://elnacional.com.py/feed/",
+        "checkedAt": "2026-12-26T20:56:08.391Z"
+      },
+      "metro.pr": {
+        "feed": "https://www.metro.pr/arc/outboundfeeds/rss/",
+        "checkedAt": "2026-12-26T20:56:08.391Z"
+      },
+      "brunch.co.kr": {
+        "feed": null,
+        "checkedAt": "2026-12-26T20:56:08.391Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -2956,6 +2972,240 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "7b7ba28c0fd65eb8a615c5feb7bd3c328a2bae8f",
+      "title": "Alemania y Luxemburgo donan ayuda a Paraguay ante estragos de El Niño",
+      "url": "https://www.metro.pr/noticias/2026/12/26/alemania-y-luxemburgo-donan-ayuda-a-paraguay-ante-estragos-de-el-nino/",
+      "source": "Metro Puerto Rico",
+      "sourceCountry": "",
+      "sourceDomain": "metro.pr",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-26T18:57:38.000Z",
+      "summary": "La emergencia ha dejado al menos 28 muertes y más de 45,000 familias afectadas",
+      "imageUrl": "https://www.metro.pr/api/image/2RFUY3XNYJG3HGAHBBB5XY6M7E.jpg?w=640",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Däitschland a Lëtzebuerg spenden Hëllef u Paraguay als Äntwert op d'Veruerteelung vum El Niño",
+          "summary": "Den Noutfall huet op d'mannst 28 Doudesfäll hannerlooss a méi wéi 45,000 Famillen betraff"
+        },
+        "de": {
+          "title": "Deutschland und Luxemburg spenden als Reaktion auf die verheerenden Folgen von El Niño Hilfe für Paraguay",
+          "summary": "Der Notfall hat mindestens 28 Todesfälle gefordert und mehr als 45.000 Familien betroffen"
+        },
+        "en": {
+          "title": "Germany and Luxembourg donate aid to Paraguay in response to the ravages of El Niño",
+          "summary": "The emergency has left at least 28 deaths and more than 45,000 families affected"
+        },
+        "fr": {
+          "title": "L'Allemagne et le Luxembourg accordent une aide au Paraguay en réponse aux ravages d'El Niño",
+          "summary": "L'urgence a fait au moins 28 morts et plus de 45 000 familles touchées"
+        }
+      }
+    },
+    {
+      "id": "e92ee8745f49218d882e2b0329bd452debb3f28e",
+      "title": "Paraguay recibe 26 toneladas de asistencia humanitaria de Alemania y Luxemburgo",
+      "url": "https://elnacional.com.py/politica/paraguay-recibe-26-toneladas-asistencia-humanitaria-alemania-luxemburgo-n117360",
+      "source": "El Nacional - El diario de los lectores influyentes",
+      "sourceCountry": "",
+      "sourceDomain": "elnacional.com.py",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-26T18:40:00.000Z",
+      "summary": "La ayuda, valorada en 600.000 euros, incluye carpas familiares, mosquiteros, filtros de agua, motosierras y herramientas para fortalecer la respuesta ante las inundaciones que afectan al pa�s.",
+      "imageUrl": "https://statics.elnacional.com.py/2026/12/6b2ffea00a3fa.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Paraguay kritt 26 Tonne humanitär Hëllef vun Däitschland a Lëtzebuerg",
+          "summary": "D'Hëllef, déi op 600.000 Euro geschat gëtt, enthält Familljezelter, Moustiquenette, Waasserfilter, Kettensägen an Tools fir d'Reaktioun op d'Iwwerschwemmungen ze stäerken, déi d'Land beaflossen."
+        },
+        "de": {
+          "title": "Paraguay erhält 26 Tonnen humanitäre Hilfe aus Deutschland und Luxemburg",
+          "summary": "Die Hilfe im Wert von 600.000 Euro umfasst Familienzelte, Moskitonetze, Wasserfilter, Kettensägen und Werkzeuge, um die Reaktion auf die Überschwemmungen, die das Land heimsuchen, zu verstärken."
+        },
+        "en": {
+          "title": "Paraguay receives 26 tons of humanitarian assistance from Germany and Luxembourg",
+          "summary": "The aid, valued at 600,000 euros, includes family tents, mosquito nets, water filters, chainsaws and tools to strengthen the response to the floods that affect the country."
+        },
+        "fr": {
+          "title": "Le Paraguay reçoit 26 tonnes d'aide humanitaire de l'Allemagne et du Luxembourg",
+          "summary": "L'aide, d'une valeur de 600 000 euros, comprend des tentes familiales, des moustiquaires, des filtres à eau, des tronçonneuses et des outils pour renforcer la réponse aux inondations qui touchent le pays."
+        }
+      }
+    },
+    {
+      "id": "9959816eb2e7239afc984b491691f80d68bc6344",
+      "title": "Alemania — Alemania y Luxemburgo donan equipos e insumos a Paraguay para enfrentar inundaciones",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkJsOThGeUdzYlk1OEtUcmNueWZVTzkyejBTMVhFeFFtY0pseGhKYXRyQW4xeHlZdzF4TUpCaW85VUd3ekE4ck5jdm5wTkhhd2RkQkNEU09sWll5emprM2lvZTdTdWx2cFY5N1lSdUVhQmcwWXBldFdITzdHU09Qa1huQ3NQa01jM0huVVk3c2Q5UnBLQkNITDhTc25JczVvT2JJQ0xNVlg4Mkx5VkVKeWktaWpCajVUTmNoQ1plb040UDlfQ2tUb25DTHc?oc=5",
+      "source": "Prensa Mercosur",
+      "sourceCountry": "",
+      "sourceDomain": "prensamercosur.org",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-26T18:11:40.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Däitschland - Däitschland a Lëtzebuerg spenden Ausrüstung a Versuergung un Paraguay fir Iwwerschwemmungen ze konfrontéieren",
+          "summary": ""
+        },
+        "de": {
+          "title": "Deutschland – Deutschland und Luxemburg spenden Ausrüstung und Hilfsgüter an Paraguay zur Bewältigung der Überschwemmungen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Germany — Germany and Luxembourg donate equipment and supplies to Paraguay to face floods",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Allemagne — L'Allemagne et le Luxembourg font don d'équipements et de fournitures au Paraguay pour faire face aux inondations",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "6ec7b3a7d75bc226bbad23056d54e941f1341816",
+      "title": "FIVE REASONS TO STUDY AT THE UNIVERSITY OF LUXEMBOURG ",
+      "url": "https://www.youtube.com/watch?v=6E7EDNBXmIc",
+      "source": "STUDY ABROAD WITH NUEL OKPALA",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "pl",
+      "publishedAt": "2026-12-26T17:55:36.235Z",
+      "summary": "Thinking about studying in Europe without breaking the bank? In today's video on Study Abroad with Nuel, we break down ...",
+      "imageUrl": "https://i.ytimg.com/vi/6E7EDNBXmIc/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_g6AArgIigIMCAAQARhyIE4oOjAP&rs=AOn4CLDyGcYMDDUjSq5BoVBzJ5S4tdevoA",
+      "topics": [
+        "finance"
+      ],
+      "translations": {
+        "lb": {
+          "title": "FËNNEG GRËNN OP DER UNIVERSITÉIT VUN LËTZEBUERG ze studéieren",
+          "summary": "Denkt drun an Europa ze studéieren ouni d'Bank ze briechen? Am Video vun haut iwwer Study Abroad with Nuel briechen mir ..."
+        },
+        "de": {
+          "title": "FÜNF GRÜNDE, AN DER UNIVERSITÄT LUXEMBURG ZU STUDIEREN",
+          "summary": "Denken Sie darüber nach, in Europa zu studieren, ohne Ihr Budget zu sprengen? Im heutigen Video zum Thema „Study Abroad with Nuel“ erklären wir..."
+        },
+        "fr": {
+          "title": "CINQ RAISONS D'ÉTUDIER À L'UNIVERSITÉ DU LUXEMBOURG",
+          "summary": "Vous envisagez d'étudier en Europe sans vous ruiner ? Dans la vidéo d'aujourd'hui sur Étudier à l'étranger avec Nuel, nous décomposons..."
+        },
+        "en": {
+          "title": "FIVE REASONS TO STUDY AT THE UNIVERSITY OF LUXEMBOURG",
+          "summary": "Thinking about studying in Europe without breaking the bank? In today's video on Study Abroad with Nuel, we break down..."
+        }
+      }
+    },
+    {
+      "id": "40abb0d6cf8ebe8b1bea4de9d61a57bad21ef1f5",
+      "title": "Vier neue Direktflüge: Lust auf Urlaub? Wohin es ab Luxemburg 2027 gehen kann",
+      "url": "https://www.saarbruecker-zeitung.de/saarland/blickzumnachbarn/subdir/flughafen-luxemburg-neue-reiseziele-2027_aid-160609417",
+      "source": "Saarbrücker Zeitung",
+      "sourceCountry": "",
+      "sourceDomain": "saarbruecker-zeitung.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-26T17:02:00.000Z",
+      "summary": "Urlaub vom Saarland? Da greifen viele Reisende auf den Flughafen Luxemburg zurück. 2027 gibt es dort eine Überraschung: Gleich vier neue Reiseziele werden angeboten.",
+      "imageUrl": "https://www.saarbruecker-zeitung.de/imgs/03/2/9/2/9/4/2/8/4/7/tok_df397ed17c8bbf15f533584f154b23b8/w950_h950_x1796_y1347_IMG_2886-2ff9886557f9babe.jpeg",
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Véier nei Direktflich: Loscht op eng Vakanz? Wou goen vu Lëtzebuerg 2027",
+          "summary": "Vakanz aus Saarland? Vill Reesender wielen de Lëtzebuerger Fluchhafen. Et gëtt eng Iwwerraschung do am Joer 2027: véier nei Reesdestinatioune ginn ugebueden."
+        },
+        "fr": {
+          "title": "Quatre nouveaux vols directs : Envie de vacances ? Où aller à partir de Luxembourg 2027",
+          "summary": "Des vacances en Sarre? De nombreux voyageurs choisissent l’aéroport de Luxembourg. Il y aura une surprise en 2027 : quatre nouvelles destinations de voyage seront proposées."
+        },
+        "en": {
+          "title": "Four new direct flights: Fancy a vacation? Where to go from Luxembourg 2027",
+          "summary": "Vacation from Saarland? Many travelers choose Luxembourg Airport. There will be a surprise there in 2027: four new travel destinations will be offered."
+        }
+      }
+    },
+    {
+      "id": "217205308524f1cf19d9fc9f378eeb417ae69d21",
+      "title": "Banco central de Luxemburgo fecha loja de moedas após vazamento no fornecedor; senhas podem ter sido expostas",
+      "url": "https://painelpolitico.com/banco-central-luxemburgo-loja-moedas-vazamento-fornecedor-senhas",
+      "source": "Painel Político",
+      "sourceCountry": "",
+      "sourceDomain": "painelpolitico.com",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-26T16:53:51.000Z",
+      "summary": "Nome, endereço, e-mail, telefone, identificador e senha de compradores de moedas de coleção podem ter sido comprometidos. Loja foi suspensa por precaução.",
+      "imageUrl": "https://painelpolitico.com/uploads/banco/ciberataque-cadeado-servidores-20261216.jpg",
+      "topics": [
+        "finance"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburger Zentralbank schließt Münzlager nach Lieferantenleck; Passwörter könnten offengelegt worden sein",
+          "summary": "Name, Adresse, E-Mail, Telefonnummer, Kennung und Passwort der Käufer von Sammlermünzen könnten kompromittiert worden sein. Der Store wurde vorsorglich gesperrt."
+        },
+        "lb": {
+          "title": "D'Lëtzebuerger Zentralbank mécht Mënzgeschäft no Zouliwwererleck zou; Passwierder kënnen ausgesat ginn",
+          "summary": "Numm, Adress, E-Mail, Telefonsnummer, Identifizéierer a Passwuert vun Sammler Mënz Keefer hu vläicht kompromittéiert ginn. De Buttek gouf als Virsiichtsmoossnam suspendéiert."
+        },
+        "en": {
+          "title": "Luxembourg central bank closes coin store after supplier leak; passwords may have been exposed",
+          "summary": "Name, address, email, telephone number, identifier and password of collector coin buyers may have been compromised. Store was suspended as a precaution."
+        },
+        "fr": {
+          "title": "La banque centrale du Luxembourg ferme un magasin de pièces de monnaie après une fuite d'un fournisseur ; les mots de passe peuvent avoir été exposés",
+          "summary": "Le nom, l'adresse, l'e-mail, le numéro de téléphone, l'identifiant et le mot de passe des acheteurs de pièces de collection peuvent avoir été compromis. Le magasin a été suspendu par mesure de précaution."
+        }
+      }
+    },
+    {
+      "id": "28398ddc0af8bef7bf3de1108d6dbf3840dc7126",
+      "title": "Alemania y Luxemburgo donan equipos e insumos a Paraguay",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGZGY2RuSU95eGZTODNxLWRyaWwwV3FuQVNobUNrLXc0dk0yS0FuTlE5UjRZR0hnZFJHOHkzeEN0azA2SWJiOThxcFh3NUFGQlpENlM2bXJ1Rk1aT0o1Z1FGZDk2cG9MQ0tJV0FTVG5uQ2VOMnFvZnQxOWRMeVB0NVpORF9tcmVPZ3hKOHBFNTZMRDRxVi1IVVc4WU5nSkloMHE0?oc=5",
+      "source": "Diario HOY – En Paraguay y el Mundo",
+      "sourceCountry": "",
+      "sourceDomain": "hoy.com.py",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-26T16:50:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Däitschland a Lëtzebuerg spenden Ausrüstung an Ëmgeréits un Paraguay",
+          "summary": ""
+        },
+        "de": {
+          "title": "Deutschland und Luxemburg spenden Ausrüstung und Hilfsgüter an Paraguay",
+          "summary": ""
+        },
+        "en": {
+          "title": "Germany and Luxembourg donate equipment and supplies to Paraguay",
+          "summary": ""
+        },
+        "fr": {
+          "title": "L'Allemagne et le Luxembourg font don d'équipements et de fournitures au Paraguay",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "12da655f0e21b0d7b70e23718e77240ebc388891",
       "title": "Alemania y Luxemburgo donan insumos a Paraguay, que sufre catástrofe climática por El Niño",
@@ -3214,6 +3464,40 @@
         "fr": {
           "title": "Friedman n'a pas retiré son procès de 16 milliards de dollars contre le Luxembourg après la décision de la Cour de justice de l'UE",
           "summary": "Le milliardaire russe Mikhaïl Fridman n'a pas retiré sa demande d'arbitrage de 16 milliards de dollars contre le Luxembourg, malgré un arrêt de la Cour de justice de l'UE confirmant ses sanctions. Le Premier ministre luxembourgeois Luc Frieden a déclaré le 23 décembre que..."
+        }
+      }
+    },
+    {
+      "id": "c307618b0fde53f8ae9d86a94e913d8620523c3e",
+      "title": "明年，卢森堡到比利时交通太费劲！-yeeyi",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVUNNalZWX08zdjdPT0hXdlhISzZrT29reHl4Z0dsek1naWRvSGVwWlpmcW9jSkVsVDd1T01scGhSWFQ4Tnhvc0VkaDJZb25kRWVTNmtR?oc=5",
+      "source": "yeeyi",
+      "sourceCountry": "",
+      "sourceDomain": "yeeyi.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T12:53:34.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Nächstes Jahr wird der Transport von Luxemburg nach Belgien zu schwierig! -yeeyi",
+          "summary": ""
+        },
+        "lb": {
+          "title": "D'nächst Joer gëtt den Transport vu Lëtzebuerg an d'Belsch ze schwéier! -eeei",
+          "summary": ""
+        },
+        "en": {
+          "title": "Next year, transportation from Luxembourg to Belgium will be too difficult! -yeeyi",
+          "summary": ""
+        },
+        "fr": {
+          "title": "L'année prochaine, le transport du Luxembourg vers la Belgique sera trop difficile ! -ouiyi",
+          "summary": ""
         }
       }
     },
@@ -3660,6 +3944,40 @@
       }
     },
     {
+      "id": "279a62511557a44f74c386f98cc2247ca2bf0918",
+      "title": "جلالة الملك يهنئ دوقي لوكسمبورغ الكبرى بمناسبة العيد الوطني لبلادهما | Page 12 | MAP",
+      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOY05UNmJlV05jNDdkcjZySmRpNlhWUDU3aE5OQjlXUHNVNlNuazE3RDcybF94VEI2S2t0amZCVjh4MDI1THNqS0xzemc2ZDlvbkNXbjJ1SXRDckhRUHM0Yzg4eGJqN0o4NGhHeGRSV3NWc0l4eUk3eUh3cEpjUzdYOGFYbjVFR0FSZUhRc2dJcTEtMzdWb01jOU82RVVYbkdhVHVlVHVqbFZ6VGhXU1B1S0E5QUV3ei1ka09nYU11NExTZG55Slh5Z0s3bWVvaXFwNkh2V2RXSlJud0JjTGVLbVFhblZZWlJqQ1lmejcwNmVRYkJpd3VObE5rb2Rnc1ZiaUZzWkVlQ3RYcjdEOXBoT3pCV0tyTHdIRWR4QkNDTFNlUmYtN0ttZ3JkTE5xdHB1N1F3UDhmckZQVmFrR0llLVMxajNFU0FUclZHdlJvdm81ZlpIcWhrTzNLeEh5Q3pqYTB1Q3UzeGp3TWFPWmpva2FjdFVfZmtqaFRYYkZDUXdiSVZzNGZQUWlBd2gtX1RkcENfc0F4c2dvWkJPZ0o5QW5XSGhoeXVmM2xmbmJRaGFMS2Q2R25yRWpoanVxQmMwdHZQaHdTZGtfQzZkN0wyVmRKeGtqYnZmWjdjMGdnUk9MSno3eTc5VThmM0c5VkR0elVmM3dneGVlbU40T2padmlfLTZIaXo2N0R3dUxIY1ZwRVR3U0VYRE9mcHo5bG1ZOTRtd1lCRUFob0Z5dTNCcnh2U3RtWWlTNjFJcTFrQk5ROFhCNGJ6WA?oc=5",
+      "source": "| MapNews",
+      "sourceCountry": "",
+      "sourceDomain": "mapnews.ma",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-26T06:17:37.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Seine Majestät der König gratuliert den Großherzögen von Luxemburg zum Nationalfeiertag ihres Landes Seite 12 | KARTE",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Seng Majestéit de Kinnek gratuléiert de Groussherzog vu Lëtzebuerg bei Geleeënheet vum Nationalfeierdag vun hirem Land Säit 12 | KAART",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Sa Majesté le Roi félicite les Grands-Ducs de Luxembourg à l'occasion de la Fête Nationale de leur pays. Page 12 | CARTE",
+          "summary": ""
+        },
+        "en": {
+          "title": "His Majesty the King congratulates the Grand Dukes of Luxembourg on the occasion of their country's National Day Page 12 | MAP",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "50134d3acd90a4b131b0a6f01d9cb4ae9192a1b1",
       "title": "Bourse du Luxembourg (AideFi, Cedies) refusée à l'enfant d'un frontalier : contester la décision et obtenir l'aide",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQl83aGJUWk03cTV1MUlLc0RwRkU0T3J5SGdyTHU0SmRBeVZsN1hsQXRkaDhEMUw5OGJtc2lET0dZLWZoS3JwMjdtdHh6SXkxTjRXbzJnbzhWc1AtZ1NnYlV0aXBpcmJEbVZKWUp1aTYwc3l3RklVOXpMbDhiQXltTDA4WDJuZ1FWYjVEN1VCWUkxbnd0YURBeQ?oc=5",
@@ -3878,6 +4196,40 @@
         "fr": {
           "title": "LE VOYAGE SOLO COMMENCE ! 🎄💌 seul au luxembourg, marchés de noël + une mise à jour honnête 🫶",
           "summary": "Bonjour à tous et bienvenue dans le premier vlog de voyage de mon voyage d'hiver en Europe !! J'ai 3 semaines de voyage passionnant à venir, et..."
+        }
+      }
+    },
+    {
+      "id": "5546e2793ecf6588940ad3e0952db901e17c3801",
+      "title": "جلالة الملك يهنئ دوقي لوكسمبورغ الكبرى بمناسبة العيد الوطني لبلادهما | Page 4 | MAP",
+      "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNSEh5Tjlya0NqanhtZ1RuOGFZNTdXRXpWSWp4enBzWUptRGZ4R3hOVlVvVnVUU05YMWdjTjlvSjMyRWZHNWoxRDFfU2U1MV91cmdsTHBTZ0YtazM1dHk1eC1oN2xoLW8yODFtRHBmNUlHN1RZSm93RTQtanVaSkFIa2RtRW5DM0JlMHJSREhwdTRndjd0MTl6TTNidkJSUHZKSWFVdmYxLUhEWlJVanhmYWxQZnlYLW1VbVdubmhSUGJrVmU2UHJ3YVhaRFdlVi12YTBSb2RrcUlJSWM3RnBLYURQc3J1WUZ6YWZEcnVzVGNiRUcwYi1JUUxFTVZEZkVtcjdMYzZEV1dkTkplUjNrQkUzbmVVeEpvNmZEWEVfZWNtZW5iVmJ5cmtIa0l5eVZwb0hwU0VQZVRqdmJrUWFiQ01SRTVlMDZSWGlCdE4yZ1ZGcFBQenhHQ1RzcWsxWnJ0eTFPeTJaQkVEMUpNbEx6S0xtVV9iNTFOLVBEa1NHQnkwR0E2NGpEVlVMQmludzNSZDRZNTM0UE1kNFI2V01ZUHlzUm9QMlVuSEp6alNzd3dmbnloMWZtZWZxbWdLV05NdTdXQWhtZXN1c1lQZ1dXQWlsM2xRTU9lUUVhMFMxWHA4X3drUk40NTNiX1l5c2owdFN2dDNRRkJwZTkxRWtxbkJoMHdPNmVMZEo4WUpJbExIWDd0Ym1tMndWZWowMXlHUHo5UGpWU19qMVgya29KWHdwNkFiSWNMWkxNbGllQW9Ed1FJZXM0?oc=5",
+      "source": "| MapNews",
+      "sourceCountry": "",
+      "sourceDomain": "mapnews.ma",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-25T19:52:43.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Seine Majestät der König gratuliert den Großherzögen von Luxemburg zum Nationalfeiertag ihres Landes Seite 4 | KARTE",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Seng Majestéit de Kinnek gratuléiert de Groussherzog vu Lëtzebuerg bei Geleeënheet vum Nationalfeierdag vun hirem Land Page 4 | KAART",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Sa Majesté le Roi félicite les Grands-Ducs de Luxembourg à l'occasion de la Fête Nationale de leur pays. Page 4 | CARTE",
+          "summary": ""
+        },
+        "en": {
+          "title": "His Majesty the King congratulates the Grand Dukes of Luxembourg on the occasion of their country's National Day Page 4 | MAP",
+          "summary": ""
         }
       }
     },
@@ -4691,6 +5043,74 @@
         "fr": {
           "title": "Des villages entiers et une ville étaient sous les eaux : comment un réservoir a été créé en Ukraine, plus pour le Luxembourg",
           "summary": ""
+        }
+      }
+    },
+    {
+      "id": "d7132b9f93c7b990e6c4c6cd1fadea08ece73759",
+      "title": "Before February 1, 2027: Luxembourg 🇱🇺 is looking for foreign workers for 2027...",
+      "url": "https://www.youtube.com/watch?v=ELGYlmcLlpQ",
+      "source": "jean agossa",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "pl",
+      "publishedAt": "2026-12-24T20:55:36.235Z",
+      "summary": "Website link: https://dreamtravelint.com/ Telegram group working in Europe: https://buy.stripe.com/fZu14n7aVh0LcR6aC6eQM07 ...",
+      "imageUrl": "https://i.ytimg.com/vi/ELGYlmcLlpQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDwgmT6_3m8LKKRCvqHCOOOEz2pzA",
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Virum 1. Februar 2027: Lëtzebuerg 🇱🇺 sicht auslännesch Aarbechter fir 2027...",
+          "summary": "Websäit Link: https://dreamtravelint.com/ Telegram Group schaffen an Europa: https://buy.stripe.com/fZu14n7aVh0LcR6aC6eQM07 ..."
+        },
+        "de": {
+          "title": "Vor dem 1. Februar 2027: Luxemburg 🇱🇺 sucht ausländische Arbeitskräfte für 2027...",
+          "summary": "Website-Link: https://dreamtravelint.com/ Telegram-Gruppe, die in Europa arbeitet: https://buy.stripe.com/fZu14n7aVh0LcR6aC6eQM07 ..."
+        },
+        "fr": {
+          "title": "Avant le 1er février 2027 : Le Luxembourg 🇱🇺 recherche des travailleurs étrangers pour 2027...",
+          "summary": "Lien du site : https://dreamtravelint.com/ Groupe Telegram travaillant en Europe : https://buy.stripe.com/fZu14n7aVh0LcR6aC6eQM07 ..."
+        },
+        "en": {
+          "title": "Before February 1, 2027: Luxembourg 🇱🇺 is looking for foreign workers for 2027...",
+          "summary": "Website link: https://dreamtravelint.com/ Telegram group working in Europe: https://buy.stripe.com/fZu14n7aVh0LcR6aC6eQM07 ..."
+        }
+      }
+    },
+    {
+      "id": "897c480524555a95008a1fd0d491726b048710a6",
+      "title": "Medical PG in Luxembourg – Career Pathway for Indian and Non-EU Doctors!",
+      "url": "https://www.youtube.com/watch?v=tCR-NYMDlsU",
+      "source": "Welcare Overseas Education",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-12-24T20:55:35.897Z",
+      "summary": "Medical PG in Luxembourg – Career Pathway for Indian and Non-EU Doctors! Are you an MBBS, MD or MS qualified doctor ...",
+      "imageUrl": "https://i.ytimg.com/vi/tCR-NYMDlsU/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhaIFwoZTAP&rs=AOn4CLDDf84DbKrsmkhrIHaL3mFzPBB7Hg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Medical PG in Luxembourg – Carrière Pathway for Indian and Non-EU Doctors!",
+          "summary": "Medical PG in Luxembourg – Carrière Pathway for Indian and Non-EU Doctors! Sidd Dir en MBBS, MD oder MS qualifizéierten Dokter ..."
+        },
+        "de": {
+          "title": "Medizinischer PG in Luxemburg – Karriereweg für indische und Nicht-EU-Ärzte!",
+          "summary": "Medizinischer PG in Luxemburg – Karriereweg für indische und Nicht-EU-Ärzte! Sind Sie ein MBBS-, MD- oder MS-qualifizierter Arzt ..."
+        },
+        "en": {
+          "title": "Medical PG in Luxembourg – Career Pathway for Indian and Non-EU Doctors!",
+          "summary": "Medical PG in Luxembourg – Career Pathway for Indian and Non-EU Doctors! Are you an MBBS, MD or MS qualified doctor ..."
+        },
+        "fr": {
+          "title": "Medical PG au Luxembourg – Parcours de carrière pour les médecins indiens et non européens !",
+          "summary": "Medical PG au Luxembourg – Parcours de carrière pour les médecins indiens et non européens ! Êtes-vous un médecin qualifié MBBS, MD ou MS..."
         }
       }
     },
@@ -50323,6 +50743,40 @@
       }
     },
     {
+      "id": "a4d911cf02bca5d45fab57c29a78c93b7a437cdc",
+      "title": "李家超晤盧森堡副首相商加強金融合作- 財經",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiMmhvZkVLSHYzaEpkSEVoNFBqMElsYjhyU0xiNWpQZ2NYUUJNYnhJYkJUN0Zmc2NlX3BjS3dpb3RjLVlqYlRSTmFWWjZrN0pZV25OaEZndm1sNXRmOWswSjFUdVdfc2FvN0JZR09oMmdnRlNDdU1Z?oc=5",
+      "source": "香港文匯報",
+      "sourceCountry": "",
+      "sourceDomain": "wenweipo.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Li Jiachao trifft sich mit dem stellvertretenden Premierminister Luxemburgs, um die Stärkung der finanziellen Zusammenarbeit zu besprechen – Finanzen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "De Li Jiachao trefft de Lëtzebuerger Vizepremier Minister fir iwwer d'Stäerkung vun der finanzieller Kooperatioun ze diskutéieren - Finanzen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Li Jiachao meets with Luxembourg’s Deputy Prime Minister to discuss strengthening financial cooperation - Finance",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Li Jiachao rencontre le vice-Premier ministre luxembourgeois pour discuter du renforcement de la coopération financière - Finance",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "0f31c9a79f036fac75e6b711c8dab2181a47c75c",
       "title": "Ad-free app Monnett wins Luxembourg's CYEL, built on €655K pre-seed",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQnNXSWNpOGRFN0ktbV93clZoQjBreHVYeE5mdHdXRlp4QjRRTzIybVdIcEd2VTFKajZnWnB0WWUwWTB6ejdkWjFaR01ORlZWZDhyNHhDUUJLQWFCU05CYU4yakFsRVBVTWRHS0ZpeERMckpOZGJQSUJsVWEzNHE5a2x4bzlXazdOb2prdnZnSHZvRjhFRHNPVWtEVGVKZlc1?oc=5",
@@ -51058,432 +51512,6 @@
         "en": {
           "title": "Luxembourg Raw Inshell Walnuts Market 2026: Trade Data and Trends",
           "summary": ""
-        }
-      }
-    },
-    {
-      "id": "69352be4beb550990091c3feb89ec0bd6a18734d",
-      "title": "Zápas: Lucembursko vs Severní Irsko - 12.06. 14:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vUDV3ajlpd2FSOTNCaFRDT190b3d6Y3NTOXphSnVUVHBKV2VBejB2WHF4VnY5ek9yNVY5X1BzSWhEY1Z0cW0wU3NjTmxFbDVDby1sTlUzZnVzclVicHVpdTFpSG1XbGhSbWdRaElveFhkTkg3M0FSVGUxQQ?oc=5",
-      "source": "KurzoveSazeni.com",
-      "sourceCountry": "",
-      "sourceDomain": "kurzovesazeni.com",
-      "type": "article",
-      "lang": "cs",
-      "publishedAt": "2026-12-08T03:14:44.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Match: Lëtzebuerg vs Nordirland - 12.06. 14:00 Auer",
-          "summary": ""
-        },
-        "de": {
-          "title": "Spiel: Luxemburg gegen Nordirland – 12.06. 14:00",
-          "summary": ""
-        },
-        "en": {
-          "title": "Match: Luxembourg vs Northern Ireland - 12.06. 14:00",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Match : Luxembourg contre Irlande du Nord - 12.06. 14h00",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7cb80e91ffede1ac611eee0ceea350692ce357eb",
-      "title": "特首晤盧森堡副相 冀加強財管等合作 灣區金融發展 - 專題",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQMXdtMnpvYUhUN285UGhWX1pLcEhSdTNRQmlnTHo1ekhLdGlXSFFiV1NyUEJ6YWlSNjVnczYxRDBYWjNKRkdZa2h1NDc2a3dHdlVYb2ZVTjhybFlsbTlxOUMyQmZSQlJhSmU5ZEgxWW9vc0QwSERUdVd2WkFBcDMtdmxXU1ZNcTlIRmZubktsQTBhSkNtM2IzUFhEcURoUy1CS2lXSWo3YmJDQ1hTVUVEMWdfUFZnNkp3bWM5YzVSTE92Tlk4Sl9UUklzc1hzWWJacU5IeWJsNU95SW9Nb295SVhrcnFHY2h5bG1fX21SV0pzS3JGMEhlYnpsVElzbkp2SkF1cnAydEZ6MmxNQVVHZFhJdUhLeW9HV0NYTFdvUXpvWWdia0lsUlBsVFRtS0tSbnBYcmlKald3Y1ktZThaNnY1MDlRYzF4NGN6ZTlITXVrcnJBUFktcFEzbFkzV3VtckVGenVfcW8yQQ?oc=5",
-      "source": "信報網站",
-      "sourceCountry": "",
-      "sourceDomain": "hkej.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-08T03:13:46.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Chief Executive trëfft mam Lëtzebuerger Vizepremier Minister an der Hoffnung d'Zesummenaarbecht am Finanzmanagement an aner Beräicher ze stäerken Bay Area Financial Development - Special Thema",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der Vorstandsvorsitzende trifft sich mit dem stellvertretenden Premierminister Luxemburgs in der Hoffnung, die Zusammenarbeit im Finanzmanagement und in anderen Bereichen zu stärken. Finanzentwicklung in der Bay Area – Sonderthema",
-          "summary": ""
-        },
-        "en": {
-          "title": "Chief Executive meets with Luxembourg’s Deputy Prime Minister, hoping to strengthen cooperation in financial management and other areas Bay Area Financial Development - Special Topic",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le chef de l'exécutif rencontre le vice-Premier ministre luxembourgeois, dans l'espoir de renforcer la coopération dans la gestion financière et dans d'autres domaines. Développement financier de la région de la Baie - Thème spécial",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4ad2fad42415e5bc657e1e450ed60c2e0cc449ef",
-      "title": "中行雙幣債券盧森堡上市 點心債利率創新低",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sT3NXM0ZaR0RGV2IzUEZ0Z18xSkFlaWdMSzlMVkJNakNrajZyZ1Q5Q2lWRG80cVhJRGY5TGpQV3Q0Vk5WUG40aFZ0QllXT3ZPRktTcy0zSlliMjVjYkpUX2o2QmN4NDZxMTdUWXln?oc=5",
-      "source": "中時新聞網",
-      "sourceCountry": "",
-      "sourceDomain": "chinatimes.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-08T03:09:01.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Bank of China Dual-Währung Obligatiounen zu Lëtzebuerg opgezielt, Dim Sum Obligatiounen Zënssätz Hit Rekord niddereg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Zweiwährungsanleihen der Bank of China notieren in Luxemburg, die Zinssätze für Dim-Sum-Anleihen erreichen Rekordtief",
-          "summary": ""
-        },
-        "en": {
-          "title": "Bank of China dual-currency bonds listed in Luxembourg, dim sum bond interest rates hit record low",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Obligations à double monnaie de la Banque de Chine cotées au Luxembourg, les taux d'intérêt des obligations dim sum atteignent un niveau record",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8c4b8fa45159f78de632b6e8824bd0ae396c6774",
-      "title": "中行雙幣債券盧森堡上市點心債利率創新低- 兩岸",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84TERsYmJabXF0QzNoNS1rT3FyUTlfWXFianM5V3RGaklFcWZNSlc3ZXVxQkFmOHhHZUJfUzlkZGV4X3EwTEdWd2E0aG9qZUNJX3BTUHV6QTFiVWFOMUo4?oc=5",
-      "source": "工商時報",
-      "sourceCountry": "",
-      "sourceDomain": "ctee.com.tw",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-08T03:09:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Bank of China's Dual Currency Bond Dim Sum Bond Notéiert zu Lëtzebuerg trefft neien nidderegen Zënssaz - Cross-Strait",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die in Luxemburg notierte Dual-Currency-Bond-Dim-Sum-Anleihe der Bank of China erreicht einen neuen Niedrigzinssatz – über die Taiwanstraße",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'obligation à double devise Dim Sum de la Banque de Chine cotée au Luxembourg atteint un nouveau taux d'intérêt bas - Cross-Strait",
-          "summary": ""
-        },
-        "en": {
-          "title": "Bank of China’s Dual Currency Bond Dim Sum Bond Listed in Luxembourg Hits New Low Interest Rate - Cross-Strait",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "60183b2d065c9b48e851058d5ed8f51585d1f515",
-      "title": "Zápas: Severní Irsko vs Lucembursko - 16.11. 20:45",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMaW1Rd0tVYkxqN1VKWjE4RWU3MzRRdGNmWVBVOFozVlBBNHBaYU5Gand5aWlWTWxLU1EzZ3lScF9yaGtjaUktM0NmajJEeDdpSEE4NkxpMnRhWkplcVhxdjZBdHM3T2k4ZjMxQnA3ajdCTlFEMVhBT0tKcw?oc=5",
-      "source": "KurzoveSazeni.com",
-      "sourceCountry": "",
-      "sourceDomain": "kurzovesazeni.com",
-      "type": "article",
-      "lang": "cs",
-      "publishedAt": "2026-12-08T03:05:20.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Match: Nordirland vs Lëtzebuerg - 16.11. 20:45",
-          "summary": ""
-        },
-        "de": {
-          "title": "Spiel: Nordirland gegen Luxemburg – 16.11. 20:45",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Match : Irlande du Nord contre Luxembourg - 16.11. 20h45",
-          "summary": ""
-        },
-        "en": {
-          "title": "Match: Northern Ireland vs Luxembourg - 16.11. 20:45",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "40cfee1cd6fc8a2a9a8d10e6c437af3a16d2ef02",
-      "title": "«Несовместим с «ПСЖ». Продать как можно скорее». Экс-игрок Люксембурга — об Илье Забарном",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeWZFWDJESzU4OGFoeXZMdEw3QzUtSHpiRWxOREpPeGRDM1cyVmthQnZyMGF4d3lxNGJ1LVlQakdMZFZ2d3plbTZvZm1OaTRRalBERjVjZ21JbEhUWnBnRVlzSndESWpYV1JzSWpRcEwyMzVkUzcxaFdMV3E0Z2VHbmh1NEI5alJ3ZXp6aVRfNl84YWtCNzV4UzAySllyVnhJRDc2ajY2eThBQ3kxdmpvY29jcklwWGo0bXV5SHMyOXJJLUhmLTh3Vkttb0dMMzJS?oc=5",
-      "source": "https://www.championat.ru/",
-      "sourceCountry": "",
-      "sourceDomain": "championat.ru",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-08T02:54:26.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "\"Inkompatibel mam PSG.\" Sou séier wéi méiglech verkafen.\" Ex-Lëtzebuerger Spiller - iwwer Ilya Zabarny",
-          "summary": ""
-        },
-        "de": {
-          "title": "„Inkompatibel mit PSG.“ Verkaufe so schnell wie möglich.“ Ex-Luxemburg-Spieler – über Ilya Zabarny",
-          "summary": ""
-        },
-        "en": {
-          "title": "“Incompatible with PSG.” Sell ​​ASAP.\" Ex-Luxembourg player - about Ilya Zabarny",
-          "summary": ""
-        },
-        "fr": {
-          "title": "\"Incompatible avec le PSG.\" Vendez dès que possible.\" Ex-joueur luxembourgeois - à propos d'Ilya Zabarny",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "831ab15b7ef3617873614fca1aa81a1150e0b34b",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2SZ8) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckNZY3IxcnY5THF3QWRKMnJWZlltN3NIaldJMm9GeUdNam1DN3N0U3E1QjFVaDVYTDVYYnhIY3VIWHZLdGU4X0dMcXk4ajdRMUZaODRZQjFROVBsU1ozQXVTQl9iMDR5RWN0R24yWm9qaHdVN1hRaTFrQkNlRWdrWHI5clViOVpqRmMzcVhwTjJZbU1JYm9CbmRoZkd4aENtNXNEY3Vlcjk?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-08T02:51:20.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2SZ8) Obligatioun Präis an Devis",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2SZ8) Anleihepreis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (2SZ8)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "dfb167edf5eef7c86da9a5a049655a66ffc8ac1e",
-      "title": "Loser Netherlands/Portugal vs. 盧森堡：即時賽事更新、統計資料、逐球紀錄",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjJMNmVCNGJfYTN0YjIxR0tJME5uSFlfUm9MYnByZnEtdS1VYVZ5VjlmUE8wNExzM2o5N2I3SVpNZGZZaDdzZFhHa0dIaVg4TjNRODBEdjlxU1RKZ21HcDNfc3NxN2hGdWdIT0IzV3JGbW1yOTFWbnpleDY0bHY1bWRwUnNab09LU3NHX083NUoxQjFOeTJtZC1aZkVhYXQ2SGZXcEE3a3hWR1N2cXRiLVBJWXJxa2IwMFBzZXRzS05oaDRSX2p6RnhoSUs?oc=5",
-      "source": "Yahoo運動",
-      "sourceCountry": "",
-      "sourceDomain": "tw.sports.yahoo.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-08T01:40:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Verléierer Holland/Portugal géint Lëtzebuerg: Live Matchupdates, Statistiken, Goal-fir-Goal-Rekord",
-          "summary": ""
-        },
-        "de": {
-          "title": "Verlierer Niederlande/Portugal gegen Luxemburg: Live-Spielaktualisierungen, Statistiken, Tor-für-Tor-Bilanz",
-          "summary": ""
-        },
-        "en": {
-          "title": "Loser Netherlands/Portugal vs. Luxembourg: live match updates, statistics, goal-by-goal records",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Perdant Pays-Bas/Portugal contre Luxembourg : mises à jour des matchs en direct, statistiques, records but par but",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "76308789601c61fcf9889c34291d942c2fffeab8",
-      "title": "Luxembourg Is Boring? So Why Is It Suddenly So Popular?",
-      "url": "https://www.youtube.com/watch?v=WARdog1-i5k",
-      "source": "Travelly Man",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-08T01:27:26.692Z",
-      "summary": "Is Luxembourg really one of Europe's most boring places to visit? And if it is, why is it suddenly trending? According to Expedia's ...",
-      "imageUrl": "https://i.ytimg.com/vi/WARdog1-i5k/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASuIzQ_yCgpRKFIUkwqEJMRlotSg",
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg ass langweileg? Also firwat ass et op eemol sou populär?",
-          "summary": "Ass Lëtzebuerg wierklech eng vun de langweilegste Plazen vun Europa fir ze besichen? A wann et ass, firwat ass et op eemol am Trend? Laut dem Expedia ..."
-        },
-        "de": {
-          "title": "Luxemburg ist langweilig? Warum ist es plötzlich so beliebt?",
-          "summary": "Ist Luxemburg wirklich einer der langweiligsten Orte Europas? Und wenn ja, warum ist es dann plötzlich im Trend? Laut Expedias ..."
-        },
-        "fr": {
-          "title": "Le Luxembourg est ennuyeux ? Alors pourquoi est-il soudainement si populaire ?",
-          "summary": "Le Luxembourg est-il vraiment l'un des endroits les plus ennuyeux à visiter en Europe ? Et si c’est le cas, pourquoi est-ce soudainement tendance ? Selon Expedia..."
-        }
-      }
-    },
-    {
-      "id": "42b99fa852cd1ab7fe4317a29ff67b1207ba451a",
-      "title": "Why Bismarck Never Took Luxembourg",
-      "url": "https://www.youtube.com/watch?v=AKYqg_BtBPo",
-      "source": "Know More Fast",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-08T01:27:26.692Z",
-      "summary": "Why didn't Luxembourg become part of Germany, despite belonging to the German Confederation and hosting Prussian troops?",
-      "imageUrl": "https://i.ytimg.com/vi/AKYqg_BtBPo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPCLqTMtWxjsJDvvOxIyM73PWCTA",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Firwat Bismarck ni Lëtzebuerg geholl huet",
-          "summary": "Firwat ass Lëtzebuerg net Deel vun Däitschland ginn, obwuel hien zum Däitsche Bond gehéiert a preisesch Truppen opgeholl huet?"
-        },
-        "de": {
-          "title": "Warum Bismarck Luxemburg nie einnahm",
-          "summary": "Warum wurde Luxemburg nicht Teil Deutschlands, obwohl es dem Deutschen Bund angehörte und preußische Truppen beherbergte?"
-        },
-        "fr": {
-          "title": "Pourquoi Bismarck n'a jamais pris le Luxembourg",
-          "summary": "Pourquoi le Luxembourg n'est-il pas devenu partie intégrante de l'Allemagne, bien qu'il appartienne à la Confédération germanique et qu'il accueille des troupes prussiennes ?"
-        }
-      }
-    },
-    {
-      "id": "6343dba946b9a63918ba8fc79cd5057301f73bce",
-      "title": "Luxembourg is direct about the invitation to coach São Paulo!",
-      "url": "https://www.youtube.com/watch?v=oKvHBjs-7xk",
-      "source": "Canal do Soberano",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "pt",
-      "publishedAt": "2026-12-08T01:27:26.150Z",
-      "summary": "Luxemburgo was direct about the invitation to coach São Paulo! In an interview, the experienced coach spoke openly about the ...",
-      "imageUrl": "https://i.ytimg.com/vi/oKvHBjs-7xk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD06tKeDHxtM1xmRbpgyaMx0xpyVw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg ass direkt iwwert d'Invitatioun fir den Trainer São Paulo!",
-          "summary": "Lëtzebuerg war direkt iwwert d'Invitatioun zum Trainer São Paulo! An engem Interview huet den erfuerene Trainer offen iwwert d'..."
-        },
-        "de": {
-          "title": "Luxemburg äußert sich direkt zu der Einladung, São Paulo zu trainieren!",
-          "summary": "Luxemburgo äußerte sich direkt zu der Einladung, São Paulo zu trainieren! Im Interview sprach der erfahrene Trainer offen über die..."
-        },
-        "en": {
-          "title": "Luxembourg is direct about the invitation to coach São Paulo!",
-          "summary": "Luxemburgo was direct about the invitation to coach São Paulo! In an interview, the experienced coach spoke openly about the..."
-        },
-        "fr": {
-          "title": "Le Luxembourg est direct sur l'invitation à entraîner São Paulo !",
-          "summary": "Luxemburgo a été direct à propos de l'invitation à entraîner São Paulo ! Dans une interview, le coach expérimenté a parlé ouvertement de..."
-        }
-      }
-    },
-    {
-      "id": "39f227a4cb6437ca9083454eb3951849741a072f",
-      "title": "中行盧森堡分行3億歐元及20億元人民幣雙幣種債券上市",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6Rl83aDNWTnd3YllFRmstSU1feE5lY2FkSm9VYnRkWk9laEpobE80a1I2eU9jeURkYk03SHpaZDZ2SlhuTm5nVTB2eHR1LXRSUnZVT3hxVGt4N1lvcW0yLWotOEI?oc=5",
-      "source": "觀點網",
-      "sourceCountry": "",
-      "sourceDomain": "guandian.hk",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-08T01:14:27.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Bank of China Luxembourg Branch lëscht 300 Milliounen EUR an 2 Milliarde RMB Dual-Währung Obligatiounen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Niederlassung der Bank of China Luxembourg listet Doppelwährungsanleihen im Wert von 300 Millionen Euro und 2 Milliarden RMB auf",
-          "summary": ""
-        },
-        "en": {
-          "title": "Bank of China Luxembourg Branch lists EUR 300 million and RMB 2 billion dual-currency bonds",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La succursale luxembourgeoise de Bank of China répertorie des obligations à deux devises d'un montant de 300 millions d'euros et de 2 milliards de RMB.",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fb736a05a65acc02224d0d1c2c39046703483bd7",
-      "title": "Living in Luxembourg | So Rich, Yet a Home Costs 12 Years of Pay | 4K",
-      "url": "https://www.youtube.com/watch?v=Zaijq1sDgh0",
-      "source": "Little Rich Places",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-08T01:14:05.434Z",
-      "summary": "In Luxembourg a second-class seat on a train, tram or bus is free inside the country, yet an existing house sold for about 945000 ...",
-      "imageUrl": "https://i.ytimg.com/vi/Zaijq1sDgh0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi89NnYBhjg6gQg4KgB&rs=AOn4CLAk-pCyE9FpC006_WxaKw74WSWR1w",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Leben in Luxemburg | So reich, aber ein Haus kostet 12 Jahre Gehalt | 4K",
-          "summary": "In Luxemburg ist ein Sitzplatz in der zweiten Klasse im Zug, in der Straßenbahn oder im Bus innerhalb des Landes kostenlos, ein bestehendes Haus wird jedoch für etwa 945.000 ... verkauft."
-        },
-        "lb": {
-          "title": "Zu Lëtzebuerg wunnen | Sou räich, awer en Heem kascht 12 Joer Pai | 4K",
-          "summary": "Zu Lëtzebuerg ass eng zweet Klass Sëtz am Zuch, Tram oder Bus gratis am Land, awer en existent Haus fir ronn 945000 ..."
-        },
-        "fr": {
-          "title": "Vivre au Luxembourg | si riche, mais une maison coûte 12 ans de salaire | 4K",
-          "summary": "Au Luxembourg, une place de deuxième classe dans un train, un tram ou un bus est gratuite à l'intérieur du pays, mais une maison existante se vend environ 945 000 ..."
         }
       }
     },
