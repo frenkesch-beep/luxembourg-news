@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:43:12.530Z",
+  "generatedAt": "2026-12-28T01:09:16.759Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -3009,6 +3009,10 @@
       "e-global.pt": {
         "feed": "https://e-global.pt/feed/",
         "checkedAt": "2026-12-27T20:41:30.616Z"
+      },
+      "senat.fr": {
+        "feed": null,
+        "checkedAt": "2026-12-28T01:08:04.633Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -3016,6 +3020,23 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "c89807080aa5bfcc2a31b5e55bee7b030f1d66f1",
+      "title": "\"Andy Warhol : la ligne et l'image\" au Musée du Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDRVbHNZSkFRV0tfd3N1QW1PR0pPTG9tanplTGZlN1dnUGxObkFaQTJOeVNKRVJqTWM2Z21iMWhiSDZsRWtFRG5aMkJtSElpbFp4VUN1R2M1X1gwbTQzOE5INnU1TXY1dHZPTEVOZDZYY1RiUGRKN0xzTUEtVEtrQ2hFSUFjYzVsMlJIRGloMFJBeUVCVFZKaHJn?oc=5",
+      "source": "Sénat",
+      "sourceCountry": "",
+      "sourceDomain": "senat.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-27T23:32:39.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
     {
       "id": "4d516d06b44a617c7c5d252584d75b109430bd86",
       "title": "« Il ne faut pas avoir peur de se lancer » : juriste au Luxembourg, présidente d’un club de boxe et élue, la folle cadence de Sophia Anki",
@@ -3076,6 +3097,23 @@
         }
       },
       "enrichedAt": "2026-12-27T20:42:34.533Z"
+    },
+    {
+      "id": "21ae7a575b0326337b7bf45be97707995c93b0b7",
+      "title": "Lussemburgo 3-1 Islanda | Info partita | UEFA EURO 2024",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRmpxVzVkTUlaTjZEcS1oTVktNzk4VnFvaWlxbWEzWGQwMXE3WWNxY2xNTERGczBDU003bi1OMHRYVmUxeHBXYmpBZkhLM3dRclZLeS0tb0d5c2Etc3F3LWtyU1FkWUVrOGREY1dNdklZbWR4eXgtVHM3VTMxcGZnU2pB?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "it.uefa.com",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-27T18:20:58.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
     },
     {
       "id": "39a12adc909ad59affd30b566e8567cf6227ab65",
@@ -5118,6 +5156,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "216d2fc4c384f7244c5c77f92a7c66551a502d51",
+      "title": "Luxemburgo: \"A 70-year-old lawyer is great, but a coach has to retire?\"",
+      "url": "https://www.youtube.com/watch?v=g1NkbagqldQ",
+      "source": "Fala Jogadô!",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-26T01:07:37.197Z",
+      "summary": "Doctor, lawyer, and journalist continue working. Why does the experienced coach have to stop? 🤔 👉 Does age weigh on coaches ...",
+      "imageUrl": "https://i.ytimg.com/vi/g1NkbagqldQ/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgmIGUoPTAP&rs=AOn4CLB4tiOBODjPXGDltYdp3_YFlMCm-A",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "39ee109aa6cfe8f25555545b45485edbe820ecb2",
@@ -17189,6 +17244,23 @@
           "summary": "Banca March fusionne ses trois SICAV historiques et transfère plus de 2,6 milliards au Luxembourg pour consolider sa stratégie..."
         }
       }
+    },
+    {
+      "id": "3c707fc662577eb6f5677ad299597e33b5ad585a",
+      "title": "Bosnia y Herzegovina-Luxemburgo | Grupos | UEFA Women's Nations League 2027/28",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHMtd1hTczV1OHFzcnM0ajlHZ0VHSm5Nakcxb3plYWtwd2JHTi1XSk9EQ3BETmdxQ2hwTk4xbmRVc2FkQk5aTkxOM0pnV3Q4c0FoS2J3dWg2ZWo5eUVYU0RibFBwNUdGS2R6dkNZeENab09QRnVuV1dHcE1MRUtoNlFLRVNmU1g2MTVZUHZ6bXRTVlZya1dneE9HbFJCSFR2Q3VFVw?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "es.uefa.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-20T01:18:50.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {}
     },
     {
       "id": "4b2cec7bcdb5720fa53fef8fef6bf3911ebe6817",
@@ -51430,142 +51502,6 @@
         },
         "fr": {
           "title": "Monténégro-Luxembourg | Éliminatoires Européens 2028",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c660662c882d0ccb9a95e18b57398e90d3ecdfc0",
-      "title": "Luxemburgo-Lituania | Clasificatorios Europeos 2028",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWU5dHRoTXJ5aHVRYXJDeW9uWmhfNHE5Q2pLTTQ3MmpVYjlNZFRRLUVxd0EteHNqVldZN09DY0NWU3BzUnF4MVU4QXJNcnlNNV9vaHRnRzRRSm9hRThaOTlIM21yX2lRVjlrZkNOcjl5bV9FR25KZmtHU1U4czdzeWF2elVDQQ?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "sourceDomain": "es.uefa.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-08T11:07:59.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg-Litauen | Europäische Qualifikation 2028",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg-Litauen | Europäesch Qualifikatioun 2028",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg-Lithuania | European Qualifiers 2028",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg-Lituanie | Éliminatoires Européens 2028",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "0bcd6f2c1bb0a014b3b4b2987713c07c6398f5de",
-      "title": "Литва-Люксембург | Европейская квалификация 2028",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2RHbnQ4cy1mUEN0SHYyM0hLdmp0bG9saFdpVmZ2Mmp4MHJCcGhwamhxY0N0U2YzWnItX0xEOEJZWjZGQzF4SHZKMnkyQW84aTNYaTJyOTFxTlNsY0ZOTDl5RWFVdkdJeDV6V1BzcEx2c2ctWXNTNXVlZzZwVldIcERaQXJkUQ?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "sourceDomain": "ru.uefa.com",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-08T11:07:53.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Litauen-Lëtzebuerg | Europäesch Qualifikatioun 2028",
-          "summary": ""
-        },
-        "de": {
-          "title": "Litauen-Luxemburg | Europäische Qualifikation 2028",
-          "summary": ""
-        },
-        "en": {
-          "title": "Lithuania-Luxembourg | European Qualifiers 2028",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Lituanie-Luxembourg | Éliminatoires Européens 2028",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f83ad2e719004ade83d694b4b6e63efed3dcc36a",
-      "title": "Luxemburgo-Irlanda del Norte | Clasificatorios Europeos 2028",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakFRcWc5OFBuWVJrTlJ2RUJXS0paLWEzRzRNOTJSSTdIUHBzQTVBTUlDWlZOVHBtWkxDZi0yRFNUeU5mSE1rM21KWDVyLVhtbUxZNW5aS1NqQzNPSms2YlpsUVl3RUtSdEpKLVJ0VGduM1JnUUhJUVJfSHo3ZHdRNk9jTjZXZ00za3dybkN2aw?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "sourceDomain": "es.uefa.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-08T11:07:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg-Nordirland | Europäische Qualifikation 2028",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg-Nordenirland | Europäesch Qualifikatioun 2028",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg-Northern Ireland | European Qualifiers 2028",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg-Irlande du Nord | Éliminatoires Européens 2028",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e9614c9dec7d9425757b7e811683c2d134162802",
-      "title": "Lituania-Luxemburgo | Clasificatorios Europeos 2028",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb0NPS1Ezdms1UmlGRWRXcWdWTXBjLXhMbklhUnZHa0E4N0dLbjVJWkZHZ1puaVNYTW8xWjhfWUt0bFE0M0FudzNXNXBjYTRlbjFDYW4zY0dMX2xOLVZ1N25iMEl5cGtpalJab2tUaFIzOS16OU1HQi1UR1pfS2k4TlV2VW5qQQ?oc=5",
-      "source": "UEFA.com",
-      "sourceCountry": "",
-      "sourceDomain": "es.uefa.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-08T11:07:11.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Litauen-Luxemburg | Europäische Qualifikation 2028",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Litauen-Lëtzebuerg | Europäesch Qualifikatioun 2028",
-          "summary": ""
-        },
-        "en": {
-          "title": "Lithuania-Luxembourg | European Qualifiers 2028",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Lituanie-Luxembourg | Éliminatoires Européens 2028",
           "summary": ""
         }
       }
