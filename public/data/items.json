@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:57:29.988Z",
+  "generatedAt": "2026-12-30T16:09:51.347Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -392,7 +392,7 @@
       },
       "gala.fr": {
         "feed": null,
-        "checkedAt": "2026-12-02T16:08:21.829Z"
+        "checkedAt": "2026-12-30T16:08:37.280Z"
       },
       "gala.de": {
         "feed": "https://www.gala.de/feed/standard-rss/",
@@ -1200,7 +1200,7 @@
       },
       "vanitatis.elconfidencial.com": {
         "feed": null,
-        "checkedAt": "2026-12-08T20:30:34.980Z"
+        "checkedAt": "2026-12-30T16:08:37.280Z"
       },
       "structuredretailproducts.com": {
         "feed": null,
@@ -1520,7 +1520,7 @@
       },
       "zeit.de": {
         "feed": null,
-        "checkedAt": "2026-12-11T20:56:12.338Z"
+        "checkedAt": "2026-12-30T16:08:37.280Z"
       },
       "oz-online.de": {
         "feed": null,
@@ -1540,7 +1540,7 @@
       },
       "welt.de": {
         "feed": null,
-        "checkedAt": "2026-12-11T20:56:12.338Z"
+        "checkedAt": "2026-12-30T16:08:37.280Z"
       },
       "turizmgazetesi.com": {
         "feed": "https://www.turizmgazetesi.com/rss",
@@ -3249,6 +3249,46 @@
       "wionews.com": {
         "feed": null,
         "checkedAt": "2026-12-30T07:55:58.638Z"
+      },
+      "slippedisc.com": {
+        "feed": "https://slippedisc.com/feed",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "karlobag.eu": {
+        "feed": "https://karlobag.eu/rss.xml",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "lecannabiste.com": {
+        "feed": "https://lecannabiste.com/feed/",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "20minutos.es": {
+        "feed": "https://www.20minutos.es/rss/",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "tomarnarede.pt": {
+        "feed": "https://tomarnarede.pt/feed/",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "wochenblatt-reporter.de": {
+        "feed": "https://www.wochenblatt-reporter.de/rss",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "libelle.nl": {
+        "feed": null,
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "tagesschau.de": {
+        "feed": "https://www.tagesschau.de/index~rss2.xml",
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "magzter.com": {
+        "feed": null,
+        "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "emprosnet.gr": {
+        "feed": null,
+        "checkedAt": "2026-12-30T16:08:37.280Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -3256,6 +3296,483 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "ce4cf4fdc320680d02c793666411025e53749eb0",
+      "title": "TV5Monde+ Launches on VIDAA Smart TVs Worldwide, With Three FAST Channels in France and Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanEwZENhRXl4XzJNM1Y5R0RWWFJoRE1lMVEwa3hVOWJqWk1Rb1FVTk16RTZMM1YxSUR1c3R0X1NrdWk2SlpKY0pjeW11UEVDZzNkY3N4dDBoY0l3Wkxsa0xIVTBBT05wZlYwWExDUUFwT21fZmhucVFWU1E1R0ZQaXFsYXVnZC1pVXpTVDlleUZaNW5hQUdiVDFmRzRGbjFlTTdRS2tBRjhqMHZSSy1lYnZJck1GaXYxWml0VEpoZFpENHdjY2c?oc=5",
+      "source": "Media Play News",
+      "sourceCountry": "",
+      "sourceDomain": "mediaplaynews.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T15:57:12.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "culture"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "459f90b40faee8045945ad7bf4eeac0300c8eba7",
+      "title": "Russian bass dies in Luxembourg",
+      "url": "https://slippedisc.com/2026/12/russian-bass-dies-in-luxembourg/?utm_source=rss&utm_medium=rss&utm_campaign=russian-bass-dies-in-luxembourg",
+      "source": "Slipped Disc",
+      "sourceCountry": "",
+      "sourceDomain": "slippedisc.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T14:44:27.000Z",
+      "summary": "The international bass singer Alexander Anisimov has died... The post Russian bass dies in Luxembourg appeared first on Slippedisc.",
+      "imageUrl": "https://slippedisc.com/wp-content/uploads/2026/12/alexander-anisimov.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {},
+      "enrichedAt": "2026-12-30T16:09:40.989Z"
+    },
+    {
+      "id": "792196cb187e3aa84bd6720a985c305d603bef52",
+      "title": "Van Havana naar Luxemburg: Maria Teresa’s heimwee-eten is een pittig gehaktgerecht",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2h0a3NHZGR5bEVxNUFHd3ltQWhYRm4xRDl6XzlLWkVqVmVkXzc4d2pzdFVyQk5kN3JuWmpRbXhGN2tHcXlFYW11WGJyMG1pSDdMMl9SWTlVVnJ3WkM2XzdQVVZDMjdNcVlVWkdNWmgzY3JNZFFibDM2b2J0TkJWbEkxWjR0T2MxN3RrTzRNdTZDdmtrVHQ0bWRUa3Q?oc=5",
+      "source": "Libelle",
+      "sourceCountry": "",
+      "sourceDomain": "libelle.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-30T14:33:06.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "f6c670a556b6651419407f236c0c6d5e374a9500",
+      "title": "María Teresa de Luxemburgo vuelve la mirada hacia Cuba: \"Su dolor sigue siendo el mío\"",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVWZ1VURxS2ZwR0llZzJydEJ3M3p0YXhXMGJUV1JEcV9ITjllNEdFdzVZTmpFSFdMRG5rUHRPNDRsRDQxdl9DZHZXVnRGUlhZR2FUTzI3dzRaVW9yUWdLSVV5OHNGUUd5LWM5YWdEbmVHVUwzRGE1RXhCWS02R2FZd3JGUlJ0aERoRjg4OWtWYnZGcHBlNTYxYzBmdzZXUUUwSk14aGpKdVU1dHk4TTFZNjhzWlBZSUxpX3MyeDc1M0pfVU0weXJFTE1GTG5xcUZWaHFoUWhBONIB6wFBVV95cUxOTVRXYnJtb0ROODd0d1lWS3plaFk4UXZjVTRUTi1SSVdXUUFGclp5VVZFUjhSMnhRMC14cWc5aHphcVgzQ2lHTDBTeGw2SXFWZW5DTTRMUGJHVzdMb0lZYk43MXd6MVhsdjl1MV9wZjZadXhCMnVacUpOdTU1ejltdEhzVzZkQ0xUU1JOWGJPakd2YURLRjBTZDZvckZpNmxlaHN2aTBGa3pyWkdydElOb2FTVm9TcnprZVI2TFVrUEdDcU1ZbEQ2cXQ2VjZua2htV1hvbm5hY21DY09LYkVxdUw0MUdPZkRYTUhn?oc=5",
+      "source": "La Razón",
+      "sourceCountry": "",
+      "sourceDomain": "larazon.es",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-30T14:29:52.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "e27785a2a9ca14f122e76019b8bbcec53b4d5731",
+      "title": "Maria Teresa von Luxemburg zeigt Solidarität mit Kuba nach US-Angriff und sorgt sich um Familien",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmF4Yy1DeHBSNG9ONjdrM1RJTFVWTWVfaWk4TF9Pdk1FRG8zeURMcTRHV1JHb21YWGI3WVA3cGxHSDNGNzV6LTUtcmM3MnJPXzQxM2JBT2NCcVUyeTM2S2dLSGhNbmRrMVp6WkFqT1A2QVF3aWZ5dnl4akJaRDZ4SFhva1NfQTZ0NlkwQjNYekJkd1RXRTR6ZGNibXY0RUV3aFZMS045S2c4anZfMTIxLW5IaGR0WHRJdkY3dk9Kaw?oc=5",
+      "source": "KarloBag.eu",
+      "sourceCountry": "",
+      "sourceDomain": "karlobag.eu",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T14:13:18.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "6870014afa83e049388839f916b123504728ef57",
+      "title": "OVG hält verlängerte Grenzkontrollen zu Luxemburg für rechtmäßig",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/ovg-haelt-verlaengerte-grenzkontrollen-zu-luxemburg-fuer-rechtmaessig-100.html",
+      "source": "SWR Aktuell – Rheinland-Pfalz",
+      "sourceCountry": "DE",
+      "sourceDomain": "swr.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T14:01:36.000Z",
+      "summary": "Ein Busreisender hatte gegen eine Kontrolle hinter der Grenze geklagt. Das OVG Koblenz hob nun die Entscheidung der Vorinstanz, die zu seinen Gunsten ausgefallen war, auf.",
+      "imageUrl": "https://images.swr.de/image/1c5da918-99ec-4763-8d6a-c2fe396c1097/AAABosbx-BM/AAABknV5FpI/16x9-L/grenzkontrolle-luxemburg-trier-a64-bundespolizei-trier-100-100.jpg",
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "777913b33083463dc18d2e69ebe704b5ffb7283b",
+      "title": "Braquages à Arlon : le suspect aurait aussi sévi au Luxembourg avant de rentrer en Belgique",
+      "url": "https://www.tvlux.be/actu/info/faits-divers/braquages-a-arlon-le-suspect-aurait-aussi-sevi-au-luxembourg-avant-de-rentrer-en-belgique_53482",
+      "source": "TV Lux - Naturellement Proche",
+      "sourceCountry": "",
+      "sourceDomain": "tvlux.be",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T13:39:00.000Z",
+      "summary": "Selon nos confrères luxembourgeois de Virgule.lu, l’homme soupçonné d’avoir commis deux vols à main armée à Arlon, lundi soir, serait également l’auteur d’un braquage au Grand-Duché, perpétré « dans la foulée de ses actes à Arlon ».",
+      "imageUrl": "https://www.tvlux.be/medias/images/featured/261230-6b3508e9172a5-braquages-a-arlon-le-suspect-aurait-aussi-sevi-au-luxembourg-avant-de-rentrer-en.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "0617f1b73a58baa31d6ba24671ecba9fe94d7ac8",
+      "title": "La gran duquesa María Teresa de Luxemburgo, nacida en Cuba, expresa su pesar tras el ataque a la isla: “Se me encoge el corazón”",
+      "url": "https://www.lavanguardia.com/gente/20261230/11719557/gran-duquesa-maria-teresa-luxemburgo-nacida-cuba-expresa-pesar-ataque-isla-me-encoge-corazon.html",
+      "source": "La Vanguardia",
+      "sourceCountry": "",
+      "sourceDomain": "lavanguardia.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-30T13:32:30.000Z",
+      "summary": "La madre del actual gran duque Guillermo V emigró junto a sus padres tras el triunfo de la Revolución Cubana",
+      "imageUrl": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2021/02/14/6029580e9e022.r_d.2954-1769-748.jpeg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "d096f90cf85e021446b35da92eade07d8cc5d460",
+      "title": "Cannabis médical : le Luxembourg se fournira au Lesotho",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdmlqVlFGWXkySXJFMG43THluYVZKd2oteUZXbWNFaTkzM1JGYURYVlZvQTNwblVfVGNwQXItcTRwcEdyRWY4Wk00WFdHZXI1MndsOVk2a2VTZTlpcW4tdTlldEpRNzNWTFBTT1lXQmt6dHY3UVVCZ2ZCeVpsaHlLeFY1TlRmOFBNMWlRS1Z6VmhXVWM5U2x2ZFlLSWM?oc=5",
+      "source": "Le Cannabiste",
+      "sourceCountry": "",
+      "sourceDomain": "lecannabiste.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T12:51:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "6e314da41ee5d39e6edde3dfe6ed97c62dc45238",
+      "title": "Rheinland-Pfalz: OVG hält verlängerte Grenzkontrollen zu Luxemburg für rechtmäßig",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWZMdUlLVTROUkVaUFh5SEZrNlZadUZKendsZ0V6M0RVeGhjdy1kX0h1Z1lBVGFlTWlwREw3VURzcTd5RHE4NlhMS3VUS2lNaU5vcWxDcnNTNkRQVzN1VWgzN200emZyVGdsMGpKOEQwb29VNnZ0b2tSeXNHMGliT05FM1JiT2ZKYWxUN3Fsbm5YUE9FTk9iVWY4SVYteF9FbTdXSUxPZTZzdW5RVm1lQTZQbGNwS0JNa0dFSXJuak5XdTdPa3FfSTRWYzJTb2I3bzVnekJn?oc=5",
+      "source": "tagesschau.de",
+      "sourceCountry": "",
+      "sourceDomain": "tagesschau.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T12:34:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "37a64dad585dbf506cc95d4362ac61fb4beaff56",
+      "title": "Grenzkontrollen zu Luxemburg: Grenzkontrollen an deutsch-luxemburgischer Grenze 2025 rechtmäßig",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0wyd3FBSVlWRDh1NVpRVG5wb3JtR3lLcEJxeUZKdGhEWWRNLTQwbkM2SGNPU0xzNlZtdHYzS1FaOTJCWFhmRmN0MWQyZ2tZZ0VJd25mWmZ2MmZqemNQYTIzaGNVQjV1WWl6OXhMUEdyQlllalRTekRoRW9NeG01NVIyU0lCRm41b3dUT2NjeWJyWnMxdy1PY1ZhSjI4VkpiYnptWXJ0TDdSSTByTUl1Xw?oc=5",
+      "source": "DIE ZEIT",
+      "sourceCountry": "",
+      "sourceDomain": "zeit.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T12:15:29.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "ea654c34a0dbef0728e9f349be299946a88f53f9",
+      "title": "María Teresa de Luxemburgo, muy afectada por la situación de Cuba, su país: \"Se me encoge el corazón\"",
+      "url": "https://www.20minutos.es/gente/maria-teresa-luxemburgo-muy-afectada-por-situacion-cuba-su-pais-se-me-encoge-corazon_7079119_0.html",
+      "source": "20 Minutos",
+      "sourceCountry": "",
+      "sourceDomain": "20minutos.es",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-30T12:14:09.000Z",
+      "summary": "La madre del actual Gran Duque nació en La Habana en 1956, ciudad que abandonó cuando Fidel Castro se hizo con el poder.",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2021/10/27/maria-teresa-mestre-y-enrique-de-luxemburgo.r_d.2283-1247.jpeg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "fccb8a0d1b13d6d0b2cd24652aeda80b37a119af",
+      "title": "Un an de prison avec sursis pour une Louviéroise impliquée dans le blanchiment de 6,3 millions d'euros détournés au Luxembourg",
+      "url": "https://www.dhnet.be/regions/centre/2026/12/30/un-an-de-prison-avec-sursis-pour-une-louvieroise-impliquee-dans-le-blanchiment-de-63-millions-deuros-detournes-au-luxembourg-B4PCYEC6EVEFZJDRNNMFV3VFOI/",
+      "source": "DHnet",
+      "sourceCountry": "",
+      "sourceDomain": "dhnet.be",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T12:01:00.000Z",
+      "summary": "Près de 30.000 euros ont transité par le compte bancaire de la Louviéroise avant d’être transférés vers un autre compte. Elle affirmait avoir été victime de phishing. Le tribunal n’a pas cru à sa version. ...",
+      "imageUrl": "https://www.dhnet.be/resizer/v2/MPOKYXOOINHT7FPCC6T5IQTET4.jpg?auth=d86c805f6795bb785a04f59bc41fbcdf91105b74f7aee479678762b69f8285f1&smart=true&width=1200&height=800",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "801d0914cdcb7ca0c7d0badf4baa887b0b2dcc9b",
+      "title": "Família de Ourém emigrada no Luxemburgo perde filho de 1 ano",
+      "url": "https://tomarnarede.pt/destaque/familia-de-ourem-emigrada-no-luxemburgo-perde-filho-de-1-ano/",
+      "source": "Tomar na Rede",
+      "sourceCountry": "",
+      "sourceDomain": "tomarnarede.pt",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-30T11:51:38.000Z",
+      "summary": "No dia 19 de dezembro, a poucos dias do Natal, o pequeno Valentim, filho de uma jovem família de Ourém emigrante no Luxemburgo, morreu repentinamente, com apenas um ano de vida, deixando os seus pais, os seus três irmãos e toda a família de coração despedaçado. O pequeno Valentim Cunha da Silva era…",
+      "imageUrl": "https://tomarnarede.wdh-cdn.eu/wp-content/uploads/2026/12/985716469_1540286744660417_7708264276182261723_n-1024x722.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "eeb13190d357f1d6c6b7545731090fba40bfe61f",
+      "title": "普徠仕(盧森堡)系列基金－普徠仕歐洲股票基金I級別(歐元)",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQTXBVY3FKYzVGR181Wm9RcFZrNTBsZGtjU1RoOHQ0WU9zUGwxYVhFVlE1N0J4M3A2eHU2Rmxtdmp1Z1FNaHEyRU5UZHZ3dFlTQmc4UXBpS0NRajBZNnF5NFZ4TklZejNrS0s2R3JwakR5eUpSQzB3QzVNeEVLand0Mko4eFk1c0xjVDZ0ejJjYm5vOC1wY3ZNSEdpN1BTOXU1aXFpU1RVRDkyV0JyUHA0Rng5WVR4T3BlTzRwQnVCRmtTT3otZnE3bWVBWkg5Vk9taWJOZ1hINUI5SWxEWTRXeE5MWU9Pcm1FQmlTem9MTEdfcHUzaTRyR2gyUmtjd1lTcjVRUEhqazJINlZIMjhJa1NXQnQyV0p0M1BPZDdqS0I0V3J6NnBmTm9CNzhDc1hUeWFuUHVCYURNeFdTOUlxbVBubXRzaDFsYjFFYmtoWC1lR3pldlgzakRkZEhVY1JFY2F2NXhn?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T11:18:25.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "4570812bdf46ee9d9b2fd9f69d510f1566973622",
+      "title": "«Mi si spezza il cuore a pensare alla mia Cuba». Parla la Granduchessa del Lussemburgo, esule dopo la rivoluzione",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZkRxa3hyTWQ3cHltTEg3enVlc2F1UUJ1T2tRZC03R2FHOG03RG9sZHVLakgwOENLbmttUDJPN0FLY2dEeTZhUlVDNnNEdmFUYVphb3pWLTN6azl3S0lncDZNUTdveUMyTTVBMEFjNWprUUlpSjlWUWdjb3lKRXloc0U5enVTQldxNzNlMGVwaDJHVGF6NE5vTnZrLTlCQlBLbWdzOHBzNXRES3c1dktsMG5fMEg0YW9QRmVrNGNMaTRYUUxCVE1CNG1panAyYmtjNDJSanhzZTM0dWhtNFhDS2RyLTFUSmZmUGh3OXk2WExoOTB1Q1pyQmlZRzFzT2hiZUdoZkZKOXZTV2M1VldVUnJ2aTg3YUpmb2pCQnQ0U1ZsbFBr0gGqAkFVX3lxTE5fZXNDeFMxRW9xZ1J6Sy1YZVFuSURzckxvSXJvblhlLUxmdW5VWk9xN0ZLd3h3aGtDbFZ1M0FwV3hBbm9Kb2o1Q0QzQldncVh4b3ZYZDBZV20zdWFhckVtbUdxWUh1WldHdzA5cWkxOUpiRVNwM2t5ZGdaWk5QbGE5d0lPblVFWHE0TGUxVkVFRGlYel9fNUZwVGYtX1M4ZHkwbkpOdVMteDZnQTVsZFM0YnlZX2xQb2RXTFhEd3RkMHdsZFZLWkZJVEEyeTZZOHlvS3MxRWlxNWdUdXhXS3BnOTlQUmhaSHNkd2g5YnBLVkpvSF8wNVdjVWxtRHB0cVpOaGV1SW1kbllmaGRlbkFlT21VMXZ0bHNsWGV0cWNTV2xFcS1wSDdUb1E?oc=5",
+      "source": "Corriere della Sera",
+      "sourceCountry": "",
+      "sourceDomain": "corriere.it",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-30T11:15:48.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "e020382d460b073241e489e7861fe22a48ecea0f",
+      "title": "資本集團美國投資基金(盧森堡)B(美元)",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOdWctamV6Unh2RnZEV3V6aWdCMmFOaUN5c1FCRWVEc20zcm1nTF9wLVNrNUhkcEhxTmNWa2phTUIxU0pxMjhjbm1tZnFWM2plQV9yLXpNdW1CSVFNLWtCNUs4V04wRndiMUxXQ1ZTWFRVSVI4WkFBeWhjV2RPaVJ6RHhRSGJUOGk3b1FUTHI2a3JRaWFOTVNLTXhCeE9VVXNreDJ2ZGpVRHpXbFNfQnF5VlJSU3QwWFhpcE1zdm9zRmRUZUhkNFc3UHYwbjhTQkRQTnVTWGotUjhXTlhOT2t3LUUwbGx0ODNkZEplYURaSG1DeVB6OGw0RTdXOWMtYlFEQUY2eTI4aHNXUGt4aHN1UmtuSUN2V3RuYVRmQTg0UU45Y0RiMHh4UVNLR2pWOG9NQXd4S1JRdkVjbWo2NEtkZGF4VjNnNXZOd3JmMnhn?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T11:15:09.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "fe297572320c120e14dddd8be68f715e1e5c89a1",
+      "title": "\"Es zerreißt mir das Herz\": Maria Teresa von Luxemburg trauert mit ihrer kubanischen Heimat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzMwUmJSWVRiQ3lCd05fWGQ4RXJWUmNrRGFCR2NDRUZOcUVDOXZWNkUxNWl6RWljcVJoMy1NX0NDaXdTRWdCWU5pU2dvbmxycTZQbFA1N2VMcjBrRGxXTlFNWEpvMHc4U3A0OTB5UUlDTFc1QkRjVjVnbmlCaWQ1bGZLX2NHa1ppNDZpV1ZaWUtzT2N6NXRjSDhtUmwtdjJDUFNJZ3N6UUQ4YXYwc19zSHBmSWw?oc=5",
+      "source": "GALA.de",
+      "sourceCountry": "",
+      "sourceDomain": "gala.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T11:15:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "1528ca1503fcdb7a9dba7ee4714dada2a8cbae23",
+      "title": "Grenzkontrollen bei Luxemburg: OVG bestätigt Verlängerung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYndUdU5OUWFhNXRDOUJKNG1WU01nazI5WkZjMzZMdEtLRkRkcG11N19tV0w0SFllSWNZSlN2YTlwMWlNSUhsTWg0WmhvM3lwb2NteWlNUE5KWW5WYU9hdkRLYVhqS2toZEROSTV5X1RLbnNTZ0NKTnZNSVR0bmxxU1pNNE5iMV9Pb2NQYi03cUhnZXdrQnlRckVZV0hLSURGR1pCZEp0aWZleFhIT1pFQ1JB?oc=5",
+      "source": "Wochenblatt Reporter",
+      "sourceCountry": "",
+      "sourceDomain": "wochenblatt-reporter.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T11:10:30.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "8150124e358987b4b3dd7d807f1f8b0c50257e60",
+      "title": "Maria Teresa von Luxemburgs emotionale Botschaft an ihre Geburtsinsel Kuba",
+      "url": "https://www.bunte.de/royals/royals-weltweit/maria-teresa-von-luxemburgs-emotionale-botschaft-an-ihre-geburtsinsel-kuba_2ee96eaa-55f1-44d2-9fa0-113429a58b0d.html",
+      "source": "BUNTE.de",
+      "sourceCountry": "",
+      "sourceDomain": "bunte.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T11:03:00.000Z",
+      "summary": "Maria Teresa von Luxemburg wurde einst auf Kuba geboren. Nach dem US-Angriff auf die Insel findet die ehemalige Großherzogin in einem Statement ergreifende Worte.",
+      "imageUrl": "https://quadro.burda-forward.de/ctf/3ad7449f-35d6-4104-860c-aadb55c2e726.d0c37dc4-3ea1-46c2-bc79-f653b2f4017e.jpg?im=RegionOfInterestCrop=(1200,675),regionOfInterest=(1316,1231)&hash=0fa81c2e32a9062bfee303792ce2f8ed01757c6ebda5df5f6cea1f761866e103",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "8c50e49ee725cbb22122ba5b1566532028c80bde",
+      "title": "Gericht: Grenzkontrollen zu Luxemburg 2025 waren rechtmäßig",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09XZlRNNDk2RmVLdzhjQnFDQS15ODlLNHRXZ2V2VEQ4TTdzb2kyU1FFdm0wNlRtamZ3OXZUZm54SkZ2UmJEeGdkaUZjVWlmVDFONTF5Sm44WEktTFYxbVdqZGUybW9JeWZlcC1Ed2J1YTZqSFVob0locWhtQU8tV2tIeFY3X0ozdjNKVjRoWUJvOE9TR0ZoaF9Xb1UzX3I0MS1DcjlYLVlwVVRpTko4allGZzA4OExyamM2MEo3TGJiQllPSWhWOXFyZWQwWkRJWXJjbnZsQVZGV2VjQk1GM1ZwaHA5MW9x?oc=5",
+      "source": "WELT",
+      "sourceCountry": "",
+      "sourceDomain": "welt.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T10:42:51.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "29fdea72c1228cbc168ab7890dd7f63fc8fec878",
+      "title": "\"Mon cœur se serre\" : Maria Teresa de Luxembourg sort du silence après les frappes américaines à Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU3dpVlI3SFozS3A0eGgydlpyNGNscHoxdHprQVd1clpFczFGNklyaHN5RHhTUE9kODZ6bkdqdUJWRmpfdHhXUFZ1cDBjLXNkRjhNRlk0eVdKdTNrbE9QVFVucDhJUnVfWGFsOHJtR0pCVEVOakhTMHFoUjk1a193eENEYVpIN0pydXViaDFIQTVrdzVkYUpwUjRlUnN4Y3E4TTFiaXd5YjRpTncxamxYUmk2SDJydWFaQXdKb212NjBoVkpOMmNlSkg3V0ZSZk80WjVJMzBwalo?oc=5",
+      "source": "Point de Vue",
+      "sourceCountry": "",
+      "sourceDomain": "pointdevue.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T10:42:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "ebf3426831b9bd0f65b69c23ce13f8374cf84183",
+      "title": "Au Luxembourg, TF1, M6 et France 2 passent par les offres TV : comment les regarder",
+      "url": "https://stephanelarue.com/au-luxembourg-tf1-m6-et-france-2-passent-par-les-offres-tv-comment-les-regarder/",
+      "source": "Stéphane Larue News",
+      "sourceCountry": "",
+      "sourceDomain": "stephanelarue.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T10:26:59.000Z",
+      "summary": "Lire l'article complet sur stephaneLarue.com Oui, TF1, France 2 et M6 figurent dans les offres TV du Grand-Duché. Chaînes incluses, replay de 7 jours et applications : le point au 30 décembre 2026.",
+      "imageUrl": "https://stephanelarue.com/wp-content/uploads/2026/12/au-luxembourg-tf1-m6-et-france-2-passent-par-les-offres-tv-comment-les-regarder-logo.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2dcb6257cf90b8b0b5b75bea76067ef9b27dedb5",
+      "title": "María Teresa de Luxemburgo alza la voz por Cuba, el país donde nació, en su momento más difícil: \"Se me encoge el corazón\"",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnR4ZVhzYWhaOHhla05TTzBNRlZQbFlPSEJtaEN3YnNJd3NJQU5lc2UyTktCRWlXUDZfV0JicU1rTFByNUdTeTRTeHpmYTUwY19QZzZSemNpcEtGTk52c3JNU3VFU2l5Z2J6SkN6WlZGQUp2M3lHUi14Rnp5N1JXajlsanNSYkNtMlhBNjhzNmp4TWlJVUNhbWVYWmpRNVgyV09SZm1DTjVIVVlSdEFpdVJkX0trV1pVWFV3cF9hZDFSa043SVVr?oc=5",
+      "source": "Vanitatis",
+      "sourceCountry": "",
+      "sourceDomain": "vanitatis.elconfidencial.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-30T10:06:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "363908e18cf1d5e11248d0f3024f9cdb21c606bb",
+      "title": "Luxembourg Grand Ducal couple to make first state visit to India; PM Modi to hold talks on trade, investment",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUEV6RkdGVXVrdjAxSHdGTHFJbUFzVW8zVWRVUWd0NGR2Y1FRV3NaTHJ6T29pUnV2dlBTWnBoTDhBVHdCYjRxa2E3M01EdFRaZ1R6ZldjaXEzcDZfckdwVGFJeW01LTl1R1I4aTBXUmlYU3dJbkpROXVvRG9iYXZ3SEpua25aenQwWkZ6WWE2cXdLU2Y1V1phbWUwTlFhbXJnQWJjV3E5WE5xZ0I0ci1KVGZzWl80R3p0a1A0UGthdjlHb0IzT2U4YV9obHk?oc=5",
+      "source": "DD News",
+      "sourceCountry": "",
+      "sourceDomain": "ddnews.gov.in",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T09:54:01.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "b1e85131ac0371c3400691965becc87736dfae60",
+      "title": "“J’ai le cœur brisé” : à 7 980 km de son île de naissance, Maria Teresa de Luxembourg sort du silence et exprime sa douleur",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM25yTXI0MGdXNms0SE91OXlGNTBTVU44QVBFVWlsYjBXRVphQkdlVDJqa2JKRjRHR3hseXpUWUQ4RTQzTkxyXzM2NlM0ek5YSlE1QVloNG9paGRhUFB0YXdiTFNNM1JMRGVkdUg5UllyTWt6WDlKUTNQZ1Nmb3RqNTJnMkE1cUpLcVpSMndkQXJ1V0VLaVltMzNhZHVuUlNPekNCMUlnekxxWFA4T1VBeVJVWTBQUUttS0VPcm03UHNYNndxRkNLbllCQmRYNUQ1MVVvQ1pobW9sTDh5WmZOOFNia2stS3RQUHVhWDZ3?oc=5",
+      "source": "Gala",
+      "sourceCountry": "",
+      "sourceDomain": "gala.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T09:02:36.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "239383db82d9641af8a422d2969067f4fcb7dbd0",
+      "title": "Νότης Μαριάς από το Λουξεμβούργο: «Η Κούβα δεν είναι Βενεζουέλα – Αν επέμβουν οι ΗΠΑ, ίσως έχουμε ένα νέο Βιετνάμ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zTEJZRUE4TmR0RWtyaDdwOFk5RmtuSXp4T2U2WV9yeXBMQnNsdFJSOFRVN2FSeW52a3dsSmc4UW5OaV81WHhRdDlGSUlaWnpYa3l4VGxwd3F4Zw?oc=5",
+      "source": "emprosnet.gr",
+      "sourceCountry": "",
+      "sourceDomain": "emprosnet.gr",
+      "type": "article",
+      "lang": "el",
+      "publishedAt": "2026-12-30T08:43:50.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "024b9e03c073f0a828a172d25d67ad936cc1a5a4",
+      "title": "Luxembourg Grand Duke on India tour from January 6-11",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFlyd2VvV2hzMGZoaWRMb19pemFpeHpOYS05UGV6bUlYSDVqMC1wRWU0dlYwRm9QYUhWRWlVWURPa0o5VXFvdVN3dTFRblhhMVZoYVBBSkJNb2lFNlRsOFhCV05WZjNwT19Gd2JYSlBSY08yQlBXVGx0V1JkZHlCa3BPU0hQQTVfaFhxMU1FdUxlbHFaSTJ0YjJnS0dfWHFLT3lkWEQ5NklJVkdSZmpCMFZnazk3MlM0anFV?oc=5",
+      "source": "Magzter",
+      "sourceCountry": "",
+      "sourceDomain": "magzter.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T08:28:07.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
     {
       "id": "895154ec33a7d2c977285192cd4021251e348110",
       "title": "Luxemburgs Griff nach den Sternen: Der Weltraum als „strategische Infrastruktur“ – Luxemburg baut für 195 Millionen",
@@ -3468,6 +3985,23 @@
       }
     },
     {
+      "id": "34ff02e4255a04f16e571c3d30663f480d6b82f9",
+      "title": "Official Spokesperson on the State Visit from Luxembourg.",
+      "url": "https://www.youtube.com/watch?v=_0wH6PAYlBc",
+      "source": "Ministry of External Affairs, India",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-30T03:07:49.664Z",
+      "summary": "",
+      "imageUrl": "https://i.ytimg.com/vi/_0wH6PAYlBc/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARg7IEcocjAP&rs=AOn4CLDZZutiyFZ7Bz_hZmrJVF9LOrKrUA",
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "0411bf21c35f30fefb4cce0791e81f4cf9986bb8",
       "title": "When Will Criteo (NASDAQ:CRTO) Complete Its Move From Luxembourg to the United States?",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzhUaGp3MGpNbG1heFo5UnVsUHkxdGFseDlwcHNCc1c5Y01zZTN4UEJISk9ncEJyS2t2VXExYzg3TDBwc3BLSE5iNk9FLTNkUjIxMk1qaUk5RUdVOUUxWW1VeS00bVZQdnQyM1dKM2NsMnN4VVEtM0xUQ0VObXIyMTQyRTktSmVhY2w3ZXJwckdZMVVfdGN3NGVKOHJZRmF4M0NmdTk5SUpmUGhndlFJMk0zOXh1RTVuVHJRSHZR?oc=5",
@@ -3562,6 +4096,40 @@
       }
     },
     {
+      "id": "a977d0ebda98022af9d70422552201deeccb35d7",
+      "title": "룩셈부르크 프레첼 너겟 시장 2026: 무역 데이터·동향",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LemdJV0dGbHk3Q1I0ck1fUEJpUUcxNHRVX3FNczVIalI1MVphOFBFcVdwMDRGR1NVVExmMzJlZF9Bdld3dmxjMjZlSEpvbkhZNzZURFEtNHFyRG4xNmdMdXdlckNzMDhQeGRB?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-29T23:10:44.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
+      "id": "2859cbc14a4a5033dffd8d595609e9173b7bd5e5",
+      "title": "OVG Koblenz: Darum sind Grenzkontrollen zu Luxemburg rechtmäßig",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWU95WnQtaTFhVjJtU0hJZmhVQ0VnZ0htei1kTnZpejBzclBVcWRxZHVYT3FoYTkta3pMTE15VWgxLWpkY1ZrU0VXTFN6Ulg0RW00QnpPZUpuc1hVeGJhMDM3LVg2cXlUSUl3TzVyWHFfVEJfbkhHT0JFMW5rUXhNZ3hwRDc5TEVSWTJJajZlamJqMFhpUnNlRjBwUklwanBsQ3hCVGpudHZndmo3NkNTaXlvQUh2V2k4em9xUUJPOEZfUQ?oc=5",
+      "source": "SWR",
+      "sourceCountry": "",
+      "sourceDomain": "swr.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
+    },
+    {
       "id": "38bfa9a3f81d612e7f9360de6c405245a9d31ada",
       "title": "Trade, finance and space to top agenda for Luxembourg Grand Duke's India visit",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVThGdWV5RmhqRV9Dc3dlYmhUMVc3dVRqdDZOSHhvQ0xxMEUzek4xX3I0UXp3ZmpRd3ZMVU9mSzVFWnBINTdLMDNMZW80NEhMTV9MNGVTNlRJUVZCV3ZGNzgtZ2pJY2YzT1gycHBSZ1hNTkVybTJkakR1LU9ZU2QwUFhFbDRJS2tfb1lPdERsVnVsTDM4ZUNTa2JWVFl3OXhQM1hIZFlHWDNBRExNMGRXRXNzZmhzWnlPVmhBX3ZLak9PRmN1dXJfVzBtNWZESUVsLVBuZtIB2wFBVV95cUxPRjZ3TzFGdEhjWjBVTWUxdHpldFktTE5YWkZoTmhFZ2dhN29Ia2hmd3JYOGVWWXQxUnJFaHVtTmZyYnRBNGt6bThIX1FUcXV3OHQ0WWJjT21fNFlWUzJGSWJjZTRXbzNiMHM1Y1g1UTNFUmRzcEJTbTMtYl9MYzZNR2oxdEFVcnhnbVdKM2RhQ0Z4WFE0eUtGNjhkZTBib1BHRngwRTM4QmJNdjg3QW1uWXZNSmUtZ0xoYkdnODdFOXktRTUwNnNTRmQ4Z2V1WGJBRThPeTgtUHNGM1U?oc=5",
@@ -3621,6 +4189,23 @@
           "summary": "Ils seront accompagnés d'une délégation ministérielle de haut niveau et d'une délégation d'entreprises composée de hauts dirigeants de l'industrie luxembourgeoise."
         }
       }
+    },
+    {
+      "id": "d53150d3dd0e4e37333e835283ba8cd914ffdc1f",
+      "title": "سوق لحم الخيل في لوكسمبورغ 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rXy1VMGk5QlQ3UEJ4aUxmV1VDYXpfbmhGSFVsLWxjZDZiS1FIZXFRQ2RaV09wVWZLLWduY3dDU1dMYkxRekQ4U0tDa2xDV0JsSm1vZTFReUxUclktNzIwNDBUa2JrUQ?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-29T22:14:45.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "2f5893b7103907f2f2e52c051efc040f134ae55b",
@@ -4041,6 +4626,23 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "5f35103717c4e0805745ab0d89b882a91042dab8",
+      "title": "نتيجة مباراة لوكسمبورغ وأذربيجان: تعادل 0-0 في دوري الأمم الأوروبية",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pcUY5Rm5MN0Q5R1IzX2h3NGYzcFRobWJQUjlHcXVnOW9CTHlQQ0xUc1dKQ2lWZG5pMXREX0tHM3R2SmpwV01KRDQyUQ?oc=5",
+      "source": "jadwallive.com",
+      "sourceCountry": "",
+      "sourceDomain": "jadwallive.com",
+      "type": "article",
+      "lang": "ar",
+      "publishedAt": "2026-12-29T16:19:35.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {}
     },
     {
       "id": "874b6378e8798972d18d2b66776729310ee4d39e",
@@ -50763,1070 +51365,6 @@
         },
         "en": {
           "title": "Ripple Receives Preliminary Approval for MiCA License in Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "53868bd10319e6e5a6c8dba733be6c7e825116f8",
-      "title": "Форвард Жерсон Родрігеш, представляючи Люксембург, покинув команду Зоря. Ось його статистичні показники.",
-      "url": "https://football-online.com.ua/content/forvard-zherson-rodrigesh-iz-lyuksemburgu-zalishiv-zoryu-statistika-gravcya/",
-      "source": "football-online.com.ua",
-      "sourceCountry": "",
-      "sourceDomain": "football-online.com.ua",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-10T01:21:11.000Z",
-      "summary": "Протягом цього періоду люксембурзький гравець зіграв чотири матчі, у яких на полі провів загалом 133 хвилини. Луганська Зоря та 31-річний вінгер збірної Люксембургу Жерсон Родрігеш припинили співпрацю за взаємною згодою сторін. Про відхід футболіст",
-      "imageUrl": "https://football-online.com.ua/images/content/9578568242/fd03e57bf04082207100b55064fea233.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Stiermer Gerson Rodriguez, deen de Lëtzebuerger vertrueden huet, huet d'Equipe vun Zorya verlooss. Hei sinn seng Statistiken.",
-          "summary": "An dëser Period huet de Lëtzebuerger 4 Matcher gespillt, an deenen hien am ganzen 133 Minutten um Terrain war. De Luhansk Zorya an den 31 Joer ale Bande vun der Lëtzebuerger Nationalequipe Gherson Rodrigues hunn d'Zesummenaarbecht no géigesäitege Zoustëmmung gestoppt..."
-        },
-        "de": {
-          "title": "Stürmer Gerson Rodriguez, der Luxemburg vertritt, verließ das Zorya-Team. Hier sind seine Statistiken.",
-          "summary": "In diesem Zeitraum bestritt der Luxemburger vier Spiele, in denen er insgesamt 133 Minuten auf dem Platz stand. Luhansk Zorya und der 31-jährige Flügelspieler der luxemburgischen Nationalmannschaft Gherson Rodrigues haben die Zusammenarbeit im gegenseitigen Einvernehmen eingestellt..."
-        },
-        "en": {
-          "title": "Forward Gerson Rodriguez, representing Luxembourg, left the Zorya team. Here are his stats.",
-          "summary": "During this period, the Luxembourg player played four matches, in which he spent a total of 133 minutes on the pitch. Luhansk Zorya and the 31-year-old winger of the Luxembourg national team Gherson Rodrigues stopped cooperation by mutual consent..."
-        },
-        "fr": {
-          "title": "L'attaquant Gerson Rodriguez, représentant le Luxembourg, a quitté l'équipe de Zorya. Voici ses statistiques.",
-          "summary": "Durant cette période, le joueur luxembourgeois a disputé quatre matches, au cours desquels il a passé au total 133 minutes sur le terrain. Luhansk Zorya et l'ailier de l'équipe nationale luxembourgeoise de 31 ans Gherson Rodrigues ont mis fin à leur coopération d'un commun accord..."
-        }
-      },
-      "enrichedAt": "2026-12-10T09:42:16.750Z"
-    },
-    {
-      "id": "1532e8373e7eee300a3c82c281d752913e7a4e99",
-      "title": "Luxembourg Christmas 2026: Walking Through Winterlights & Holiday Markets",
-      "url": "https://www.youtube.com/watch?v=KInnFFdVr7Q",
-      "source": "WOWWALKS™",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "pl",
-      "publishedAt": "2026-12-10T01:14:06.385Z",
-      "summary": "Join me on this walking tour through the heart of Luxembourg City during the festive Winterlights season. We'll stroll through ...",
-      "imageUrl": "https://i.ytimg.com/vi/KInnFFdVr7Q/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAbMc6o3qyFGxxCWjGiofBAnxat3A",
-      "topics": [
-        "culture",
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Luxembourg Christmas 2026: Walking Through Winterlights & Holiday Markets",
-          "summary": "Maacht mat op dësem Trëppeltour duerch d'Häerz vun der Stad an der feierlecher Wanterliichtsaison. Mir trëppelen duerch..."
-        },
-        "de": {
-          "title": "Luxemburger Weihnachten 2026: Spaziergang durch Winterlichter und Weihnachtsmärkte",
-          "summary": "Begleiten Sie mich auf diesem Rundgang durch das Herz der Stadt Luxemburg während der festlichen Winterlights-Saison. Wir schlendern durch..."
-        },
-        "en": {
-          "title": "Luxembourg Christmas 2026: Walking Through Winterlights & Holiday Markets",
-          "summary": "Join me on this walking tour through the heart of Luxembourg City during the festive Winterlights season. We'll stroll through..."
-        },
-        "fr": {
-          "title": "Noël 2026 au Luxembourg : balade à travers les lumières d'hiver et les marchés de vacances",
-          "summary": "Rejoignez-moi pour cette visite à pied au cœur de la ville de Luxembourg pendant la saison festive des Winterlights. Nous allons nous promener..."
-        }
-      }
-    },
-    {
-      "id": "e8338367380096b4de2d24beadd40cba2deba166",
-      "title": "« Luxembourg : zéro impôt successoral »",
-      "url": "https://www.youtube.com/watch?v=MBaW_x9it04",
-      "source": "BELGIUM INVEST",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-12-10T01:14:05.491Z",
-      "summary": "Chez nos voisins, les enfants ne paient aucun droit de succession. Et chez nous ? La comparaison fait mal. Prêt à déménager ...",
-      "imageUrl": "https://i.ytimg.com/vi/MBaW_x9it04/hq720_2.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhTIE8oZTAPuALzGA==&rs=AOn4CLBkPASkiLBb89P3LBEKTljPjya6OQ",
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "\"Lëtzebuerg: Null Ierfschaftssteier\"",
-          "summary": "Bei eisen Noperen bezuele Kanner keng Ierfschaftssteier. A mat eis? De Verglach deet wéi. Prett ze plënneren ..."
-        },
-        "de": {
-          "title": "„Luxemburg: Null Erbschaftssteuer“",
-          "summary": "Bei unseren Nachbarn zahlen Kinder keine Erbschaftssteuer. Und bei uns? Der Vergleich tut weh. Bereit zum Umzug..."
-        },
-        "en": {
-          "title": "“Luxembourg: zero inheritance tax”",
-          "summary": "Among our neighbors, children pay no inheritance tax. And with us? The comparison hurts. Ready to move..."
-        }
-      }
-    },
-    {
-      "id": "2583fe21ee838137542e3365f5a7be8e8c0e0ce9",
-      "title": "LUXEMBOURG Christmas Market (Christmas Vlog #12)",
-      "url": "https://www.youtube.com/watch?v=qMRzSnsrU3Y",
-      "source": "Thomas YAPAS",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T00:59:41.798Z",
-      "summary": "Hot white chocolate in a train-shaped mug and a generously topped garlic lángos… off to the Luxembourg Christmas Market ...",
-      "imageUrl": "https://i.ytimg.com/vi/qMRzSnsrU3Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7KSdqgWlsVpPcZS6xbLAglk55qw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "LUXEMBOURG Christmas Market (Christmas Vlog #12)",
-          "summary": "Waarm wäisse Schockela an engem Zuchfërmege Becher an engem generéise Knuewelek Lángos... op de Lëtzebuerger Chrëschtmaart..."
-        },
-        "de": {
-          "title": "LUXEMBURG Weihnachtsmarkt (Weihnachts-Vlog Nr. 12)",
-          "summary": "Heiße weiße Schokolade in einem zugförmigen Becher und ein großzügig belegter Knoblauch-Lángos… auf dem Weg zum Luxemburger Weihnachtsmarkt …"
-        },
-        "fr": {
-          "title": "Marché de Noël de LUXEMBOURG (Vlog de Noël #12)",
-          "summary": "Du chocolat blanc chaud dans une tasse en forme de train et un lángos à l'ail généreusement garni… direction le marché de Noël du Luxembourg..."
-        },
-        "en": {
-          "title": "LUXEMBOURG Christmas Market (Christmas Vlog #12)",
-          "summary": "Hot white chocolate in a train-shaped mug and a generously topped garlic lángos… off to the Luxembourg Christmas Market..."
-        }
-      }
-    },
-    {
-      "id": "882a55ca1fef9e07128f9d8a93ff74b9ebc3038e",
-      "title": "This Is Life in LUXEMBOURG: Is It the Most Perfect Country in the World? | 4K Documentary",
-      "url": "https://www.youtube.com/watch?v=fQ_HDtVMOW8",
-      "source": "Calle Sin Retorno",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "es",
-      "publishedAt": "2026-12-10T00:43:45.335Z",
-      "summary": "In Luxembourg, 230,000 people cross the border every morning to go to work… and leave at night. This is life in Luxembourg ...",
-      "imageUrl": "https://i.ytimg.com/vi/fQ_HDtVMOW8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2e2ysCqc01zsWcLundF67bEhbeg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "So ist das Leben in LUXEMBURG: Ist es das perfekteste Land der Welt? | 4K-Dokumentarfilm",
-          "summary": "In Luxemburg überqueren jeden Morgen 230.000 Menschen die Grenze, um zur Arbeit zu gehen – und gehen abends wieder weg. So ist das Leben in Luxemburg..."
-        },
-        "lb": {
-          "title": "This Is Life in LUXEMBOURG: Ass et dat perfektste Land op der Welt? | 4K Dokumentarfilm",
-          "summary": "Zu Lëtzebuerg kommen all Moien 230.000 Leit iwwer d'Grenz, fir op d'Aarbecht ze goen...an an der Nuecht fort. Dat ass d'Liewen zu Lëtzebuerg..."
-        },
-        "en": {
-          "title": "This Is Life in LUXEMBOURG: Is It the Most Perfect Country in the World? | 4K Documentary",
-          "summary": "In Luxembourg, 230,000 people cross the border every morning to go to work… and leave at night. This is life in Luxembourg..."
-        },
-        "fr": {
-          "title": "C'est ça la vie au LUXEMBOURG : est-ce le pays le plus parfait au monde ? | Documentaire 4K",
-          "summary": "Au Luxembourg, 230.000 personnes traversent la frontière chaque matin pour aller travailler… et repartent le soir. C'est la vie au Luxembourg..."
-        }
-      }
-    },
-    {
-      "id": "da99030a553d6c08408e9d5b671b9e286a50beae",
-      "title": "लक्ज़मबर्ग गोल आंकड़े 2027 (महिला विश्व कप क्वालिफिकेशन – यूरोप): 2.5 से ऊपर, BTTS और क्लीन शीट | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pYVpxZ28zOHl3R0lfb2dpRVdNSy11VEsydkZfeTZLZkJ0RDFNLTRuOEdsLThucDZlM29IS1AyelFyQkNyNFlVeGptaTdEZ01XR1hTNFBfNUE0RjhieXV4SFVGNA?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-10T00:21:57.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburgische Torstatistik 2027 (Frauen-WM-Qualifikation – Europa): Über 2,5, BTTS und Gegentreffer | Alles Fußball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerger Goalstatistik 2027 (Qualifikatioun Weltmeeschterschaft Fraen – Europa): Iwwer 2,5, BTTS & Clean Sheets | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Goal Stats 2027 (Women's World Cup Qualification – Europe): Over 2.5, BTTS & Clean Sheets | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques des buts du Luxembourg 2027 (qualifications pour la Coupe du Monde Féminine – Europe) : plus de 2,5, BTTS et feuilles blanches | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6403da89a1ea2691e196b973fb612ec1341ffecd",
-      "title": "蘋果在盧森堡出庭抗罰20億美元，批歐盟罰款「前所未見」",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15dUFZdTk4R0hkV0RVUHcxWVpRSmZtZXM5YnliZ0pHT3ktN25kQmJyZ2cwMFk5YVRReFpRWVU2SktlQl9sSzlvOWZyY1BzQWtVTERrM1hSYi1sVkpDbmgwZjJCWk9sOGxOdmVleFhqV3ZlQTBHV0ZsUVdB?oc=5",
-      "source": "BigGo 財經",
-      "sourceCountry": "",
-      "sourceDomain": "finance.biggo.com.tw",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T22:55:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Apple kënnt viru Geriicht zu Lëtzebuerg fir eng Geldstrof vun 2 Milliarden Dollar ze bekämpfen, a kritiséiert d'EU Geldstrof als \"onbekannt\"",
-          "summary": ""
-        },
-        "de": {
-          "title": "Apple erscheint vor Gericht in Luxemburg, um eine Strafe in Höhe von 2 Milliarden US-Dollar zu bekämpfen, und kritisiert die EU-Strafe als „beispiellos“.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Apple comparaît devant le tribunal de Luxembourg pour lutter contre une amende de 2 milliards de dollars, qualifiant l'amende de l'UE de « sans précédent »",
-          "summary": ""
-        },
-        "en": {
-          "title": "Apple appears in court in Luxembourg to fight a $2 billion fine, criticizing the EU fine as \"unprecedented\"",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "233776ca473f8d357bec65b3c683bfa6cff5b5fc",
-      "title": "アップル、EUの20億ドル制裁金を巡りルクセンブルクで争う 「前例のない」制裁金と主張",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dkx2RnUyVEZyLUwyR01jX2lZVXQ2bXc4clRVUGRhWTVhMUFrVVBodDRnN2RHQWVCX1F3QXRtYWNYcHVOMm5mYUwyYV9rWm5UcnpqanEzdmVBeHQ1Nm45Q0kyQ2piYnZERlJWRGU3LWZibmhH?oc=5",
-      "source": "BigGo ファイナンス",
-      "sourceCountry": "",
-      "sourceDomain": "finance.biggo.jp",
-      "type": "article",
-      "lang": "ja",
-      "publishedAt": "2026-12-09T22:55:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Apple streit eng Geldstrof vun 2 Milliarden EU-Dollar zu Lëtzebuerg, fuerdert eng \"onbekannt\" Strof",
-          "summary": ""
-        },
-        "de": {
-          "title": "Apple bestreitet in Luxemburg eine EU-Strafe in Höhe von 2 Milliarden US-Dollar und fordert eine „beispiellose“ Strafe",
-          "summary": ""
-        },
-        "en": {
-          "title": "Apple disputes EU $2 billion fine in Luxembourg, claims 'unprecedented' penalty",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Apple conteste l'amende européenne de 2 milliards de dollars au Luxembourg et revendique une sanction \"sans précédent\"",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f3fe60301bd1026bc102374e53b26f106e68ef3b",
-      "title": "Apple Fights $2 Billion EU Fine in Luxembourg, Calls Penalty 'Unprecedented'",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zbG41ZmxvXzcwTFpMWGhmYmZGRkxzLWp5bHc3VHJNdGhtYlhETnhOSnZ4ekdSdUljSGt4WUhaNVNKYXhUMi10dzRHbHd0V0oxeU9EWU5WWS0yOVlsckIyUXc1ZUF5UmVnVC1nV1VONWdPa2s5N3c?oc=5",
-      "source": "BigGo Finance",
-      "sourceCountry": "",
-      "sourceDomain": "finance.biggo.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-09T22:55:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Apple bekämpft $ 2 Milliarden EU Strof zu Lëtzebuerg, nennt Strof \"Onpräzis\"",
-          "summary": ""
-        },
-        "de": {
-          "title": "Apple kämpft in Luxemburg gegen EU-Strafe in Höhe von 2 Milliarden US-Dollar und bezeichnet die Strafe als „beispiellos“",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Apple conteste une amende européenne de 2 milliards de dollars au Luxembourg et qualifie cette sanction de « sans précédent »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1e55637fa7e7860a445cab7048548dcd57f9538e",
-      "title": "65% of kids in Luxembourg start school without the language",
-      "url": "https://www.youtube.com/watch?v=LK9pHgUfZKU",
-      "source": "SMALL POND, BIG FISH.",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-09T21:45:38.308Z",
-      "summary": "\"Over 65% of children, when they start school, have never heard the language of instruction, which is Luxembourgish.\" Tahereh ...",
-      "imageUrl": "https://i.ytimg.com/vi/LK9pHgUfZKU/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIFgoPjAP&rs=AOn4CLCq3-fTPiGVnSNFpmFSwXxHX0W5Og",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "65% vun de Kanner zu Lëtzebuerg starten ouni Sprooch an d’Schoul",
-          "summary": "\"Iwwer 65% vun de Kanner hunn, wa se an d'Schoul ufänken, d'Léiersprooch, déi Lëtzebuergesch ass, ni héieren.\" Tahereh..."
-        },
-        "fr": {
-          "title": "65% des enfants luxembourgeois commencent l'école sans la langue",
-          "summary": "\"Plus de 65% des enfants, lorsqu'ils entrent à l'école, n'ont jamais entendu la langue d'enseignement, qui est le luxembourgeois.\" Tahereh..."
-        },
-        "de": {
-          "title": "65 % der Kinder in Luxemburg kommen ohne Sprachkenntnisse in die Schule",
-          "summary": "„Über 65 % der Kinder haben bei der Einschulung noch nie die Unterrichtssprache Luxemburgisch gehört.“ Tahereh ..."
-        }
-      }
-    },
-    {
-      "id": "d08825997292f2abad6f4a75cf1fa369f285e66b",
-      "title": "Погода в Люксембурге вчера",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqNF9MQWQ4aXVWRU02SXlSYmdudm1CbGVuTXpkSnpMVEw4cXVxaFhweFhBZHZkUHV3TGhZSkRZaEQ2QkpGbmFVdU5pckg1X3dlcEhjRWhLOUZWSDZFTVZSUHVDb3dTRTdWdlE?oc=5",
-      "source": "www.gismeteo.ru",
-      "sourceCountry": "",
-      "sourceDomain": "gismeteo.ru",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-09T21:05:41.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Wieder zu Lëtzebuerg gëschter",
-          "summary": ""
-        },
-        "de": {
-          "title": "Wetter in Luxemburg gestern",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Météo au Luxembourg hier",
-          "summary": ""
-        },
-        "en": {
-          "title": "Weather in Luxembourg yesterday",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "5b1c59be1a5502098ee952a518d58300b04cbc17",
-      "title": "【Emily】盧森堡計劃2028年開駐港領事館 - 20261210 - 港聞",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOWFctNEplaEYyRUMwNjVyQTlyd0lXRW9DbEwydlJnNHhUUTdoeGgyVUluVi1UbUUyb2llZy1uMVZYT3hxZnFCOFYxRGFXX3N4TDJGb2QyRXZmTmFPbV9IVXpqQ1d3VTlubEZUYW00SlVsS25DcEtNbDFBZlJMcnJXeUstZVJnT2NFbmY4T1NLU0dBa2Zza211TlotMzdsMFE4cUFZZTdYNWcxM0NXYmhOeTN2TGljMnN0aVVQWEo2aEpSVU41dFRFd19vNXZ3dUtlN003MV9Tam1sZ3lwdDdTNmNxV2t2b25DUmRCelNfaHpDUllJZHdpRU5LNW5qWjFBSlNaY0gzYVRTTXVvc09RY3lIVUZIQXJHZzRVcmtMNXpScUJqUVBTeUNFMVZFMld3akZtOF9ZalZyQW91Sl8yS1YzTQ?oc=5",
-      "source": "明報新聞網",
-      "sourceCountry": "",
-      "sourceDomain": "news.mingpao.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T20:30:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "[Emily] Lëtzebuerg plangt Konsulat zu Hong Kong am Joer 2028 opzemaachen - 20261210 - Hong Kong News",
-          "summary": ""
-        },
-        "de": {
-          "title": "[Emily] Luxemburg plant die Eröffnung eines Konsulats in Hongkong im Jahr 2028 – 20261210 – Hong Kong News",
-          "summary": ""
-        },
-        "fr": {
-          "title": "[Emily] Le Luxembourg envisage d'ouvrir un consulat à Hong Kong en 2028 - 20261210 - Hong Kong News",
-          "summary": ""
-        },
-        "en": {
-          "title": "[Emily] Luxembourg plans to open consulate in Hong Kong in 2028 - 20261210 - Hong Kong News",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "7a7beb1a4bb3fb1066bc619656fbbcff480404fb",
-      "title": "【Emily】盧森堡計劃2028年開駐港領事館 - 20261210 - 圖片看世界",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFlSRDRKZlplNDdHejZyZUY2REhhMkNxbFl6anplZ01mOWhtOUlkaEJycHd1WURWZVBFYnhJWFdPTWdNTXdfUnZ1c3F3U241ZGxlN005NzFfZTgteUV5TXNQRGtJMlduOXhmTjJpRERVZjAxUG56MnVVSXd2NWQ1MzM0MTN1cF9iTURrS0R3VHM3UXRNTjZkb3hHNzVnb3c?oc=5",
-      "source": "明報新聞網",
-      "sourceCountry": "",
-      "sourceDomain": "news.mingpao.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T20:30:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "【Emily】 Lëtzebuerg plangt e Konsulat zu Hong Kong am Joer 2028 opzemaachen - 20261210 - Kuckt d'Welt a Biller",
-          "summary": ""
-        },
-        "de": {
-          "title": "【Emily】Luxemburg plant, 2028 ein Konsulat in Hongkong zu eröffnen - 20261210 - Sehen Sie die Welt in Bildern",
-          "summary": ""
-        },
-        "fr": {
-          "title": "【Emily】Le Luxembourg envisage d'ouvrir un consulat à Hong Kong en 2028 - 20261210 - Voir le monde en images",
-          "summary": ""
-        },
-        "en": {
-          "title": "【Emily】Luxembourg plans to open a consulate in Hong Kong in 2028 - 20261210 - See the world in pictures",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "dcb8bf6337971cc3df74f0a028cad7aa39e7ba37",
-      "title": "France-Luxembourg : accord sur la prise en charge progressive des indemnités chômage des travailleurs frontaliers",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVnRYbXlGelBQMTJZRjdFQTRCN1ZvOF9nV3htUHZYSFBtVktZVUt3NnJrVHRoUUdwWU1UWWt2cl85MGdWQXFOU245a0lUYjhyRmoxY1B0d1ZkWENrdk95SmJYSTJQVW5aeXlhUUthazJXUXVHVFA3N09KelltSVByeWs0eTViekJLU0tOd3ZsOUpDZjZIM3h3N0lQYjZVN2VYaWVJaUFIWWI5OXBNQmw0NzJtVEhETHhpbXQ3WW5mTjU1QWxaTkVUbkxiQklGZHE4M21DNktkQkZDaVlRM0otVTNLWFlZSXhZUEtjR0Y3SEJ1cVZ3cUlsV2gxdTg?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceCountry": "",
-      "sourceDomain": "aa.com.tr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T20:26:15.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "Frankreich-Luxemburg: Einigung über die schrittweise Absicherung der Arbeitslosenunterstützung für Grenzgänger",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Frankräich-Lëtzebuerg: Accord iwwert déi progressiv Ofdeckung vun de Chômage-Virdeeler fir Grenzaarbechter",
-          "summary": ""
-        },
-        "en": {
-          "title": "France-Luxembourg: agreement on the progressive coverage of unemployment benefits for cross-border workers",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "16a01438285cfbd3788be32eb763762f9252dec6",
-      "title": "룩셈부르크 신선 단호박 시장 2026: 무역 데이터·동향",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pakwzVG9tRklOU3dBM1dPSTRsM19Fb3E2RVdEQVFUS2JJTHVKZFF0N2NCQnpiV3ozRTlUclM5VnFiYm5namtnN2tWMlFUd19qUjVQUlNIMkJEWHJfSXZBUWliZlAxblRSYkFtXzMtc2hEeEE?oc=5",
-      "source": "Tridge",
-      "sourceCountry": "",
-      "sourceDomain": "tridge.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-09T20:19:57.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg Frësch Séiss Kürbis Maart 2026: Handelsdaten an Trends",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Marché luxembourgeois de la citrouille sucrée fraîche 2026 : données commerciales et tendances",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburger Markt für frische süße Kürbisse 2026: Handelsdaten und Trends",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Fresh Sweet Pumpkin Market 2026: Trade Data and Trends",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "2cd8adf65c2abf5db3ac973df52837402dd963b2",
-      "title": "लक्ज़मबर्ग गोल आंकड़े 2022 (विश्व कप क्वालिफिकेशन – यूरोप): 2.5 से ऊपर, BTTS और क्लीन शीट | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OMnhIY28wQWxMOXoyRjcwLUhtRUFQdVMxbUtiSm9TLXVBamctT0FJdks5RXFFeDFSV3ZJazRvcF9WeE16OVNvU0FlQnV0NVA3QmliWDVmNDc4YXRjZVBqMThzcw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-09T19:50:47.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Goalstatistik 2022 (WM Qualifikatioun - Europa): Iwwer 2,5, BTTS & Clean Sheets | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburger Torstatistik 2022 (WM-Qualifikation – Europa): Über 2,5, BTTS und Gegentreffer | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Goal Stats 2022 (World Cup Qualification – Europe): Over 2.5, BTTS & Clean Sheets | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques des buts du Luxembourg 2022 (qualifications pour la Coupe du monde – Europe) : plus de 2,5, BTTS et feuilles blanches | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "432192b47370bc591b812d109c75fc992be78051",
-      "title": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
-      "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
-      "source": "Colossal",
-      "sourceCountry": "",
-      "sourceDomain": "thisiscolossal.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:34:41.000Z",
-      "summary": "The artist brings a hidden history to light in the courtyard of a 17th-century Luxembourg abbey. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Sangmin Oh’s Monumental Textile Installa…",
-      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Sangmin Oh's Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
-          "summary": "De Kënschtler bréngt eng verstoppt Geschicht am Haff vun enger Lëtzebuerger Abtei aus dem 17. Joerhonnert un d'Liicht. Sinn Geschichten a Kënschtler wéi dëst Iech wichteg? Gitt e Colossal Member haut an ënnerstëtzt onofhängeg Konschtverëffentlechung fir ..."
-        },
-        "de": {
-          "title": "Sangmin Ohs monumentale Textilinstallation beleuchtet die verborgene Arbeit in Luxemburg",
-          "summary": "Der Künstler bringt im Innenhof einer luxemburgischen Abtei aus dem 17. Jahrhundert eine verborgene Geschichte ans Licht. Sind Ihnen Geschichten und Künstler wie diese wichtig? Werden Sie noch heute Colossal-Mitglied und unterstützen Sie unabhängige Kunstverlage für…"
-        },
-        "fr": {
-          "title": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
-          "summary": "L'artiste met en lumière une histoire cachée dans la cour d'une abbaye luxembourgeoise du XVIIe siècle. Est-ce que des histoires et des artistes comme celui-ci comptent pour vous ? Devenez membre Colossal aujourd’hui et soutenez l’édition artistique indépendante pour…"
-        }
-      }
-    },
-    {
-      "id": "31fa0e10b193052a2f98a6dcad1fbb8680ea3856",
-      "title": "VLOGMAS DAY 9! LAST FULL DAY IN LUXEMBOURG, A DAY EXPLORING + XMAS MARKETS! | India Moon",
-      "url": "https://www.youtube.com/watch?v=2cFL_F4-evc",
-      "source": "India Moon",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "pl",
-      "publishedAt": "2026-12-09T18:40:54.487Z",
-      "summary": "Hello lovelies, Hope you're well my loves! Where you can find me: Instagram here: https://www.instagram.com/indiaamoon/ ...",
-      "imageUrl": "https://i.ytimg.com/vi/2cFL_F4-evc/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDcSCxaLiM2OqiRg1iqbY_INhHPhw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "VLOGMAS DAG 9! LESCHT VOLLZÄIT DAG A LËTZEBUERG, EN DAG EXPLORER + XMAS MARKETS! | Indien Mound",
-          "summary": "Hallo léif Léifsten, Hoffen Dir sidd gutt meng Léifsten! Wou Dir mech fannt: Instagram hei: https://www.instagram.com/indiaamoon/ ..."
-        },
-        "fr": {
-          "title": "VLOGMAS JOUR 9 ! DERNIÈRE JOURNÉE COMPLÈTE AU LUXEMBOURG, UNE JOURNÉE EXPLORATION + MARCHÉS DE NOËL ! | Inde Lune",
-          "summary": "Bonjour les amours, J'espère que vous allez bien mes amours ! Où me trouver : Instagram ici : https://www.instagram.com/indiaamoon/ ..."
-        },
-        "en": {
-          "title": "VLOGMAS DAY 9! LAST FULL DAY IN LUXEMBOURG, A DAY EXPLORING + XMAS MARKETS! | India Moon",
-          "summary": "Hello lovelies, Hope you're well my loves! Where you can find me: Instagram here: https://www.instagram.com/indiaamoon/ ..."
-        },
-        "de": {
-          "title": "VLOGMAS TAG 9! LETZTER GANZER TAG IN LUXEMBURG, EIN TAG ENTDECKEN + WEIHNACHTSMÄRKTE! | Indien Mond",
-          "summary": "Hallo ihr Lieben, ich hoffe, es geht euch gut, meine Lieben! Wo Sie mich finden können: Instagram hier: https://www.instagram.com/indiaamoon/ ..."
-        }
-      }
-    },
-    {
-      "id": "5c71b541c25aac2f4f35c6f20d197b38b3d37f0c",
-      "title": "Mildor Chevalier remporte le premier prix du Luxembourg Art Prize 2026",
-      "url": "https://www.chokarella.com/2026/12/09/mildor-chevalier-remporte-le-premier-prix-du-luxembourg-art-prize-2026/",
-      "source": "Chokarella",
-      "sourceCountry": "",
-      "sourceDomain": "chokarella.com",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T18:37:24.000Z",
-      "summary": "Le peintre d’origine haïtienne Mildor Chevalier, établi à Brooklyn, aux États-Unis, a remporté le premier prix du Luxembourg Art Prize 2026. Annoncée le 1er décembre, cette distinction internationale récompense son travail artistique, notamment son œuvre « Solitude dans la foule 1 », une peinture a…",
-      "imageUrl": "https://www.chokarella.com/wp-content/uploads/2026/12/mildor-chevalier-remporte-le-premier-prix-du-luxembourg-art-prize-2026-1.jpg",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Mildor Chevalier gewinnt den ersten Preis beim Luxembourg Art Prize 2026",
-          "summary": "Der in Brooklyn (USA) lebende Maler haitianischer Herkunft, Mildor Chevalier, gewann den ersten Preis beim Luxembourg Art Prize 2026. Diese internationale Auszeichnung wurde am 1. Dezember bekannt gegeben und belohnt seine Arbeit…"
-        },
-        "lb": {
-          "title": "De Mildor Chevalier gewënnt den éischte Präis beim Lëtzebuerger Konschtpräis 2026",
-          "summary": "De Moler vun haitianescher Hierkonft Mildor Chevalier, baséiert zu Brooklyn, an den USA, huet den éischte Präis um Luxembourg Art Prize 2026 gewonnen. Den 1. Dezember ugekënnegt, belount dës international Auszeechnung seng Aarbecht ..."
-        },
-        "en": {
-          "title": "Mildor Chevalier wins first prize at the Luxembourg Art Prize 2026",
-          "summary": "The painter of Haitian origin Mildor Chevalier, based in Brooklyn, in the United States, won first prize at the Luxembourg Art Prize 2026. Announced on December 1, this international distinction rewards his work…"
-        }
-      }
-    },
-    {
-      "id": "c7dc484aec3181cfa153521431041f8fd1f2c827",
-      "title": "Luxembourg EV Leasing Subsidy 2027 Up to €10,800 Support",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXc4NlZfQVB6ckJrd3dvY3FoRzh5YXZOOGRmbV9yMjFaVDVFempqT2sxT0RsVWlMb0VGQzJSM0pYVU50cnV5OXRTQWwxX1JXQ2hRTGxFUkVMemxQMzBZVUpkV01uOEJZMXBwNlBNNGdibmxSbHNjWnpWSzRIUUM5UEhWUG9KZEpXZUJkSTVVZzFRVG5LZjE0bUFWa3ZiTlRFc1hPanpwbjU3RU9jd0l6Mlk2cElHNGpVUGx6T3VpV3hDVDBZdDNJTTBrMDd6LXhEZ0FkWTZ6NUNTbjB5RmRN?oc=5",
-      "source": "Fuel Cells Works",
-      "sourceCountry": "",
-      "sourceDomain": "fuelcellsworks.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:23:56.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg EV Leasing Subventioun 2027 Bis zu € 10.800 Ënnerstëtzung",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburger EV-Leasingzuschuss 2027 Bis zu 10.800 € Unterstützung",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Subvention luxembourgeoise à la location de véhicules électriques 2027 Jusqu'à 10 800 € de soutien",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c869d159feead06a42e4b5a8d7547c70775da214",
-      "title": "GOVSATCOM 2027: comunicațiile prin satelit și tehnologiile spațiale, în prim-plan la Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaWF3bGcycEpXMHV3Rm9Vei1ZYkIxZUdLX0hZY2l3aVhwM3ZyTmt3eHZJSTZQWTQ4T29qblE0YmxRQ0MxQm1QdEZibEN4T1BXWTdHTzR3eEs0U245SFNqZFFMZzF1VW5ZY1FPaDVDRFB4bmY1TmVqOU9oNll4OUJfOVRDN3JwUjlmYW1MaVptZ3lQbEtfcnVZVm5jYWduTVNSWGlneHBseHA5dGN0bE4zRDRjYzk3d0ZveVdNY0xqcWZPNGVSYmxzd2FtTkxvemh5QmdSOFhlVU5IbW16aU9Ycm40eU04Yk9S?oc=5",
-      "source": "CECCAR Business Magazine",
-      "sourceCountry": "",
-      "sourceDomain": "ceccarbusinessmagazine.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-09T18:15:06.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "GOVSATCOM 2027: Satellitenkommunikation und Weltraumtechnologien im Fokus in Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "GOVSATCOM 2027: Satellittekommunikatioun a Raumfaarttechnologien am Fokus zu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "GOVSATCOM 2027: satellite communications and space technologies in focus in Luxembourg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "GOVSATCOM 2027 : les communications par satellite et les technologies spatiales à l'honneur au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "988204b828bbcbddf82ee50d345e972284d98509",
-      "title": "Grande Région. Transports, crèche et assurance-chômage : « Des avancées positives » pour les frontaliers",
-      "url": "https://www.republicain-lorrain.fr/politique/2026/12/09/transports-creche-et-assurance-chomage-des-avancees-positives-pour-les-frontaliers",
-      "source": "Le Républicain Lorrain",
-      "sourceCountry": "FR",
-      "sourceDomain": "republicain-lorrain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T18:05:49.000Z",
-      "summary": "Un an après avoir pointé les déséquilibres de la relation franco-luxembourgeoise, Benjamin Haddad constate des progrès. À l’issue de la conférence intergouvernementale, ce mercredi, à Metz, le ministre délégué chargé de l’Europe revendique notamment des progrès sur les transports et l’assurance-chô…",
-      "imageUrl": "https://cdn-s-www.republicain-lorrain.fr/images/6ABFF825-2509-42A9-986C-2B205CC31F32/FB1200/photo-1796846206.jpg",
-      "topics": [
-        "politics",
-        "economy"
-      ],
-      "enrichedAt": "2026-12-09T21:05:16.970Z",
-      "translations": {
-        "de": {
-          "title": "Großregion. Transport-, Kita- und Arbeitslosenversicherung: „Positive Fortschritte“ für Grenzgänger",
-          "summary": "Ein Jahr nachdem Benjamin Haddad auf die Ungleichgewichte in den französisch-luxemburgischen Beziehungen hingewiesen hat, stellt er Fortschritte fest. Zum Abschluss der Regierungskonferenz an diesem Mittwoch in Metz sagte der für…"
-        },
-        "lb": {
-          "title": "Groussregioun. Transport, Crèche a Chômage Versécherung: \"Positive Fortschrëtter\" fir Grenzaarbechter",
-          "summary": "E Joer nodeems hien op d'Ongläichgewiichter an der franséisch-lëtzebuerger Bezéiung hiweist, notéiert de Benjamin Haddad Fortschrëtter. Um Enn vun der Regierungskonferenz dëse Mëttwoch zu Metz huet den Delegéierte Minister fir…"
-        },
-        "en": {
-          "title": "Greater Region. Transport, daycare and unemployment insurance: “Positive progress” for cross-border workers",
-          "summary": "A year after pointing out the imbalances in the Franco-Luxembourg relationship, Benjamin Haddad notes progress. At the end of the intergovernmental conference this Wednesday in Metz, the Minister Delegate responsible for…"
-        }
-      }
-    },
-    {
-      "id": "2d7d21a183a6bbb6ede42718a0d4c6d2b5011fec",
-      "title": "Claude ranks fourth in Luxembourg's 2026 Google searches, ahead of diesel",
-      "url": "https://ppc.land/claude-ranks-fourth-in-luxembourgs-2026-google-searches-ahead-of-diesel/",
-      "source": "PPC Land",
-      "sourceCountry": "",
-      "sourceDomain": "ppc.land",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-09T18:02:21.000Z",
-      "summary": "Jeffrey Epstein leads the celebrities list and France plays in six of the top ten World Cup matches. Nine lists record Luxembourg's year. What do they show?",
-      "imageUrl": "https://ppc.land/content/images/2026/12/google-year-in-search-2026-luxembourg-claude-diesel-agency-typewriter-petrol-pump.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Claude steet op der 4. Plaz bei de Lëtzebuerger Google Sichen 2026, virum Diesel",
-          "summary": "De Jeffrey Epstein féiert d'Promi Lëscht a Frankräich spillt a sechs vun den Top Ten Weltmeeschterschaftsmätscher. Néng Lëschte Rekord Lëtzebuerg Joer. Wat weisen se?"
-        },
-        "de": {
-          "title": "Bei den Google-Suchanfragen in Luxemburg im Jahr 2026 liegt Claude an vierter Stelle, vor Diesel",
-          "summary": "Jeffrey Epstein führt die Prominentenliste an und Frankreich nimmt an sechs der zehn besten WM-Spiele teil. Neun Listen dokumentieren das Luxemburger Jahr. Was zeigen sie?"
-        },
-        "fr": {
-          "title": "Claude se classe quatrième dans les recherches Google au Luxembourg en 2026, devant le diesel",
-          "summary": "Jeffrey Epstein est en tête de la liste des célébrités et la France participe à six des dix meilleurs matches de la Coupe du monde. Neuf listes enregistrent l'année luxembourgeoise. Que montrent-ils ?"
-        }
-      }
-    },
-    {
-      "id": "3b681214f9b205d7b59af119c95063ea4caad8b9",
-      "title": "Crèches, chômage, santé : des \"avancées positives\" pour les frontaliers après la conférence franco-luxembourgeoise",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNZ1A2WUpNcnRqZENQeHQ5SDNqOE1tNWVOR3F3QnEyTDJ2X29YNFliNG9yT2VLeTFZcjBFMEpDMzJzSndBazhDWVVVN09USWpiei1FWVdTSEJjVTFwWEdLYzFBczNvRnlFY3p0OXVYTXduV0k5SmpKcGl3RVF0RDZ0MVlXQlctVkJyRG9tc1BUeUE1Q0VjLUVmT1ZnOXZ4TmlWLUFkdktpUC1DNDVPS20zWFBqS0ZxbUdsMkRacTZyamdsWkZ4Q2hlMlZkYnYzWERtVTNBMlpSeHoyMzVvT1dIQ1pBUkRFNHZxLTNRenA2N2huV3VGX3ZEVk1idS1QQk9lTWdEVTdPalUtZ0VmRkx0YWd4SlVGMzFBNEczbQ?oc=5",
-      "source": "ici.fr",
-      "sourceCountry": "",
-      "sourceDomain": "ici.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T17:55:51.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "Kinderkrippen, Arbeitslosigkeit, Gesundheit: „positive Fortschritte“ für Grenzgänger nach der französisch-luxemburgischen Konferenz",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Crèchen, Chômage, Gesondheet: \"positiv Fortschrëtt\" fir Grenzaarbechter no der franséisch-Lëtzebuerger Konferenz",
-          "summary": ""
-        },
-        "en": {
-          "title": "Crèches, unemployment, health: “positive progress” for cross-border workers after the Franco-Luxembourg conference",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b2116d9c38cc161519557eb65e8df130a8fae46a",
-      "title": "The Luxembourg-based Amazon analyst who took on the world's best Excel players in Las Vegas",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbXlMU3pLLXNkY2QtM21CNHMxWm5DaTFSTl83anVuSkVFTy1ZQUtqbjE5cTl3Q3ZMZFJxdHpSb1VuMGExMnNVb0kxZGJNaFVLaTJ1TzZ4ZHUxc0p3LWY1aDFVdmMwZE1mYmNCYmRGc0hZMUJQZGV2bjVwdEJCbDFYRF8tUENpVERmODJiYnJsLVFodVpyelUzRFpqUDJBQXYydW8wVUZCZjVVbW9XLU4zZ19fU2puQkx5Y2RXb0ZhUmpuS3pkSDZvWVdiblJ1OGV0?oc=5",
-      "source": "About Amazon Europe",
-      "sourceCountry": "",
-      "sourceDomain": "aboutamazon.eu",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:37:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Lëtzebuerger Amazon Analyst, deen zu Las Vegas déi beschten Excel-Spiller vun der Welt opgeholl huet",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der in Luxemburg ansässige Amazon-Analyst, der in Las Vegas gegen die weltbesten Excel-Spieler antrat",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'analyste d'Amazon basé au Luxembourg qui a affronté les meilleurs joueurs Excel du monde à Las Vegas",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a4b1086be763478ed31afca1bd6e4625ddf4d988",
-      "title": "Achtung, Kontrolle: Hier stehen Blitzer in der Region Trier und Luxemburg",
-      "url": "https://www.volksfreund.de/blaulicht/trier-mosel-eifel-luxemburg-wo-die-blitzer-stehen_aid-59106153",
-      "source": "Volksfreund",
-      "sourceCountry": "",
-      "sourceDomain": "volksfreund.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-09T17:30:38.000Z",
-      "summary": "Immer wieder gibt es neue Standorte für Blitzer im Raum Trier, Wittlich, Bitburg und Daun, aber auch in Luxemburg. An diesen Orten sind Geschwindigkeitsmessungen angekündigt.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/1/0/7/1/4/1/2/8/3/tok_89102e17cdb2e621d1cb3f069fa2d183/w950_h950_x1576_y812_DPA_bfunk_dpa_5FB11E000443CAA5-36118739f7ee8b36.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Opgepasst, kontrolléiert: An der Regioun Tréier a Lëtzebuerg ginn et Vitessekameraen",
-          "summary": "Et ginn ëmmer nees Plazen fir d'Vitesse Kameraen an der Géigend vun Tréier, Wittlich, Bitburg an Daun, awer och zu Lëtzebuerg. Geschwindegkeetsmessungen goufen op dëse Plazen ugekënnegt."
-        },
-        "en": {
-          "title": "Attention, check: There are speed cameras in the Trier and Luxembourg region",
-          "summary": "There are always new locations for speed cameras in the Trier, Wittlich, Bitburg and Daun area, but also in Luxembourg. Speed ​​measurements have been announced at these locations."
-        },
-        "fr": {
-          "title": "Attention, vérifiez : Il y a des radars dans la région de Trèves et du Luxembourg",
-          "summary": "Il y a toujours de nouveaux emplacements pour les radars dans la région de Trèves, Wittlich, Bitburg et Daun, mais aussi au Luxembourg. Des mesures de vitesse ont été annoncées à ces endroits."
-        }
-      }
-    },
-    {
-      "id": "72e7b4f3c8f82c9ccdd1e2540d3a498588b66f55",
-      "title": "LUXEMBOURG: Is a day trip worth it?",
-      "url": "https://www.youtube.com/watch?v=wkAxw_RnADo",
-      "source": "Amintiri din vacanță",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ko",
-      "publishedAt": "2026-12-09T17:20:10.950Z",
-      "summary": "After the chaos of Amsterdam and the hustle and bustle of Brussels, we’ve reached the end of our trilogy: Luxembourg — the ...",
-      "imageUrl": "https://i.ytimg.com/vi/wkAxw_RnADo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-VYVxDuRYgfBm4_rLEymdJ0IUMA",
-      "topics": [
-        "eu"
-      ],
-      "translations": {
-        "lb": {
-          "title": "LËTZEBUERG: Ass eng Dagesrees et derwäert?",
-          "summary": "Nom Chaos vun Amsterdam an dem Geschwëster vu Bréissel si mir um Enn vun eiser Trilogie ukomm: Lëtzebuerg - de ..."
-        },
-        "de": {
-          "title": "LUXEMBURG: Lohnt sich ein Tagesausflug?",
-          "summary": "Nach dem Chaos von Amsterdam und der Hektik von Brüssel sind wir am Ende unserer Trilogie angelangt: Luxemburg – das ..."
-        },
-        "en": {
-          "title": "LUXEMBOURG: Is a day trip worth it?",
-          "summary": "After the chaos of Amsterdam and the hustle and bustle of Brussels, we’ve reached the end of our trilogy: Luxembourg — the ..."
-        },
-        "fr": {
-          "title": "LUXEMBOURG : Une excursion d’une journée en vaut-elle la peine ?",
-          "summary": "Après le chaos d’Amsterdam et l’agitation de Bruxelles, nous arrivons à la fin de notre trilogie : Luxembourg — le ..."
-        }
-      }
-    },
-    {
-      "id": "53b8dd53e357991ff56ca757ea54d8aa5cb197c8",
-      "title": "40 Min Walking Tour: Luxembourg City Winterlights & Christmas Markets 2026",
-      "url": "https://www.youtube.com/watch?v=X7CI2xTY2Ys",
-      "source": "Aarti's Clicks",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "de",
-      "publishedAt": "2026-12-09T17:20:10.539Z",
-      "summary": "Take a relaxing 40-minute walking tour through the magical Christmas markets and festive decorations of Luxembourg City during ...",
-      "imageUrl": "https://i.ytimg.com/vi/X7CI2xTY2Ys/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBGRopHI2q5kNO2_SxTCUPE99gD1g",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "40 Min Walking Tour: Luxembourg City Winter Lights & Christmas Markets 2026",
-          "summary": "Maacht e relaxen Trëppeltour vun 40 Minutten duerch déi magesch Chrëschtmäert a feierlech Dekoratioune vun der Stad Lëtzebuerg während..."
-        },
-        "en": {
-          "title": "40 Min Walking Tour: Luxembourg City Winter Lights & Christmas Markets 2026",
-          "summary": "Take a relaxing 40-minute walking tour through the magical Christmas markets and festive decorations of Luxembourg City during..."
-        },
-        "fr": {
-          "title": "Visite à pied de 40 minutes : lumières d'hiver et marchés de Noël de la ville de Luxembourg 2026",
-          "summary": "Faites une promenade relaxante de 40 minutes à travers les marchés de Noël magiques et les décorations festives de la ville de Luxembourg pendant..."
-        }
-      }
-    },
-    {
-      "id": "d366f050f0a01d2567774a1271be549ecd64b903",
-      "title": "First 90 Days in Luxembourg: Exile, a New HQ, and the KGB",
-      "url": "https://www.youtube.com/watch?v=4ReOKjdvlhc",
-      "source": "INSIDE RUSSIA",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:20:10.518Z",
-      "summary": "It has been exactly 90 days since we arrived in Luxembourg —and starting over in exile has been anything but quiet. From real ...",
-      "imageUrl": "https://i.ytimg.com/vi/4ReOKjdvlhc/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDcPKZIkRi7lGdnhmo_T5dvYCWF9w",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Die ersten 90 Tage in Luxemburg: Exil, ein neues Hauptquartier und der KGB",
-          "summary": "Genau 90 Tage sind seit unserer Ankunft in Luxemburg vergangen – und der Neuanfang im Exil verlief alles andere als ruhig. Von echt..."
-        },
-        "lb": {
-          "title": "Éischt 90 Deeg zu Lëtzebuerg: Exil, en neit HQ, an de KGB",
-          "summary": "Et si genee 90 Deeg hier, datt mer zu Lëtzebuerg ukomm sinn - an am Exil unzefänken war alles anescht wéi roueg. Vun real ..."
-        },
-        "fr": {
-          "title": "90 premiers jours au Luxembourg : l'exil, un nouveau QG et le KGB",
-          "summary": "Cela fait exactement 90 jours que nous sommes arrivés au Luxembourg et le recommencement en exil a été tout sauf calme. Du réel..."
-        }
-      }
-    },
-    {
-      "id": "b077931d54228d04c020851afbe5ba435fcabbe4",
-      "title": "#260 🥾 WHAT A BEAUTIFUL HIKE! 😍 Consdorf – Mullerthal in #luxembourg 🇱🇺",
-      "url": "https://www.youtube.com/watch?v=XZBhHLpZCBQ",
-      "source": "The Happy story ",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "nl",
-      "publishedAt": "2026-12-09T17:03:55.547Z",
-      "summary": "🥾 WHAT A BEAUTIFUL HIKE! 😍 | #Consdorf – #Mullerthal in #luxembourg 🇱🇺 Today we are putting on our hiking boots and going ...",
-      "imageUrl": "https://i.ytimg.com/vi/XZBhHLpZCBQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKRW5Ctjq2-EkZD5BAmX5naSPp-w",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "#260 🥾 WAS FÜR EINE SCHÖNE WANDERUNG! 😍 Consdorf – Müllerthal in #Luxemburg 🇱🇺",
-          "summary": "🥾 WAS FÜR EINE SCHÖNE WANDERUNG! 😍 | #Consdorf – #Müllerthal in #Luxemburg 🇱🇺 Heute ziehen wir unsere Wanderschuhe an und machen uns auf den Weg ..."
-        },
-        "lb": {
-          "title": "#260 🥾 WAT E SCHÉINEN WATER! 😍 Consdorf – Mullerthal in #luxembourg 🇱🇺",
-          "summary": "🥾 WAT E SCHÉINEN HIKE! 😍 | #Consdorf – #Mullerthal zu #Lëtzebuerg 🇱🇺 Haut droen mir eis Wanderschong un a ginn ..."
-        },
-        "en": {
-          "title": "#260 🥾 WHAT A BEAUTIFUL HIKE! 😍 Consdorf – Mullerthal in #luxembourg 🇱🇺",
-          "summary": "🥾 WHAT A BEAUTIFUL HIKE! 😍 | #Consdorf – #Mullerthal in #luxembourg 🇱🇺 Today we are putting on our hiking boots and going ..."
-        },
-        "fr": {
-          "title": "#260 🥾 QUELLE BELLE RANDONNÉE ! 😍 Consdorf – Mullerthal au #luxembourg 🇱🇺",
-          "summary": "🥾 QUELLE BELLE RANDONNÉE ! 😍 | #Consdorf – #Mullerthal au #luxembourg 🇱🇺 Aujourd'hui nous enfilons nos chaussures de randonnée et partons ..."
-        }
-      }
-    },
-    {
-      "id": "d86155f66e8867b353c0450f1ac6e121a8f56d0e",
-      "title": "Luxembourg. La police lance un appel à témoin après un accident mortel",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0FSREdFT3p4ZzJvcnJjZnNLeF9BQXc1YTI1UTlHTjN1dmpfZmdRTmdOcFVnWHBjdmdGRzhMQ25DTHlvazBRVzdOSWpOUFota3R5dDI4dFFZSDI2RW5BdFVISjFYczhKOFRPUlJrb0NFZTJQY0FnV0pscjdvaExiQ0FuelNZZnd3bzJJRWl6d2F3dmpoZEpFSHVUSlpCWVM3dHhLaEQyNFk1UFNpQlk3YkNHSHB5TTVNb3dFaEI0ekMyWU0?oc=5",
-      "source": "Le Republicain Lorrain",
-      "sourceCountry": "",
-      "sourceDomain": "republicain-lorrain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T16:29:20.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg. Polizei sucht Zeugen nach tödlichem Unfall",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Lëtzebuerg. D'Police freet no Zeien no déidlechen Accident",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg. Police appeal for witnesses after fatal accident",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b9ca517c64f01b063f555103406b73ba4075a494",
-      "title": "Reducerea dependenței de armamentul american prinde contur în Europa: Luxemburgul se pregătește să...",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcmZQR0h4VnBNZ2ZyazVWWHpFcDJ5NDZqZDBTNE51bFVUR3NYdVBWbG11eTZrVGFIQkRkLWdFWERrbWZUaDZvbTlsUnB1UThTd2czQnUxVWU3Tm00dVEyLW9CNVdjUUF6YS1XSEMwTlNNMDhrU05DNjRTRUtPSkRfbFFSSThPbHpndUREX2lDc2NlMXRYYjJmQnFTUXpCZWliaHFxekVKOVNKamY0RHQyelN4cWtNWmdQZnVIYmp5UF9NZzRoc0hlQjdiQzdCTFlHeWhlZDROZ2g4VXJ2RnU2X2Y1Zi12c09FTkExS20yOHBybnV6Q1ZmY1BvWDVIQy03aVVpZ0FvTDZvazNoMFdwUVBjYnc5dXdVa0Nv0gGgAkFVX3lxTE52Nk5EX0djdDNjcFVUMVZHQ21uamNxSUxKUExEYTdxVkpUSlMyQ0lxUXU4U0M3Z2tjNlRXY1dlcGM2aldBNFlkRWUwc2FFdWlMOEFWNFljUm5XdnJ3UWUzUVJxWkljQXc2OWZUYXo0VUFuRWFJU05Sbjg3NTZUWU5fWm5GOUVqSHFHOHBnSjdOTGdIWWZTMXlHSnRIUVdGOVprQXE3UnRiTk5paTZ0SG81NTR1WVN1QWktX1AwZWszZzk4UXNGQV9SdUpHNGJUQnhpSjZsVFpubWFPMU15YURHRmtsQzdJdnd1OVl5UzdCWUJiZXVHcHE1cmtCbUU0bm91ZVU4RVVPdGtwNHZWd3J2eGgtWEczbTRQeWpCZHByUA?oc=5",
-      "source": "DefenseRomania.ro",
-      "sourceCountry": "",
-      "sourceDomain": "defenseromania.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-09T15:43:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Verringerung der Abhängigkeit von amerikanischen Waffen nimmt in Europa Gestalt an: Luxemburg bereitet sich auf ... vor",
-          "summary": ""
-        },
-        "lb": {
-          "title": "D'Ofhängegkeet vun den amerikanesche Waffen ze reduzéieren kritt an Europa Form: Lëtzebuerg bereet sech op...",
-          "summary": ""
-        },
-        "en": {
-          "title": "Reducing dependence on American weapons takes shape in Europe: Luxembourg prepares to...",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La réduction de la dépendance aux armes américaines se concrétise en Europe : le Luxembourg se prépare à...",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "d1be66a2cdfa99d280be2881cbe15164832c817f",
-      "title": "Financement des crèches, chômage : la conférence intergouvernementale France-Luxembourg fait bouger les lignes",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPblhLVERiR1MtOUtuV1Rwcm5CWEhIMmNxUnFtTk9lNUVTS1ZRQ2E3dFVFTkU1NVR6cHJBZFFYMFFKQkFmWWNXNHNFQXFoY0RkOFZRWThKQVN3d3FsdmZfbEs4ek14akpMTHAtZ3g4aVVvOEIzbUJpQnEzdFV1WVlJbWVWUG5mT3g0Z0dIbzhqVkNyZWJNendnaThLVW5lRjJseHMtZi0wNnhjenpOcGViLVp2eHNRNnBtZm5jbThOSU1kODF4SWszXzlCbkJ1UEpwd2Q1NHJtbW5hckU?oc=5",
-      "source": "La Semaine",
-      "sourceCountry": "",
-      "sourceDomain": "lasemaine.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T15:40:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "politics",
-        "economy",
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Finanzierung von Kinderkrippen, Arbeitslosigkeit: Die Regierungskonferenz Frankreich-Luxemburg verschiebt die Grenzen",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Finanzéierung vu Crèchen, Chômage: Frankräich-Lëtzebuerger Regierungskonferenz plënnert d'Linnen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Financing of crèches, unemployment: the France-Luxembourg intergovernmental conference moves the lines",
           "summary": ""
         }
       }
