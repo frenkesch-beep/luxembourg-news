@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:09:51.347Z",
+  "generatedAt": "2026-12-30T22:09:08.661Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -104,7 +104,7 @@
       },
       "actu.fr": {
         "feed": null,
-        "checkedAt": "2026-12-16T01:14:32.425Z"
+        "checkedAt": "2026-12-30T22:07:29.891Z"
       },
       "alphanews.live": {
         "feed": "https://www.alphanews.live/feed",
@@ -400,7 +400,7 @@
       },
       "france3-regions.franceinfo.fr": {
         "feed": null,
-        "checkedAt": "2026-12-16T21:46:15.457Z"
+        "checkedAt": "2026-12-30T22:07:29.891Z"
       },
       "saarbruecker-zeitung.de": {
         "feed": "https://www.saarbruecker-zeitung.de/feed.rss",
@@ -1928,7 +1928,7 @@
       },
       "ch-aviation.com": {
         "feed": null,
-        "checkedAt": "2026-12-16T12:29:12.794Z"
+        "checkedAt": "2026-12-30T22:07:29.891Z"
       },
       "unternehmen-heute.de": {
         "feed": null,
@@ -1956,7 +1956,7 @@
       },
       "pointdevue.fr": {
         "feed": null,
-        "checkedAt": "2026-12-16T21:46:15.457Z"
+        "checkedAt": "2026-12-30T22:07:29.891Z"
       },
       "noyb.eu": {
         "feed": null,
@@ -3214,10 +3214,6 @@
         "feed": null,
         "checkedAt": "2026-12-30T07:55:58.638Z"
       },
-      "newstodaynet.com": {
-        "feed": "https://newstodaynet.com/feed/",
-        "checkedAt": "2026-12-30T07:55:58.638Z"
-      },
       "kalkine.com.au": {
         "feed": null,
         "checkedAt": "2026-12-30T07:55:58.638Z"
@@ -3258,10 +3254,6 @@
         "feed": "https://karlobag.eu/rss.xml",
         "checkedAt": "2026-12-30T16:08:37.280Z"
       },
-      "lecannabiste.com": {
-        "feed": "https://lecannabiste.com/feed/",
-        "checkedAt": "2026-12-30T16:08:37.280Z"
-      },
       "20minutos.es": {
         "feed": "https://www.20minutos.es/rss/",
         "checkedAt": "2026-12-30T16:08:37.280Z"
@@ -3289,6 +3281,30 @@
       "emprosnet.gr": {
         "feed": null,
         "checkedAt": "2026-12-30T16:08:37.280Z"
+      },
+      "closermag.fr": {
+        "feed": "https://www.closermag.fr/feed",
+        "checkedAt": "2026-12-30T22:07:29.891Z"
+      },
+      "media.az": {
+        "feed": "https://media.az/rss",
+        "checkedAt": "2026-12-30T22:07:29.891Z"
+      },
+      "stratnewsglobal.com": {
+        "feed": "https://stratnewsglobal.com/feed/",
+        "checkedAt": "2026-12-30T22:07:29.891Z"
+      },
+      "gazetadascaldas.pt": {
+        "feed": "https://gazetadascaldas.pt/feed/",
+        "checkedAt": "2026-12-30T22:07:29.891Z"
+      },
+      "motorsport-total.com": {
+        "feed": "https://www.motorsport-total.com/rss.xml",
+        "checkedAt": "2026-12-30T22:07:29.891Z"
+      },
+      "mediaplaynews.com": {
+        "feed": "https://www.mediaplaynews.com/feed/",
+        "checkedAt": "2026-12-30T22:07:29.891Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -3297,21 +3313,665 @@
   },
   "items": [
     {
+      "id": "c13c9afc41222880ec316537bd5aab562332fc8f",
+      "title": "Qui étaient les très influents grands-parents maternels cubains de la grande-duchesse Maria Teresa de Luxembourg",
+      "url": "https://www.parismatch.com/qui-etaient-tres-influents-grands-parents-maternels-cubains-grande-duchesse-maria-teresa-luxembourg-3X5XSnijbqdCa2OfQOaapY",
+      "source": "Paris Match",
+      "sourceCountry": "",
+      "sourceDomain": "parismatch.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T20:15:15.000Z",
+      "summary": "WHO’S WHO ROYAL – Alors que Maria Teresa de Luxembourg a réagi sur les réseaux sociaux à l’attaque américaine sur Cuba, son île natale, le Royal Blog vous rappelle qui étaient ses très influents grands-parents maternels cubains.",
+      "imageUrl": "https://images.ctfassets.net/iatfclnjf6rx/6cof7YgBxv2UdRqTJTnANu/ad89a88b074dd9e625fb991ad6f59456/BESTIMAGE_00657717_000072.jpg?w=1200&h=675&fit=crop",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Das waren die sehr einflussreichen kubanischen Großeltern mütterlicherseits der Großherzogin Maria Teresa von Luxemburg",
+          "summary": "WHO IST WHO ROYAL – Während Maria Teresa aus Luxemburg in sozialen Netzwerken auf den amerikanischen Angriff auf Kuba, ihrer Heimatinsel, reagierte, erinnert Sie der Royal Blog daran, wer ihre sehr einflussreichen Großeltern mütterlicherseits waren …"
+        },
+        "lb": {
+          "title": "Déi waren déi ganz aflossräich kubanesch Grousseltere vun der Groussherzogin Maria Teresa vu Lëtzebuerg",
+          "summary": "WHO'S WHO ROYAL - Wärend d'Maria Teresa vu Lëtzebuerg op de sozialen Netzwierker op den amerikaneschen Attack op Kuba, hir Heemechtsinsel reagéiert huet, erënnert de Royal Blog Iech wien hir ganz beaflosst Grousselteren an der Mamm waren ..."
+        },
+        "en": {
+          "title": "Who were the very influential Cuban maternal grandparents of Grand Duchess Maria Teresa of Luxembourg",
+          "summary": "WHO’S WHO ROYAL – While Maria Teresa of Luxembourg reacted on social networks to the American attack on Cuba, her native island, the Royal Blog reminds you who her very influential maternal grandparents were…"
+        }
+      }
+    },
+    {
+      "id": "3125157cc489fb653a8b599c7643258f08a3108f",
+      "title": "Luxembourg SRL vs San Marino SRL on 31 Dec, 12:00 in Simulated Reality League SRL International Friendlies | Football.com Nigeria Live Betting",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdGd0ako1d01nZWtjYUQycy1aVWxSczlsTVRuN1ljRnJfcnM4VW4wWlJiYi04N1RCMmVxQmh3X2x3RldWVFNubFZTRTFzcVI2UWZ5RGoxNTc2NWpYMFBiWU8zQURxcldlZmRQQzRxMlE2cGFCXzQzR19DT2dMYV9lQXVBaFRtT3UydUd4OW1ZUjhBblhLNVk3c2VSVFBZZ0RNR2NjVTFDdVNaaTFrbEswZFBMeHJzZWFKenhXUlJSYVJJV1hvbVI5T1Iya2dsaDg3aVJNSnladDhLZjZla0dMZQ?oc=5",
+      "source": "Football.com",
+      "sourceCountry": "",
+      "sourceDomain": "football.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:48:57.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxembourg SRL gegen San Marino SRL am 31. Dezember, 12:00 Uhr in Simulated Reality League SRL Internationale Freundschaftsspiele | Football.com Nigeria Live-Wetten",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Luxembourg SRL vs San Marino SRL den 31. Dez, 12:00 an der Simulated Reality League SRL International Frëndschaftsmatcher | Football.com Nigeria Live Wetten",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg SRL vs San Marino SRL le 31 décembre, 12h00 dans Simulated Reality League SRL Matchs amicaux internationaux | Football.com Nigéria Paris en direct",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "f909cd1a32bc3fd20c96711f277f189e2efb89f8",
+      "title": "¡«ES MÁS QUE UN MERCADO»! Stéphanie y los 57 países de Luxemburgo",
+      "url": "https://www.youtube.com/watch?v=0XIh6uRR9kc",
+      "source": "Familia Real Noticias",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-30T19:06:57.388Z",
+      "summary": "La gran duquesa Stéphanie recorrió el 65.º Bazar Internacional de Luxemburgo, donde representantes de 57 países ...",
+      "imageUrl": "https://i.ytimg.com/vi/0XIh6uRR9kc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVfk3t5f4ubyYQb5jZG3Mm4SYDrw",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "\"ET ASS MÉI WE EEN MARKET\"! Stéphanie an déi 57 Lëtzebuerger Länner",
+          "summary": "D'Grande-Duchesse Stéphanie huet de 65. Internationale Bazaar vu Lëtzebuerg op Tour, wou Vertrieder aus 57 Länner..."
+        },
+        "de": {
+          "title": "«ES IST MEHR ALS EIN MARKT»! Stéphanie und die 57 Länder Luxemburgs",
+          "summary": "Großherzogin Stéphanie besuchte den 65. Internationalen Basar von Luxemburg, wo Vertreter aus 57 Ländern..."
+        },
+        "en": {
+          "title": "«IT'S MORE THAN A MARKET»! Stéphanie and the 57 countries of Luxembourg",
+          "summary": "Grand Duchess Stéphanie toured the 65th International Bazaar of Luxembourg, where representatives from 57 countries..."
+        },
+        "fr": {
+          "title": "« C'EST PLUS QU'UN MARCHÉ » ! Stéphanie et les 57 pays du Luxembourg",
+          "summary": "La Grande Duchesse Stéphanie a visité le 65ème Bazar International de Luxembourg, où des représentants de 57 pays..."
+        }
+      }
+    },
+    {
+      "id": "0dfbf9070ffb0914918a7dbb0fbf30ea36858a4e",
+      "title": "Суд Германии признал законными проверки на границе с Люксембургом — Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdWkybUU0aUZQWXdqRzFQY0dBVFlOREphazR4eURUY1ItaWQzRThuTXR0ejUtU3R6X1NMeWF0MnlXTFFxc09wbXRILXBYQk9Odmx3dGU1TmNUMjFYQ3l3aFZVVldmVVh3cFUwaFplZ3BWRjdhY1FvanhSRnJmaGlfeG9rbjRYcU8wbi1jZFJNMWJBaUVQbkJXeFJ4V1FxcDRxNDdVVXJWRXcyYnowM1M1dHducw?oc=5",
+      "source": "UA.NEWS",
+      "sourceCountry": "",
+      "sourceDomain": "ua.news",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-30T18:21:42.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Däitsch Geriicht hält d'Grenzkontrolle mat Lëtzebuerg legal - Tagesschau",
+          "summary": ""
+        },
+        "de": {
+          "title": "Deutsches Gericht hält Kontrollen an der Grenze zu Luxemburg für legal – Tagesschau",
+          "summary": ""
+        },
+        "en": {
+          "title": "German court upholds checks on border with Luxembourg as legal – Tagesschau",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un tribunal allemand confirme la légalité des contrôles à la frontière avec le Luxembourg – Tagesschau",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "ba9ff628f60d6a75d42025b6384b16ef30ac310c",
+      "title": "Cleverer Trick: Warum Michael Schumacher einst für Luxemburg startete",
+      "url": "https://www.motorsport-total.com/formel-1/news/cleverer-trick-warum-michael-schumacher-einst-fuer-luxemburg-startete-26123011",
+      "source": "Motorsport-Total.com",
+      "sourceCountry": "",
+      "sourceDomain": "motorsport-total.com",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T18:21:04.000Z",
+      "summary": "Bevor er in die Formel 1 kam und dort später siebenmal Weltmeister wurde, ging Michael Schumacher im Kartsport eine Zeit lang für Luxemburg an den Start",
+      "imageUrl": "https://www.motorsport-total.com/styles/mst/images/mst_default_w200_h100.jpg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Clever Trick: Firwat de Michael Schumacher eng Kéier fir Lëtzebuerg ugefaangen huet",
+          "summary": "Ier hien an d'Formel 1 koum a spéider 7 Mol Weltmeeschter gouf, huet de Michael Schumacher eng Zäit laang am Karting fir Lëtzebuerg gefuer."
+        },
+        "fr": {
+          "title": "Astuce astucieuse : pourquoi Michael Schumacher a débuté pour le Luxembourg",
+          "summary": "Avant de rejoindre la Formule 1 et de devenir sept fois champion du monde, Michael Schumacher a participé pendant un certain temps au karting pour le Luxembourg."
+        },
+        "en": {
+          "title": "Clever trick: Why Michael Schumacher once started for Luxembourg",
+          "summary": "Before he came to Formula 1 and later became world champion seven times, Michael Schumacher competed in karting for Luxembourg for a while"
+        }
+      }
+    },
+    {
+      "id": "15f2533f051579b0c95f27b8d5e3309ba2f5ea72",
+      "title": "Летевший из Люксембурга в США самолет вернулся из-за тревоги на борту",
+      "url": "https://media.az/world/letevshij-iz-lyuksemburga-v-ssha-samolet-vernulsya-iz-za-trevogi-na-bortu",
+      "source": "Media.az",
+      "sourceCountry": "",
+      "sourceDomain": "media.az",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-30T18:15:00.000Z",
+      "summary": "Грузовой самолет, летевший из Люксембурга в Майами, вернулся обратно из-за объявленной экипажем тревоги на борту.",
+      "imageUrl": "https://media.az/storage/photos/thumbs/large/SmtkgqALLF03NfaIaDDNm2Rsd4zycVDCwdkK9Ntl.webp",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "De Fliger, dee vu Lëtzebuerg an d'USA geflunn ass, koum wéinst engem Alarm u Bord zréck",
+          "summary": "E Frachtfliger, dee vu Lëtzebuerg op Miami geflunn ass, huet sech wéinst engem Alarm u Bord vun der Crew deklaréiert."
+        },
+        "de": {
+          "title": "Das von Luxemburg in die USA fliegende Flugzeug kehrte aufgrund eines Alarms an Bord zurück",
+          "summary": "Ein Frachtflugzeug, das von Luxemburg nach Miami flog, kehrte aufgrund eines von der Besatzung gemeldeten Alarms an Bord um."
+        },
+        "en": {
+          "title": "The plane flying from Luxembourg to the USA returned due to an alarm on board",
+          "summary": "A cargo plane flying from Luxembourg to Miami turned back due to an alarm on board declared by the crew."
+        },
+        "fr": {
+          "title": "L'avion reliant le Luxembourg aux USA est revenu en raison d'une alarme à bord",
+          "summary": "Un avion cargo reliant le Luxembourg à Miami a fait demi-tour en raison d'une alarme à bord déclarée par l'équipage."
+        }
+      },
+      "enrichedAt": "2026-12-30T22:08:34.557Z"
+    },
+    {
+      "id": "c34e1cb902870d61fd1677f721a9cd095838d7ac",
+      "title": "German court rules checks at Luxembourg border lawful — Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFRVV1lIQV93MTFXVWxuX19INUxZemJKWmQ0Tk5xZF9mdEFJN2k3ZDk2QVpaZDhXUXBxbHdfSnBVNXYxS3JPNFBYaHBGZzRMNnlnZTN0eUhjNGdfR2lkTGJLNjFIYkYtSUNaYnVidG9hc3NtSnZLWnhlMzZnamdIajdMMWJoMHd6Sy1zd09VTHdSMmczQ0ZObnhPRUs5U05jeDdxdzVoWktxNEp4bVBmaUE4TQ?oc=5",
+      "source": "UA.NEWS",
+      "sourceCountry": "",
+      "sourceDomain": "ua.news",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T18:13:19.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Deutsches Gericht erklärt Kontrollen an der Grenze zu Luxemburg für rechtmäßig – Tagesschau",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Däitsch Geriicht schléisst Kontrollen un der Lëtzebuerger Grenz legal - Tagesschau",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un tribunal allemand déclare licites les contrôles à la frontière luxembourgeoise — Tagesschau",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "2ca9f4dee723f5f5d9a41d9424d9cebe7b912a4d",
+      "title": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
+      "source": "tagesschau",
+      "sourceCountry": "DE",
+      "sourceDomain": "tagesschau.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T18:01:48.000Z",
+      "summary": "Ein Jura-Professor hatte gegen die Kontrollen 2025 an der Grenze zu Luxemburg geklagt. In erster Instanz bekam er recht, das Oberverwaltungsgericht entschied nun anders. Der Fall hat grundsätzliche Bedeutung. Von C. Kehlbach und M.-M. Nordhardt.",
+      "imageUrl": "https://images.tagesschau.de/image/3bc3855b-97cf-480c-ae84-f20748d280fb/AAABosgdhlU/AAABnSSvrFg/16x9-big/grenzkontrolle-luxemburg-100.jpg?width=1920",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "OVG-Uerteel: Kontrollen op der Grenz zu Lëtzebuerg waren 2025 legal",
+          "summary": "E Rechtsprofesser hat eng Plainte géint d'Kontrollen vun 2025 op der Grenz zu Lëtzebuerg gemaach. An éischter Instanz hat hien Recht, den Ieweschte Verwaltungsgeriicht huet elo anescht decidéiert. De Fall huet fundamental Wichtegkeet. Vum C. Keh…"
+        },
+        "fr": {
+          "title": "Arrêt OVG : les contrôles à la frontière avec le Luxembourg en 2025 étaient légaux",
+          "summary": "Un professeur de droit avait porté plainte contre les contrôles de 2025 à la frontière avec le Luxembourg. En première instance, il avait raison, le Tribunal administratif supérieur en a désormais décidé autrement. L'affaire revêt une importance fondamentale. Par C. Keh…"
+        },
+        "en": {
+          "title": "OVG ruling: Controls at the border with Luxembourg in 2025 were legal",
+          "summary": "A law professor had filed a lawsuit against the 2025 controls at the border with Luxembourg. In the first instance he was right, the Higher Administrative Court now decided differently. The case has fundamental importance. By C. Keh…"
+        }
+      }
+    },
+    {
+      "id": "b28f3deeaa1587aac10c4795a0f7255f815fda5e",
+      "title": "Nouveau Concours international de chant au Luxembourg en 2027",
+      "url": "https://www.resmusica.com/2026/12/30/nouveau-concours-international-de-chant-au-luxembourg-en-2027/",
+      "source": "ResMusica",
+      "sourceCountry": "",
+      "sourceDomain": "resmusica.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T17:51:02.000Z",
+      "summary": "Le Sequenda Opera Studio Luxembourg, qui soutient les jeunes artistes lyriques, lance la toute première édition du Concours international de […] L’article Nouveau Concours international de chant au Luxembourg en 2027 est apparu en premier sur ResMusica.",
+      "imageUrl": "https://www.resmusica.com/wp-content/uploads/2026/12/Sequenda-opera-studio-cosi-fan-tutte-2013-1-%C2%A9Koneczni-Lucien-uai-380x380.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Neuer internationaler Gesangswettbewerb in Luxemburg im Jahr 2027",
+          "summary": "Das Sequenda Opera Studio Luxembourg, das junge Opernkünstler unterstützt, startet die allererste Ausgabe des Internationalen Gesangswettbewerbs […] Der Artikel Neuer Internationaler Gesangswettbewerb in Luxemburg im Jahr 2027 ist…"
+        },
+        "lb": {
+          "title": "Neien internationale Gesangconcours zu Lëtzebuerg 2027",
+          "summary": "De Sequenda Opera Studio Luxembourg, dee jonk Operekënschtler ënnerstëtzt, lancéiert déi alleréischt Editioun vum Internationale Gesangconcours […] Den Artikel Neien Internationale Gesangwettbewerb zu Lëtzebuerg 2027 ass..."
+        },
+        "en": {
+          "title": "New international singing competition in Luxembourg in 2027",
+          "summary": "The Sequenda Opera Studio Luxembourg, which supports young opera artists, is launching the very first edition of the International Singing Competition […] The article New International Singing Competition in Luxembourg in 2027 is…"
+        }
+      },
+      "enrichedAt": "2026-12-30T22:08:34.557Z"
+    },
+    {
+      "id": "a52eeaaae62d2440c70235edfec9a3a6d54c306a",
+      "title": "Spritpreise : Benzin bleibt stabil, Diesel wird billiger – so viel kostet Kraftstoff ab Donnerstag in Luxemburg",
+      "url": "https://www.saarbruecker-zeitung.de/saarland/blickzumnachbarn/subdir/luxemburg-so-viel-kosten-benzin-und-diesel-am-31-dezember_aid-145012107",
+      "source": "Saarbrücker Zeitung – Saarland",
+      "sourceCountry": "DE",
+      "sourceDomain": "saarbruecker-zeitung.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T17:34:00.000Z",
+      "summary": "Die Spritpreise in Deutschland bleiben trotz Tankrabatt auf hohem Niveau. In Luxemburg kann man beim Tanken viel sparen – so viel kosten Benzin und Diesel aktuell bei den Nachbarn.",
+      "imageUrl": "https://www.saarbruecker-zeitung.de/imgs/03/2/6/0/3/4/8/5/9/3/tok_6897cbeb465391ae2b354bb0142ed42d/w950_h950_x1796_y1173_DPA_dpa_oqtywllgcy-v1-ax-ms6144-c82ff2b3b42ae2bb.jpeg",
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Dreifstoffpräisser: De Bensin bleift stabil, den Diesel gëtt méi bëlleg – esou vill kascht et ab Donneschdeg zu Lëtzebuerg",
+          "summary": "D'Brennstoffpräisser an Däitschland bleiwen trotz der Brennstoffrabatt op engem héijen Niveau. Zu Lëtzebuerg kann ee vill spueren beim Fëllen - esou vill kascht de Bensin an Diesel den Ament vun dengen Noperen."
+        },
+        "fr": {
+          "title": "Prix des carburants: l'essence reste stable, le diesel devient moins cher – voici le prix du carburant au Luxembourg à partir de jeudi",
+          "summary": "Les prix du carburant en Allemagne restent à un niveau élevé malgré la réduction sur le carburant. Au Luxembourg, vous pouvez économiser beaucoup en faisant le plein - c'est le prix actuel de l'essence et du diesel chez vos voisins."
+        },
+        "en": {
+          "title": "Fuel prices: Petrol remains stable, diesel is becoming cheaper – this is how much fuel will cost in Luxembourg from Thursday",
+          "summary": "Fuel prices in Germany remain at a high level despite the fuel discount. In Luxembourg you can save a lot when filling up the tank - that's how much petrol and diesel currently cost from your neighbors."
+        }
+      }
+    },
+    {
+      "id": "4d21a66aa8a80cedd11860d289dbf5dcb8f44fc4",
+      "title": "Maria Teresa de Luxembourg : \"Mon cœur se serre\", son cri du cœur après la terrible attaque sur son île natale",
+      "url": "https://www.closermag.fr/royautes/maria-teresa-de-luxembourg-mon-coeur-se-serre-son-cri-du-coeur-apres-la-terrible-attaque-sur-son-ile-natale-3677262?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "source": "Closer",
+      "sourceCountry": "",
+      "sourceDomain": "closermag.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T17:30:21.000Z",
+      "summary": "Au lendemain des frappes américaines sur La Havane, la grande-duchesse Maria Teresa de Luxembourg brise le silence sur Instagram. Née à Cuba, elle laisse parler un cœur serré pour les femmes et les enfants de son île. Retrouvez l'article Maria Teresa de Luxembourg : « Mon cœur se serre », son cri d…",
+      "imageUrl": "https://www.closermag.fr/wp-content/uploads/closermag/2026/12/Maria-Teresa-de-Luxembourg-_-_Mon-coeur-se-serre_-son-cri-du-coeur-apres-la-terrible-attaque-sur-son-ile-natale.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Maria Teresa von Luxemburg: „Mein Herz sinkt“, ihr Schrei aus tiefstem Herzen nach dem schrecklichen Anschlag auf ihrer Heimatinsel",
+          "summary": "Am Tag nach den amerikanischen Angriffen auf Havanna bricht Großherzogin Maria Teresa von Luxemburg auf Instagram das Schweigen. Sie wurde in Kuba geboren und zeigt ein tiefes Herz für die Frauen und Kinder ihrer Insel. R…"
+        },
+        "lb": {
+          "title": "D'Maria Teresa vu Lëtzebuerg: \"Mäi Häerz sinkt\", hiert Gejäiz aus dem Häerz no der schrecklecher Attack op hirer Heemechtsinsel",
+          "summary": "Den Dag no den amerikanesche Streiken op Havana brécht d'Grande-Duchesse Maria Teresa vu Lëtzebuerg d'Stille op Instagram. Gebuer zu Kuba, verréid hatt en enk Häerz fir d'Fraen a Kanner vun hirer Insel. R…"
+        },
+        "en": {
+          "title": "Maria Teresa of Luxembourg: “My heart sinks”, her cry from the heart after the terrible attack on her native island",
+          "summary": "The day after the American strikes on Havana, Grand Duchess Maria Teresa of Luxembourg breaks the silence on Instagram. Born in Cuba, she reveals a tight heart for the women and children of her island. R…"
+        }
+      }
+    },
+    {
+      "id": "a74e19e0a83a9a48f4b9046208c7084a06102106",
+      "title": "Le prix du diesel va fortement baisser au Luxembourg ce jeudi : voici le futur tarif",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWFwRVdVZ3V6VGkzbFZHdllxbURrNVhVTXZHUkhOV1pXaHo1aUVRd1dfOEtIZmJZSU1GekpieUNwc0tWU3ByS2xXQldKNGU2UVNZWi1aUk1QeTE4RzhyUEZqYThWNThYaHFaTEQxeG0tY0xaWmhCMjhILU9rWS1fbEg5V3Z1UHZlX1VXcUQ2MDd6aFlrTUNqR2R2aHBTZnlVVXM1ejZTaDhPajdjS3dtUkswclo4eFF3emRJMTBB?oc=5",
+      "source": "Actu.fr",
+      "sourceCountry": "",
+      "sourceDomain": "actu.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T17:07:46.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Der Dieselpreis wird an diesem Donnerstag in Luxemburg stark fallen: Hier ist der zukünftige Preis",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Den Dieselpräis geet dësen Donneschdeg zu Lëtzebuerg staark erof: hei den zukünftege Präis",
+          "summary": ""
+        },
+        "en": {
+          "title": "The price of diesel will drop sharply in Luxembourg this Thursday: here is the future price",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "f319ed4845d733d3a3326679199bf50b85f5f29f",
+      "title": "María Teresa of Luxembourg speaks out on Cuba: her most personal message",
+      "url": "https://www.youtube.com/watch?v=KUBo17dHros",
+      "source": "Royals al Día",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-30T17:06:57.388Z",
+      "summary": "👑 Welcome to Royals Today. Here you'll find the latest news, stories, and insights about royalty, presented with context and ...",
+      "imageUrl": "https://i.ytimg.com/vi/KUBo17dHros/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvMjH_lSyzbMPtRTokN5KGTDWFAg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "D'Maria Teresa vu Lëtzebuerg schwätzt iwwer Kuba: hire perséinlechste Message",
+          "summary": "👑 Wëllkomm bei Royals Haut. Hei fannt Dir déi lescht Neiegkeeten, Geschichten an Abléck iwwer d'Royalitéit, presentéiert mat Kontext a ..."
+        },
+        "de": {
+          "title": "María Teresa aus Luxemburg äußert sich zu Kuba: ihre persönlichste Botschaft",
+          "summary": "👑 Willkommen bei Royals Today. Hier finden Sie die neuesten Nachrichten, Geschichten und Erkenntnisse über das Königshaus, präsentiert mit Kontext und ..."
+        },
+        "en": {
+          "title": "María Teresa of Luxembourg speaks out on Cuba: her most personal message",
+          "summary": "👑 Welcome to Royals Today. Here you'll find the latest news, stories, and insights about royalty, presented with context and..."
+        },
+        "fr": {
+          "title": "María Teresa du Luxembourg s'exprime sur Cuba : son message le plus personnel",
+          "summary": "👑 Bienvenue chez Royals Today. Vous trouverez ici les dernières nouvelles, histoires et informations sur la royauté, présentées avec contexte et..."
+        }
+      }
+    },
+    {
+      "id": "6b25aa947cce56b1c576675549f7cbb5561c3715",
+      "title": "Tanken im Nachbarland: Spritpreise in Luxemburg: Etwas billiger vor Jahresende",
+      "url": "https://www.volksfreund.de/region/luxemburg/spritpreise-in-luxemburg-etwas-billiger-vor-jahresende_aid-78116137",
+      "source": "Volksfreund",
+      "sourceCountry": "",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "summary": "Welche Spritpreise gelten an den Tankstellen in Luxemburg? Hier finden Sie die aktuelle Übersicht für Super 95, Super 98 und Diesel. Die Maximalpreise werden staatlich festgelegt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/1/4/5/4/1/5/6/8/3/tok_9fa11edac06190d5404a9b23fc969043/w950_h950_x1639_y1082_MBS_mc_01BADE0047C98F67-24eac9ea657ae3ef.jpg",
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Tanken am Nopeschland: Brennstoffpräisser zu Lëtzebuerg: E bësse méi bëlleg virum Enn vum Joer",
+          "summary": "Wéi eng Brennstoffpräisser gëllen op Tankstellen zu Lëtzebuerg? Hei fannt Dir den aktuellen Iwwerbléck fir Super 95, Super 98 an Diesel. Déi maximal Präisser gi vum Staat festgeluecht."
+        },
+        "fr": {
+          "title": "Faire le plein dans le pays voisin : Prix des carburants au Luxembourg : Légèrement moins cher avant la fin de l'année",
+          "summary": "Quels prix du carburant s'appliquent dans les stations-service au Luxembourg ? Vous trouverez ici l'aperçu actuel des Super 95, Super 98 et Diesel. Les prix maximaux sont fixés par l'État."
+        },
+        "en": {
+          "title": "Refueling in the neighboring country: Fuel prices in Luxembourg: Slightly cheaper before the end of the year",
+          "summary": "What fuel prices apply at gas stations in Luxembourg? Here you will find the current overview for Super 95, Super 98 and Diesel. The maximum prices are set by the state."
+        }
+      }
+    },
+    {
+      "id": "b88ae7cb8575469cbed3ab6c404f7cd6d59b3de7",
+      "title": "Livro “Aqui na Lagoa” foi apresentado a crianças no Luxemburgo",
+      "url": "https://gazetadascaldas.pt/cultura/livro-aqui-na-lagoa-foi-apresentado-a-criancas-no-luxemburgo/",
+      "source": "Gazeta das Caldas",
+      "sourceCountry": "",
+      "sourceDomain": "gazetadascaldas.pt",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-30T16:54:33.000Z",
+      "summary": "Alunos de Português no Luxemburgo passaram a conhecer melhor a Lagoa de Óbidos “Aqui na Lagoa” é um livro escrito por Luísa Dutra, autora e professora de Português de Torres Vedras. A obra foi lançada em 2025 e a autora, que se dedica ao ensino de línguas, tem-na apresentado um pouco por todo o lad…",
+      "imageUrl": "https://gazetadascaldas.pt/wp-content/uploads/2026/12/1-alunosluxemburgo-150x69.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "D'Buch \"Aqui na Lagoa\" gouf de Kanner zu Lëtzebuerg iwwerreecht",
+          "summary": "Portugisesch Studenten zu Lëtzebuerg hunn d’Obidos Lagoon besser kennenzeléiert „Aqui na Lagoa“ ass e Buch geschriwwen vum Luísa Dutra, Auteur a portugisesch Enseignant aus Torres Vedras. D'Wierk gouf am Joer 2025 verëffentlecht an den Auteur ..."
+        },
+        "de": {
+          "title": "Das Buch „Aqui na Lagoa“ wurde Kindern in Luxemburg präsentiert",
+          "summary": "Portugiesische Studenten in Luxemburg lernten die Lagune von Óbidos besser kennen „Aqui na Lagoa“ ist ein Buch von Luísa Dutra, Autorin und Portugiesischlehrerin aus Torres Vedras. Das Werk erschien im Jahr 2025 und der Autor…"
+        },
+        "en": {
+          "title": "Book “Aqui na Lagoa” was presented to children in Luxembourg",
+          "summary": "Portuguese students in Luxembourg got to know Óbidos Lagoon better “Aqui na Lagoa” is a book written by Luísa Dutra, author and Portuguese teacher from Torres Vedras. The work was released in 2025 and the author…"
+        },
+        "fr": {
+          "title": "Le livre « Aqui na Lagoa » a été présenté aux enfants du Luxembourg",
+          "summary": "Les étudiants portugais au Luxembourg ont mieux connu la lagune d'Óbidos « Aqui na Lagoa » est un livre écrit par Luísa Dutra, auteur et professeur de portugais de Torres Vedras. L'ouvrage est sorti en 2025 et l'auteur…"
+        }
+      }
+    },
+    {
+      "id": "969bd6d6c5e5f2c77e8a9798eb2c56a8e5eab028",
+      "title": "Space, Fintech Will Be Priorities When Luxembourg Royals Visit In Jan 2027",
+      "url": "https://stratnewsglobal.com/europe/space-fintech-will-be-priorities-when-luxembourg-royals-visit-in-jan-2027/",
+      "source": "StratNews Global",
+      "sourceCountry": "",
+      "sourceDomain": "stratnewsglobal.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T16:46:10.000Z",
+      "summary": "For such a small territory, Luxembourg's GDP is over $100 billion The post Space, Fintech Will Be Priorities When Luxembourg Royals Visit In Jan 2027 appeared first on StratNews Global.",
+      "imageUrl": "https://stratnewsglobal.com/wp-content/uploads/2026/12/Guillaume.jpg",
+      "topics": [
+        "tech"
+      ],
+      "translations": {
+        "de": {
+          "title": "Raumfahrt und Fintech werden beim Besuch der luxemburgischen Royals im Januar 2027 Priorität haben",
+          "summary": "Für ein so kleines Gebiet beträgt das BIP Luxemburgs über 100 Milliarden US-Dollar. Der Beitrag „Weltraum und Fintech werden beim Besuch der luxemburgischen Königsfamilie im Januar 2027 Priorität haben“ erschien zuerst auf StratNews Global."
+        },
+        "lb": {
+          "title": "Space, Fintech wäerte Prioritéite sinn wann d'Lëtzebuerger Royals am Januar 2027 besichen",
+          "summary": "Fir esou e klengen Territoire läit de Lëtzebuerger PIB iwwer 100 Milliarden Dollar The post Space, Fintech Will Be Priorities When Luxembourg Royals Visit In Jan 2027 appeared first on StratNews Global."
+        },
+        "fr": {
+          "title": "L'espace et la Fintech seront les priorités lors de la visite de la famille royale luxembourgeoise en janvier 2027",
+          "summary": "Pour un si petit territoire, le PIB du Luxembourg dépasse les 100 milliards de dollars. L'espace et les technologies financières seront les priorités lors de la visite de la famille royale luxembourgeoise en janvier 2027, apparu en premier sur StratNews Global."
+        }
+      },
+      "enrichedAt": "2026-12-30T22:08:34.557Z"
+    },
+    {
+      "id": "1ceb8f1736071b604a51b0f7887e616b156f7d0c",
+      "title": "L'entreprise de figurines manga Tsume déclarée en faillite par le tribunal de commerce de Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYVdjQWU3RXdKaXhIX2lGZnhPTi1KRWN3WE5IaTVxOHFWYXpSNHJQV2hwblZVaUN1c0hDX25Wd1Y1YlppYXhXZ1pycVgxd3M4bjJJUGh5ejlXSm5VcGEzZ253bDZ6S212LVU4eThpd3MtMzJPRXI5cW5NdHktbDRLcVotNDZpSkhRSnpsWi1TbFNOc2lJbE5uZFVqWldYRmM3OG05a3k5UTU5VGU5RVd5cEhFeGZpQVE0T2U3U3hGMGRJU2xIV2g1SmNOR1BYVkZTa2RsOTU3MWlBbklqNEJYTHhKRDV2MEVnZklsaEhnRVVmOFlqRE03YUFOTDJPUTZaNHc0VjNReWYyOVBa?oc=5",
+      "source": "France 3 Régions",
+      "sourceCountry": "",
+      "sourceDomain": "france3-regions.franceinfo.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-30T16:35:07.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Der Mangafigurenhersteller Tsume wurde vom luxemburgischen Handelsgericht für zahlungsunfähig erklärt",
+          "summary": ""
+        },
+        "lb": {
+          "title": "D'Mangafigurenfirma Tsume huet vum Lëtzebuerger Handelsgeriicht Faillite erkläert",
+          "summary": ""
+        },
+        "en": {
+          "title": "Manga figurine company Tsume declared bankrupt by the Luxembourg commercial court",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "6da22d7467137e3b266758c469463821d7251d80",
+      "title": "瑞銀 (盧森堡) 美元非投資等級債券基金 (美元) I-A1-累積",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOT052NlV3ZElidUdvUGY4N3hPNzgyT0hGTDY1Ynp3QjRuVmpsRF9tR09ta3B4Mk9xZkRUMk9qdVkyUzdpbnlzUVlubE1hUERWMWxSX0RQRTE0ZGNfSjd5Wm9YVGtMdW0yUG56ck5TVVlweE5SZ3haM1FwSWEweHQ0bTliOUJrNlBlUTkwbzd4ZzlKYnZRMFNqUEJveUdrWnhCTDZtMHM5V2pNRXE1SldKcFpCeXI2Ylg4OV9UR2ZLVUhRWEhwZ3Z6REkxcE4tSHpIdVVGUlByUnVpUVRWSW54YjBRVzJjQlk3Z0k4YVVZOGkzZlQ0d0pjZGF1eV9uSGtpVzd6UzVMNC1uQzctZDQ5NEg3Uk4zbFRQdGNMb1E5RTZlNG9XSzlaNE9sZDhqN2FNbmV0djJpdWJGa0MzcEtHc1o5QXI2NzRHUzczOWFkc2U?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T16:16:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "UBS (Luxembourg) USD Non-Investment Grade Bond Fund (USD) I-A1-Akkumulation",
+          "summary": ""
+        },
+        "de": {
+          "title": "UBS (Luxembourg) USD Non-Investment Grade Bond Fund (USD) I-A1-Thesaurierung",
+          "summary": ""
+        },
+        "en": {
+          "title": "UBS (Luxembourg) USD Non-Investment Grade Bond Fund (USD) I-A1-Accumulation",
+          "summary": ""
+        },
+        "fr": {
+          "title": "UBS (Luxembourg) USD Non-Investment Grade Bond Fund (USD) I-A1-Accumulation",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "cb1039365b366ebadea569a032094461ed6b4b1d",
+      "title": "Luxembourg Gets New York Flights April 2, 2027: How to Plan",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWlPcVZ0Y1Vhak5PQkRaczRUYUM0V0Vvb1h0ZW1sMUIyWlI1RWwwbEtET2Zkc1V4T1RNUXQyMkV3NTRnNlhHMGN4YzctZlM5MU05UFNWUVZfVVZSbDhVb3FPMDljemplZjI2ckJReG9JcTJDUjRfUFZLRkJZMEFSag?oc=5",
+      "source": "https://deeparrival.com/",
+      "sourceCountry": "",
+      "sourceDomain": "deeparrival.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-30T16:06:49.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburg erhält Flüge nach New York am 2. April 2027: So planen Sie",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg kritt New York Flich 2. Abrëll 2027: Wéi plangen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg obtient des vols pour New York le 2 avril 2027 : comment planifier",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "ce4cf4fdc320680d02c793666411025e53749eb0",
       "title": "TV5Monde+ Launches on VIDAA Smart TVs Worldwide, With Three FAST Channels in France and Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanEwZENhRXl4XzJNM1Y5R0RWWFJoRE1lMVEwa3hVOWJqWk1Rb1FVTk16RTZMM1YxSUR1c3R0X1NrdWk2SlpKY0pjeW11UEVDZzNkY3N4dDBoY0l3Wkxsa0xIVTBBT05wZlYwWExDUUFwT21fZmhucVFWU1E1R0ZQaXFsYXVnZC1pVXpTVDlleUZaNW5hQUdiVDFmRzRGbjFlTTdRS2tBRjhqMHZSSy1lYnZJck1GaXYxWml0VEpoZFpENHdjY2c?oc=5",
+      "url": "https://www.mediaplaynews.com/tv5monde-plus-launches-on-vidaa-smart-tvs-worldwide-with-three-fast-channels-in-france-and-luxembourg/",
       "source": "Media Play News",
       "sourceCountry": "",
       "sourceDomain": "mediaplaynews.com",
       "type": "article",
       "lang": "en",
       "publishedAt": "2026-12-30T15:57:12.000Z",
-      "summary": "",
-      "imageUrl": null,
+      "summary": "The free French-language streaming service TV5Monde+ is now available on VIDAA-powered smart TVs worldwide, alongside three free ad-supported streaming television channels in France and Luxembourg. The app sits in the VIDAA App Store and brings more than 7,000 hours of French-language films, series…",
+      "imageUrl": "https://cdn.mediaplaynews.com/wp-content/uploads/2026/12/TV5-Monde-viewers-150x150.jpg",
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "TV5Monde+ startet weltweit auf VIDAA-Smart-TVs mit drei FAST-Kanälen in Frankreich und Luxemburg",
+          "summary": "Der kostenlose französischsprachige Streaming-Dienst TV5Monde+ ist jetzt auf VIDAA-betriebenen Smart-TVs weltweit verfügbar, zusammen mit drei kostenlosen werbefinanzierten Streaming-TV-Kanälen in Frankreich und Luxemburg. Die App befindet sich im V…"
+        },
+        "lb": {
+          "title": "TV5Monde+ lancéiert op VIDAA Smart TVs weltwäit, mat dräi FAST Channels a Frankräich a Lëtzebuerg",
+          "summary": "De gratis franséischsproochege Streaming Service TV5Monde+ ass elo verfügbar op VIDAA-powered Smart TVs weltwäit, nieft dräi gratis ad-ënnerstëtzte Streaming Fernsehkanälen a Frankräich a Lëtzebuerg. D'App setzt sech am V ..."
+        },
+        "fr": {
+          "title": "TV5Monde+ se lance sur les Smart TV VIDAA dans le monde entier, avec trois chaînes FAST en France et au Luxembourg",
+          "summary": "Le service de streaming gratuit en français TV5Monde+ est désormais disponible sur les téléviseurs intelligents alimentés par VIDAA dans le monde entier, aux côtés de trois chaînes de télévision en streaming gratuites financées par la publicité en France et au Luxembourg. L'application se trouve dans le V…"
+        }
+      }
+    },
+    {
+      "id": "5b9680e9a0ade342ffbc683cd6fa1e50aebc8068",
+      "title": "瑞銀 (盧森堡) 策略基金 - 增長型 (美元)",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPVmNQT1Z1N3lHQ2xQaVRTZFRzRzRoSzhVbThkdWpEa2NCMTR4YWU1TDgwekNEaHlMVXhpMU9iM2lFblNoTnFwa0JmVmtmZ2lNNUoxcktEYlRoMklUdWhEcnBTelNpTVhEQTlXb2ZFNUpwMzZMTmYzT0xLUWFWU0pMbUFxcG9Yd3dZWnUzRFJrTTFHdUF3b2xwQm9VaUVtbGtHTW9SaTlYRGNVUTN0cktMUnVyM3VfOGs0UWRHSXQyUG9HUFg2Wk5zUW1vZHBQV0R3OS0xWmozNUV0TFF6TG9aemZaMTFJVW9JNlRnUWhDd2ZPWllsSUNUMm0wRnd0dHc2dkc1enZJZ0J2ZDQtVnJET0QzcTlRSmlBSlV1eEl1ekRfaUxabDZUUGNKRGw4RTF3?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T15:36:29.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "UBS (Luxembourg) Strategy Fund - Growth (USD)",
+          "summary": ""
+        },
+        "de": {
+          "title": "UBS (Luxembourg) Strategy Fund – Wachstum (USD)",
+          "summary": ""
+        },
+        "en": {
+          "title": "UBS (Luxembourg) Strategy Fund - Growth (USD)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Fonds stratégique UBS (Luxembourg) - Croissance (USD)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "459f90b40faee8045945ad7bf4eeac0300c8eba7",
@@ -3328,7 +3988,20 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "de": {
+          "title": "Russischer Bass stirbt in Luxemburg",
+          "summary": "Der internationale Basssänger Alexander Anisimov ist gestorben... Der Beitrag „Der russische Bass ist in Luxemburg gestorben“ erschien zuerst auf Slippedisc."
+        },
+        "lb": {
+          "title": "Russesche Bass stierft zu Lëtzebuerg",
+          "summary": "Den internationale Bassänger Alexander Anisimov ass gestuerwen... The post Russian Bass dies in Luxembourg appeared first on Slippedisc."
+        },
+        "fr": {
+          "title": "La basse russe meurt au Luxembourg",
+          "summary": "Le chanteur de basse international Alexander Anisimov est décédé... L'article La basse russe est décédée au Luxembourg est apparue en premier sur Slippedisc."
+        }
+      },
       "enrichedAt": "2026-12-30T16:09:40.989Z"
     },
     {
@@ -3346,7 +4019,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Vun Havana op Lëtzebuerg: Dem Maria Teresa seng Heemechts-Iessen ass e wierzege Gehacksgeriicht",
+          "summary": ""
+        },
+        "de": {
+          "title": "Von Havanna bis Luxemburg: Das Heimweh-Essen von Maria Teresa ist ein würziges Hackfleischgericht",
+          "summary": ""
+        },
+        "en": {
+          "title": "From Havana to Luxembourg: Maria Teresa's homesick food is a spicy minced meat dish",
+          "summary": ""
+        },
+        "fr": {
+          "title": "De La Havane au Luxembourg : le mal du pays de Maria Teresa est un plat de viande hachée épicée",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f6c670a556b6651419407f236c0c6d5e374a9500",
@@ -3363,7 +4053,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Maria Teresa de Luxembourg dréit hire Bléck op Kuba: \"Säi Péng bleift mäin\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "María Teresa de Luxembourg richtet ihren Blick auf Kuba: „Ihr Schmerz bleibt meiner“",
+          "summary": ""
+        },
+        "en": {
+          "title": "María Teresa de Luxembourg turns her gaze towards Cuba: \"Her pain remains mine\"",
+          "summary": ""
+        },
+        "fr": {
+          "title": "María Teresa de Luxembourg tourne son regard vers Cuba : « Sa douleur reste la mienne »",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "e27785a2a9ca14f122e76019b8bbcec53b4d5731",
@@ -3380,7 +4087,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Maria Teresa vu Lëtzebuerg weist Solidaritéit mat Kuba no US-Attack a Suergen ëm Familljen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Maria Teresa de Luxembourg manifeste sa solidarité avec Cuba après l'attaque américaine et s'inquiète pour les familles",
+          "summary": ""
+        },
+        "en": {
+          "title": "Maria Teresa of Luxembourg shows solidarity with Cuba after US attack and worries about families",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6870014afa83e049388839f916b123504728ef57",
@@ -3397,7 +4117,20 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "OVG hält verlängert Grenzkontrolle mat Lëtzebuerg als legal",
+          "summary": "E Buspassagéier hat sech iwwert eng Kontroll hannert der Grenz beschwéiert. Den OVG Koblenz huet elo d'Decisioun vum Unterrecht ëmgedréint, deen him zugonschte war."
+        },
+        "fr": {
+          "title": "OVG considère que l'extension des contrôles aux frontières avec le Luxembourg est légale",
+          "summary": "Un passager d'un bus s'était plaint d'un contrôle à la frontière. L'OVG de Coblence a maintenant annulé la décision du tribunal inférieur qui lui était favorable."
+        },
+        "en": {
+          "title": "OVG considers extended border controls with Luxembourg to be legal",
+          "summary": "A bus passenger had complained about a check behind the border. The OVG Koblenz now overturned the decision of the lower court, which had been in its favor."
+        }
+      }
     },
     {
       "id": "777913b33083463dc18d2e69ebe704b5ffb7283b",
@@ -3414,7 +4147,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Raubüberfälle in Arlon: Der Verdächtige scheint vor seiner Rückkehr nach Belgien auch in Luxemburg aktiv gewesen zu sein",
+          "summary": "Laut unseren luxemburgischen Kollegen von Virgule.lu wäre der Mann, der verdächtigt wird, am Montagabend zwei bewaffnete Raubüberfälle in Arlon begangen zu haben, auch der Urheber eines Raubüberfalls im Großherzogtum, der „im Anschluss an seine Taten“ verübt wurde."
+        },
+        "lb": {
+          "title": "Iwwerfall zu Arel: de Verdächtege schéngt och zu Lëtzebuerg aktiv ze sinn ier hien an d'Belsch zréckkoum",
+          "summary": "Eise Lëtzebuerger Kollege vu Virgule.lu no, wier de Mann, dee verdächtegt gouf zwee bewaffnet Iwwerfall e Méindeg den Owend zu Arel ze maachen, och Auteur vun engem Iwwerfall am Grand-Duché, deen \"an der Folleg vu sengen Aktiounen ..."
+        },
+        "en": {
+          "title": "Robberies in Arlon: the suspect also appears to have been active in Luxembourg before returning to Belgium",
+          "summary": "According to our Luxembourg colleagues from Virgule.lu, the man suspected of having committed two armed robberies in Arlon on Monday evening, would also be the author of a robbery in the Grand Duchy, perpetrated “in the wake of his actions…"
+        }
+      }
     },
     {
       "id": "0617f1b73a58baa31d6ba24671ecba9fe94d7ac8",
@@ -3431,7 +4177,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Groussherzogin María Teresa vu Lëtzebuerg, gebuer zu Kuba, bedauert no der Attack op der Insel: \"Mäi Häerz schrumpft\"",
+          "summary": "Nom Triumph vun der kubanescher Revolutioun ass d'Mamm vum aktuelle Groussherzog Wëllem V mat hiren Elteren emigréiert."
+        },
+        "de": {
+          "title": "Die in Kuba geborene Großherzogin María Teresa von Luxemburg drückt ihr Bedauern nach dem Anschlag auf der Insel aus: „Mein Herz schrumpft“",
+          "summary": "Die Mutter des heutigen Großherzogs Wilhelm V. emigrierte mit ihren Eltern nach dem Triumph der Kubanischen Revolution"
+        },
+        "en": {
+          "title": "The Grand Duchess María Teresa of Luxembourg, born in Cuba, expresses her regret after the attack on the island: “My heart shrinks”",
+          "summary": "The mother of the current Grand Duke William V emigrated with her parents after the triumph of the Cuban Revolution"
+        },
+        "fr": {
+          "title": "La grande-duchesse María Teresa de Luxembourg, née à Cuba, exprime ses regrets après l'attaque sur l'île : « Mon cœur se serre »",
+          "summary": "La mère de l'actuel grand-duc Guillaume V a émigré avec ses parents après le triomphe de la Révolution cubaine"
+        }
+      }
     },
     {
       "id": "d096f90cf85e021446b35da92eade07d8cc5d460",
@@ -3448,7 +4211,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Medizinisches Cannabis: Luxemburg wird Lesotho beliefern",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Medizinesch Cannabis: Lëtzebuerg liwwert Lesotho",
+          "summary": ""
+        },
+        "en": {
+          "title": "Medical cannabis: Luxembourg will supply Lesotho",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6e314da41ee5d39e6edde3dfe6ed97c62dc45238",
@@ -3465,7 +4241,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Rheinland-Pfalz: OVG hält verlängert Grenzkontrolle mat Lëtzebuerg als legal",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Rhénanie-Palatinat : OVG considère comme légal l’extension des contrôles aux frontières avec le Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Rhineland-Palatinate: OVG considers extended border controls with Luxembourg to be legal",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "37a64dad585dbf506cc95d4362ac61fb4beaff56",
@@ -3482,7 +4271,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Grenzkontrolle mat Lëtzebuerg: Grenzkontrolle op der däitsch-lëtzebuerger Grenz sinn 2025 legal",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Contrôles aux frontières avec le Luxembourg : les contrôles aux frontières germano-luxembourgeoises seront légaux en 2025",
+          "summary": ""
+        },
+        "en": {
+          "title": "Border controls with Luxembourg: Border controls on the German-Luxembourg border will be legal in 2025",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ea654c34a0dbef0728e9f349be299946a88f53f9",
@@ -3499,7 +4301,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "María Teresa de Luxembourg, ganz betraff vun der Situatioun zu Kuba, hirem Land: \"Mäi Häerz schrumpft\"",
+          "summary": "D'Mamm vum aktuelle Grand-Duc gouf 1956 zu Havana gebuer, eng Stad déi si verlooss huet wéi de Fidel Castro d'Muecht iwwerholl huet."
+        },
+        "de": {
+          "title": "María Teresa de Luxembourg, sehr betroffen von der Situation in ihrem Land Kuba: „Mir schrumpft das Herz“",
+          "summary": "Die Mutter des jetzigen Großherzogs wurde 1956 in Havanna geboren, einer Stadt, die sie verließ, als Fidel Castro die Macht übernahm."
+        },
+        "en": {
+          "title": "María Teresa de Luxembourg, very affected by the situation in Cuba, her country: \"My heart shrinks\"",
+          "summary": "The mother of the current Grand Duke was born in Havana in 1956, a city she left when Fidel Castro took power."
+        },
+        "fr": {
+          "title": "María Teresa de Luxembourg, très affectée par la situation à Cuba, son pays : \"Mon cœur se serre\"",
+          "summary": "La mère de l'actuel grand-duc est née à La Havane en 1956, ville qu'elle a quittée lorsque Fidel Castro a pris le pouvoir."
+        }
+      }
+    },
+    {
+      "id": "a46507b80d164028e6ea2e5723877a637de1a9e5",
+      "title": "德国法院裁定与卢森堡边境的检查合法——Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYi1JSDFJelF1LXlSZUo5eEVPYjRYX1FMcEx6Y2NNaHYxSVVCencwMV9qV2pUUnlwMWdIbVYwNVFnaW1DbDJ3bmMyQ05jZWVvdk9iRlgwZDg5Ym5yRzZIR1gyb05mazNaTjJDQk9yM2E4cXFIcUxmaDl4TVlmYU1kLWUyQzhTcU1rWXNteGNHZkxQVlppLTNlWkFEZE1QdmNsXzE2ek5ieW5hWmhXZUU2QTJaSQ?oc=5",
+      "source": "UA.NEWS",
+      "sourceCountry": "",
+      "sourceDomain": "ua.news",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T12:07:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Däitsch Geriicht regelt Grenzkontrollen mat Lëtzebuerg legal - Tagesschau",
+          "summary": ""
+        },
+        "de": {
+          "title": "Deutsches Gericht erklärt Grenzkontrollen mit Luxemburg für legal - Tagesschau",
+          "summary": ""
+        },
+        "en": {
+          "title": "German court rules border checks with Luxembourg legal - Tagesschau",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un tribunal allemand déclare légal les contrôles aux frontières avec le Luxembourg - Tagesschau",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "fccb8a0d1b13d6d0b2cd24652aeda80b37a119af",
@@ -3516,7 +4369,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ein Jahr Haft auf Bewährung für eine Frau aus Louviéroise, die an der Geldwäsche von 6,3 Millionen Euro in Luxemburg beteiligt war",
+          "summary": "Fast 30.000 Euro liefen über das Bankkonto der Louviéroise, bevor sie auf ein anderes Konto überwiesen wurden. Sie gab an, Opfer eines Phishing-Angriffs geworden zu sein. Das Gericht glaubte seiner Version nicht. ..."
+        },
+        "lb": {
+          "title": "Ee Joer suspendéierte Prisongsstrof fir eng Louviéroise Fra, déi bei der Wäisswäsche vu 6,3 Milliounen Euro zu Lëtzebuerg vernoléissegt ass.",
+          "summary": "Bal 30.000 Euro sinn duerch de Louviéroise Bankkonto gaangen, ier se op en anere Kont iwwerwisen sinn. Si huet behaapt d'Affer vu Phishing gewiescht ze sinn. D'Geriicht huet seng Versioun net gegleeft. ..."
+        },
+        "en": {
+          "title": "One year suspended prison sentence for a Louviéroise woman involved in the laundering of 6.3 million euros embezzled in Luxembourg",
+          "summary": "Nearly 30,000 euros passed through the Louviéroise bank account before being transferred to another account. She claimed to have been the victim of phishing. The court did not believe his version. ..."
+        }
+      }
     },
     {
       "id": "801d0914cdcb7ca0c7d0badf4baa887b0b2dcc9b",
@@ -3533,7 +4399,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Famill vun Ourém op Lëtzebuerg emigréiert verléiert 1 Joer ale Jong",
+          "summary": "Den 19. Dezember, just e puer Deeg viru Chrëschtdag, ass de klenge Valentine, Jong vun enger jonker Famill aus Ourém Emigranten op Lëtzebuerg, op eemol gestuerwen, just ee Joer al, a seng Elteren, seng dräi Bridder ..."
+        },
+        "de": {
+          "title": "Nach Luxemburg ausgewanderte Familie aus Ourém verliert 1-jährigen Sohn",
+          "summary": "Am 19. Dezember, nur wenige Tage vor Weihnachten, starb der kleine Valentine, Sohn einer jungen Familie aus Ourém, die nach Luxemburg ausgewandert war, plötzlich, gerade einmal ein Jahr alt, und hinterließ seine Eltern, seine drei Brüder ..."
+        },
+        "en": {
+          "title": "Family from Ourém emigrated to Luxembourg loses 1-year-old son",
+          "summary": "On December 19th, just a few days before Christmas, little Valentine, son of a young family from Ourém emigrants to Luxembourg, died suddenly, just a year old, leaving his parents, his three brothers…"
+        },
+        "fr": {
+          "title": "Une famille d'Ourém émigrée au Luxembourg perd son fils d'un an",
+          "summary": "Le 19 décembre, quelques jours avant Noël, le petit Valentine, fils d'une jeune famille d'Ourém émigrée au Luxembourg, décède subitement, à tout juste un an, laissant ses parents, ses trois frères…"
+        }
+      }
+    },
+    {
+      "id": "d47dd1c30e2429bee27d8475689f7e721903c563",
+      "title": "資本集團歐洲核心股票基金(盧森堡)B",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOUXhtelVTX3FaZTA4T2J0WC1hd3pIMVNMXzZHaDVjWnJnVzVyQUZXWmNuRjF0UmpYR01YQlVLNjFLd3RVdzFhbjU2cUt6ZHJBUUFIRldSbTktVW1paS1GVThOQl92ZDRVNE40UUFZS0VldE05emd2RUFNdVAtTU5UblZqTEVMU2NRbEtmbDh5OGgzcERud2RLdXNlNlFFeEtnSFc3LTNLNTFsNE1xSmhRUzltRGswZmdIYVBEalEzSlRYQmNCeFZ3UzdueGtndU15cGdfZVpLOVlVZEZKbGJJbUlteXdDaTVQLV9rMGVzMmpGdHFXVU80SERFR3VOMzUwZGVrUmNpVXNmQkhCdUFZWVU0cVJSUlBONE5iOGxrOGtEWm0tczdMcFZ2d240aVJrVzZxNzdB?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T11:21:29.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Capital Group European Core Equity Fund (Luxembourg) B",
+          "summary": ""
+        },
+        "de": {
+          "title": "Capital Group European Core Equity Fund (Luxemburg) B",
+          "summary": ""
+        },
+        "en": {
+          "title": "Capital Group European Core Equity Fund (Luxembourg) B",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Capital Group European Core Equity Fund (Luxembourg) B",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "eeb13190d357f1d6c6b7545731090fba40bfe61f",
@@ -3550,7 +4467,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Proximity (Luxembourg) Series Funds - Proximity European Equity Fund Level I (Euro)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Proximity (Luxembourg) Series Funds – Proximity European Equity Fund Level I (Euro)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Proximity (Luxembourg) Series Funds - Proximity European Equity Fund Level I (Euro)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Fonds série Proximity (Luxembourg) - Proximity European Equity Fund Niveau I (Euro)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4570812bdf46ee9d9b2fd9f69d510f1566973622",
@@ -3567,7 +4501,24 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Et brécht mäi Häerz un meng Kuba ze denken.\" D'Groussherzogin vu Lëtzebuerg, no der Revolutioun exiléiert, schwätzt",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Es bricht mir das Herz, an mein Kuba zu denken.“ Die nach der Revolution verbannte Großherzogin von Luxemburg spricht",
+          "summary": ""
+        },
+        "fr": {
+          "title": "\"Ça me brise le cœur de penser à mon Cuba.\" La Grande-Duchesse de Luxembourg, exilée après la révolution, prend la parole",
+          "summary": ""
+        },
+        "en": {
+          "title": "“It breaks my heart to think about my Cuba.” The Grand Duchess of Luxembourg, exiled after the revolution, speaks",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "e020382d460b073241e489e7861fe22a48ecea0f",
@@ -3584,7 +4535,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Capital Group US Investment Fund (Luxembourg) B (USD)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Capital Group US Investment Fund (Luxemburg) B (USD)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Capital Group US Investment Fund (Luxembourg) B (USD)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Capital Group US Investment Fund (Luxembourg) B (USD)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "fe297572320c120e14dddd8be68f715e1e5c89a1",
@@ -3601,7 +4569,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Et räissen mäi Häerz\": D'Maria Teresa vu Lëtzebuerg trauert mat hirer kubanescher Heemecht",
+          "summary": ""
+        },
+        "fr": {
+          "title": "\"Cela me déchire le cœur\": Maria Teresa de Luxembourg pleure sa patrie cubaine",
+          "summary": ""
+        },
+        "en": {
+          "title": "\"It tears my heart\": Maria Teresa of Luxembourg mourns with her Cuban homeland",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "1528ca1503fcdb7a9dba7ee4714dada2a8cbae23",
@@ -3618,7 +4599,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Grenzkontrolle bei Lëtzebuerg: OVG confirméiert Verlängerung",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Contrôles aux frontières près du Luxembourg : OVG confirme la prolongation",
+          "summary": ""
+        },
+        "en": {
+          "title": "Border controls near Luxembourg: OVG confirms extension",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8150124e358987b4b3dd7d807f1f8b0c50257e60",
@@ -3635,7 +4629,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Dem Maria Teresa vu Lëtzebuerg säin emotionalen Message un d'Insel vun hirer Gebuert, Kuba",
+          "summary": "D'Maria Teresa vu Lëtzebuerg gouf a Kuba gebuer. No der US-Attack op d'Insel huet déi fréier Groussherzogin an engem Communiqué bewosst Wierder fonnt."
+        },
+        "fr": {
+          "title": "Message émouvant de Maria Teresa de Luxembourg à son île natale, Cuba",
+          "summary": "Maria Teresa de Luxembourg est née à Cuba. Après l’attaque américaine sur l’île, l’ancienne Grande-Duchesse a trouvé des propos émouvants dans un communiqué."
+        },
+        "en": {
+          "title": "Maria Teresa of Luxembourg's emotional message to the island of her birth, Cuba",
+          "summary": "Maria Teresa of Luxembourg was born in Cuba. After the US attack on the island, the former Grand Duchess found moving words in a statement."
+        }
+      }
     },
     {
       "id": "8c50e49ee725cbb22122ba5b1566532028c80bde",
@@ -3652,7 +4659,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Geriicht: Grenzkontrolle mat Lëtzebuerg waren 2025 legal",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Tribunal : Les contrôles aux frontières avec le Luxembourg en 2025 étaient légaux",
+          "summary": ""
+        },
+        "en": {
+          "title": "Court: Border controls with Luxembourg in 2025 were legal",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "29fdea72c1228cbc168ab7890dd7f63fc8fec878",
@@ -3669,7 +4689,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "„Mein Herz sinkt“: Maria Teresa aus Luxemburg bricht das Schweigen nach den amerikanischen Angriffen auf Kuba",
+          "summary": ""
+        },
+        "lb": {
+          "title": "\"Mäi Häerz sinkt\": D'Maria Teresa vu Lëtzebuerg brécht d'Stille no den amerikanesche Streik op Kuba",
+          "summary": ""
+        },
+        "en": {
+          "title": "“My heart sinks”: Maria Teresa of Luxembourg breaks the silence after the American strikes in Cuba",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ebf3426831b9bd0f65b69c23ce13f8374cf84183",
@@ -3686,7 +4719,54 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "In Luxemburg haben TF1, M6 und France 2 TV-Angebote: So sehen Sie sie",
+          "summary": "Lesen Sie den vollständigen Artikel auf stephaneLarue.com Ja, TF1, France 2 und M6 erscheinen im TV-Angebot des Großherzogtums. Enthaltene Kanäle, 7-Tage-Wiedergabe und Anwendungen: Aktualisierung zum 30. Dezember 2026."
+        },
+        "lb": {
+          "title": "Zu Lëtzebuerg hunn TF1, M6 a France 2 TV Offeren: wéi se kucken",
+          "summary": "Liest de ganzen Artikel op stephaneLarue.com Jo, TF1, France 2 an M6 stinn an den TV-Offeren vum Grand-Duché. Channels abegraff, 7-Deeg Replay an Uwendungen: Update vum 30. Dezember 2026."
+        },
+        "en": {
+          "title": "In Luxembourg, TF1, M6 and France 2 have TV offers: how to watch them",
+          "summary": "Read the full article on stephaneLarue.com Yes, TF1, France 2 and M6 appear in the Grand Duchy's TV offers. Channels included, 7-day replay and applications: update as of December 30, 2026."
+        }
+      }
+    },
+    {
+      "id": "6c969440fef7a12b57c0f60fbe3226f9b0d2f876",
+      "title": "Люксембург U17",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkI2N01zOHVZRWZZem9aR1VnbVdwemVuck1rR08wTGVnZjhxQjNXeWhjS1M2azlBLWtUeC1LcWcwSzNKZU5ONEc3NHJneDRlVEQtcnlVUWVGdVZSajBoS19LSllUaXNHRHZmTEZuWDBDVDBpOUdsZ3kzUV9vekhJd09hcXA?oc=5",
+      "source": "Sofascore",
+      "sourceCountry": "",
+      "sourceDomain": "sofascore.com",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-30T10:17:56.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg U17",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg U17",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg U17",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg U17",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "2dcb6257cf90b8b0b5b75bea76067ef9b27dedb5",
@@ -3703,7 +4783,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'María Teresa de Luxembourg hëlt hir Stëmm fir Kuba, d'Land wou si gebuer ass, a sengem schwéierste Moment op: \"Mäi Häerz schrumpft\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "María Teresa de Luxembourg erhebt ihre Stimme für Kuba, das Land, in dem sie geboren wurde, in seiner schwierigsten Zeit: „Mein Herz schrumpft“",
+          "summary": ""
+        },
+        "en": {
+          "title": "María Teresa de Luxembourg raises her voice for Cuba, the country where she was born, in its most difficult moment: \"My heart shrinks\"",
+          "summary": ""
+        },
+        "fr": {
+          "title": "María Teresa de Luxembourg élève la voix pour Cuba, son pays où elle est née, dans les moments les plus difficiles : \"Mon cœur se serre\"",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "363908e18cf1d5e11248d0f3024f9cdb21c606bb",
@@ -3720,7 +4817,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Das großherzogliche Paar von Luxemburg macht seinen ersten Staatsbesuch in Indien; Premierminister Modi wird Gespräche über Handel und Investitionen führen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerger Groussherzoglecher Koppel fir éischt Staatsvisite an Indien; PM Modi fir Gespréicher iwwer Handel, Investitioun ze halen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le couple grand-ducal luxembourgeois effectuera sa première visite d'État en Inde ; Le Premier ministre Modi tiendra des négociations sur le commerce et l'investissement",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "b1e85131ac0371c3400691965becc87736dfae60",
@@ -3737,7 +4847,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "„Ich bin untröstlich“: 7.980 km von ihrer Geburtsinsel entfernt bricht Maria Teresa von Luxemburg das Schweigen und bringt ihren Schmerz zum Ausdruck",
+          "summary": ""
+        },
+        "lb": {
+          "title": "\"Ech sinn häerzlech gebrach\": 7.980 km vun hirer Gebuertsinsel brécht d'Lëtzebuerger Maria Teresa d'Stille an dréckt hire Péng aus",
+          "summary": ""
+        },
+        "en": {
+          "title": "“I am heartbroken”: 7,980 km from her island of birth, Maria Teresa of Luxembourg breaks the silence and expresses her pain",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "239383db82d9641af8a422d2969067f4fcb7dbd0",
@@ -3754,7 +4877,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Notis Maria aus Luxemburg: „Kuba ist nicht Venezuela – Wenn die USA eingreifen, könnten wir ein neues Vietnam haben.“",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Notis Maria vu Lëtzebuerg: \"Kuba ass kee Venezuela - Wann d'USA intervenéieren, hu mir vläicht en neit Vietnam",
+          "summary": ""
+        },
+        "en": {
+          "title": "Notis Maria from Luxembourg: \"Cuba is not Venezuela - If the US intervenes, we might have a new Vietnam",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Notis Maria du Luxembourg : « Cuba n'est pas le Venezuela – Si les États-Unis interviennent, nous pourrions avoir un nouveau Vietnam",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "024b9e03c073f0a828a172d25d67ad936cc1a5a4",
@@ -3771,7 +4911,84 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Der Großherzog von Luxemburg auf Indien-Tournee vom 6. bis 11. Januar",
+          "summary": ""
+        },
+        "lb": {
+          "title": "De Lëtzebuerger Grand-Duc op Indien-Tour vum 6.-11. Januar",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Grand-Duc du Luxembourg en tournée en Inde du 6 au 11 janvier",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "94b2bfc312dccd8e5c14b532ebe1bfd568dba5a8",
+      "title": "Lüksemburg U17",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNU96bnVJUlVocFVTN0JqV3hNVndqVTBZQmNITGVieElUU0lXZW9UUHR5VUdEb1pHdjgwZkg5bFRqSFF0ZGdmVWpyQ2ZxRmFiVDRfVFl5ZkZDVFZrNGJHOWtGUGw4bzBhUnVtZTBselQ3N3N5RHc1MGtsLV9ISlNUcUlIYWc?oc=5",
+      "source": "Sofascore",
+      "sourceCountry": "",
+      "sourceDomain": "sofascore.com",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2026-12-30T07:34:34.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg U17",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg U17",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg U17",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg U17",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "b4263ee61f064e5a619f4a24d6b4720acd2b8230",
+      "title": "Achtung, Kontrolle: Hier stehen Blitzer in der Region Trier und Luxemburg",
+      "url": "https://www.volksfreund.de/blaulicht/trier-mosel-eifel-luxemburg-aktuelle-blitzer_aid-59106153",
+      "source": "Volksfreund",
+      "sourceCountry": "",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T07:15:24.000Z",
+      "summary": "Immer wieder gibt es neue Standorte für Blitzer im Raum Trier, Wittlich, Bitburg und Daun, aber auch in Luxemburg. An diesen Orten sind Geschwindigkeitsmessungen angekündigt.",
+      "imageUrl": "https://www.volksfreund.de/imgs/28/1/0/7/1/4/1/2/8/3/tok_89102e17cdb2e621d1cb3f069fa2d183/w950_h950_x1576_y812_DPA_bfunk_dpa_5FB11E000443CAA5-36118739f7ee8b36.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Opgepasst, kontrolléiert: An der Regioun Tréier a Lëtzebuerg ginn et Vitessekameraen",
+          "summary": "Et ginn ëmmer nees Plazen fir d'Vitesse Kameraen an der Géigend vun Tréier, Wittlich, Bitburg an Daun, awer och zu Lëtzebuerg. Geschwindegkeetsmessungen goufen op dëse Plazen ugekënnegt."
+        },
+        "fr": {
+          "title": "Attention, vérifiez : Il y a des radars dans la région de Trèves et du Luxembourg",
+          "summary": "Il y a toujours de nouveaux emplacements pour les radars dans la région de Trèves, Wittlich, Bitburg et Daun, mais aussi au Luxembourg. Des mesures de vitesse ont été annoncées à ces endroits."
+        },
+        "en": {
+          "title": "Attention, check: There are speed cameras in the Trier and Luxembourg region",
+          "summary": "There are always new locations for speed cameras in the Trier, Wittlich, Bitburg and Daun area, but also in Luxembourg. Speed ​​measurements have been announced at these locations."
+        }
+      }
     },
     {
       "id": "895154ec33a7d2c977285192cd4021251e348110",
@@ -3800,6 +5017,40 @@
         "lb": {
           "title": "D'Stärenreeche vu Lëtzebuerg: Weltraum als \"strategesch Infrastruktur\" - Lëtzebuerg baut fir 195 Mio.",
           "summary": "De Grand-Duché konzentréiert sech weider op de Weltraum. Am Süde vum Land rullen d'Bagger fir den \"Neos Space Campus\". En Testzenter fir Satellitten a Raumfaartausrüstung soll um Campus gebaut ginn - ee vun de modi..."
+        }
+      }
+    },
+    {
+      "id": "1211ae4f236b92c5d15374ea5c8c34551364bc0e",
+      "title": "普徠仕(盧森堡)系列基金－普徠仕收益非投資等級債券基金Adm級別(美元)",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQUVBQSVNGR2pRZ25zaXZGWVI2Q2tDSmRBSmFfU0lhSFRybVpKWFgzT0xaUFY0YzhUaFVxSExIcTJKUGFUaWhVM1RXd0EzdnVUQlRvSGNZOXFFRHVtRU5FUUt1MzNVRHRlMVZKR18xbUFCdzNEcENYZVZYTGYxSjg4RzJON1NZOXVJOTM5X0VjaFNrUVAydURwTmlCMnRFakR5VXc5d3dueDlYOTJwRjh4Qi1mSkw4QjJLaDJRUUsycUp3RUdrci10TWlGMUtzcXc4ZUMzMUloVUsyWkxtRTJlTGNkOWFDSExyM2xQeUZmMmFxRXprd09wYksxLUQ3am5ya0RzMWJnbTQxNE1GLXF1SUZVanJUOTRGaVhtSDV4WmtYNUVCUTNfanliMlpadVJsaE9VcXVVTVlEMGUxUkRSYVVxU2x3UTdLWnZBTTY2eXNONUJZdXRhU2ZuYUM0WXdtamhrMkhB?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T06:02:45.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Pulse (Luxembourg) Series Funds - Pulse Income Non-Investment Grade Bond Fund Adm Level (USD)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Pulse (Luxembourg) Series Funds – Verwaltungsebene des Pulse Income Non-Investment Grade Bond Fund (USD)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Pulse (Luxembourg) Series Funds - Pulse Income Non-Investment Grade Bond Fund Adm Level (USD)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Pulse (Luxembourg) Series Funds - Pulse Income Non-Investment Grade Bond Fund Adm Level (USD)",
+          "summary": ""
         }
       }
     },
@@ -3994,12 +5245,25 @@
       "type": "video",
       "lang": "en",
       "publishedAt": "2026-12-30T03:07:49.664Z",
-      "summary": "",
+      "summary": "... the visit of the the state visit of the Royal Highnesses Grand Duke and Grand Duchess of Luxembourg to India at the invitation of ...",
       "imageUrl": "https://i.ytimg.com/vi/_0wH6PAYlBc/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARg7IEcocjAP&rs=AOn4CLDZZutiyFZ7Bz_hZmrJVF9LOrKrUA",
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Offizieller Sprecher des Staatsbesuchs aus Luxemburg.",
+          "summary": "... der Besuch des Staatsbesuchs der Königlichen Hoheiten des Großherzogs und der Großherzogin von Luxemburg in Indien auf Einladung von ..."
+        },
+        "lb": {
+          "title": "Offiziell Pressespriecher op der Staatsvisite vu Lëtzebuerg.",
+          "summary": "... d'Visite vun der Staatsvisite vum Royal Highnesses Groussherzog a Groussherzogin vu Lëtzebuerg an Indien op Invitatioun vum ..."
+        },
+        "fr": {
+          "title": "Porte-parole officiel pour la visite d'État du Luxembourg.",
+          "summary": "... la visite d'État des Altesses Royales le Grand-Duc et la Grande-Duchesse de Luxembourg en Inde à l'invitation de ..."
+        }
+      }
     },
     {
       "id": "0411bf21c35f30fefb4cce0791e81f4cf9986bb8",
@@ -4110,7 +5374,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburger Brezel-Nuggets-Markt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerger Pretzel Nuggets Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des pépites de bretzel 2026 : données commerciales et tendances",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Pretzel Nuggets Market 2026: Trade Data and Trends",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "2859cbc14a4a5033dffd8d595609e9173b7bd5e5",
@@ -4127,7 +5408,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "OVG Koblenz: Dofir sinn d’Grenzkontrolle mat Lëtzebuerg legal",
+          "summary": ""
+        },
+        "en": {
+          "title": "OVG Koblenz: That's why border controls with Luxembourg are legal",
+          "summary": ""
+        },
+        "fr": {
+          "title": "OVG Koblenz : C'est pourquoi les contrôles aux frontières avec le Luxembourg sont légaux",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "38bfa9a3f81d612e7f9360de6c405245a9d31ada",
@@ -4205,7 +5499,92 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Pferdefleischmarkt in Luxemburg 2026",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Päerdsfleeschmaart zu Lëtzebuerg 2026",
+          "summary": ""
+        },
+        "en": {
+          "title": "Horse meat market in Luxembourg 2026",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché de la viande chevaline au Luxembourg 2026",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "7df3ec8853181123cfed0330922d3c774e495465",
+      "title": "Michel Platini vs Luxembourg 1985 - The Genius of Le Roi",
+      "url": "https://www.youtube.com/watch?v=7UwmWHJqrOo",
+      "source": "Cristiano Puskas",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ko",
+      "publishedAt": "2026-12-29T22:06:58.360Z",
+      "summary": "30/10/1985 : France 6-0 Luxembourg.",
+      "imageUrl": "https://i.ytimg.com/vi/7UwmWHJqrOo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrI8hRxLbge3TKBICp4w1iirMKwg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Michel Platini gegen Luxemburg 1985 – Das Genie von Le Roi",
+          "summary": "30.10.1985: Frankreich – Luxemburg 6:0."
+        },
+        "lb": {
+          "title": "Michel Platini vs Luxembourg 1985 - The Genius of Le Roi",
+          "summary": "30.10.1985: Frankräich 6-0 Lëtzebuerg."
+        },
+        "fr": {
+          "title": "Michel Platini vs Luxembourg 1985 - Le Génie du Roi",
+          "summary": "30/10/1985 : France 6-0 Luxembourg."
+        },
+        "en": {
+          "title": "Michel Platini vs Luxembourg 1985 - The Genius of Le Roi",
+          "summary": "30/10/1985: France 6-0 Luxembourg."
+        }
+      }
+    },
+    {
+      "id": "d663ca03c33fe12ec18b07ebaec750edd8dd173f",
+      "title": "«Primera vez»: Luxemburgo hará su primera visita de Estado a la India #Shorts",
+      "url": "https://www.youtube.com/watch?v=Laus-5AZLzA",
+      "source": "Familia Real Noticias",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-29T22:06:57.388Z",
+      "summary": "Guillermo y Estefanía de Luxemburgo harán una visita de Estado a la India del 6 al 11 de enero de 2027. Será la primera visita ...",
+      "imageUrl": "https://i.ytimg.com/vi/Laus-5AZLzA/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBzgWAAoAKigIMCAAQARh_IBMoHDAP&rs=AOn4CLCTm86T30RhbW_MoZXzinL7S2lBeQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "«Éischte Kéier»: Lëtzebuerg mécht seng éischt Staatsvisite an Indien #Shorts",
+          "summary": "De William an d'Stephanie vu Lëtzebuerg maachen vum 6. bis den 11. Januar 2027 eng Staatsvisite an Indien. Et ass déi éischt Visite..."
+        },
+        "de": {
+          "title": "«Zum ersten Mal»: Luxemburg wird seinen ersten Staatsbesuch in Indien machen #Shorts",
+          "summary": "Wilhelm und Stephanie von Luxemburg werden vom 6. bis 11. Januar 2027 Indien einen Staatsbesuch abstatten. Es wird der erste Besuch sein..."
+        },
+        "en": {
+          "title": "«First time»: Luxembourg will make its first state visit to India #Shorts",
+          "summary": "William and Stephanie of Luxembourg will make a state visit to India from January 6 to 11, 2027. It will be the first visit..."
+        },
+        "fr": {
+          "title": "«Première fois»: le Luxembourg effectuera sa première visite d'État en Inde #Shorts",
+          "summary": "William et Stéphanie du Luxembourg effectueront une visite d'État en Inde du 6 au 11 janvier 2027. Ce sera la première visite..."
+        }
+      }
     },
     {
       "id": "2f5893b7103907f2f2e52c051efc040f134ae55b",
@@ -4642,7 +6021,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Ergebnis des Spiels zwischen Luxemburg und Aserbaidschan: 0:0-Unentschieden in der European Nations League",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Resultat vum Match tëscht Lëtzebuerg an Aserbaidschan: 0-0 an der European Nations League",
+          "summary": ""
+        },
+        "en": {
+          "title": "Result of the match between Luxembourg and Azerbaijan: 0-0 draw in the European Nations League",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Résultat du match entre le Luxembourg et l'Azerbaïdjan : nul 0-0 en Ligue européenne des nations",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "874b6378e8798972d18d2b66776729310ee4d39e",
@@ -4760,6 +6156,36 @@
         },
         "lb": {
           "title": "Gäscht aus Italien, Lëtzebuerg a Saarland",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "215b70ff7f6d6dbfcc4adb898b9ac57ab690f602",
+      "title": "Grand Duke and Grand Duchess of Luxembourg on state visit to India next month: MEA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmJsVXFZdS1ELVhFZ2VtWndYaDFWZl9jem5vX09OM2VMdzJ6ZDNDZXhmWVB4Q0ZFTVRldWN3NWE1enp6U1ViUnBJMXBiOW9OR09iMzJBcGhxNERncGpyTzc3ZV9FaUIxSFRMWHJOaWFXZWRhTzY4VFE4VXQwbEIwblpIZzVaMkhsRVEwM0Nnem5la3NQUzdjaTEtYXdaZURJTk1SV1RYZE9rc0U?oc=5",
+      "source": "News On AIR",
+      "sourceCountry": "",
+      "sourceDomain": "newsonair.gov.in",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:35:47.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Großherzog und Großherzogin von Luxemburg auf Staatsbesuch in Indien nächsten Monat: MEA",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Groussherzog a Groussherzogin vu Lëtzebuerg op Staatsvisite nächste Mount an Indien: MEA",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Grand-Duc et la Grande-Duchesse de Luxembourg en visite d'État en Inde le mois prochain (MEA)",
           "summary": ""
         }
       }
@@ -8163,6 +9589,36 @@
         "en": {
           "title": "“Andy Warhol: the line and the image” at the Luxembourg Museum",
           "summary": ""
+        }
+      }
+    },
+    {
+      "id": "66053b6abca4faebe49fadbab02acca7221beb5e",
+      "title": "Why Is Luxembourg's Transport Free?",
+      "url": "https://www.youtube.com/watch?v=MDdIrSq93-w",
+      "source": "Esploure",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:06:57.372Z",
+      "summary": "Luxembourg made public transport free for everyone, with a few exceptions like cross border services and first class on domestic ...",
+      "imageUrl": "https://i.ytimg.com/vi/MDdIrSq93-w/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgTIFEofzAP&rs=AOn4CLC2LAeA6ouAZokq2c0SFhbr2GxcjQ",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Warum ist der Transport in Luxemburg kostenlos?",
+          "summary": "Luxemburg machte den öffentlichen Nahverkehr für alle kostenlos, mit wenigen Ausnahmen wie grenzüberschreitenden Diensten und der ersten Klasse im Inland ..."
+        },
+        "lb": {
+          "title": "Firwat ass den Transport zu Lëtzebuerg gratis?",
+          "summary": "Lëtzebuerg huet den ëffentlechen Transport gratis fir jiddereen gemaach, mat e puer Ausnahmen wéi Grenzdéngschter an Éischt Klass am Haus ..."
+        },
+        "fr": {
+          "title": "Pourquoi les transports luxembourgeois sont-ils gratuits ?",
+          "summary": "Le Luxembourg a rendu les transports publics gratuits pour tous, à quelques exceptions près comme les services transfrontaliers et la première classe sur les vols intérieurs..."
         }
       }
     },
@@ -14469,6 +15925,40 @@
         "fr": {
           "title": "Moins de demandeurs d'asile: Dobrindt assouplit les contrôles aux frontières - ce qui change pour les navetteurs luxembourgeois",
           "summary": "Les contrôles aux frontières doivent être assouplis à partir de janvier. Au lieu de contrôles fixes, il existe davantage de recherches mobiles. Cela signifie-t-il que les points de contrôle sur l’A64 et l’A60 vont disparaître ?"
+        }
+      }
+    },
+    {
+      "id": "d6c139b5032a86fbc6947aa6ed7e71945bbb2320",
+      "title": "A noyb leva as autoridades de proteção de dados do Luxemburgo e da Áustria a tribunal por protegerem a Amazon",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUFZZnNJMm9oT3pVTTJEN1QzME1pR3FCNjhKX0d4UHBwaEIxaEFCTmI5Qkk4cVVnUUVMRWVfREhWcUc4MlczUk1JUmtFUVNNdkhLM3BHRkRrcDFKNk8xVVJxZVZWempjRkNmeC0yNUw0M0k2NW94azRnazg3dkp2TG96Mk84VDhnN3huR3dIYm8?oc=5",
+      "source": "noyb.eu",
+      "sourceCountry": "",
+      "sourceDomain": "noyb.eu",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-23T13:17:39.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "noyb hëlt Lëtzebuerg an Éisträichesch Dateschutzautoritéiten viru Geriicht fir Amazon ze schützen",
+          "summary": ""
+        },
+        "de": {
+          "title": "noyb verklagt luxemburgische und österreichische Datenschutzbehörden wegen des Schutzes von Amazon",
+          "summary": ""
+        },
+        "en": {
+          "title": "noyb takes Luxembourg and Austrian data protection authorities to court for protecting Amazon",
+          "summary": ""
+        },
+        "fr": {
+          "title": "noyb poursuit les autorités luxembourgeoises et autrichiennes de protection des données en justice pour avoir protégé Amazon",
+          "summary": ""
         }
       }
     },
@@ -50346,1025 +51836,6 @@
         },
         "fr": {
           "title": "Kangwon Land présente le menu gagnant de la Coupe du Monde Culinaire Luxembourgeoise",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "540ad48fa346aece2a62da64e3228ac377f0cd42",
-      "title": "동두천시, 룩셈부르크 6·25 참전 기념 특별전…외교부 공공외교 우수기관 선정",
-      "url": "https://www.newstnt.com/news/articleView.html?idxno=733520",
-      "source": "뉴스티앤티",
-      "sourceCountry": "",
-      "sourceDomain": "newstnt.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T08:23:43.000Z",
-      "summary": "동두천시가 룩셈부르크와의 6·25전쟁 참전 역사 공동 전시를 통해 보훈·평화 분야 국제교류를 확대한 공로를 인정받아 외교부의 공공외교 우수기관으로 선정됐다.외교부는 중앙행정기관과 지방자치단체, 재외공관을 대상으로 국내외 기관과 협력해 공공외교 성과를 거둔 사례를 공모하고 지난 9일 \\'2026년 공공외교 우수사례\\' 10건을 발표했다.동두천시의 우수사례로 선정된 특별전은 지난해 자크 플리스 주한 룩셈부르크 대사가 상봉암동 벨기에·룩셈부르크 참전기념비와 자유수호평화박물관을 방문하면서 시작됐다.당시 진행된 유물 기증 및 대여 논의를…",
-      "imageUrl": "https://cdn.newstnt.com/news/photo/202612/733520_739871_4422.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Dongducheon City, Spezialausstellung zur Gedenkminutt vum Lëtzebuerger Koreakrich... Ausgewielt als excellent ëffentlech Diplomatie Institutioun vum Ausseministère",
-          "summary": "Dongducheon City gouf als eng excellent ëffentlech Diplomatie Organisatioun vum Ausseministère ausgewielt als Unerkennung fir hire Bäitrag zu Ausbau internationalen Austausch am Beräich vun Veteranen a Fridden duerch eng gemeinsam Ausstellung vun der Geschicht vun Participatioun am Koreakrich mat Lëtzebuerg. Den Ausseministère huet en oppenen Opruff fir Fäll vun ëffentlech Diplomatie Leeschtungen an Zesummenaarbecht mat auslänneschen an auslänneschen Organisatiounen ofgehalen zentral administrativ Agencen, lokal Regierungen, an Ambassaden am Ausland gezielt, an annoncéiert 10 '2026 Bescht Ëffentlech Diplomatie Fäll' den 9. Dongducheon City Déi speziell Ausstellung, déi als exzellent Beispill gewielt gouf, war d'lescht Joer de Jacques Pliss ..."
-        },
-        "de": {
-          "title": "Dongducheon City, Sonderausstellung zum Gedenken an den Koreakrieg in Luxemburg... Vom Außenministerium als hervorragende Institution für öffentliche Diplomatie ausgewählt",
-          "summary": "Die Stadt Dongducheon wurde vom Außenministerium in Anerkennung ihres Beitrags zur Ausweitung des internationalen Austauschs in den Bereichen Veteranen und Frieden durch eine gemeinsame Ausstellung über die Geschichte der Teilnahme am Koreakrieg mit Luxemburg als hervorragende Organisation für öffentliche Diplomatie ausgewählt. Das Außenministerium veranstaltete in Zusammenarbeit mit in- und ausländischen Organisationen eine offene Ausschreibung für Fälle öffentlicher Diplomatie, die sich an zentrale Verwaltungsbehörden, lokale Regierungen und Botschaften im Ausland richtete, und kündigte am 9. die 10 „besten Fälle öffentlicher Diplomatie 2026“ an. Dongducheon City Die Sonderausstellung, die als hervorragendes Beispiel ausgewählt wurde, war letztes Jahr Jacques Pliss..."
-        },
-        "en": {
-          "title": "Dongducheon City, special exhibition commemorating Luxembourg's Korean War... Selected as an excellent public diplomacy institution by the Ministry of Foreign Affairs",
-          "summary": "Dongducheon City was selected as an excellent public diplomacy organization by the Ministry of Foreign Affairs in recognition of its contribution to expanding international exchanges in the fields of veterans and peace through a joint exhibition of the history of participation in the Korean War with Luxembourg. The Ministry of Foreign Affairs held an open call for cases of public diplomacy achievements in cooperation with domestic and foreign organizations targeting central administrative agencies, local governments, and embassies abroad, and announced 10 '2026 Best Public Diplomacy Cases' on the 9th. Dongducheon City The special exhibition selected as an excellent example was last year's Jacques Pliss..."
-        },
-        "fr": {
-          "title": "Dongducheon City, exposition spéciale commémorant la guerre de Corée au Luxembourg... Sélectionnée comme excellente institution de diplomatie publique par le ministère des Affaires étrangères",
-          "summary": "La ville de Dongducheon a été sélectionnée comme excellente organisation de diplomatie publique par le ministère des Affaires étrangères en reconnaissance de sa contribution au développement des échanges internationaux dans les domaines des anciens combattants et de la paix à travers une exposition conjointe sur l'histoire de la participation à la guerre de Corée avec le Luxembourg. Le ministère des Affaires étrangères a lancé un appel ouvert à des cas de réussite en diplomatie publique en coopération avec des organisations nationales et étrangères ciblant les agences administratives centrales, les gouvernements locaux et les ambassades à l'étranger, et a annoncé le 9 les 10 « Meilleurs cas de diplomatie publique 2026 ». Ville de Dongducheon L'exposition spéciale sélectionnée comme excellent exemple était celle de Jacques Pliss de l'année dernière..."
-        }
-      }
-    },
-    {
-      "id": "8497d5af1e39cf81cd86491cd4b04e2af9ba6f0b",
-      "title": "France-Luxembourg : 131 000 travailleurs frontaliers au cœur d'un nouvel accord de coopération",
-      "url": "https://infodujour.fr/economie/transports/88485-france-luxembourg-131-000-travailleurs-frontaliers-au-coeur-dun-nouvel-accord-de-cooperation",
-      "source": "Infodujour.fr",
-      "sourceCountry": "",
-      "sourceDomain": "infodujour.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-10T08:21:55.000Z",
-      "summary": "Frontière franco-luxembourgeoise (DR) Transports, chômage, télétravail, petite enfance, sécurité : réunis à Metz le 9 décembre 2026, les gouvernements français et luxembourgeois ont décidé de franchir une nouvelle étape dans leur coopération transfrontalière. L’article France-Luxembourg : 131 000 t…",
-      "imageUrl": "https://infodujour.fr/wp-content/uploads/2020/03/Fronti%C3%A8re-franco-luxembourgeoise-300x200.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Frankreich-Luxemburg: 131.000 Grenzgänger im Mittelpunkt eines neuen Kooperationsabkommens",
-          "summary": "Französisch-luxemburgische Grenze (DR) Verkehr, Arbeitslosigkeit, Telearbeit, frühe Kindheit, Sicherheit: Bei ihrem Treffen am 9. Dezember 2026 in Metz haben die französische und die luxemburgische Regierung beschlossen, einen neuen Schritt zu unternehmen..."
-        },
-        "lb": {
-          "title": "Frankräich-Lëtzebuerg: 131.000 Grenzaarbechter am Kär vun engem neie Kooperatiounsaccord",
-          "summary": "Franséisch-Lëtzebuerger Grenz (DR) Transport, Chômage, Téléaarbechten, fréizäiteg, Sécherheet: Sëtzung zu Metz den 9. Dezember 2026 hunn déi franséisch a Lëtzebuerger Regierung decidéiert en neie Schrëtt ze huelen..."
-        },
-        "en": {
-          "title": "France-Luxembourg: 131,000 cross-border workers at the heart of a new cooperation agreement",
-          "summary": "Franco-Luxembourg border (DR) Transport, unemployment, teleworking, early childhood, security: meeting in Metz on December 9, 2026, the French and Luxembourg governments have decided to take a new step..."
-        }
-      }
-    },
-    {
-      "id": "1ce35a341f7c079cabb23c85f152901cef0f1bdc",
-      "title": "강원랜드, ‘룩셈부르크 요리월드컵 수상메뉴 특별전’ 개최",
-      "url": "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22653",
-      "source": "호텔앤레스토랑",
-      "sourceCountry": "",
-      "sourceDomain": "hotelrestaurant.co.kr",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T08:09:56.000Z",
-      "summary": "강원랜드(대표이사 김도균)가 10일 하이원리조트 컨벤션홀에서 ‘룩셈부르크 요리월드컵 수상메뉴 특별전’을 개최했다고 밝혔다.‘룩셈부르크 요리월드컵’은 4년마다 열리는 세계적인 요리경연대회로, 지난 20일부터 26일까지 룩셈부르크에서 개최됐으며, 강원랜드는 출전 셰프 전원 메달 획득의 쾌거를 거뒀다. 김도균 대표이사를 비롯한 임직원들이 참석한 이날 특별전에서는 ‘룩셈부르크 요리월드컵’컬리너리 아트(Culinary Art) 부문에서 하이원리조트 조리팀 셰프 4인이 대회 수상작을 직접 재현했다.출전 셰프들은 대회에서 선보인 핑거푸드 4종과",
-      "imageUrl": "https://cdn.hotelrestaurant.co.kr/news/photo/202612/22653_74651_825.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kangwon Land hält 'Luxembourg Culinary World Cup Winning Menu Special Exhibition'",
-          "summary": "Kangwon Land (CEO Kim Do-gyun) huet den 10. annoncéiert datt et d'\"Luxembourg Culinary World Cup Winning Menu Special Exhibition\" an der High1 Resort Convention Hall ofgehalen huet. ‘Luxembourg Culinary World Cup’ ass e weltwäite Kachkonkurrenz, deen all véier Joer ofgehale gëtt a gouf vum 20. bis de 26. zu Lëtzebuerg ofgehalen, an de Kangwon Land huet de Feat erreecht, Medaillen ze gewannen fir all deelhuelende Käch. Op der spezieller Ausstellung op dësem Dag vun den Exekutiven a Mataarbechter, dorënner de CEO Kim Do-gyun, der 'Luxembourg Culinary World Cup' Culinary..."
-        },
-        "de": {
-          "title": "Kangwon Land veranstaltet „Luxemburger kulinarische Weltcup-Sonderausstellung“",
-          "summary": "Kangwon Land (CEO Kim Do-gyun) gab am 10. bekannt, dass es in der High1 Resort Convention Hall die „Luxembourg Culinary World Cup Winning Menu Special Exhibition“ veranstaltet. „Luxembourg Culinary World Cup“ ist ein globaler Kochwettbewerb, der alle vier Jahre stattfindet und vom 20. bis 26. in Luxemburg stattfand. Kangwon Land gelang das Kunststück, für alle teilnehmenden Köche Medaillen zu gewinnen. Auf der Sonderausstellung an diesem Tag, an der Führungskräfte und Mitarbeiter, darunter CEO Kim Do-gyun, teilnahmen, wurde der „Luxembourg Culinary World Cup“ präsentiert."
-        },
-        "en": {
-          "title": "Kangwon Land holds ‘Luxembourg Culinary World Cup Winning Menu Special Exhibition’",
-          "summary": "Kangwon Land (CEO Kim Do-gyun) announced on the 10th that it held the ‘Luxembourg Culinary World Cup Winning Menu Special Exhibition’ at the High1 Resort Convention Hall. ‘Luxembourg Culinary World Cup’ is a global cooking competition held every four years and was held in Luxembourg from the 20th to the 26th, and Kangwon Land achieved the feat of winning medals for all participating chefs. At the special exhibition on this day attended by executives and employees, including CEO Kim Do-gyun, the ‘Luxembourg Culinary World Cup’ Culinary..."
-        },
-        "fr": {
-          "title": "Kangwon Land organise « l'exposition spéciale du menu gagnant de la Coupe du monde culinaire luxembourgeoise »",
-          "summary": "Kangwon Land (PDG Kim Do-gyun) a annoncé le 10 qu'il organisait « l'exposition spéciale du menu gagnant de la Coupe du monde culinaire luxembourgeoise » au High1 Resort Convention Hall. La « Coupe du monde culinaire luxembourgeoise » est un concours culinaire mondial organisé tous les quatre ans et qui s'est déroulé au Luxembourg du 20 au 26, et Kangwon Land a réussi l'exploit de remporter des médailles pour tous les chefs participants. Lors de l'exposition spéciale de ce jour à laquelle ont participé des dirigeants et des employés, dont le PDG Kim Do-gyun, la Coupe du Monde Culinaire du Luxembourg..."
-        }
-      }
-    },
-    {
-      "id": "1f802c0e0d6544ef9451b9ba4ee36b11a5a5f444",
-      "title": "瑞銀 (盧森堡) 大中華股票基金 (美元)",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOFkydTlnaTZWd0VRM041S2hPcEUtVFdZN0lkb3A4UFFucmNuWHhPWlc5ZTZ1dkMtdE1tRGRNai1pdGctUWF1UC1ZaTBIRENMM2JTSU5wS0hESzhIdjllTUc4MFpneks4ZVY3YXpSVUNIYXBkREpENXI5Y012aEstQk02aGd2MERwU2Jkd3hNNU5BeG9HbEdnTWlFblp4OWdnS0F2RXBRMkVzNm1sdG5fZWVNem4xUC1DRHhLN1otb21SME52OW53ZG1wZWU4ek1qV1hONzlIamFpbmNnOVVwdUR4eVA4cS1lQllDQjNqekJNMXZTN1FZM09qS25TcVVTdlJYZkhzUHJDdTBPSlNUSTd0WHJZdjNIcml1QXRLbTBkZw?oc=5",
-      "source": "鉅亨網",
-      "sourceCountry": "",
-      "sourceDomain": "invest.cnyes.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "UBS (Luxembourg) Greater China Equity Fund (USD)",
-          "summary": ""
-        },
-        "de": {
-          "title": "UBS (Luxembourg) Greater China Equity Fund (USD)",
-          "summary": ""
-        },
-        "en": {
-          "title": "UBS (Luxembourg) Greater China Equity Fund (USD)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Fonds d'actions de la Grande Chine UBS (Luxembourg) (USD)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8ca0c068fb0483aedc8be32a156650891cce7a65",
-      "title": "瑞銀 (盧森堡) 全球多元關鍵趨勢基金 (美元)",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNSTBmQlFpdUZIZEQzdTIyZmtULWd4cWFFSTRaYl9VOF8zUS1ob05rTE9YaEUyMnFWd1dCaUc2ZnlNbjRGQ3lQYmdhSUhlc2Z0SEZUdFYtTVhsLUFYaU5aQXFmZ2FfNUIteGsxOUR1UmRtbzJBY1oyRUVncnByVUlOZWVzaEFxOFpYdUJHcHl3Y2RGbmZmTDBPQy0zMEljQUZiZGpkVnRHSjJLcFM4UE56dFZjcVBZYmpiOEQyZW9lQVFOeWFMN00zNHhVSmVEd3N4d1dzaENCcTdXeGwtWnd1a0w3V1dKUHl1Z0l2SXdFNy00aVNiR01OZm9BRGZMME9JaVk3a3RqOEJyY3RYNWVzbzNGYm9JaGNBdVNvNUxTOWRBb196Ul9tZ1NHX0VLYnZaQnNOd0R2N21KdVRkU0d1bUpQRjFIMDlvZjJva3J3?oc=5",
-      "source": "鉅亨網",
-      "sourceCountry": "",
-      "sourceDomain": "invest.cnyes.com",
-      "type": "article",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "UBS (Luxembourg) Global Multi-Key Trends Fund (USD)",
-          "summary": ""
-        },
-        "de": {
-          "title": "UBS (Luxemburg) Global Multi-Key Trends Fund (USD)",
-          "summary": ""
-        },
-        "en": {
-          "title": "UBS (Luxembourg) Global Multi-Key Trends Fund (USD)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Fonds mondial de tendances multi-clés UBS (Luxembourg) (USD)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "98424ae6fdbc382c359cde11e6cf19affac74957",
-      "title": "Luxembourg: Luxembourg Finance Forum 2026",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkZuU3BPOEh6TmpORTVJSlF2ZkZqNXFjSmRjX1JxdENOZktvZFIwM3pjeXZwTjk3NGZ2UktVRjlTVzB3YWRGaFF1bHh3czB3STk3ZFQ1N05VN04wdGVLNDRoS0hvOXFqN0w2WllSU2JnaEk2UTJZVjBBNEV5OXRkbHJrTEhCbEI3TXc?oc=5",
-      "source": "Financial Afrik",
-      "sourceCountry": "",
-      "sourceDomain": "financialafrik.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburg: Luxemburgisches Finanzforum 2026",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Luxembourg: Luxembourg Finance Forum 2026",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg : Forum financier luxembourgeois 2026",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "59decba2876a7bcc9cd08377b952bb2ee393befa",
-      "title": "Mutuactivos culmina la fusión de Mutuafondo FI en Luxemburgo con el traslado de 2.500 millones",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWlF0QUZGSGIwaEtWTkgweFdwc2hTaF9VWWU0blZSMXVFaVZzc0dHQjFtbUd5WG1TU3Mzc011SzJzcGtBcHk0NGQ4VFpjbXBMWEpWYXZWV3NoeW9LcTFxdzRNVTNIbEFYQjBXOXVVWHI4aWJZS2stNGZBZ2NPYTgzMHFQU3h6cUJlUDJFbnRTZm1FWjJDak5zcklEaHZjSndWMkIxYjJBR2g3dHB3TkFB?oc=5",
-      "source": "RankiaPro",
-      "sourceCountry": "",
-      "sourceDomain": "rankiapro.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Mutuativos fäerdeg d'Fusioun vum Mutuafondo FI zu Lëtzebuerg mat der Iwwerweisung vun 2,5 Milliarden",
-          "summary": ""
-        },
-        "de": {
-          "title": "Mutuativos schließt die Fusion von Mutuafondo FI in Luxemburg mit der Überweisung von 2,5 Milliarden ab",
-          "summary": ""
-        },
-        "en": {
-          "title": "Mutuativos completes the merger of Mutuafondo FI in Luxembourg with the transfer of 2.5 billion",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Mutuativos finalise la fusion de Mutuafondo FI au Luxembourg avec le transfert de 2,5 milliards",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "db162de1316fc04564802c4fed2a5d3552c73aa8",
-      "title": "동두천시, '룩셈부르크 6·25전쟁 참전 75주년 기념 특별전' 공공외교 우수기관 선정",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZbEtmREstMTdBWGxOZXBhUDZJOE9KbmNhOTlMQU9jQmhwVVBVU2p0emhVOW9sOUUwU0dISmFTNEl3RVRKRldiUGpVTGh6ZWxuRVhBNEFaOWJua1dnNDlwV0JodFlNeTU3S0l6ZlF3?oc=5",
-      "source": "뉴스후플러스",
-      "sourceCountry": "",
-      "sourceDomain": "newswhoplus.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Dongducheon City ausgewielt als eng exzellent ëffentlech Diplomatie Institutioun fir 'Spezialausstellung fir de 75. Anniversaire vun der Lëtzebuerger Participatioun am Koreakrich ze gedenken'",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Stadt Dongducheon wurde als hervorragende Institution für öffentliche Diplomatie für die „Sonderausstellung zum 75. Jahrestag der Teilnahme Luxemburgs am Koreakrieg“ ausgewählt.",
-          "summary": ""
-        },
-        "en": {
-          "title": "Dongducheon City selected as an excellent public diplomacy institution for ‘Special Exhibition Commemorating the 75th Anniversary of Luxembourg’s Participation in the Korean War’",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La ville de Dongducheon sélectionnée comme excellente institution de diplomatie publique pour « l’exposition spéciale commémorant le 75e anniversaire de la participation du Luxembourg à la guerre de Corée »",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "c881853dd9ead6943185eaab5009865f5040f293",
-      "title": "Λουξεμβούργο: Προσωρινή αναστολή λειτουργίας του αεροδρομίου λόγω drones",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXpZWnZyaUhYUEZYbk9LWEd5VWNKbE5LT1hKaUlQYnJRZko1RUVCdmhFV0xybll0ZmxPbl9WYmhydGV1LU55SFo3UU52U0dJdTdqZzU0ZUQwOFNteDJnMDlxQ2F5ZHU5Z1hMaU40LTFyN3hra0VhUFJOSWtmbWg2RmxnUWM4MXh4bWQzYmZqTldHS1RBR0ZBOVZZTUczRFRubEJMVnJVNVg0dV9wZWp4NUdnbGZDTjNqbWNDMlFVR19wdjRaOGQ0NDBB?oc=5",
-      "source": "Sigmalive",
-      "sourceCountry": "",
-      "sourceDomain": "sigmalive.com",
-      "type": "article",
-      "lang": "el",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg: Temporär Ophiewe vun de Fluchhafebetriber wéinst Dronen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg: Vorübergehende Einstellung des Flughafenbetriebs aufgrund von Drohnen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg : Suspension temporaire des opérations aéroportuaires à cause des drones",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg: Temporary suspension of airport operations due to drones",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "cfe8774b7a636bf309f086248e61364c8b5eb992",
-      "title": "강원랜드, ′룩셈부르크 요리월드컵 수상메뉴 특별전′ 열어",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWVNzbl9tc0gzVkxVemxXUFV3dE94MkttblllQmk1NU1PS08zczh5QU1wMlBobklGZGIwdG9Zc2h1Q2o2NDM3WU9WMjNxNG95RWlpRHAzUHFaejl5LTY0WmhIQlI3aE1qTFA1LThIWW90LXBq0gFyQVVfeXFMTzRPLUJVYVQ3ZXRrUXZoS1U5RXE2T2dRXzk1eEpPX0xqQjNpSkp6UXZYZ0o3LVJudzJ5b3NORFlkUUtNODFoeHFkTjd4T09TeHpEaXBDTHh3d3BRd1JhTjJrZFM4anNad1pTTnE4Qm1QOUV3?oc=5",
-      "source": "메가경제",
-      "sourceCountry": "",
-      "sourceDomain": "megaeconomy.co.kr",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kangwon Land mécht 'Luxembourg Culinary World Cup Winning Menu Special Exhibition' op",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Kangwon Land inaugure « l'exposition spéciale du menu gagnant de la Coupe du monde culinaire luxembourgeoise »",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kangwon Land eröffnet „Sonderausstellung „Luxemburger kulinarisches Weltcup-Gewinnermenü““",
-          "summary": ""
-        },
-        "en": {
-          "title": "Kangwon Land opens ‘Luxembourg Culinary World Cup Winning Menu Special Exhibition’",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a1172007d24fa478029db6299bb1a279467657fc",
-      "title": "Het duistere geheim achter de rijkdom van Luxemburg 🇱🇺 #geografie #luxeburg",
-      "url": "https://www.youtube.com/watch?v=EUqHtQBkefQ",
-      "source": "Cortexcell",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "nl",
-      "publishedAt": "2026-12-10T07:56:47.185Z",
-      "summary": "Luxembourg has a massive GDP per person, but its economic success relies on a surprising workforce dynamic. While the ...",
-      "imageUrl": "https://i.ytimg.com/vi/EUqHtQBkefQ/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAv4OigIMCAAQARgTIEkofzAP&rs=AOn4CLDER2hfbUK6g9mBVd38TKmQsqywdQ",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Dat donkelt Geheimnis hannert dem Lëtzebuerger Räichtum 🇱🇺 #geography #luxeburg",
-          "summary": "Lëtzebuerg huet e massive PIB pro Persoun, mä säi wirtschaftlechen Erfolleg hänkt vun enger iwwerraschender Aarbechtsdynamik of. Wärend de ..."
-        },
-        "de": {
-          "title": "Das dunkle Geheimnis hinter Luxemburgs Reichtum 🇱🇺 #geographie #luxeburg",
-          "summary": "Luxemburg verfügt über ein enormes BIP pro Kopf, doch sein wirtschaftlicher Erfolg beruht auf einer überraschenden Dynamik der Arbeitskräfte. Während die ..."
-        },
-        "fr": {
-          "title": "Le sombre secret de la richesse luxembourgeoise 🇱🇺 #géographie #luxeburg",
-          "summary": "Le Luxembourg a un PIB par habitant énorme, mais sa réussite économique repose sur une dynamique de main-d'œuvre surprenante. Alors que le..."
-        },
-        "en": {
-          "title": "The dark secret behind Luxembourg's wealth 🇱🇺 #geography #luxeburg",
-          "summary": "Luxembourg has a massive GDP per person, but its economic success relies on a surprising workforce dynamic. While the ..."
-        }
-      }
-    },
-    {
-      "id": "cc5f7c59aee0dbb15610ddcb16e81cbb517865c8",
-      "title": "Nextensa leases a floor of East Corner in Luxembourg at €47/m² per month",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbThQQVJqU29WektyN2VsRVk1dHVlem8zQXpESGliQ3UzOFctcnk0SnY5VDNNMi1DbGVqWlBYQUp1VTd1a1BOc2FVQVFubmNUU0h1WnVSM25qX015X1g3UkxNVW9oVU9uSWpQOXpyUTlZdkp1WkNOQ21YZ2xQOThTTnE3NjBzU0taOG9OTVdNai1DNU5uQXpnYkxHb2hsVlpYdXZGckRncU5FM29nUVlPbVdIaFowN0FHMmk1a2lQNW1qZVoxaWJ4NWNzRk1YZw?oc=5",
-      "source": "Idéal Investisseur",
-      "sourceCountry": "",
-      "sourceDomain": "ideal-investisseur.fr",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-10T07:56:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Nextensa leaset e Buedem vum East Corner zu Lëtzebuerg fir 47€/m² pro Mount",
-          "summary": ""
-        },
-        "de": {
-          "title": "Nextensa vermietet eine Etage im East Corner in Luxemburg für 47 €/m² und Monat",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Nextensa loue un étage d'East Corner à Luxembourg à 47 €/m² par mois",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "add4cdfabebdbad487be6f01902e61fe127e1292",
-      "title": "Nextensa loue un étage d'East Corner à Luxembourg à 47 €/m² par mois",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUjFLTFdrZUljbUlLZ2tkZ2VKOVV1bXdfaXpvQ0hwOVpYVG5mOEhnbXRad2xHWHRuZlJDb3VlbTZ2WlJNVlFwWWVyQUVyVTNNQmE4VC14Z0o0aFBLcUZ1WExhMTZLSWF2dTVsTmNjclZTekw4TExBQkNXdTl3QXM1bkJwSXZYc2ppUndaUE1lMUYtR0lUaXd4ZmNGdDRoNUxadUFwYVE2R3lPU0xaY1k0S3MzdlJwRGVjbjJjcA?oc=5",
-      "source": "Idéal Investisseur",
-      "sourceCountry": "",
-      "sourceDomain": "ideal-investisseur.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-10T07:56:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Nextensa mietet eine Etage in East Corner in Luxemburg für 47 €/m² und Monat",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Nextensa lount e Buedem am Oste Corner zu Lëtzebuerg fir 47€/m² pro Mount",
-          "summary": ""
-        },
-        "en": {
-          "title": "Nextensa rents a floor in East Corner in Luxembourg at €47/m² per month",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4799f5dedd1035b47dc4938e250385b150ea2749",
-      "title": "강원랜드, 룩셈부르크 요리월드컵 수상메뉴 특별전",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxTXV6WXVIRC1rR19GWmR6TENXaWI4UVBXWFBBV19hRy1PQnl1alkxaThVcUkyVXRIc1lhanZaNTJkNnpaNVJ3emVUNFpUR1F4M3NfVk92RTJKOF9kTk5iT2lSZEpYN3M?oc=5",
-      "source": "강원도민일보",
-      "sourceCountry": "",
-      "sourceDomain": "kado.net",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T07:51:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kangwon Land, Luxembourg Culinary World Cup Gewënner Menü Spezialausstellung",
-          "summary": ""
-        },
-        "de": {
-          "title": "Kangwon Land, Sonderausstellung mit preisgekrönten Menüs der kulinarischen Weltmeisterschaft in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Kangwon Land, Luxembourg Culinary World Cup winning menu special exhibition",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Kangwon Land, Luxembourg Exposition spéciale du menu gagnant de la Coupe du Monde Culinaire",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "78a520878377147c214edec959fc41af5b7b4005",
-      "title": "Nextensa-Promobe JV Signs Lease Deal at Luxembourg Property",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE1KMFAzRTRLN1NzOFYxVGZ3SlJDdzdRVmNyRmlwNC1Jc2doRW1hWjNJeU5SSVBpMmRxa1JvdHB2UFA0dm9xMXROUkl3dEZ6VVRPcEVLanhCQ2JvZXk0U3MtU2JSRFNnSVdhU2VBUE1QLTBNMjNFN2ZaX3dacTNiWWkwdTRHUk5iZFZ0Q1QzY2JoX1ZtTWVOdXhlWjRlWDltSzEwdWVSMWJrVUN3YUE5LVdn?oc=5",
-      "source": "www.marketscreener.com",
-      "sourceCountry": "",
-      "sourceDomain": "marketscreener.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-10T07:32:19.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Nextensa-Promobe JV ënnerschreift Lease Deal bei Luxembourg Property",
-          "summary": ""
-        },
-        "de": {
-          "title": "Nextensa-Promobe JV unterzeichnet Mietvertrag für Luxemburger Immobilien",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La JV Nextensa-Promobe signe un contrat de location pour un bien immobilier au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "545236cada145bb3d299d2daaeb546d9c3289d32",
-      "title": "Luxembourg cooperation: CFA3bn for impact businesses",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWhRN2ZXMlB0QU96NUJNSUFoVkhtdVd1ck1JZ0tibXJ4YjB2ZlFWMkVmMUVEVEpMRDFLcWFNMmc2RUlWTHR1UzJiWHBLNjE4emw2aWQyODdNYXZoZm93ZndhcTc1dVpFck91bldNN2FfaEViSTdlNVl2eW1IZ1JrR3V5SGY0VndCMjJjYkZ2X05LVXR6Y3hUOTJBQzJBTldYdjViN0F3LTZpZk5FY0NN?oc=5",
-      "source": "Socialnetlink",
-      "sourceCountry": "",
-      "sourceDomain": "socialnetlink.org",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-10T07:30:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Kooperatioun: 3 Milliarde CFA fir Impaktgeschäfter",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburgische Zusammenarbeit: 3 Mrd. CFA für Impact-Unternehmen",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg cooperation: CFA3bn for impact businesses",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6b4ce224245b19d580c6561c357c5e59fffd5e40",
-      "title": "Luxembourg Set to Choose SAMP/T NG Over Patriot",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pQ0ptQkZMSk9pdWZrQ1l4U1d2UnJrbFpfQUJYZzVibVZRQThpVVJCWG5BWnIycnR6S2lybUdLejhzYnEwcjNYbUxva20xWlQ2Nk1hdWRiU28?oc=5",
-      "source": "Israel Defense",
-      "sourceCountry": "",
-      "sourceDomain": "israeldefense.co.il",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-10T07:20:56.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg Set fir SAMP / T NG Iwwer Patriot ze wielen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg wird sich für SAMP/T NG statt Patriot entscheiden",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Luxembourg s'apprête à choisir SAMP/T NG plutôt que Patriot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4af30f22741c535a8720952341380dc391141cc8",
-      "title": "동두천시, 룩셈부르크 참전 75주년 특별전 외교부 공공외교 우수사례 선정",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWm5FYW9wVGc0di1JRGItV083dk1XWGN1VjI0UmppSXBCMktPdXRaY0JheEVvYWtVMGY4aDZMWmJGbm1LYXpoUFI4UjFnVGlNQ0dBam53?oc=5",
-      "source": "뉴스21 통신",
-      "sourceCountry": "",
-      "sourceDomain": "news21tongsin.co.kr",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T07:13:56.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Dongducheon City ausgewielt als excellent ëffentlech Diplomatie Fall vum Ausseministère fir eng speziell Ausstellung fir de 75. Anniversaire vun der Participatioun vu Lëtzebuerg am Koreakrich",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Stadt Dongducheon wurde vom Außenministerium als hervorragendes Beispiel für öffentliche Diplomatie für eine Sonderausstellung zum 75. Jahrestag der Teilnahme Luxemburgs am Koreakrieg ausgewählt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Dongducheon City selected as an excellent public diplomacy case by the Ministry of Foreign Affairs for a special exhibition marking the 75th anniversary of Luxembourg’s participation in the Korean War",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La ville de Dongducheon sélectionnée comme excellent cas de diplomatie publique par le ministère des Affaires étrangères pour une exposition spéciale marquant le 75e anniversaire de la participation du Luxembourg à la guerre de Corée",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "0c8ffdddb36b6c30d22a6dd744f1ba7c2047a999",
-      "title": "Höjdpunkter: Sinanis straffmiss kostade Luxemburg segern",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNE96bV9wbTd1OWdPREVjNHZPY19PZnd0M0s5MGNBYmFaU3RMZDNBR1dDbTFmbmZEMkRUTDE2aTBmbFVhUkxoRWJ1ZnRTYkJHYVBDa3ljMHplb2trVzhuLVhCdFZBUFFmTVV3SzdTQk0xUzRjSUxGTHl6QmNaNGkxQnNWbHlKS2kxd0F0R0RWbVlGSWl0bVVIbTlTamNLUklqTFJHQTVGcw?oc=5",
-      "source": "TV4 Nyheterna",
-      "sourceCountry": "",
-      "sourceDomain": "tv4.se",
-      "type": "article",
-      "lang": "sv",
-      "publishedAt": "2026-12-10T07:10:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Highlights: Dem Sinani seng Eelefmeter huet de Lëtzebuerger Victoire kascht",
-          "summary": ""
-        },
-        "de": {
-          "title": "Highlights: Sinanis verschossener Elfmeter kostete Luxemburg den Sieg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Highlights: Sinani's penalty miss cost Luxembourg victory",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Temps forts : le penalty raté de Sinani a coûté la victoire au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a737a63c1d22c1b42d2478b77f1be039d6ef8c2d",
-      "title": "Widerständlerin Hélène Hiertz: Was Luxemburgs erste Sterneköchin aus dem KZ mitbrachte",
-      "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-was-sternekoechin-helene-hiertz-aus-dem-kz-mitbrachte_aid-158978051",
-      "source": "Volksfreund",
-      "sourceCountry": "",
-      "sourceDomain": "volksfreund.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-10T06:50:00.000Z",
-      "summary": "Sie beschäftigte sich als KZ-Gefangene mit Kochrezepten und wurde dann zur Sterneköchin – die erstaunliche Biografie der Luxemburgerin Hélène Hiertz wird jetzt näher erforscht.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/2/8/9/7/9/8/7/9/7/tok_379756cd50d83fad862add7e2eaa66d6/w950_h950_x956_y517_Helene_Hiertz_ca._20_Jahre_alt_Zuschnitt-1c2f46f20c4a77b2.jpeg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Resistenz Hélène Hiertz: Wat den éischte Lëtzebuerger Stärekach aus dem KZ matbruecht huet",
-          "summary": "Als Konzentratiounslager Prisonnéier huet si u Kachrezepter geschafft a gouf duerno Stärekach - déi erstaunlech Biographie vun der Lëtzebuerger Hélène Hiertz gëtt elo méi am Detail ënnersicht."
-        },
-        "en": {
-          "title": "Resister Hélène Hiertz: What Luxembourg's first star chef brought with her from the concentration camp",
-          "summary": "As a concentration camp prisoner, she worked on cooking recipes and then became a star chef - the astonishing biography of Hélène Hiertz from Luxembourg is now being explored in more detail."
-        },
-        "fr": {
-          "title": "La résistante Hélène Hiertz : ce que le premier chef étoilé luxembourgeois a ramené du camp de concentration",
-          "summary": "Prisonnière des camps de concentration, elle a travaillé sur des recettes de cuisine puis est devenue chef étoilée - l'étonnante biographie de la Luxembourgeoise Hélène Hiertz est aujourd'hui explorée plus en détail."
-        }
-      }
-    },
-    {
-      "id": "0afa6875b0c89e0185a719a2237c96a9a019bdab",
-      "title": "Avrupa'da asgari ücretin zirvesi 2.771 euro! Lüksemburg ile Bulgaristan arasında 4,5 kat fark",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHpBWFQxOUZVNWtfQlVXSGdWZF9Vb084clhiUkh4UzNiZ0Y2T0RoTm9CZmd4NGJlSk9tOElnQmRieXBmNjBjZHVHWVhUTUZVTWRrTS1fUlZVbjFsVjI3NGhNZDE2Slp2clFCN2ZrOWFBd2Z0Sjg1dFFhbTg3emF3cXRKemNKcHBibmFIQlJlbktWUW1XRXJaT2NVaEpSbFlqV1U4MGF3TzRjejhXdFEyZkt0RmRXcjVkeENvQld1WlRZdEd0RDEwV2JHY2ltZEtU?oc=5",
-      "source": "Türkiye Gazetesi",
-      "sourceCountry": "",
-      "sourceDomain": "turkiyegazetesi.com.tr",
-      "type": "article",
-      "lang": "tr",
-      "publishedAt": "2026-12-10T05:54:30.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Den héchste Mindestloun an Europa läit bei 2.771 Euro! 4,5 Mol Ënnerscheed tëscht Lëtzebuerg a Bulgarien",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le salaire minimum le plus élevé d’Europe est de 2 771 euros ! 4,5 fois la différence entre le Luxembourg et la Bulgarie",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der höchste Mindestlohn in Europa beträgt 2.771 Euro! 4,5-facher Unterschied zwischen Luxemburg und Bulgarien",
-          "summary": ""
-        },
-        "en": {
-          "title": "The highest minimum wage in Europe is 2,771 euros! 4.5 times difference between Luxembourg and Bulgaria",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "2b87f61a7ad1bd1b9736f54d1f7426dc6b480e23",
-      "title": "동두천시, 룩셈부르크 6·25전쟁 특별전으로 공공외교 우수기관 선정",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5bzlTOGRZcXRpc2ZUSjdoZ0JJU2ozWmFpQW0xYTNBUFJNQ3gxTTNfbk0tWWs5RHc5R0N5b05wQTE4TXQxaXJlRWM1X2g1cWFCTlpGaUF6Q1VISjVy?oc=5",
-      "source": "뉴스핌",
-      "sourceCountry": "",
-      "sourceDomain": "newspim.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T05:37:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Dongducheon City ausgewielt als eng exzellent ëffentlech Diplomatie Institutioun fir d'Lëtzebuerger Koreakrich Spezialausstellung",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Stadt Dongducheon wurde als hervorragende Institution für öffentliche Diplomatie für die Sonderausstellung zum Koreakrieg in Luxemburg ausgewählt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Dongducheon City selected as an excellent public diplomacy institution for the Luxembourg Korean War Special Exhibition",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La ville de Dongducheon sélectionnée comme excellente institution de diplomatie publique pour l'exposition spéciale luxembourgeoise sur la guerre de Corée",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "eea6504c4a97adfb6075a35aefa6af625389e2c2",
-      "title": "Angajații părăsesc în masă instituțiile europene din Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeHhMNVQ0WTh6elE5U2RqOVRMaGgwTG1QN0VIY2FWa05kMXNmZnJfUTNRb0dsaXYxY21ILVdOYmxUTGlLMFNSVmFPcDdleTZPd1BPN2RWTHhEWjl5MTdaQjlJTFV2RGdUeUk1TkFoY0wzRy1PZ1Y5QjBMR2ZPa2xIT1lQWlhVVnlmbVZoMXF2b0NtWHBJV24xQTZVc1BwY3hNSHo1bFZBbjJTRGRuMGJZanJGZ0pZaDExdTJjRkFPRWZQOWxUVzRHdG1OcGNPMlFseF83VkRxZTRFQkhwaVE?oc=5",
-      "source": "noi.md",
-      "sourceCountry": "",
-      "sourceDomain": "noi.md",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-10T05:30:20.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Mitarbeiter verlassen in großen Mengen europäische Institutionen in Luxemburg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "D'Mataarbechter verloossen massiv europäesch Institutiounen zu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Employees are leaving European institutions in Luxembourg en masse",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Les salariés quittent massivement les institutions européennes au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "a1bed7be9671eb896c77959d6e412effeb7af123",
-      "title": "Banca March impulsa su expansión internacional desde Luxemburgo y abre su primera oficina en Portugal",
-      "url": "https://www.lavanguardia.com/economia/20261210/11700129/banca-celebra-centenario-expansion-internacional-portugal-luxemburgo-brl.html",
-      "source": "La Vanguardia",
-      "sourceCountry": "",
-      "sourceDomain": "lavanguardia.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-10T04:55:00.000Z",
-      "summary": "Como colofón al año de su centenario, Banca March impulsa su expansión internacional con una filial en Luxemburgo, de la que dependerá su primera oficina en Portugal. La entidad refuerza así su capacidad para ofrecer asesoramiento integral y soluciones de coinversión a sus clientes",
-      "imageUrl": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b118d374f963.r_d.767-512-2925.jpeg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Banca March treibt seine internationale Expansion von Luxemburg aus voran und eröffnet sein erstes Büro in Portugal",
-          "summary": "Als krönenden Abschluss ihres 100-jährigen Bestehens treibt Banca March ihre internationale Expansion mit einer Tochtergesellschaft in Luxemburg voran, von der auch ihr erstes Büro in Portugal abhängen wird. Das Unternehmen stärkt somit seine Fähigkeit, Folgendes anzubieten:"
-        },
-        "lb": {
-          "title": "Banca March fördert seng international Expansioun vu Lëtzebuerg a mécht säin éischte Büro a Portugal op",
-          "summary": "Als Kulminatioun vu sengem Centenaire, fuerdert d'Banca March hir international Expansioun mat enger Duechtergesellschaft zu Lëtzebuerg, op där hiren éischte Büro a Portugal hänkt. D'Entitéit verstäerkt also seng Kapazitéit fir ze bidden ..."
-        },
-        "en": {
-          "title": "Banca March promotes its international expansion from Luxembourg and opens its first office in Portugal",
-          "summary": "As a culmination of its centenary year, Banca March is promoting its international expansion with a subsidiary in Luxembourg, on which its first office in Portugal will depend. The entity thus reinforces its capacity to offer…"
-        },
-        "fr": {
-          "title": "Banca March favorise son expansion internationale depuis le Luxembourg et ouvre son premier bureau au Portugal",
-          "summary": "Pour couronner son centenaire, Banca March favorise son expansion internationale avec une filiale au Luxembourg, dont dépendra son premier bureau au Portugal. L’entité renforce ainsi sa capacité à proposer…"
-        }
-      }
-    },
-    {
-      "id": "b832f921dd142c2581bbb5e3fa9d3a24dce46f7d",
-      "title": "Люксембург - Loser Netherlands/Portugal:",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0hVQmlrRDhLd1d6a1VaRGxyYnBEeE10MVRiQjhsMFdBNk5hdmVSM3Z1cEZfVWwtUDBHdnRyY29TTVQ2X19mamUyNW11U2I5SldWeWxjQ25TMndzY2NaUDhMNDhydHJKTVRRQ0FYcXJvLXgxUTBCZVExZng5bkg1dUFVTGNWNXVrVkFNQzBDUDZJUzExSHJvNGViSW9TdXdVb3Rqdjl5UmRuT0x2eWYyLWdNMG1ObC1mNGRubVdSSU40aEttSnhuaWpubXQ?oc=5",
-      "source": "Sport24.ru",
-      "sourceCountry": "",
-      "sourceDomain": "sport24.ru",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-10T04:05:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg - Loser Holland/Portugal:",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg – Verlierer Niederlande/Portugal:",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg - Loser Netherlands/Portugal:",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg - Perdant Pays-Bas/Portugal :",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "76e476593b8eaccf492690971e36eee96acdb526",
-      "title": "Procurorul a cerut din nou o amânare, apoi s-a opus sesizării CJUE. Judecătoarea Sorina Marinaș a trimis cinci întrebări la Luxemburg",
-      "url": "https://www.presshub.ro/procurorul-a-cerut-din-nou-o-amanare-apoi-s-a-opus-sesizarii-cjue-judecatoarea-sorina-marinas-a-trimis-cinci-intrebari-la-luxemburg-426174/",
-      "source": "PRESShub",
-      "sourceCountry": "",
-      "sourceDomain": "presshub.ro",
-      "type": "article",
-      "lang": "ro",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "Procurorul de ședință de la Curtea de Apel Craiova a cerut pe 8 decembrie un nou termen pentru a-și pregăti concluziile privind sesizarea Curții de Justiție a Uniunii Europene (CJUE). Judecătoarea Sorina Iolanda Marinaș a respins amânarea. A arătat că parchetul primise deja timp să răspundă la acee…",
-      "imageUrl": "https://www.presshub.ro/wp-content/uploads/2025/12/sorina-marinas.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der Staatsanwalt beantragte erneut eine Vertagung und lehnte dann die Weiterleitung an den EuGH ab. Richterin Sorina Marinaș richtete fünf Fragen an Luxemburg",
-          "summary": "Der Anhörungsstaatsanwalt des Berufungsgerichts Craiova beantragte am 8. Dezember eine neue Frist, um seine Schlussfolgerungen bezüglich der Verweisung an den Gerichtshof der Europäischen Union (EuGH) vorzubereiten. Richterin Sorina Iolanda Marinaș..."
-        },
-        "lb": {
-          "title": "De Procureur huet nach eng Kéier eng Ausso gefuerdert, sech dunn géint de Referendum un den EU-Uerteel gewiert. D'Riichterin Sorina Marinaș huet fënnef Froen u Lëtzebuerg geschéckt",
-          "summary": "Den Héierprocureur vum Craiova Court of Appeal huet den 8. Dezember en neie Begrëff gefrot fir seng Conclusiounen iwwer d'Verweisung vum Geriichtshaff vun der Europäescher Unioun (CJEU) virzebereeden. Riichter Sorina Iolanda Marinaș..."
-        },
-        "en": {
-          "title": "The prosecutor again asked for an adjournment, then opposed the referral to the CJEU. Judge Sorina Marinaș sent five questions to Luxembourg",
-          "summary": "The hearing prosecutor from the Craiova Court of Appeal requested on December 8 a new term to prepare his conclusions regarding the referral to the Court of Justice of the European Union (CJEU). Judge Sorina Iolanda Marinaș..."
-        },
-        "fr": {
-          "title": "Le procureur a de nouveau demandé un ajournement, puis s'est opposé à la saisine de la CJUE. La juge Sorina Marinaș a envoyé cinq questions au Luxembourg",
-          "summary": "Le procureur d'audience près la cour d'appel de Craiova a demandé le 8 décembre un nouveau délai pour préparer ses conclusions concernant la saisine de la Cour de justice de l'Union européenne (CJUE). La juge Sorina Iolanda Marinaș..."
-        }
-      },
-      "enrichedAt": "2026-12-10T09:42:16.750Z"
-    },
-    {
-      "id": "bd50c9f3f4dfa86cff7fdae53bc6beb74e9d695c",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6MP2) Bond Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjBJdFpZRkUtNFRyNEpBOXBTWGVFaGRVZHJkOGYzZ3Vpc1VUcXdTQVNxUEdTZDE5QXdEOVFDT2I5UTJTR0RLUENBbDA4OXk1OFpJNC1qSFBUbEZwd1NBVjVBdFdmWEtkdDFtdlFqMzZSd3hBaHB5b0NkV0FHSy1pTXV2U2R1UnN3WURuVGRKaE42emVDUGR2Q1QtNDV6V05oUFNFdHJpOHA?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-10T03:59:27.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6MP2) Bond Präis an Devis",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6MP2) Anleihepreis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Cours et cotation de l'Obligation CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6MP2)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "e93045ceb76741b3329b57752c981a2d57b605ca",
-      "title": "[동두천소식]시, 룩셈부르크 6·25참전 특별전 ‘공공외교 우수사례’ 선정 등",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91VGdDTVdlU3VjbmE1T29tcmNPdzNCQWJrUWZ2VS1FX1hiTnhqY3M0MDFfLVh3SERaSjNya1JDd0VHRkdLaXlZNDNCSnJjSFNzVFRjM2podmZIY2tpel9NMNIBeEFVX3lxTE1Da09xdXkzU3dMN0lOX2NIYTFCZWRGNDFqNE5fWEtGZUJiVHFELWEtTXhyS0tfYUpwQzEyRFFmeTNnaUgyNGVfbWt3bU9GckdtRTZLdEFLckk0OFZMeVctcmFwUW1TTks5OXlUU3lpdUU2bV9EN1ZyTQ?oc=5",
-      "source": "뉴시스",
-      "sourceCountry": "",
-      "sourceDomain": "newsis.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T03:50:46.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "[Dongducheon News] Stad, Lëtzebuerg 25. Juni Participatioun Spezialausstellung Ausgewielt als ‘Excellent Public Diplomacy Case’, etc.",
-          "summary": ""
-        },
-        "de": {
-          "title": "[Dongducheon News] Stadt, Luxemburg 25. Juni Teilnahme Sonderausstellung als „Ausgezeichneter Fall öffentlicher Diplomatie“ usw. ausgewählt.",
-          "summary": ""
-        },
-        "en": {
-          "title": "[Dongducheon News] City, Luxembourg June 25 Participation Special Exhibition Selected as ‘Excellent Public Diplomacy Case’, etc.",
-          "summary": ""
-        },
-        "fr": {
-          "title": "[Dongducheon News] Ville, Luxembourg 25 juin Participation Exposition spéciale sélectionnée comme « Excellent cas de diplomatie publique », etc.",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b005c2c1735e014dd3f9fa71b341c6e79b31b126",
-      "title": "혁명도 전쟁도 아니었다? '여자라서 안 된다'는 법 때문에 진짜 독립국이 된 나라 룩셈부르크",
-      "url": "https://www.youtube.com/watch?v=IexXtcT_Ltc",
-      "source": "뉴보이스경제",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T03:17:15.950Z",
-      "summary": "오늘날 1인당 국민소득 세계 최상위권을 달리는 유럽의 강소국, 룩셈부르크. 하지만 이 작고 부유한 나라가 온전한 주권국으로 서기 ...",
-      "imageUrl": "https://i.ytimg.com/vi/IexXtcT_Ltc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAiPZpdIESda8VIOmx9dRpoCD3AEw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "War et weder eng Revolutioun nach e Krich? Lëtzebuerg, e Land dat e wierklech onofhängegt Land gouf wéinst dem Gesetz dat gesot huet \"Dir kënnt et net well Dir eng Fra sidd\"",
-          "summary": "Haut ass Lëtzebuerg e klengt europäescht Land mat dem héchsten Akommes pro Awunner op der Welt. Awer fir dëst klengt, räich Land als voll souverän Natioun ze stoen ..."
-        },
-        "de": {
-          "title": "War es weder eine Revolution noch ein Krieg? Luxemburg, ein Land, das zu einem wirklich unabhängigen Land wurde, weil es ein Gesetz gab, das besagte: „Du darfst es nicht tun, weil du eine Frau bist.“",
-          "summary": "Heute ist Luxemburg ein kleines europäisches Land mit dem höchsten Pro-Kopf-Einkommen der Welt. Aber damit dieses kleine, wohlhabende Land als völlig souveräne Nation bestehen kann ..."
-        },
-        "en": {
-          "title": "Was it neither a revolution nor a war? Luxembourg, a country that became a truly independent country because of the law that said 'you can't do it because you're a woman'",
-          "summary": "Today, Luxembourg is a small European country with the highest per capita income in the world. But for this small, wealthy country to stand as a fully sovereign nation..."
-        },
-        "fr": {
-          "title": "N'était-ce ni une révolution ni une guerre ? Le Luxembourg, un pays devenu véritablement indépendant grâce à la loi qui disait \"tu ne peux pas le faire parce que tu es une femme\".",
-          "summary": "Aujourd'hui, le Luxembourg est un petit pays européen avec le revenu par habitant le plus élevé au monde. Mais pour que ce petit pays riche soit une nation pleinement souveraine..."
-        }
-      }
-    },
-    {
-      "id": "90591b58d72c8e7387b88e76e0f764f2a9018ffc",
-      "title": "동두천시, 룩셈부르크 6·25전쟁 참전 특별전으로 공공외교 우수기관 선정",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfMTdOY0JoTk9lQUhLU2ZzajV2c1dkeGNsQkJncDBpNHUyWXZmUVZuOHVXS2p0aEpsTFpiYV9uYkdEc2tpRjRlRkdOM3JrUU4wX3Q3QkRoanBISEduSDVsdnlEUnpDV3lD?oc=5",
-      "source": "경기도정신문",
-      "sourceCountry": "",
-      "sourceDomain": "idojung.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T02:09:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Dongducheon City ausgewielt als eng exzellent ëffentlech Diplomatie Institutioun duerch eng speziell Ausstellung iwwer d'Lëtzebuerger Participatioun am Koreakrich",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Stadt Dongducheon wurde durch eine Sonderausstellung über die Beteiligung Luxemburgs am Koreakrieg als hervorragende Institution für öffentliche Diplomatie ausgezeichnet",
-          "summary": ""
-        },
-        "en": {
-          "title": "Dongducheon City selected as an excellent public diplomacy institution through a special exhibition on Luxembourg's participation in the Korean War",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La ville de Dongducheon sélectionnée comme excellente institution de diplomatie publique grâce à une exposition spéciale sur la participation du Luxembourg à la guerre de Corée",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "814bccf66f645e4f12e934014826056d809f9adf",
-      "title": "리플, 룩셈부르크서 MiCA 라이선스 예비 승인 획득",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRMGJ2RjdUZkpxd2FmTjVmTW9GMmNRS1VrNmtqVWdhM2JFSHR1czA4VG4zaVR4bWxLVU11U3Q2QWdFWUhyTFdxWlJXaENOR0xqX19XZWc5Z2s1clczLVdjWmk2TW1rNGp2UjZvTA?oc=5",
-      "source": "TradingView",
-      "sourceCountry": "",
-      "sourceDomain": "br.tradingview.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-10T01:21:15.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Ripple kritt virleefeg Genehmegung fir MiCA Lizenz zu Lëtzebuerg",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Ripple reçoit l'approbation préliminaire pour la licence MiCA au Luxembourg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ripple erhält vorläufige Genehmigung für die MiCA-Lizenz in Luxemburg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Ripple Receives Preliminary Approval for MiCA License in Luxembourg",
           "summary": ""
         }
       }
