@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:52:29.509Z",
+  "generatedAt": "2026-12-30T00:42:21.816Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -3181,6 +3181,34 @@
       "newsonair.gov.in": {
         "feed": null,
         "checkedAt": "2026-12-29T18:51:11.546Z"
+      },
+      "indianexpress.com": {
+        "feed": null,
+        "checkedAt": "2026-12-30T00:40:28.172Z"
+      },
+      "thehindu.com": {
+        "feed": "https://www.thehindu.com/feeder/default.rss",
+        "checkedAt": "2026-12-30T00:40:28.172Z"
+      },
+      "thehindubusinessline.com": {
+        "feed": "https://www.thehindubusinessline.com/feeder/default.rss",
+        "checkedAt": "2026-12-30T00:40:28.172Z"
+      },
+      "fr.cibercuba.com": {
+        "feed": "https://fr.cibercuba.com/rss.xml",
+        "checkedAt": "2026-12-30T00:40:28.172Z"
+      },
+      "cibercuba.com": {
+        "feed": "https://www.cibercuba.com/rss.xml",
+        "checkedAt": "2026-12-30T00:40:28.172Z"
+      },
+      "cn.investing.com": {
+        "feed": null,
+        "checkedAt": "2026-12-30T00:40:28.172Z"
+      },
+      "hindi.business-standard.com": {
+        "feed": "https://hindi.business-standard.com/feed",
+        "checkedAt": "2026-12-30T00:40:28.172Z"
       }
     },
     "lastTikTokAt": "2026-12-01T19:31:20.711Z",
@@ -3188,6 +3216,192 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "fcfef37129027314496ec377cdd6a067c3cbd8a8",
+      "title": "Days after India-EU trade deal, Luxembourg Royals to visit Delhi with business delegation",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDk3VkhzQzJvdkE4ME1JcVBHUHdkb2RncDFuQVFBOU9iSUhjVkphbE9hb3NhdV9OajBqTl9zcGNLNDBwd0lhRzNZaXdrazFtX2EzMXZuWDQ1ZmNCbGt2YTJ6SkMtLVE2LThYeHZDd1ZnMUI2bFdtZFVycFBsbkV4dTd5bEY0RVYzN1RYN0NPYjhVem9VdjJDZnh2dTZ0X3V4WXZUcjJDRVFGbUZ5Y0t1a1NVUk5neHh4azdxYzMtWXp3YlhQUWdqRkFsczZkMnFZMGt5MdIB2wFBVV95cUxQaXBRYl85VlVWYnV6VDJoY3lWeDBUcEk2dDA0SVlnYXk0cDdHSkRaTkZHalo3Z3lCNktvTVpzdmNTVTJZWUhvanJZODEtTldZTWQ2YTBNUDAxWWNaaGlqTzR6QzNCZU50Qm5tN2tndW9SbW9XQmFNblJrTzAtcmp4aGxvRTZwMTJ4SzZpVVlaU1E3RlpLZzEtSE12ZENDQ0U2MGxZN2ZxSXZGcmFFckVnZnZzOHhsWTlZQUdfYkhyNTIwVGtnZ3gtVjhUWkZLaTRNeFNfYzU1akZQaE0?oc=5",
+      "source": "The Indian Express",
+      "sourceCountry": "",
+      "sourceDomain": "indianexpress.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-29T23:50:39.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Tage nach dem Handelsabkommen zwischen Indien und der EU besuchen die luxemburgischen Royals mit einer Wirtschaftsdelegation Delhi",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Deeg no Indien-EU Handelsofkommes, Lëtzebuerger Royals fir Delhi mat Geschäftsdelegatioun ze besichen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Quelques jours après l'accord commercial Inde-UE, la famille royale luxembourgeoise se rendra à Delhi avec une délégation d'affaires",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "38bfa9a3f81d612e7f9360de6c405245a9d31ada",
+      "title": "Trade, finance and space to top agenda for Luxembourg Grand Duke's India visit",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVThGdWV5RmhqRV9Dc3dlYmhUMVc3dVRqdDZOSHhvQ0xxMEUzek4xX3I0UXp3ZmpRd3ZMVU9mSzVFWnBINTdLMDNMZW80NEhMTV9MNGVTNlRJUVZCV3ZGNzgtZ2pJY2YzT1gycHBSZ1hNTkVybTJkakR1LU9ZU2QwUFhFbDRJS2tfb1lPdERsVnVsTDM4ZUNTa2JWVFl3OXhQM1hIZFlHWDNBRExNMGRXRXNzZmhzWnlPVmhBX3ZLak9PRmN1dXJfVzBtNWZESUVsLVBuZtIB2wFBVV95cUxPRjZ3TzFGdEhjWjBVTWUxdHpldFktTE5YWkZoTmhFZ2dhN29Ia2hmd3JYOGVWWXQxUnJFaHVtTmZyYnRBNGt6bThIX1FUcXV3OHQ0WWJjT21fNFlWUzJGSWJjZTRXbzNiMHM1Y1g1UTNFUmRzcEJTbTMtYl9MYzZNR2oxdEFVcnhnbVdKM2RhQ0Z4WFE0eUtGNjhkZTBib1BHRngwRTM4QmJNdjg3QW1uWXZNSmUtZ0xoYkdnODdFOXktRTUwNnNTRmQ4Z2V1WGJBRThPeTgtUHNGM1U?oc=5",
+      "source": "BusinessLine",
+      "sourceCountry": "",
+      "sourceDomain": "thehindubusinessline.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:56:36.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "finance",
+        "tech"
+      ],
+      "translations": {
+        "de": {
+          "title": "Handel, Finanzen und Raumfahrt stehen ganz oben auf der Tagesordnung des Indienbesuchs des Großherzogs von Luxemburg",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Handel, Finanzen a Raum op d'Top Agenda fir de Lëtzebuerger Grand-Duc seng Indien Visite",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le commerce, la finance et l'espace au premier plan de la visite du Grand-Duc du Luxembourg en Inde",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "62b1a601d4208207e56482af8bca7ad39d9d6e02",
+      "title": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
+      "url": "https://www.thehindu.com/news/national/grand-duke-and-duchess-of-luxembourg-to-make-maiden-state-visit-to-india-from-january-6-11/article71870176.ece",
+      "source": "The Hindu",
+      "sourceCountry": "",
+      "sourceDomain": "thehindu.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:39:00.000Z",
+      "summary": "They will be accompanied by a high-level ministerial and a business delegation comprising top industry leaders from Luxembourg",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/nate09/article71870254.ece/alternates/LANDSCAPE_1200/2025-10-03T101933Z_2118053403_RC294HA38CE3_RTRMADP_3_LUXEMBOURG-ROYALS-GRANDDUKE-ABDICATION.JPG",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Großherzog und Herzogin von Luxemburg statten Indien vom 6. bis 11. Januar ihren ersten Staatsbesuch ab",
+          "summary": "Begleitet werden sie von einer hochrangigen Minister- und Wirtschaftsdelegation bestehend aus führenden Branchenführern aus Luxemburg"
+        },
+        "lb": {
+          "title": "De Groussherzog an d'Herzogin vu Lëtzebuerg mécht Maiden-Staatsbesuch an Indien vum 6.-11. Januar",
+          "summary": "Begleet gi si vun engem héije Ministeriellen an enger Geschäftsdelegatioun mat Top Industrieleit aus Lëtzebuerg"
+        },
+        "fr": {
+          "title": "Le Grand-Duc et la Duchesse de Luxembourg effectueront leur première visite d'État en Inde du 6 au 11 janvier",
+          "summary": "Ils seront accompagnés d'une délégation ministérielle de haut niveau et d'une délégation d'entreprises composée de hauts dirigeants de l'industrie luxembourgeoise."
+        }
+      }
+    },
+    {
+      "id": "9165c4efaf445c9008815e48ff70a566fd2852c9",
+      "title": "Grand Duchess Maria Teresa of Luxembourg speaks out about Cuba: ‘My heart aches’",
+      "url": "https://www.hola.com/us/royals/20261229943531/grand-duchess-maria-teresa-of-luxembourg-speaks-out-cuba/",
+      "source": "HOLA",
+      "sourceCountry": "",
+      "sourceDomain": "hola.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-29T21:27:51.000Z",
+      "summary": "Luxembourg’s Cuban-born Grand Duchess Maria Teresa shares an emotional message about her homeland, reflects on her Cuban roots and expresses solidarity with its people",
+      "imageUrl": "https://www.hola.com/us/horizon/landscape/c5a863465555-luxembourg-luxembourg-grand-duchess-maria-teresa-of-luxembourg-and-prince-liam.jpg",
+      "topics": [
+        "culture"
+      ],
+      "translations": {
+        "de": {
+          "title": "Großherzogin Maria Teresa von Luxemburg äußert sich zu Kuba: „Mir tut das Herz weh“",
+          "summary": "Die in Luxemburg geborene, in Kuba geborene Großherzogin Maria Teresa teilt eine emotionale Botschaft über ihr Heimatland, denkt über ihre kubanischen Wurzeln nach und drückt ihre Solidarität mit seinem Volk aus"
+        },
+        "lb": {
+          "title": "D'Groussherzogin Maria Teresa vu Lëtzebuerg schwätzt iwwer Kuba: \"Mäi Häerz ass wéi\"",
+          "summary": "Déi kubanesch gebuer Groussherzogin Maria Teresa deelt en emotionale Message iwwer hir Heemecht, reflektéiert iwwer hir kubanesch Wuerzelen a dréckt Solidaritéit mat senge Leit aus"
+        },
+        "fr": {
+          "title": "La Grande-Duchesse Maria Teresa de Luxembourg s'exprime à propos de Cuba : \"J'ai mal au cœur\"",
+          "summary": "La grande-duchesse luxembourgeoise d'origine cubaine Maria Teresa partage un message émouvant sur son pays natal, revient sur ses racines cubaines et exprime sa solidarité avec son peuple"
+        }
+      }
+    },
+    {
+      "id": "8cbc86f7e4247dcdbb52aa883a07db3d73ab10c9",
+      "title": "«J'ai mal au cœur» : La grande duchesse de Luxembourg s'exprime sur Cuba après l'attaque des États-Unis.",
+      "url": "https://fr.cibercuba.com/noticias/2026-12-29-u1-e208933-s27061-nid349554-me-duele-corazon-gran-duquesa-luxemburgo-pronuncia",
+      "source": "CiberCuba",
+      "sourceCountry": "",
+      "sourceDomain": "fr.cibercuba.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-29T19:07:04.000Z",
+      "summary": "María Teresa de Luxembourg, née à La Havane et exilée depuis son enfance, a exprimé sa solidarité avec le peuple cubain et sa préoccupation pour les mères qui se battent chaque jour pour nourrir leurs enfants.",
+      "imageUrl": "https://cdn0.celebritax.com/sites/default/files/styles/watermark_100/public/1798568221-gran-duquesa-emerita-luxemburgo-pronuncia-tras-ataque-habana-cuba-siempre-ocupara-lugar.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "\"Mäi Häerz mécht wéi\": D'Groussherzogin vu Lëtzebuerg schwätzt no der Attack vun den USA iwwer Kuba.",
+          "summary": "D'Maria Teresa vu Lëtzebuerg, gebuer zu Havana an zënter Kandheet exiléiert, huet hir Solidaritéit mam kubanesche Vollek ausgedréckt an hir Suerg fir d'Mammen, déi all Dag kämpfen fir hir Kanner ze ernähren."
+        },
+        "en": {
+          "title": "“My heart hurts”: The Grand Duchess of Luxembourg speaks on Cuba after the attack by the United States.",
+          "summary": "María Teresa of Luxembourg, born in Havana and exiled since childhood, expressed her solidarity with the Cuban people and her concern for the mothers who fight every day to feed their children."
+        },
+        "de": {
+          "title": "„Mir tut das Herz weh“: Die Großherzogin von Luxemburg spricht über Kuba nach dem Angriff der USA.",
+          "summary": "María Teresa aus Luxemburg, geboren in Havanna und seit ihrer Kindheit im Exil, brachte ihre Solidarität mit dem kubanischen Volk und ihre Sorge um die Mütter zum Ausdruck, die jeden Tag darum kämpfen, ihre Kinder zu ernähren."
+        }
+      },
+      "enrichedAt": "2026-12-30T00:41:26.283Z"
+    },
+    {
+      "id": "02b8c40b066baef9a78a9930fb2a73a48d62d2e6",
+      "title": "«Me duele el corazón»: Gran duquesa de Luxemburgo se pronuncia sobre Cuba tras el ataque de EE.UU.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM05oQjhjQjl1blJXa0hYb3BWaUlDZ1VGY1VrZHBHeXluZk5mMWJxdWE2S3Vmd3JMMFpEQnRsVHVGX1BtYVRWRWROM3Bxa24tVHJzdC1ZS3Y4aEd6d3dZdzZBWUJ1Z0JndU9HLUlLNXJsb0dYNVUzNjBmTC1TbHhiZExWd1dRTXlzSTU1cWR3NUFXdUxKYkFyb3NocUNnQnZlU1VnZzJINTdVbHAyRVVsb1ZuVklRaTYxZld4NGE0QUpNUdIBwgFBVV95cUxQM05oQjhjQjl1blJXa0hYb3BWaUlDZ1VGY1VrZHBHeXluZk5mMWJxdWE2S3Vmd3JMMFpEQnRsVHVGX1BtYVRWRWROM3Bxa24tVHJzdC1ZS3Y4aEd6d3dZdzZBWUJ1Z0JndU9HLUlLNXJsb0dYNVUzNjBmTC1TbHhiZExWd1dRTXlzSTU1cWR3NUFXdUxKYkFyb3NocUNnQnZlU1VnZzJINTdVbHAyRVVsb1ZuVklRaTYxZld4NGE0QUpNUQ?oc=5",
+      "source": "CiberCuba",
+      "sourceCountry": "",
+      "sourceDomain": "cibercuba.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-29T19:07:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "\"Mäi Häerz mécht wéi\": D'Grande-Duchesse vu Lëtzebuerg schwätzt no der US-Attack iwwer Kuba",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Mir tut das Herz weh“: Großherzogin von Luxemburg äußert sich nach dem US-Angriff zu Kuba",
+          "summary": ""
+        },
+        "en": {
+          "title": "\"My heart hurts\": Grand Duchess of Luxembourg speaks out about Cuba after the US attack",
+          "summary": ""
+        },
+        "fr": {
+          "title": "\"J'ai mal au cœur\": la Grande-Duchesse de Luxembourg s'exprime sur Cuba après l'attaque américaine",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "b8b3207ee98e2dbc2582c59035645a062eca3b19",
       "title": "Así es María Teresa de Luxemburgo, la gran duquesa de origen cubano que se convirtió en royal por amor y que ahora rompe su silencio sobre la isla donde nació: \"Se me encoge el corazón\"",
@@ -3203,7 +3417,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Dëst ass d'Maria Teresa vu Lëtzebuerg, d'Groussherzogin vu kubaneschen Hierkonft, déi Royal fir d'Léift gouf an déi elo hir Rou iwwer d'Insel brécht wou si gebuer gouf: \"Mäi Häerz schrumpft\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "Das ist María Teresa von Luxemburg, die Großherzogin kubanischer Herkunft, die aus Liebe zur Königin wurde und nun ihr Schweigen über die Insel, auf der sie geboren wurde, bricht: „Mein Herz schrumpft“",
+          "summary": ""
+        },
+        "en": {
+          "title": "This is María Teresa of Luxembourg, the grand duchess of Cuban origin who became a royal for love and who now breaks her silence about the island where she was born: \"My heart shrinks\"",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Il s'agit de María Teresa de Luxembourg, la grande-duchesse d'origine cubaine devenue royale par amour et qui brise désormais le silence sur l'île où elle est née : \"Mon cœur se serre\"",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4ce70c9fa7ec109d55641ab0e541d4235b239f00",
@@ -3220,7 +3451,20 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "de": {
+          "title": "Japan entsendet größte ausländische Delegation zum Vibrant Gujarat-Gipfel, Luxemburg an zweiter Stelle",
+          "summary": "Ahmedabad, 29. Dezember (IANS) Der Verband der indischen Handels- und Industriekammern (FICCI) wird 15 Engagements, darunter neun Branchenveranstaltungen und sechs Länderseminare, beim „Vibrant Gujarat Global Summit 2027“ verwalten."
+        },
+        "lb": {
+          "title": "Japan fir déi gréisst auslännesch Delegatioun op Vibrant Gujarat Sommet ze schécken, Lëtzebuerg zweet",
+          "summary": "Ahmedabad, Dezember 29 (IANS) D'Federatioun vun indesche Chambers of Commerce and Industry (FICCI) wäert 15 Engagementer managen, dorënner néng sektoriell Eventer a sechs Landseminare, um 'Vibrant Gujarat Global Summit 2027 ..."
+        },
+        "fr": {
+          "title": "Le Japon enverra la plus grande délégation étrangère au Sommet dynamique du Gujarat, le Luxembourg en deuxième position",
+          "summary": "Ahmedabad, 29 décembre (IANS) La Fédération des chambres indiennes de commerce et d'industrie (FICCI) gérera 15 engagements, dont neuf événements sectoriels et six séminaires nationaux, lors du « Vibrant Gujarat Global Summit 2027…"
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -3238,7 +3482,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Meuse. Den Omar Er Rafik, Portrait vun engem souveräne Spiller zu Lëtzebuerg an a sengem Räich vergiess",
+          "summary": ""
+        },
+        "en": {
+          "title": "Meuse. Omar Er Rafik, portrait of a sovereign player in Luxembourg and forgotten in his kingdom",
+          "summary": ""
+        },
+        "de": {
+          "title": "Maas. Omar Er Rafik, Porträt eines souveränen Spielers in Luxemburg und in seinem Königreich vergessen",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6275f1c30b62f232780d22f912bf5aede84575ea",
@@ -3255,7 +3512,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Si gouf 40 a verluer hir Aarbecht. D'Männer hunn net. #Defrenne #Gesetz #Lëtzebuerg",
+          "summary": "Dem Gabrielle Defrenne säi Kontrakt als Sabena Air Hostess ass den Dag opgehalen, wou si véierzeg Joer war. Si ass op d'Geriicht gaangen, an 1976 ass d'Europäesch Top ..."
+        },
+        "de": {
+          "title": "Sie wurde 40 und verlor ihren Job. Die Männer taten es nicht. #Defrenne #Recht #Luxemburg",
+          "summary": "Gabrielle Defrennes Vertrag als Stewardess bei Sabena endete an dem Tag, an dem sie vierzig wurde. Sie ging vor Gericht, und 1976 wurde Europas oberster ..."
+        },
+        "en": {
+          "title": "She turned 40 and lost her job. The men didn't. #Defrenne #law #Luxembourg",
+          "summary": "Gabrielle Defrenne's contract as a Sabena air hostess ended the day she turned forty. She went to court, and in 1976 Europe's top ..."
+        },
+        "fr": {
+          "title": "Elle a eu 40 ans et a perdu son emploi. Les hommes ne l’ont pas fait. #LoiDefrenne #Luxembourg",
+          "summary": "Le contrat de Gabrielle Defrenne comme hôtesse de l'air à la Sabena a pris fin le jour de ses quarante ans. Elle s'est adressée au tribunal et, en 1976, le plus haut niveau européen..."
+        }
+      }
     },
     {
       "id": "46e9d040b2e6c3cc1e6e811f6287923e5ec629f5",
@@ -3272,7 +3546,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wanterschnapp erakomm: Code giel fir Lëtzebuerg an d'Ardennen",
+          "summary": "Eng kuerz Wanterzäit ass ënnerwee. Ronderëm d'Joreswiessel erwaarden eis vill Reen an Gefréiertemperaturen op ..."
+        },
+        "de": {
+          "title": "Wintereinbruch naht: Gelber Code für Luxemburg und die Ardennen",
+          "summary": "Ein kurzer Wintereinbruch steht bevor. Rund um den Jahreswechsel können wir mit viel Regen und eisigen Temperaturen rechnen ..."
+        },
+        "en": {
+          "title": "Winter snap incoming: Code yellow for Luxembourg and the Ardennes",
+          "summary": "A brief winter spell is on the way. Around the turn of the year, we can expect a lot of rain and freezing temperatures at ..."
+        },
+        "fr": {
+          "title": "Snap hivernal à venir : Code jaune pour le Luxembourg et les Ardennes",
+          "summary": "Une brève période hivernale est en route. Au début de l'année, nous pouvons nous attendre à beaucoup de pluie et à des températures glaciales à ..."
+        }
+      }
     },
     {
       "id": "4965e5eecc509506001f89e9078fee1a77c551e7",
@@ -3289,7 +3580,24 @@
       "topics": [
         "politics"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Lëtzebuerger Groussherzog an d'Groussherzogin besicht Indien vum 6. bis den 11. Januar",
+          "summary": "De Grand-Duc an d'Groussherzogin vu Lëtzebuerg besichen Indien vum 6. bis den 11. Januar op Invitatioun vum Premier Minister ..."
+        },
+        "de": {
+          "title": "Der Großherzog und die Großherzogin von Luxemburg besuchen vom 6. bis 11. Januar Indien",
+          "summary": "Der Großherzog und die Großherzogin von Luxemburg werden vom 6. bis 11. Januar auf Einladung des Premierministers Indien besuchen ..."
+        },
+        "fr": {
+          "title": "Le Grand-Duc et la Grande-Duchesse de Luxembourg se rendront en Inde du 6 au 11 janvier",
+          "summary": "Le Grand-Duc et la Grande-Duchesse de Luxembourg se rendront en Inde du 6 au 11 janvier à l'invitation du Premier ministre ..."
+        },
+        "en": {
+          "title": "Luxembourg's Grand Duke and Grand Duchess to Visit India from January 6 to 11",
+          "summary": "The Grand Duke and Grand Duchess of Luxembourg are set to visit India from January 6 to 11 on the invitation of Prime Minister ..."
+        }
+      }
     },
     {
       "id": "3142266a18ffaba15932ebc99b4119302c10cbc3",
@@ -3306,7 +3614,54 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg. Geheime Plazen: d'Haaptstad mécht seng Backstage fir jonk Leit op",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg. Secret Places: the capital opens its backstage to young people",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg. Secret Places: Die Hauptstadt öffnet ihre Backstage für junge Menschen",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fcbba8d4b8c210c665220afa39ef2e3a22bd2a8c",
+      "title": "India Luxembourg Bilateral Relations: भारत और लक्जमबर्ग के बीच मजबूत होंगे आर्थिक रिश्ते, जनवरी में आएंगे ग्रैंड ड्यूक गुइलौम",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQekR4MHpqZ1MyTGxzaWt2dXI3T3pHNmhKcDUtYzNKNWZjUGgtZlVOSG9lTE8zQUZ3Z0ZWcU1PTy1vOUJvY24zN09fOE1BdGJJUVlUNHo0YXFqbUFwNDVaelJYLVUtTkdIWF9YU2tCMDRfX1pfV0ZVUFZnWWNUcExIUmlXN3VsT2w0b2gxR2ltWmxnYjliUHpacmtxZE1QelpqMzRNTU5HakhDRlFjVDJnUU84UHh3azl1N0NxbDNyVlFaeTlrZXpKbEVyZ0VXZTFnYmVJRTk0V1RDMWVFcm9tNzRiYWpmQlpTa1JncFVqaWJlZXRzdlZuSXVaWdIBgAJBVV95cUxNT2JZbERuT0ExTUtJc3p2Qk9pUUdob1Q1VUUwODJEWXlzbjRNRmstOUNCQjFRVkJGQVV2cEtFQ1M5MGlBc21BcEthSnN1RUdUdUF4aFZKMHY5czQ2UWpyOTVMaFJOMnFXek9NSUJ5ZWFTeWJ0aDlOU3h3YnUwQzladDZTWDRYOVFjMTFXWHpPenNST01LNWpaUFMyazFtX2FUMFV5cGtYTlFjNE14eG5odHFrVDRxZW1WdG1lN3U5dTJVRDYzS1ZOYmh0ckFFalFYQ3RWLUJhNl9IdW1veWNCeWdleDVVclB6UkxlT2pnZWpGTEVjcUNYbDA1SW9wdmZM?oc=5",
+      "source": "Business Standard",
+      "sourceCountry": "",
+      "sourceDomain": "hindi.business-standard.com",
+      "type": "article",
+      "lang": "hi",
+      "publishedAt": "2026-12-29T16:28:07.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Indien Lëtzebuerg Bilateral Relatiounen: Wirtschaftsrelatiounen tëscht Indien a Lëtzebuerg ginn verstäerkt, de Grand-Duc Guillaume besicht am Januar",
+          "summary": ""
+        },
+        "de": {
+          "title": "Bilaterale Beziehungen zwischen Indien und Luxemburg: Die Wirtschaftsbeziehungen zwischen Indien und Luxemburg werden gestärkt, Großherzog Guillaume wird im Januar zu Besuch sein",
+          "summary": ""
+        },
+        "en": {
+          "title": "India Luxembourg Bilateral Relations: Economic relations between India and Luxembourg will be strengthened, Grand Duke Guillaume will visit in January",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Relations bilatérales Inde Luxembourg : Les relations économiques entre l'Inde et le Luxembourg seront renforcées, visite du Grand-Duc Guillaume en janvier",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "874b6378e8798972d18d2b66776729310ee4d39e",
@@ -3323,7 +3678,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Däitsch Brennstoffrabatt geet op: a Frankräich a Lëtzebuerg tanken gëtt nach méi attraktiv",
+          "summary": "Saarbrécken/Forbach/Luxembourg. (Vun eisem Reporter Thorsten Kremers) Fir Saarland Chauffeuren soll d’Grenz iwwer d’Joerwiessel nach méi finanziell derwäert sinn. Wärend an Däitschland de Staat ..."
+        },
+        "en": {
+          "title": "German fuel discount ends: refueling in France and Luxembourg becomes even more attractive",
+          "summary": "Saarbrücken/Forbach/Luxembourg. (From our reporter Thorsten Kremers) For Saarland drivers, crossing the border at the turn of the year should be even more financially worthwhile. While in Germany the state…"
+        },
+        "fr": {
+          "title": "Fin de la remise allemande sur le carburant : faire le plein en France et au Luxembourg devient encore plus attractif",
+          "summary": "Sarrebruck/Forbach/Luxembourg. (De notre journaliste Thorsten Kremers) Pour les conducteurs sarrois, traverser la frontière au début de l'année devrait être encore plus rentable financièrement. Alors qu’en Allemagne l’État…"
+        }
+      }
     },
     {
       "id": "df96c1afc1c6ec68400469817efcc765d2bbe1e4",
@@ -3340,7 +3708,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Luxemburg führt Umbrella-Strukturen für SCS- und SCSp-AIFs ein",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg stellt Regenschirmstrukture fir SCS An SCSp AIFs vir",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg présente des structures faîtières pour les FIA SCS et SCSp",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ae099441b1cfaa6440f415a0f0a736fba8ed61d4",
@@ -3357,7 +3738,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Das großherzogliche Ehepaar von Luxemburg stattet Indien seinen ersten Staatsbesuch ab, bestätigt MEA",
+          "summary": "Großherzogliches Paar von Luxemburg stattet Indien seinen ersten Staatsbesuch ab, MEA bestätigt #IndiaLuxembourgRelations #Luxembourg ..."
+        },
+        "lb": {
+          "title": "Groussherzoglech Koppel Lëtzebuerg fir éischte Staatsvisite an Indien, confirméiert MEA",
+          "summary": "Groussherzogleche Koppel Lëtzebuerg fir éischte Staatsvisite an Indien, MEA bestätegt #IndiaLuxembourgRelations #Luxembourg ..."
+        },
+        "fr": {
+          "title": "Le couple grand-ducal du Luxembourg effectuera sa première visite d'État en Inde, confirme le MEA",
+          "summary": "Le couple grand-ducal du Luxembourg effectuera sa première visite d'État en Inde, confirme le MEA #IndiaLuxembourgRelations #Luxembourg ..."
+        }
+      }
     },
     {
       "id": "3a1673fdb020bd472981a21605550828a4a4d67f",
@@ -3374,7 +3768,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Der Großherzog von Luxemburg wird ab dem 6. Januar Indien besuchen, zum ersten Mal seit dem EU-Freihandelsabkommen",
+          "summary": ""
+        },
+        "lb": {
+          "title": "De Lëtzebuerger Groussherzog besicht Indien vum 6. Januar un, fir d'éischt zënter der EU FTA",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Grand-Duc de Luxembourg se rendra en Inde à partir du 6 janvier, la première depuis l'ALE avec l'UE",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4193e87711e19bd94008548f45bc5756d4146130",
@@ -3391,7 +3798,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "F1 Luxembourg GP Vergaangenheet Gewënner a Rekorder / vun Pilot, Equipe, a Circuit",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vergangene Sieger und Rekorde des F1-GP von Luxemburg/nach Fahrer, Team und Rennstrecke",
+          "summary": ""
+        },
+        "en": {
+          "title": "F1 Luxembourg GP past winners and records/by driver, team, and circuit",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Anciens vainqueurs et records du GP de F1 Luxembourg / par pilote, équipe et circuit",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "9567faf5c0b56a0f328b2dfe522b159886b47660",
@@ -3408,7 +3832,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "1997 F1 Lëtzebuerg GP Resultater Lëscht",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ergebnisliste des Formel-1-GP von Luxemburg 1997",
+          "summary": ""
+        },
+        "en": {
+          "title": "1997 F1 Luxembourg GP Results List",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Liste des résultats du GP de Luxembourg F1997 1",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5efce8c4be8708b7e58bbfdc84578524e49810e1",
@@ -3425,7 +3866,20 @@
       "topics": [
         "economy"
       ],
-      "translations": {},
+      "translations": {
+        "de": {
+          "title": "Vor dem Hintergrund des Freihandelsabkommens zwischen Indien und der EU strebt Luxemburg während des Staatsbesuchs des großherzoglichen Paares eine Vertiefung der Wirtschaftsbeziehungen mit Indien an",
+          "summary": "Aufbauend auf der Dynamik, die durch das Freihandelsabkommen zwischen Indien und der EU entsteht, strebt Luxemburg ein intensiveres wirtschaftliches Engagement mit Indien an, wobei eine erweiterte Zusammenarbeit in Sektoren wie Raumfahrt, Technologie und Investitionen voraussichtlich zu den…"
+        },
+        "lb": {
+          "title": "Géint Indien-EU FTA Kuliss, kuckt Lëtzebuerg méi déif wirtschaftlech Bezéiunge mat Indien wärend der groussherzoglecher Koppel Staatsvisite",
+          "summary": "Baut op dem Momentum generéiert vun der Indien-EU FTA, kuckt Lëtzebuerg méi déif wirtschaftlech Engagement mat Indien, mat erweiderter Zesummenaarbecht a Secteuren wéi Weltraum, Technologie an Investitiounen, déi erwaart ginn zu den…"
+        },
+        "fr": {
+          "title": "Dans le contexte de l'ALE Inde-UE, le Luxembourg envisage de renforcer ses liens économiques avec l'Inde lors de la visite d'État du couple grand-ducal",
+          "summary": "S'appuyant sur l'élan généré par l'ALE Inde-UE, le Luxembourg envisage un engagement économique plus profond avec l'Inde, avec une coopération élargie dans des secteurs tels que l'espace, la technologie et l'investissement qui devraient figurer parmi les…"
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -3444,7 +3898,20 @@
         "economy",
         "culture"
       ],
-      "translations": {},
+      "translations": {
+        "de": {
+          "title": "„Luxemburg sieht Indien als wichtigen Wachstumspartner und europäisches Tor“, sagt der Botschafter vor dem ersten Staatsbesuch des großherzoglichen Paares",
+          "summary": "Luxemburg betrachtet Indien als vorrangiges Reiseziel im Vorfeld des Staatsbesuchs von Großherzog Guillaume und Großherzogin Stphanie vom 6. bis 11. Januar 2027, Botschafter des Großherzogtums Luxemburg in Indien Christian Bie…"
+        },
+        "lb": {
+          "title": "Lëtzebuerg gesäit Indien als e wichtege Wuesstumspartner an europäesche Paart, seet den Ambassadeur virun der éischter Staatsvisite vun der groussherzoglecher Koppel.",
+          "summary": "Lëtzebuerg gesäit Indien als prioritär Destinatioun virun der Staatsvisite vum Grand-Duc Guillaume an der Groussherzogin Stphanie vum 6. bis 11. Januar 2027, Ambassadeur vum Grand-Duché de Luxembourg an Indien Christian Bie…"
+        },
+        "fr": {
+          "title": "Le Luxembourg considère l'Inde comme un partenaire de croissance clé et une porte d'entrée européenne, déclare l'ambassadeur avant la première visite d'État des couples grand-ducaux.",
+          "summary": "Le Luxembourg considère l'Inde comme une destination prioritaire en vue de la visite d'État du Grand-Duc Guillaume et de la Grande-Duchesse Stéphanie du 6 au 11 janvier 2027, l'Ambassadeur du Grand-Duché de Luxembourg en Inde Christian Bie…"
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -3462,7 +3929,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Der Großherzog und die Großherzogin von Luxemburg besuchen vom 6. bis 11. Januar 2027 Indien",
+          "summary": "Indien wird vom 6. bis 11. Januar 2027 den Großherzog und die Großherzogin von Luxemburg zu einem Staatsbesuch empfangen. MEA-Sprecher ..."
+        },
+        "lb": {
+          "title": "De Lëtzebuerger Groussherzog an d'Herzogin besicht Indien Vum 6. bis den 11. Januar 2027",
+          "summary": "Indien empfänkt de Groussherzog an d'Grande-Duchesse vu Lëtzebuerg op Staatsvisite vum 6. bis den 11. Januar 2027. MEA Pressespriecher ..."
+        },
+        "fr": {
+          "title": "Le Grand-Duc et la Duchesse de Luxembourg se rendront en Inde du 6 au 11 janvier 2027",
+          "summary": "L'Inde accueillera le Grand-Duc et la Grande-Duchesse de Luxembourg en visite d'État du 6 au 11 janvier 2027. Le porte-parole du MEA..."
+        }
+      }
     },
     {
       "id": "1056ae093a5e9d1ab98f9ec1de95424842267b97",
@@ -3479,7 +3959,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Criteo-Aktionäre stimmen dem Umzug von Luxemburg in die USA zu",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Criteo Aktionäre stëmmen de Plënneren vu Lëtzebuerg op d'USA",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les actionnaires de Criteo approuvent le déménagement du Luxembourg aux États-Unis",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6ea6390dfbd668c1f0e5c367e7d7251da42f573c",
@@ -3496,7 +3989,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Presentatioun iwwer Zich zu Lëtzebuerg op der NVBS",
+          "summary": "ASSENDORP - D'NVBS hält en Donneschdeg, 14. Januar zu De Enk um Assendorperplein eng Presentatioun iwwer Zich zu Lëtzebuerg."
+        },
+        "de": {
+          "title": "Präsentation über Züge in Luxemburg bei NVBS",
+          "summary": "ASSENDORP – Die NVBS wird am Donnerstag, den 14. Januar, in De Enk am Assendorperplein eine Präsentation über Züge in Luxemburg halten."
+        },
+        "en": {
+          "title": "Presentation about trains in Luxembourg at NVBS",
+          "summary": "ASSENDORP - The NVBS will hold a presentation about trains in Luxembourg on Thursday, January 14 in De Enk at the Assendorperplein."
+        },
+        "fr": {
+          "title": "Présentation sur les trains au Luxembourg au NVBS",
+          "summary": "ASSENDORP - Le NVBS organisera une présentation sur les trains au Luxembourg le jeudi 14 janvier à De Enk, à l'Assendorperplein."
+        }
+      }
     },
     {
       "id": "40b4cdef5950624ace8a6f611d9e2cce0aec2abe",
@@ -3513,7 +4023,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Criteo erhält die Zustimmung der Aktionäre zur Umzugsverlegung von Luxemburg in die Vereinigten Staaten",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Criteo kritt Aktionär Genehmegung fir Redomiciliatioun vu Lëtzebuerg an d'USA",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Criteo reçoit l'approbation des actionnaires pour la redomiciliation du Luxembourg vers les États-Unis",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f9c26539bfe945788f71ff7678eb45ae658b5bc3",
@@ -3530,7 +4053,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Criteo Actionnairen stëmmen de Plënneren vum Sëtz vu Lëtzebuerg an d'USA gutt",
+          "summary": ""
+        },
+        "de": {
+          "title": "Criteo-Aktionäre stimmen der Verlegung des Hauptsitzes von Luxemburg in die USA zu",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les actionnaires de Criteo approuvent le déménagement du siège social du Luxembourg aux États-Unis",
+          "summary": ""
+        },
+        "en": {
+          "title": "Criteo shareholders approve the move of headquarters from Luxembourg to the United States",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "9ee2e6bbcd3f999038119d424099cd9fd0f3c7d2",
@@ -3547,7 +4087,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Criteo: Aktionären zoustëmmen Transfert vum Sëtz vu Lëtzebuerg an d'USA",
+          "summary": ""
+        },
+        "en": {
+          "title": "Criteo: Shareholders approve transfer of headquarters from Luxembourg to the USA",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Criteo : Les actionnaires approuvent le transfert du siège social du Luxembourg aux USA",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c8ad531e938c9d81d65ce82ac5066ab6e7bb804e",
@@ -3564,7 +4117,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Criteo Aktionäre stëmmen d'Verréckelung vum Sëtz vu Lëtzebuerg an d'USA",
+          "summary": ""
+        },
+        "de": {
+          "title": "Criteo-Aktionäre stimmen der Verlegung des Hauptsitzes von Luxemburg in die USA zu",
+          "summary": ""
+        },
+        "en": {
+          "title": "Criteo shareholders approve move of headquarters from Luxembourg to US",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les actionnaires de Criteo approuvent le déménagement du siège social du Luxembourg aux États-Unis",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "0b5f7a8ce06ba537f387631b39c7b550d39abf17",
+      "title": "Criteo股东批准公司从卢森堡迁址至美国 提供者 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iZUxld1dyVGNaWkhTYXlxMDNRVW5JeXlxeXhuNllLOHg2M0hqdHVPbW1aTk1JcTBMOTlyQUg0OTZ1NjFDZUdfOEI4Ny1CNU5NWUZ0UmJZdlBBNDI3aDZCSDE1V184M3FiaE9TWkMxY0E?oc=5",
+      "source": "英为财情 Investing.com",
+      "sourceCountry": "",
+      "sourceDomain": "cn.investing.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T13:06:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Criteo Actionnairen stëmmen d'Verlagerung vun der Firma vu Lëtzebuerg an d'USA zou, geliwwert vun Investing.com",
+          "summary": ""
+        },
+        "de": {
+          "title": "Criteo-Aktionäre stimmen dem Umzug des Unternehmens von Luxemburg in die USA zu. Zur Verfügung gestellt von Investing.com",
+          "summary": ""
+        },
+        "en": {
+          "title": "Criteo shareholders approve company's relocation from Luxembourg to U.S. Provided by Investing.com",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les actionnaires de Criteo approuvent le déménagement de l'entreprise du Luxembourg vers les États-Unis. Fourni par Investing.com",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3559a68ec5772260e381f258c0d44efb7539ed36",
@@ -3581,7 +4185,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Groussherzog an d'Herzogin vu Lëtzebuerg maachen am Januar Staatsbesuch an Indien",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Großherzog und die Herzogin von Luxemburg statten Indien im Januar ihren ersten Staatsbesuch ab",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Grand-Duc et la Duchesse de Luxembourg effectueront leur première visite d'État en Inde en janvier",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "0ac29c4de9007e2c27f9824ea97803789070f6b7",
@@ -3599,7 +4216,54 @@
         "finance",
         "tech"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Lëtzebuerger Groussherzog kënnt nächste Mount mat enger Delegatioun vun 100 Memberen an Indien; Weltraum, AI a Finanzen op Agenda",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Großherzog von Luxemburg wird nächsten Monat Indien mit einer 100-köpfigen Delegation besuchen; Raumfahrt, KI und Finanzen auf der Agenda",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Grand-Duc du Luxembourg se rendra en Inde le mois prochain avec une délégation de 100 membres ; l'espace, l'IA et la finance à l'ordre du jour",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "502d274165b6f598936d2d8949bcfabed4b66f03",
+      "title": "Höjdpunkter: Luxemburg vände och vann mot Azerbajdzjan",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWF5V0ltZm9aYXBnUXhDYTdUcmdCQm1IaDA5cDBYN0VVRmtKbERoY1gzUkEwZk0wWllBTEl3NHg5SEpnWnVIZmdBSG85XzFrZGtGYXUxeDJIYVhHS1FhWEg5QjdaS2VwSFZpYlh4a2ZmY2FLOGR2TlNOUXZSa2hnWllsUHZiNS1EU1JMQ0ROdlhhQWNwX3k5RDA2d0wwQ09JXzRIaw?oc=5",
+      "source": "TV4 Nyheterna",
+      "sourceCountry": "",
+      "sourceDomain": "tv4.se",
+      "type": "article",
+      "lang": "sv",
+      "publishedAt": "2026-12-29T12:03:48.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Highlights: Lëtzebuerg huet sech ëmgedréit a géint Aserbaidschan gewonnen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Highlights: Luxemburg drehte die Wende und gewann gegen Aserbaidschan",
+          "summary": ""
+        },
+        "en": {
+          "title": "Highlights: Luxembourg turned around and won against Azerbaijan",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Temps forts : Le Luxembourg fait volte-face et gagne contre l'Azerbaïdjan",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c239fd0e2d573b32ed2109741d9ba268a5c751d8",
@@ -3616,7 +4280,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Ech hunn Ramen giess an hunn 100.000 gewonnen. . 🫠 Reest op Lëtzebuerg, dat räichste Land vun der Welt",
+          "summary": "Kommt besicht Instagram fir e méi séier Alldag ze gesinn. https://www.instagram.com/its_yuju/ 00:00 E komescht Land wou den Transport gratis ass a Waasser ass 10.000 Won 01:22 Mee..."
+        },
+        "de": {
+          "title": "Ich habe Ramen gegessen und 100.000 Won ausgegeben. . 🫠 Reisen Sie nach Luxemburg, dem reichsten Land der Welt",
+          "summary": "Besuchen Sie Instagram, um einen schnelleren Alltag zu erleben. https://www.instagram.com/its_yuju/ 00:00 Ein seltsames Land, in dem der Transport kostenlos ist und Wasser 10.000 Won kostet 01:22 Aber..."
+        },
+        "en": {
+          "title": "I ate ramen and spent 100,000 won. . 🫠 Travel to Luxembourg, the richest country in the world",
+          "summary": "Come visit Instagram to see a faster daily life. https://www.instagram.com/its_yuju/ 00:00 A strange country where transportation is free and water is 10,000 won 01:22 But..."
+        },
+        "fr": {
+          "title": "J'ai mangé des ramen et dépensé 100 000 won. . 🫠 Voyage au Luxembourg, le pays le plus riche du monde",
+          "summary": "Venez visiter Instagram pour voir une vie quotidienne plus rapide. https://www.instagram.com/its_yuju/ 00:00 Un pays étrange où le transport est gratuit et l'eau coûte 10 000 won 01:22 Mais..."
+        }
+      }
     },
     {
       "id": "afeb9d8c762da57e5e72df381fdd5467ed6d8840",
@@ -3633,7 +4314,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "BYD iwwerhëlt seng Verdeelung an der Belsch a Lëtzebuerg",
+          "summary": "Vum 1. Januar un organiséiert BYD Europe selwer Verkaf an der Belsch a Lëtzebuerg. Den Autoshersteller iwwerhëlt d'Aktivitéite vun Inchcape an ënnerstëtzt d'Ëmsetzung vun dësem neie…"
+        },
+        "en": {
+          "title": "BYD takes charge of its distribution in Belgium and Luxembourg",
+          "summary": "From January 1, BYD Europe will itself organize sales in Belgium and Luxembourg. The car manufacturer takes over the activities of Inchcape and supports the implementation of this new…"
+        },
+        "de": {
+          "title": "BYD übernimmt den Vertrieb in Belgien und Luxemburg",
+          "summary": "Ab dem 1. Januar wird BYD Europe den Vertrieb in Belgien und Luxemburg selbst organisieren. Der Automobilhersteller übernimmt die Aktivitäten von Inchcape und unterstützt die Umsetzung dieses neuen…"
+        }
+      }
     },
     {
       "id": "b5e4190f0efedaea339aebee0993a4ac0669b4c3",
@@ -3650,7 +4344,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "🇱🇺 Lëtzebuerg Aarbechtsvisum 2027 | Visa an 30 Deeg? | Keng IELTS? | Keen Agent Voll Prozess",
+          "summary": "Lëtzebuergesch Aarbecht Visa 2027 | Visa an 30 Deeg? | Keng IELTS? | Keen Agent Vollprozess DESKRIPTIOUN Wëllt schaffen an ..."
+        },
+        "de": {
+          "title": "🇱🇺 Luxemburgisches Arbeitsvisum 2027 | Visum in 30 Tagen? | Kein IELTS? | Kein vollständiger Agent-Prozess",
+          "summary": "Luxemburgisches Arbeitsvisum 2027 | Visum in 30 Tagen? | Kein IELTS? | Kein Agent Vollständiger Prozess BESCHREIBUNG Möchten Sie in ... arbeiten?"
+        },
+        "fr": {
+          "title": "🇱🇺 Visa de travail luxembourgeois 2027 | Visa dans 30 jours ? | Pas d'IELTS ? | Aucun processus complet d'agent",
+          "summary": "Visa de travail luxembourgeois 2027 | Visa dans 30 jours ? | Pas d'IELTS ? | Aucun agent Processus complet DESCRIPTION Vous souhaitez travailler dans..."
+        }
+      }
     },
     {
       "id": "3c3407b3ce8d2dacfcc67731bb4f9f30b018f8fd",
@@ -3667,7 +4374,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Groussherzoglech Koppel Lëtzebuerg fir éischt Staatsvisite an Indien ze maachen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Großherzogliches Paar von Luxemburg stattet Indien seinen ersten Staatsbesuch ab",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le couple grand-ducal de Luxembourg effectuera sa première visite d'État en Inde",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "0de349527b7d5e02dc0ab8a0fb5a7ff41bf8549a",
@@ -3684,7 +4404,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Fannt eraus wou d'Guillaume an d'Stéphanie aus Lëtzebuerg hir éischt Staatsvisite maachen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Find out where Guillaume and Stéphanie from Luxembourg will make their first state visit",
+          "summary": ""
+        },
+        "de": {
+          "title": "Erfahren Sie, wo Guillaume und Stéphanie aus Luxemburg ihren ersten Staatsbesuch machen werden",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "793742a78dcb141afe925ec6a7c093de49e12f71",
@@ -3701,7 +4434,20 @@
       "topics": [
         "tech"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Vun Lëtzebuerg aus kuckt dës kanadesch Firma no Geforen am Weltall",
+          "summary": "Vun Lëtzebuerg aus kuckt dës kanadesch Firma no Geforen am Weltall. Lëtzebuergesch kanadesch Firma: sëtzt an engem Zoom-Uruff, prett fir Froen ze beäntweren."
+        },
+        "de": {
+          "title": "Von Luxemburg aus hält das kanadische Unternehmen Ausschau nach Bedrohungen im Weltraum",
+          "summary": "Von Luxemburg aus hält das kanadische Unternehmen Ausschau nach Bedrohungen im Weltraum. Luxemburgisch-kanadisches Unternehmen: sitzt in einem Zoom-Anruf und ist bereit, Fragen zu beantworten."
+        },
+        "fr": {
+          "title": "Depuis le Luxembourg, cette entreprise canadienne surveille les menaces dans l'espace",
+          "summary": "Depuis le Luxembourg, cette entreprise canadienne surveille les menaces dans l'espace. Entreprise canadienne luxembourgeoise : participe à un appel Zoom, prête à répondre aux questions."
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -3719,7 +4465,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Lëtzebuerger Zeitung bericht iwwer eng 100 Joer al Krëppchen zu Gaass",
+          "summary": "D'Chrëschtkriibsszene am Gaassecher Paschtoueschhaus hat bis déi éischt Vakanz scho 400 Visiteuren ugezunn. De Grond fir den internationale Interessi ass iwwerraschend."
+        },
+        "en": {
+          "title": "Luxemburger Zeitung reports on a 100-year-old nativity scene in Gaißach",
+          "summary": "The Christmas nativity scene in the Gaißach parsonage had already attracted 400 visitors by the first holiday. The reason for the international interest is surprising."
+        },
+        "fr": {
+          "title": "Le Luxemburger Zeitung parle d'une crèche centenaire à Gaißach",
+          "summary": "La crèche de Noël du presbytère de Gaißach avait déjà attiré 400 visiteurs dès la première fête. La raison de cet intérêt international est surprenante."
+        }
+      }
     },
     {
       "id": "d9a9530c27545899cee348e84215b81847675626",
@@ -3737,7 +4496,24 @@
         "other"
       ],
       "enrichedAt": "2026-12-29T11:02:41.325Z",
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Boskalis zu Lëtzebuerg. Bedenken iwwer de Geschäftsklima si gerechtfäerdegt, awer Multinationalen kéinten och méi houfreg op hir hollännesch Wuerzelen sinn",
+          "summary": ""
+        },
+        "de": {
+          "title": "Boskalis nach Luxemburg. Bedenken hinsichtlich des Geschäftsklimas sind berechtigt, aber multinationale Unternehmen könnten auch stolzer auf ihre niederländischen Wurzeln sein",
+          "summary": ""
+        },
+        "en": {
+          "title": "Boskalis to Luxembourg. Concerns about the business climate are justified, but multinationals could also be more proud of their Dutch roots",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Boskalis au Luxembourg. Les inquiétudes concernant le climat des affaires sont justifiées, mais les multinationales pourraient aussi être plus fières de leurs racines néerlandaises",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "0abee3e8d9e9d879366a75e1a98f362f7d8d022d",
@@ -3754,7 +4530,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Retrosport 4: Lëtzebuerg, Land vun den nationalen an internationale Concoursen",
+          "summary": "Bowling-Weltmeeschterschaft zu Dampicourt, Finale vun der belscher Coupe de Bogen zu Hotton, belsch Jugendschwammenmeeschterschaften zu Baaschtnech: eis Provënz war 2026 d'Zeen vu ville Concoursen!"
+        },
+        "en": {
+          "title": "Retro sport 4: Luxembourg, land of national and international competitions",
+          "summary": "Bowling World Cup in Dampicourt, final of the Belgian archery cup in Hotton, Belgian youth swimming championships in Bastogne: our province was the scene of numerous competitions in 2026!"
+        },
+        "de": {
+          "title": "Retrosport 4: Luxemburg, Land nationaler und internationaler Wettbewerbe",
+          "summary": "Bowling-Weltmeisterschaft in Dampicourt, Finale des belgischen Bogenschießen-Pokals in Hotton, belgische Jugendschwimmmeisterschaften in Bastogne: Unsere Provinz war im Jahr 2026 Schauplatz zahlreicher Wettkämpfe!"
+        }
+      }
     },
     {
       "id": "3e4a82b6721be982faa0aebb40ca7f6180d88d47",
@@ -3771,7 +4560,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Sampdoria: 108,6 Milliounen investéiert an zwee Joer an Ierger zu Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Sampdoria: 108,6 Millionen investiert in zwei Jahren und Ärger in Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Sampdoria: 108.6 million invested in two years and trouble in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Sampdoria : 108,6 millions investis en deux ans et ennuis au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c31659c98db7342980554d9e919569851e56293f",
@@ -3788,7 +4594,24 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Si hunn op der Insel La Palma, speziell an der Gemeng El Paso, e Fluchhafen festgeholl, deen en europäesche Verhaftungs- a Kapitaluerdnung vu Lëtzebuerg hat - Neiegkeeten aus Galicia an Aktualitéit",
+          "summary": "Agente vun der National Police hunn op der Insel La Palma, speziell an der Gemeng El Paso, e Fluchhafen festgeholl, deen en europäesche Befehl hat ..."
+        },
+        "de": {
+          "title": "Sie haben auf der Insel La Palma, genauer gesagt in der Gemeinde El Paso, einen Flüchtling festgenommen, der über einen Europäischen Haft- und Überstellungsbefehl aus Luxemburg verfügte – Nachrichten aus Galizien und aktuelle Ereignisse",
+          "summary": "Agenten der Nationalpolizei haben auf der Insel La Palma, genauer gesagt in der Gemeinde El Paso, einen Flüchtigen festgenommen, gegen den ein Europäischer Haftbefehl vorlag..."
+        },
+        "en": {
+          "title": "They have arrested on the island of La Palma, specifically in the municipality of El Paso, a fugitive who had a European Arrest and Surrender Order from Luxembourg - News from Galicia and current affairs",
+          "summary": "Agents of the National Police have arrested on the island of La Palma, specifically in the municipality of El Paso, a fugitive who had a European Warrant..."
+        },
+        "fr": {
+          "title": "On a arrêté sur l'île de La Palma, plus précisément dans la commune d'El Paso, un fugitif qui faisait l'objet d'un ordre européen d'arrestation et de remise du Luxembourg - Nouvelles de Galice et actualités",
+          "summary": "Des agents de la Police Nationale ont arrêté sur l'île de La Palma, plus précisément dans la municipalité d'El Paso, un fugitif qui disposait d'un mandat d'arrêt européen..."
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -3806,7 +4629,24 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "EU Stage zu Lëtzebuerg, bezuelte Posten am Iwwersetzungszentrum: Ufuerderunge a wéi ee sech bewerben",
+          "summary": "Nei Formatiounen an Aarbechtsméiglechkeeten bannent europäeschen Institutiounen. Den Iwwersetzungszentrum fir d'Kierper vun der Europäescher Unioun (CdT), mat Sëtz zu Lëtzebuerg, huet den Opruff 2027-2028 fir d'Auswiel…"
+        },
+        "de": {
+          "title": "EU-Praktika in Luxemburg, bezahlte Stellen im Übersetzungszentrum: Anforderungen und Bewerbungsverfahren",
+          "summary": "Neue Ausbildungs- und Arbeitsmöglichkeiten in europäischen Institutionen. Das Übersetzungszentrum für die Einrichtungen der Europäischen Union (CdT) mit Sitz in Luxemburg hat die Ausschreibung 2027-2028 für die Auswahl veröffentlicht…"
+        },
+        "fr": {
+          "title": "Stages européens au Luxembourg, postes rémunérés au Centre de traduction : conditions et modalités de candidature",
+          "summary": "Nouvelle opportunité de formation et de travail au sein des institutions européennes. Le Centre de traduction des organes de l'Union européenne (CdT), basé à Luxembourg, a publié l'appel de sélection 2027-2028…"
+        },
+        "en": {
+          "title": "EU internships in Luxembourg, paid positions at the Translation Centre: requirements and how to apply",
+          "summary": "New training and work opportunity within European institutions. The Translation Center for the Bodies of the European Union (CdT), based in Luxembourg, has published the 2027-2028 call for the selection…"
+        }
+      },
       "enrichedAt": "2026-12-29T11:02:41.325Z"
     },
     {
@@ -3825,7 +4665,20 @@
         "other"
       ],
       "enrichedAt": "2026-12-29T11:02:41.325Z",
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Video. Hie war ee vun de meescht gesichte Krimineller an Europa: Biller vun der gewaltsamer Verhaftung vun engem Lëtzebuerger Flucht op de Kanaren",
+          "summary": "Hie war ee vun de meescht gesichte Fluchtweeër an Europa, op der Lëscht \"Europe Most Wanted\". Den Damien Costantini, en 22 Joer ale Lëtzebuerger, gëtt verdächtegt e Mann e puer Mol am..."
+        },
+        "en": {
+          "title": "Video. He was one of the most wanted criminals in Europe: images of the violent arrest of a Luxembourg fugitive in the Canaries",
+          "summary": "He was one of Europe's most wanted fugitives, appearing on the \"Europe Most Wanted\" list. Damien Costantini, a 22-year-old Luxembourger, is suspected of having stabbed a man multiple times in..."
+        },
+        "de": {
+          "title": "Video. Er war einer der meistgesuchten Kriminellen Europas: Bilder von der gewaltsamen Festnahme eines luxemburgischen Flüchtlings auf den Kanaren",
+          "summary": "Er war einer der meistgesuchten Flüchtlinge Europas und stand auf der Liste „Europe Most Wanted“. Damien Costantini, ein 22-jähriger Luxemburger, wird verdächtigt, in den vergangenen Jahren mehrfach auf einen Mann eingestochen zu haben."
+        }
+      }
     },
     {
       "id": "cd6683ba5d1818e4500948418b832154abff17ac",
@@ -3842,7 +4695,20 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Iwwerpréiwung vun 2026: Pensiounsreform, Lounerhéigung an de Grand-Duc am Reesféiwer - Lëtzebuerger Highlights 26",
+          "summary": "Lëtzebuerg ass am Reformmodus: D'Joer 2026 wäert duerch vill Innovatiounen geprägt sinn, déi wichteg sinn fir Grenzpendler, Brennstofftouristen a Fans vun der groussherzoglecher Famill."
+        },
+        "en": {
+          "title": "Review of 2026: Pension reform, wage increases and the Grand Duke in travel fever - Luxembourg's highlights 26",
+          "summary": "Luxembourg is in reform mode: the year 2026 will be marked by many innovations that are important for cross-border commuters, fuel tourists and fans of the grand ducal family."
+        },
+        "fr": {
+          "title": "Bilan 2026 : Réforme des retraites, augmentations de salaires et le Grand-Duc en fièvre des voyages - Les temps forts du Luxembourg 26",
+          "summary": "Le Luxembourg est en mode réforme : l’année 2026 sera marquée par de nombreuses innovations importantes pour les frontaliers, les touristes pétroliers et les fans de la famille grand-ducale."
+        }
+      }
     },
     {
       "id": "b28b65690857f160b6295a8653d30d6bc4cdedf6",
@@ -3859,7 +4725,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Lëtzebuerger Vizepremier huet d'Effizienz vun Indien gelueft",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der stellvertretende Premierminister Luxemburgs lobte Indiens Effizienz",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg's Deputy Prime Minister praised India's efficiency",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le vice-Premier ministre luxembourgeois salue l'efficacité de l'Inde",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "7c5b1563be1de9ff81c75a3c86ad1d7a96fbbc54",
+      "title": "【皇室外交に注目】両陛下のデンマーク・ルクセンブルク訪問調整…160年と100年の絆",
+      "url": "https://www.youtube.com/watch?v=8pFt0vmliLc",
+      "source": "Sakura News",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T05:39:58.178Z",
+      "summary": "天皇皇后両陛下の2027年デンマーク・ルクセンブルク訪問調整が報じられ、皇室外交に注目が集まっています。なぜこの二つの国 ...",
+      "imageUrl": "https://i.ytimg.com/vi/8pFt0vmliLc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpBkZsZ6z1tliOOYXiQfuW00aJJA",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "[Focus on Imperial Household Diplomacy] Koordinatioun vun der Visite vun Hire Majestéiten an Dänemark a Lëtzebuerg...160 an 100 Joer Bezéiungen",
+          "summary": "Et gouf gemellt datt Hir Majestéiten de Keeser an d'Keeserin Dänemark a Lëtzebuerg am Joer 2027 besichen an op d'keeserlech Diplomatie opmierksam maachen. Firwat dës zwee Länner ..."
+        },
+        "de": {
+          "title": "[Fokus auf die Diplomatie des Kaiserhauses] Koordinierung des Besuchs Ihrer Majestäten in Dänemark und Luxemburg ... 160 und 100 Jahre Beziehungen",
+          "summary": "Es wurde berichtet, dass Ihre Majestäten der Kaiser und die Kaiserin im Jahr 2027 Dänemark und Luxemburg besuchen und auf die imperiale Diplomatie aufmerksam machen werden. Warum diese beiden Länder..."
+        },
+        "en": {
+          "title": "[Focus on Imperial Household Diplomacy] Coordinating the visit of Their Majesties to Denmark and Luxembourg...160 and 100 years of ties",
+          "summary": "It has been reported that Their Majesties the Emperor and Empress will visit Denmark and Luxembourg in 2027, drawing attention to imperial diplomacy. Why these two countries..."
+        },
+        "fr": {
+          "title": "[Focus sur la diplomatie de la Maison Impériale] Coordination de la visite de Leurs Majestés au Danemark et au Luxembourg...160 et 100 ans de liens",
+          "summary": "Il a été rapporté que Leurs Majestés l'Empereur et l'Impératrice se rendraient au Danemark et au Luxembourg en 2027, attirant l'attention sur la diplomatie impériale. Pourquoi ces deux pays..."
+        }
+      }
     },
     {
       "id": "9a1143b10834f93d40fae73c898164b69375160a",
@@ -3876,7 +4793,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wann een op Lëtzebuerg plënnert, kéint dem Boskalis méi Plaz fir fossil Projeten ginn",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Umzug nach Luxemburg könnte Boskalis mehr Raum für fossile Projekte verschaffen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Moving to Luxembourg could give Boskalis more room for fossil projects",
+          "summary": ""
+        },
+        "fr": {
+          "title": "S'installer au Luxembourg pourrait donner à Boskalis plus de place pour les projets fossiles",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "286d11da176aa3b4fb6d829f29dfc2f2c15162a1",
@@ -3893,7 +4827,24 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Banca March verstäerkt säin internationale Engagement 2027 mat Lëtzebuerg als Hub a Portugal als nei Destinatioun",
+          "summary": "Als Héichpunkt vu sengem Centenaire, fuerdert d'Banca March hir international Expansioun mat enger Duechtergesellschaft zu Lëtzebuerg an d'Ouverture vun hirem éischten Zentrum..."
+        },
+        "de": {
+          "title": "Banca March verstärkt ihr internationales Engagement im Jahr 2027 mit Luxemburg als Drehscheibe und Portugal als neuem Ziel",
+          "summary": "Zum Abschluss ihres hundertjährigen Bestehens treibt Banca March ihre internationale Expansion mit einer Tochtergesellschaft in Luxemburg und der Eröffnung ihres ersten Zentrums voran..."
+        },
+        "en": {
+          "title": "Banca March reinforces its international commitment in 2027 with Luxembourg as the hub and Portugal as the new destination",
+          "summary": "As the culmination of its centenary year, Banca March is promoting its international expansion with a subsidiary in Luxembourg and the opening of its first center..."
+        },
+        "fr": {
+          "title": "Banca March renforce son engagement international en 2027 avec le Luxembourg comme hub et le Portugal comme nouvelle destination",
+          "summary": "Pour couronner son centenaire, Banca March favorise son expansion internationale avec une filiale au Luxembourg et l'ouverture de son premier centre..."
+        }
+      },
       "enrichedAt": "2026-12-29T11:02:41.325Z"
     },
     {
@@ -3911,7 +4862,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "De Grand-Duc an d'Grande-Duchesse vu Lëtzebuerg op Staatsvisite an Indien vum 6.-11. Januar op Invitatioun vum Premier Minister Modi",
+          "summary": ""
+        },
+        "de": {
+          "title": "Großherzog und Großherzogin von Luxemburg auf Einladung von Premierminister Modi auf Staatsbesuch in Indien vom 6. bis 11. Januar",
+          "summary": ""
+        },
+        "en": {
+          "title": "Grand Duke and Grand Duchess of Luxembourg on state visit to India from January 6-11 at the invitation of PM Modi",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Grand-Duc et la Grande-Duchesse de Luxembourg en visite d'État en Inde du 6 au 11 janvier à l'invitation du Premier ministre Modi",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "bd3e40b7f2a4f7e7bd0ee4c68d6245384f455022",
@@ -3928,7 +4896,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Global Jet Luxembourg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Global Jet Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Global Jet Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Global Jet Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c9036ceecd5933eeb88351391a048b7b9e1c79f1",
@@ -3945,7 +4930,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Geschicht: Lëtzebuerg 0-7 Rumänien | UEFA EURO 2004",
+          "summary": ""
+        },
+        "de": {
+          "title": "Geschichte: Luxemburg 0-7 Rumänien | UEFA EURO 2004",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Histoire : Luxembourg 0-7 Roumanie | UEFA EURO 2004",
+          "summary": ""
+        },
+        "en": {
+          "title": "History: Luxembourg 0-7 Romania | UEFA EURO 2004",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "7c0213a0149f41a8148f2559e9fa329601062766",
@@ -3962,7 +4964,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'National Police verhaft zu La Palma e vu Lëtzebuerg gesichte Fluchtweeër wéinst Mordversuch",
+          "summary": "D'Lëtzebuerger Justiz hat en europäeschen Arrêt- a Kapitaluerdnung erausginn. Déi verhafte Persoun gouf agespaart wärend seng Kapitulatioun veraarbecht gëtt. D'Entrée D'National Police verhaft eng Flüchtling zu La Palma…"
+        },
+        "de": {
+          "title": "Die Nationalpolizei verhaftet auf La Palma einen von Luxemburg wegen versuchten Mordes gesuchten Flüchtigen",
+          "summary": "Die luxemburgische Justiz hatte einen europäischen Haft- und Übergabebefehl erlassen. Die festgenommene Person wurde während der Bearbeitung ihrer Übergabe inhaftiert. Der Eintrag Die Nationalpolizei verhaftet einen Flüchtigen auf La Palma…"
+        },
+        "en": {
+          "title": "The National Police arrest in La Palma a fugitive wanted by Luxembourg for attempted murder",
+          "summary": "The Luxembourg justice system had issued a European arrest and surrender order. The arrested person has been imprisoned while his surrender is being processed. The entry The National Police arrests a fugitive in La Palma…"
+        },
+        "fr": {
+          "title": "La Police Nationale arrête à La Palma un fugitif recherché par le Luxembourg pour tentative de meurtre",
+          "summary": "La justice luxembourgeoise avait émis un mandat d'arrêt et de remise européen. La personne arrêtée a été incarcérée en attendant sa remise. L'entrée La Police Nationale arrête un fugitif à La Palma…"
+        }
+      }
     },
     {
       "id": "7d483fda68737a478cb49c8f3aad365bda3e8be5",
@@ -3979,7 +4998,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Brasilien, USA, Portugal, Luxemburg, Kanada, Australien, Deutschland, Frankreich, Spanien und Italien: Wie hoch ist das Durchschnittsgehalt in den einzelnen Ländern?",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Brasilien, USA, Portugal, Lëtzebuerg, Kanada, Australien, Däitschland, Frankräich, Spuenien an Italien: wat ass d'Moyenne Pai an all Land?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Brazil, United States, Portugal, Luxembourg, Canada, Australia, Germany, France, Spain and Italy: what is the average salary in each country?",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Brésil, États-Unis, Portugal, Luxembourg, Canada, Australie, Allemagne, France, Espagne et Italie : quel est le salaire moyen dans chaque pays ?",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "03b7f9817b23b64f15ccc9b782e608c9e8e354bb",
@@ -3996,7 +5032,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Police national verhaft e Fluchhafen, dee vun de Justizautoritéite vu Lëtzebuerg behaapt gouf",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Nationalpolizei nimmt einen von den luxemburgischen Justizbehörden gemeldeten Flüchtigen fest",
+          "summary": ""
+        },
+        "en": {
+          "title": "The National Police arrest a fugitive claimed by the judicial authorities of Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La Police Nationale arrête un fugitif réclamé par les autorités judiciaires luxembourgeoises",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d3359d8930ba57a91140ff05266fa36bffc281c8",
@@ -4013,7 +5066,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Sampdoria: de Proprietaire investéiert iwwer 108 Milliounen, 42 eleng am Joer 2026, plangen bis 2032. Mee Defaults entstoen zu Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Sampdoria: Der Eigentümer investiert über 108 Millionen, 42 allein im Jahr 2026, geplant bis 2032. Doch in Luxemburg kommt es zu Zahlungsausfällen",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Sampdoria : la propriété investit plus de 108 millions, dont 42 rien qu'en 2026, prévoit jusqu'en 2032. Mais des défauts apparaissent au Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Sampdoria: the ownership invests over 108 million, 42 in 2026 alone, plan until 2032. But defaults emerge in Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "24a5de85783bda64a3d4b3d70499142f44e664d3",
@@ -4030,7 +5100,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg adoptéiert breet legislativ Reformen fir de Finanzsecteur ze reglementéieren",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg verabschiedet weitreichende Gesetzesreformen zur Regulierung des Finanzsektors",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg adopts broad legislative reforms to regulate the financial sector",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg adopte de vastes réformes législatives pour réguler le secteur financier",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "1bacd4f5f4d144c57e499c407d278a3711568ddc",
@@ -4047,7 +5134,24 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Pony.ai × Bolt Robotaxis Testing in Luxembourg 👀",
+          "summary": "Pony.ai a Bolt testen hir Robotaxis weider hei zu Lëtzebuerg Wat leeft ▸ 5 Jan-7 Robotachs lafen elo op ..."
+        },
+        "de": {
+          "title": "Pony.ai × Bolt Robotaxis Test in Luxemburg 👀",
+          "summary": "Pony.ai und Bolt testen weiterhin ihre Robotaxis hier in Luxemburg. Was ist los ▸ 5.-7. Jan.-Robotaxis laufen jetzt auf ..."
+        },
+        "fr": {
+          "title": "Pony.ai × Bolt Robotaxis Test au Luxembourg 👀",
+          "summary": "Pony.ai et Bolt continuent de tester leur robotaxis ici au Luxembourg Que se passe-t-il ▸ Du 5 janvier au 7, le robotaxis fonctionne désormais sur ..."
+        },
+        "en": {
+          "title": "Pony.ai × Bolt Robotaxis Testing in Luxembourg 👀",
+          "summary": "Pony.ai and Bolt keep testing their robotaxis here in Luxembourg What's going on ▸ 5 Jan-7 robotaxis now run on ..."
+        }
+      }
     },
     {
       "id": "eafe096447f6f5d5d445c84e19779d5807ed6b08",
@@ -4064,7 +5168,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg féiert grouss Reforme vum Finanzsecteur an",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg führt umfassende Reformen des Finanzsektors ein",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg introduit d’importantes réformes du secteur financier",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3f23d3875fda2b14ad28136f15baa5a2571953bf",
@@ -4081,7 +5198,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Nationalkonkurrent: Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Rivale der Nationalmannschaft: Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Nationals' rival: Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Rival des nationaux : le Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "1c33bdc907b430c431754d8fc708366844704943",
@@ -4098,7 +5232,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma gëtt e vu Lëtzebuerg wéinst Mordversuch a Iwwerfall verhaft",
+          "summary": "D'National Police huet de Beschëllegten no méi wéi néng Méint Enquête an Zesummenaarbecht mat de Lëtzebuerger Autoritéiten zu El Paso lokaliséiert."
+        },
+        "de": {
+          "title": "Ein von Luxemburg wegen versuchten Mordes und Raubes gesuchter Flüchtiger wird auf La Palma festgenommen",
+          "summary": "Die Nationalpolizei hat den Angeklagten nach mehr als neunmonatigen Ermittlungen in Zusammenarbeit mit den luxemburgischen Behörden in El Paso ausfindig gemacht."
+        },
+        "en": {
+          "title": "A fugitive wanted by Luxembourg for attempted murder and robbery is arrested in La Palma",
+          "summary": "The National Police located the accused in El Paso after more than nine months of investigation in collaboration with the Luxembourg authorities."
+        },
+        "fr": {
+          "title": "Un fugitif recherché par le Luxembourg pour tentative de meurtre et vol est arrêté à La Palma",
+          "summary": "La Police Nationale a localisé l'accusé à El Paso après plus de neuf mois d'enquête en collaboration avec les autorités luxembourgeoises."
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -4116,7 +5267,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg huet all Zuch gratis gemaach. Huet et geschafft?",
+          "summary": "Zu Lëtzebuerg kann een ouni Ticket duerch d'ganzt Land fueren. Zich, Tram a Bussen sinn zënter Mäerz gratis ..."
+        },
+        "de": {
+          "title": "Luxemburg machte jeden Zug kostenlos. Hat es funktioniert?",
+          "summary": "In Luxemburg können Sie ohne Fahrkarte mit dem Zug durch das ganze Land fahren. Seit März sind Züge, Straßenbahnen und Busse kostenlos ..."
+        },
+        "en": {
+          "title": "Luxembourg Made Every Train Free. Did It Work?",
+          "summary": "In Luxembourg, you can ride a train across the whole country without a ticket. Trains, trams and buses have been free since March ..."
+        },
+        "fr": {
+          "title": "Le Luxembourg a rendu chaque train gratuit. Est-ce que ça a marché ?",
+          "summary": "Au Luxembourg, vous pouvez voyager en train dans tout le pays sans billet. Les trains, tramways et bus sont gratuits depuis mars..."
+        }
+      }
     },
     {
       "id": "62cab1f135abb450fa5e160b0b979026a9f603b6",
@@ -4133,7 +5301,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma verhaft gouf e vu Lëtzebuerg behaapt",
+          "summary": "D'Autoritéiten hunn zu La Palma e Fluchhafe festgeholl, dee vun der Lëtzebuerger Justiz gesicht gouf. De Verdächtegen hat eng..."
+        },
+        "de": {
+          "title": "Ein von Luxemburg als Flüchtling bezeichneter Flüchtling wurde auf La Palma festgenommen",
+          "summary": "Die Behörden haben auf La Palma einen von der luxemburgischen Justiz gesuchten Flüchtling festgenommen. Der Verdächtige hatte..."
+        },
+        "en": {
+          "title": "A fugitive claimed by Luxembourg arrested in La Palma",
+          "summary": "The authorities have arrested a fugitive wanted by the Luxembourg justice system in La Palma. The suspect had a..."
+        },
+        "fr": {
+          "title": "Un fugitif revendiqué par le Luxembourg arrêté à La Palma",
+          "summary": "Les autorités ont arrêté un fugitif recherché par la justice luxembourgeoise à La Palma. Le suspect avait un..."
+        }
+      }
     },
     {
       "id": "604e96c201fd69d8d8919b74a76fec1d09e8e057",
@@ -4150,7 +5335,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wéi klengt Lëtzebuerg ouni Ueleg oder Küst räich ginn ass",
+          "summary": "Ouni Mier, ouni Pëtrol an ouni Rakéiten, awer mat engem Gesetz fir Asteroidebau. Esou gëtt Lëtzebuerg ëmmer nees räich..."
+        },
+        "de": {
+          "title": "Wie das kleine Luxemburg ohne Öl und Küste reich wurde",
+          "summary": "Ohne Meer, ohne Öl und ohne Raketen, aber mit einem Gesetz für den Asteroidenabbau. So wird Luxemburg immer wieder reich..."
+        },
+        "en": {
+          "title": "How tiny Luxembourg got rich without oil or coastline",
+          "summary": "Without sea, without oil and without rockets, but with a law for asteroid mining. This is how Luxembourg gets rich again and again..."
+        },
+        "fr": {
+          "title": "Comment le petit Luxembourg s'est enrichi sans pétrole ni littoral",
+          "summary": "Sans mer, sans pétrole et sans fusées, mais avec une loi sur l'exploitation minière des astéroïdes. C'est ainsi que le Luxembourg s'enrichit encore et encore..."
+        }
+      }
     },
     {
       "id": "8fcb4ca1a56fe1fa959dcc5133d63197bb87ff43",
@@ -4167,7 +5369,20 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Jetfly Aviation séchert US FACP",
+          "summary": "D'Lëtzebuerger Jetfly Aviation séchert d'US FACP. Lëtzebuerger Jetfly Aviation: Entdeckt méi Neiegkeeten op Jetfly Aviation pa ch-Aviation, den Haaptfiguren Loftfaart news."
+        },
+        "de": {
+          "title": "Luxembourg Jetfly Aviation sichert sich US FACP",
+          "summary": "Luxemburgs Jetfly Aviation sichert sich US FACP. Luxemburgs Jetfly Aviation: Entdecken Sie weitere Neuigkeiten zu Jetfly Aviation bei ch-aviation, den führenden Luftfahrtnachrichten."
+        },
+        "fr": {
+          "title": "Le Luxembourg Jetfly Aviation obtient le FACP américain",
+          "summary": "Le luxembourgeois Jetfly Aviation sécurise le FACP américain. Jetfly Aviation au Luxembourg : Découvrez plus d'actualités sur Jetfly Aviation sur ch-aviation, l'actualité leader de l'aviation."
+        }
+      },
       "enrichedAt": "2026-12-29T18:52:18.892Z"
     },
     {
@@ -4185,7 +5400,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Sampdoria, d'Propriétairen hunn 2026 42 Millioune bezuelt an hunn e Plang fir 2032. Mee si sinn am Standard zu Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Sampdoria, die Eigentümer zahlten im Jahr 2026 42 Millionen und haben einen Plan für 2032. Doch in Luxemburg sind sie in Zahlungsverzug",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Sampdoria, les propriétaires ont payé 42 millions en 2026 et ont un plan pour 2032. Mais ils sont en défaut au Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Sampdoria, the owners paid 42 million in 2026 and have a plan for 2032. But they are in default in Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "115b9f21ff48bb2658859c4145cc304f455a0eac",
@@ -4202,7 +5434,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Lëtzebuerger Jetfly Aviation séchert d'US FACP",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburgs Jetfly Aviation sichert sich US FACP",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le luxembourgeois Jetfly Aviation obtient le FACP américain",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "10d72d722e40129a353d9939d57cc881b541cab3",
@@ -4219,7 +5464,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Catarina Pinto Leite eröffnet Gemäldeausstellung in Luxemburg",
+          "summary": ""
+        },
+        "lb": {
+          "title": "D'Catarina Pinto Leite mécht Molerei Ausstellung zu Lëtzebuerg op",
+          "summary": ""
+        },
+        "en": {
+          "title": "Catarina Pinto Leite opens painting exhibition in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Catarina Pinto Leite ouvre une exposition de peinture au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3608e4959c1012ca2f48c3e5c47c80765fb11c95",
@@ -4236,7 +5498,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma verhaft, Flüchtling vu Lëtzebuerg verhaft",
+          "summary": "National Police Offizéier hunn an der Gemeng El Paso, op La Palma, e Fluchhafe festgeholl, deen op enger europäescher..."
+        },
+        "de": {
+          "title": "Von Luxemburg gesuchter Flüchtling auf La Palma festgenommen",
+          "summary": "Beamte der Nationalpolizei haben in der Gemeinde El Paso auf La Palma einen Flüchtigen festgenommen, der auf europäischer Ebene gesucht wurde..."
+        },
+        "en": {
+          "title": "Fugitive wanted by Luxembourg arrested in La Palma",
+          "summary": "National Police officers have arrested a fugitive in the municipality of El Paso, on La Palma, who was wanted on a European..."
+        },
+        "fr": {
+          "title": "Un fugitif recherché par le Luxembourg arrêté à La Palma",
+          "summary": "Les agents de la Police Nationale ont arrêté un fugitif dans la municipalité d'El Paso, à La Palma, qui était recherché par un contrôle européen..."
+        }
+      }
     },
     {
       "id": "78caee0fea9c4123c10cac7da9b08c99fd072ec8",
@@ -4253,7 +5532,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Metz-Thionville-Lëtzebuerg: wat ännert sech 2027 fir d'Zuchverbraucher",
+          "summary": ""
+        },
+        "en": {
+          "title": "Metz-Thionville-Luxembourg: what changes in 2027 for train users",
+          "summary": ""
+        },
+        "de": {
+          "title": "Metz-Thionville-Luxemburg: Was sich 2027 für Zugnutzer ändert",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "25cf80c0c3efa96b50380114de0d0010ccc05706",
@@ -4270,7 +5562,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg erweidert Multi-Compartment Structures zu SCS An SCSp AIFs",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg erweitert Multi-Compartment-Strukturen auf SCS- und SCSp-AIFs",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg étend les structures multi-compartiments aux FIA SCS et SCSp",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8be5752f02b9c1388666e33361b05bfc3c50ac29",
@@ -4287,7 +5592,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg verlängert Salariéen Openthaltserlaabnes, Ännerungen Patron Regelen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg verlängert die Aufenthaltserlaubnis für Angestellte und ändert die Arbeitgebervorschriften",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg prolonge le permis de séjour des travailleurs salariés et modifie les règles des employeurs",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "dbcf3a26cb425630a3cd11ec01246b6525b583ed",
@@ -4304,7 +5622,20 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Neie Luxushotel: 90 Grad Sauna, Liewensdauer, Buerg Meenung - wat den neie Spa op der Saar bitt",
+          "summary": "Am Grenzdräieck vun Däitschland, Frankräich a Lëtzebuerg feiert en neie Luxusresort op der Saar d'Ouverture vum neie Wellnessberäich."
+        },
+        "en": {
+          "title": "New luxury hotel: 90 degree sauna, longevity, castle view – what the new spa on the Saar offers",
+          "summary": "In the border triangle of Germany, France and Luxembourg, a new luxury resort on the Saar is celebrating the opening of the new wellness area."
+        },
+        "fr": {
+          "title": "Nouvel hôtel de luxe : sauna à 90 degrés, longévité, vue sur le château – ce qu'offre le nouveau spa de la Sarre",
+          "summary": "Dans le triangle frontalier Allemagne-France-Luxembourg, un nouveau complexe de luxe en Sarre célèbre l'ouverture d'un nouvel espace bien-être."
+        }
+      }
     },
     {
       "id": "014d7ca5395ecc6ed30bb1ec2c7fb7b13da94df8",
@@ -4321,7 +5652,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Ech Fouss Vun England op Vietnam. Lëtzebuerg Géif mech net schlofen",
+          "summary": "Ech sinn zu Fouss vun England op Vietnam, an dat ass Land 4 vun 24: Lëtzebuerg. Véier Deeg a ronn 60 Kilometer, vun der ..."
+        },
+        "en": {
+          "title": "I'm Walking From England to Vietnam. Luxembourg Wouldn't Let Me Sleep",
+          "summary": "I'm walking from England to Vietnam, and this is country 4 of 24: Luxembourg. Four days and about 60 kilometers, from the ..."
+        },
+        "fr": {
+          "title": "Je marche de l'Angleterre au Vietnam. Le Luxembourg ne me laissait pas dormir",
+          "summary": "Je marche de l'Angleterre au Vietnam, et voici le pays 4 sur 24 : le Luxembourg. Quatre jours et environ 60 kilomètres, depuis le ..."
+        }
+      }
     },
     {
       "id": "6bd3b06a9a451acaf7a4faaced46c453a483ae38",
@@ -4338,7 +5682,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg: De Karim Layouni analyséiert den Immobiliemaart",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg: Karim Layouni analyzes the real estate market",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg: Karim Layouni analysiert den Immobilienmarkt",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "f2d6dee643415b581bc7500549f6411a81faf4c5",
@@ -4355,7 +5712,24 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma gouf e Mann vun der Lëtzebuerger Justiz gesichte festgeholl",
+          "summary": "D'National Police annoncéiert d'Verhaftung zu El Paso no néng Méint Enquête. De Beschëllegte gouf am Prisong wärend senger Kapital veraarbecht. D'Entrée Arrestéiert zu La Palma e Mann, dee vun der Justiz behaapt gouf ..."
+        },
+        "de": {
+          "title": "Ein von der luxemburgischen Justiz gesuchter Mann wurde auf La Palma festgenommen",
+          "summary": "Die Nationalpolizei gibt die Festnahme in El Paso nach neunmonatigen Ermittlungen bekannt. Der Angeklagte wurde während der Bearbeitung seiner Übergabe inhaftiert. Der Eintrag Auf La Palma wurde ein Mann von der Justiz festgenommen…"
+        },
+        "en": {
+          "title": "A man wanted by the Luxembourg justice system arrested in La Palma",
+          "summary": "The National Police announces the arrest in El Paso after nine months of investigation. The defendant has been imprisoned while his surrender is being processed. The entry Arrested in La Palma a man claimed by justice…"
+        },
+        "fr": {
+          "title": "Un homme recherché par la justice luxembourgeoise arrêté à La Palma",
+          "summary": "La police nationale annonce l'arrestation à El Paso après neuf mois d'enquête. L'accusé a été emprisonné pendant que sa remise était en cours. L'entrée Arrêté à La Palma un homme réclamé par la justice…"
+        }
+      },
       "enrichedAt": "2026-12-28T19:03:49.078Z"
     },
     {
@@ -4373,7 +5747,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Canify gewënnt Ausschreiwung zu Lëtzebuerg",
+          "summary": "..."
+        },
+        "en": {
+          "title": "Canify wins tender in Luxembourg",
+          "summary": "..."
+        },
+        "fr": {
+          "title": "Canify remporte un appel d'offres au Luxembourg",
+          "summary": "..."
+        }
+      }
     },
     {
       "id": "530dce37ccf6ddbeeaa4cd07263134545a096be7",
@@ -4392,7 +5779,24 @@
         "culture",
         "tech"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "Zwei Jahrzehnte EU. Wie Rumänien in zwanzig Jahren vom Schüler Europas zu einem seiner Hüter wurde",
+          "summary": "Am 25. April 2005 unterzeichneten Rumänien und Bulgarien im Kloster Neumünster in Luxemburg den Beitrittsvertrag zur Europäischen Union. Der Ort hatte eine Erinnerung: Das Gebäude war ein Gefängnis gewesen, und während der Nazi-Besatzung gab es dort…"
+        },
+        "lb": {
+          "title": "Zwee Joerzéngte vun der EU. Wéi Rumänien, an zwanzeg Joer, vum europäesche Student zu engem vu sengen Erzéiungsberechtegten opgehalen ass",
+          "summary": "De 25. Abrëll 2005 hunn an der Abtei Neimënster zu Lëtzebuerg, Rumänien a Bulgarien den Bäitrëttsvertrag zu der Europäescher Unioun ënnerschriwwen. D'Plaz hat eng Erënnerung: d'Gebai war e Prisong, a während der Nazi-Besatzung gouf et ..."
+        },
+        "en": {
+          "title": "Two decades of EU. How Romania ended up, in twenty years, from Europe's student to one of its guardians",
+          "summary": "On April 25, 2005, at Neumünster Abbey in Luxembourg, Romania and Bulgaria signed the treaty of accession to the European Union. The place had a memory: the building had been a prison, and during the Nazi occupation there had been…"
+        },
+        "fr": {
+          "title": "Deux décennies d'UE. Comment la Roumanie est passée, en vingt ans, d'étudiante de l'Europe à l'un de ses gardiens",
+          "summary": "Le 25 avril 2005, à l'abbaye de Neumünster au Luxembourg, la Roumanie et la Bulgarie ont signé le traité d'adhésion à l'Union européenne. Le lieu avait une mémoire : le bâtiment avait été une prison, et pendant l'occupation nazie il y avait eu…"
+        }
+      }
     },
     {
       "id": "345eac89a2cbe2b0f70df599a23347560d110d12",
@@ -4409,7 +5813,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Méi wéi 70 Griewer geplëmmt an engem Kierfecht bei Athus: \"Den Inventaire vum Schued ass nach ëmmer amgaang\", verschidde Plainte gemaach",
+          "summary": "Am Grand-Duché, net wäit vun Athus (Aubange), war de Péitenger Kierfecht Affer vum Vandalismus, anscheinend an der Nuecht vum 22. op den 23. Dezember 2026. Méi wéi 70 Griewer ware betraff a fënnef..."
+        },
+        "en": {
+          "title": "More than 70 graves looted in a cemetery near Athus: “The inventory of damage is still in progress”, several complaints filed",
+          "summary": "In the Grand Duchy of Luxembourg, not far from Athus (Aubange), the Pétange cemetery was the victim of vandalism, apparently on the night of December 22 to 23, 2026. More than 70 graves were affected and five…"
+        },
+        "de": {
+          "title": "Mehr als 70 Gräber auf einem Friedhof in der Nähe von Athus geplündert: „Die Schadensinventur ist noch im Gange“, mehrere Beschwerden eingereicht",
+          "summary": "Im Großherzogtum Luxemburg, unweit von Athus (Aubange), wurde der Friedhof von Pétange offenbar in der Nacht vom 22. auf den 23. Dezember 2026 Opfer von Vandalismus. Mehr als 70 Gräber waren betroffen und fünf…"
+        }
+      }
     },
     {
       "id": "4eaee261661e55a5dfa66dad08179831bba74f13",
@@ -4426,7 +5843,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tainan rout Draach Fruucht geet fir d'éischte Kéier an d'Belsch a Lëtzebuerg an ass an de Geschäfter verfügbar | Nei Taiwan",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die rote Drachenfrucht von Tainan kommt erstmals nach Belgien und Luxemburg und ist in Kaufhäusern erhältlich | Neues Taiwan",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tainan red dragon fruit enters Belgium and Luxembourg for the first time and is available in department stores | New Taiwan",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le fruit du dragon rouge de Tainan arrive pour la première fois en Belgique et au Luxembourg et est disponible dans les grands magasins | Nouveau Taïwan",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "dd4a38fa09b8d93693fda27818a6fe80e80cd751",
@@ -4443,7 +5877,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Flüchtling zu La Palma wéinst Mordversuch an Déif festgeholl",
+          "summary": "The post Lëtzebuerger Fugitive verhaft zu La Palma wéinst Mord- a Déifversuch appeared first on Tenerife Weekly News. D'Police zu La Palma huet e Flüchtling festgeholl, deen ënner engem europäeschen Haftbefehl ausgestallt gouf vu Lëtzebuerg…"
+        },
+        "de": {
+          "title": "Luxemburger Flüchtling auf La Palma wegen versuchten Mordes und Diebstahls festgenommen",
+          "summary": "Der Beitrag „Luxemburgischer Flüchtling auf La Palma wegen versuchten Mordes und Diebstahls verhaftet“ erschien zuerst in den Teneriffa Weekly News. Die Polizei auf La Palma hat einen Flüchtigen festgenommen, der aufgrund eines von Luxemburg erlassenen Europäischen Haftbefehls gesucht wird."
+        },
+        "fr": {
+          "title": "Un fugitif luxembourgeois arrêté à La Palma pour tentative de meurtre et vol",
+          "summary": "L'article Un fugitif luxembourgeois arrêté à La Palma pour tentative de meurtre et de vol apparaît en premier sur Tenerife Weekly News. La police de La Palma a arrêté un fugitif recherché en vertu d'un mandat d'arrêt européen émis par le Luxembourg…"
+        }
+      }
     },
     {
       "id": "db2c5ca65a8231f702454a6e338303ae597b57cc",
@@ -4460,7 +5907,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Pensioun zu Lëtzebuerg: Kréie Rentner do méi wéi an Däitschland?",
+          "summary": "Lëtzebuerg gëllt als Pensiounsparadäis. Mee kréien Senioren do méi wéi an Däitschland? De Verglach weist wéi déi zwee Pensiounssystemer ënnerscheeden."
+        },
+        "en": {
+          "title": "Pension in Luxembourg: Do pensioners there get more than in Germany?",
+          "summary": "Luxembourg is considered a retirement paradise. But do seniors get more there than in Germany? The comparison shows how the two pension systems differ."
+        },
+        "fr": {
+          "title": "Pension au Luxembourg : les retraités y gagnent-ils plus qu'en Allemagne ?",
+          "summary": "Le Luxembourg est considéré comme un paradis pour les retraités. Mais les seniors y gagnent-ils plus qu’en Allemagne ? La comparaison montre à quel point les deux systèmes de retraite diffèrent."
+        }
+      }
     },
     {
       "id": "c59883e9d10f30358d94e3b754f28296a685fd28",
@@ -4477,7 +5937,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'Police national hält zu La Palma e vu Lëtzebuerg behaapt Flüchtling fest",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Nationalpolizei nimmt einen von Luxemburg gemeldeten Flüchtigen auf La Palma fest",
+          "summary": ""
+        },
+        "en": {
+          "title": "The National Police detains a fugitive claimed by Luxembourg in La Palma",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La Police Nationale arrête un fugitif réclamé par le Luxembourg à La Palma",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "a5eaf7dc10fe12db8816a83066850afde12cb1f7",
@@ -4494,7 +5971,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'National Police verhaft e Flucht aus 'The Most Wanted' zu La Palma mat engem europäesche Mandat aus Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Nationalpolizei verhaftet einen Flüchtigen von „The Most Wanted“ auf La Palma mit einem europäischen Haftbefehl aus Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "The National Police arrest a fugitive from 'The Most Wanted' in La Palma with a European warrant from Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La Police Nationale arrête un fugitif de « Les plus recherchés » à La Palma avec un mandat européen du Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "811e91c02adf05c6d349ad57d158f6237bdeb1f0",
@@ -4511,7 +6005,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Néng Méint op der Spuer: esou ass e Fluchflüchtling wéinst Mordversuch zu Lëtzebuerg op de Kanareninsel gefall",
+          "summary": ""
+        },
+        "de": {
+          "title": "Neun Monate auf der Spur: So ist ein wegen Mordversuchs in Luxemburg gesuchter Flüchtling auf den Kanarischen Inseln gestürzt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Nine months on his trail: this is how a fugitive wanted for attempted murder in Luxembourg fell in the Canary Islands",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Neuf mois à sa trace : voici comment est tombé aux Canaries un fugitif recherché pour tentative de meurtre au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6ac7b704dbd7cfcabdf5524c2bc9f43b413cbf9b",
@@ -4528,7 +6039,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma verhaft, e Fluchtflüchtling zu Lëtzebuerg wéinst Mordversuch verhaft",
+          "summary": "Déi festgeholl Persoun huet ënner der Identitéit vun enger anerer Persoun gelieft a riskéiert e Strof vu bis zu 30 Joer Prisong"
+        },
+        "de": {
+          "title": "Ein in Luxemburg wegen versuchten Mordes gesuchter Flüchtiger wurde auf La Palma festgenommen",
+          "summary": "Die festgenommene Person lebte unter der Identität einer anderen Person und ihr droht eine Freiheitsstrafe von bis zu 30 Jahren"
+        },
+        "en": {
+          "title": "A fugitive wanted in Luxembourg for attempted murder arrested in La Palma",
+          "summary": "The arrested person was living under the identity of another person and faces a sentence of up to 30 years in prison"
+        },
+        "fr": {
+          "title": "Un fugitif recherché au Luxembourg pour tentative de meurtre arrêté à La Palma",
+          "summary": "La personne arrêtée vivait sous l'identité d'une autre personne et encourt une peine pouvant aller jusqu'à 30 ans de prison."
+        }
+      }
     },
     {
       "id": "98f56548ed7be930fe8a19074847ceedc21e9d8c",
@@ -4545,7 +6073,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma gëtt e Fluchtflüchtling, dee vu Lëtzebuerg wéinst Mordversuch a Gewaltversuch geséchert gouf, festgeholl",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein von Luxemburg wegen versuchten Mordes und Raubes mit Gewalt gesuchter Flüchtling wird auf La Palma festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive wanted by Luxembourg for attempted murder and robbery with violence is arrested in La Palma",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif recherché par le Luxembourg pour tentative de meurtre et vol avec violence est arrêté à La Palma",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "a21f273ba317072d78a405f26eed2d843a01d5eb",
@@ -4562,7 +6107,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Highlights: Montenegro huet auswäerts géint Lëtzebuerg gewonnen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Höhepunkte: Montenegro gewann auswärts gegen Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Highlights: Montenegro won away to Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Temps forts : le Monténégro s'est imposé au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "769adccdf0f954e49c2782f2c0f8c358bddc238d",
@@ -4579,7 +6141,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma gouf e Lëtzebuerger Fluchtweeër wéinst Mordversuch festgeholl",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein Flüchtling aus Luxemburg wurde auf La Palma wegen versuchten Mordes festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive from Luxembourg arrested in La Palma for attempted murder",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif luxembourgeois arrêté à La Palma pour tentative de meurtre",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4b4362b1bd2426c639fb70f8a52293e470217937",
@@ -4596,7 +6175,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Hien huet zu La Palma ënner der Identitéit vun enger anerer Persoun gelieft a gouf wéinst Mordversuch zu Lëtzebuerg gesicht",
+          "summary": ""
+        },
+        "de": {
+          "title": "Er lebte unter der Identität einer anderen Person auf La Palma und wurde in Luxemburg wegen versuchten Mordes gesucht",
+          "summary": ""
+        },
+        "en": {
+          "title": "He lived in La Palma under the identity of another person and was wanted in Luxembourg for attempted murder",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Il vivait à La Palma sous l'identité d'une autre personne et était recherché au Luxembourg pour tentative de meurtre.",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5ac9427da90234ce15aba012c106d69c8bf4e168",
@@ -4613,7 +6209,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Eng Flüchtling aus Lëtzebuerg versicht wéinst Mordversuch a Iwwerfall op de Kanareninsel festgeholl",
+          "summary": "Déi festgeholl Persoun riskéiert eng maximal Strof vun tëscht 20 an 30 Joer Prisong."
+        },
+        "de": {
+          "title": "Ein wegen versuchten Mordes und Raubes gesuchter Flüchtling aus Luxemburg wurde auf den Kanarischen Inseln festgenommen",
+          "summary": "Dem Festgenommenen droht eine Höchststrafe zwischen 20 und 30 Jahren Gefängnis."
+        },
+        "en": {
+          "title": "A fugitive from Luxembourg wanted for attempted murder and robbery arrested in the Canary Islands",
+          "summary": "The arrested person faces a maximum penalty of between 20 and 30 years in prison."
+        },
+        "fr": {
+          "title": "Un fugitif luxembourgeois recherché pour tentative de meurtre et vol arrêté aux îles Canaries",
+          "summary": "La personne arrêtée encourt une peine maximale comprise entre 20 et 30 ans de prison."
+        }
+      }
     },
     {
       "id": "22d0e6d952fd8dcd3e5ef4f8426ef326b6cae623",
@@ -4630,7 +6243,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma gëtt e Mann, dee vu Lëtzebuerg wéinst e puer schwéiere Verbrieche gesicht gouf, festgeholl",
+          "summary": ""
+        },
+        "de": {
+          "title": "Auf La Palma wird ein von Luxemburg wegen mehrerer schwerer Straftaten gesuchter Mann festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A man wanted by Luxembourg for several serious crimes is arrested in La Palma",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un homme recherché par le Luxembourg pour plusieurs délits graves est arrêté à La Palma",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "948207d9dd2675c2d5b90410295920dbf6de4e5a",
@@ -4647,7 +6277,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Eng Lëtzebuerger Fluchtweeër, déi zu La Palma verstoppt war, festgeholl",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein auf La Palma versteckter Flüchtling aus Luxemburg wurde festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive from Luxembourg who was hiding in La Palma arrested",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif luxembourgeois qui se cachait à La Palma arrêté",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8bdfbcca660eb9052b6eb77bcc9be8afc82c2679",
@@ -4664,7 +6311,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma verhaft, e Fluchflüchtling, dee vu Lëtzebuerg wéinst Mordversuch a gewaltsamem Iwwerfall verhaft gouf",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein von Luxemburg wegen versuchten Mordes und gewaltsamen Raubüberfalls gesuchter Flüchtiger wurde auf La Palma festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive wanted by Luxembourg for attempted murder and violent robbery arrested in La Palma",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif recherché par le Luxembourg pour tentative de meurtre et vol avec violence arrêté à La Palma",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "3581a74d774c7ce2b4f30a9be364b4c1f79aa46c",
@@ -4681,7 +6345,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "E Fluchtweeër, deen ënner enger anerer Identitéit gelieft huet a vu Lëtzebuerg wéinst Mordversuch verhaft gouf zu La Palma verhaft",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein Flüchtling, der unter einer anderen Identität lebte und von Luxemburg wegen versuchten Mordes gesucht wurde, wurde auf La Palma festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive who lived under another identity and was wanted by Luxembourg for attempted murder arrested in La Palma",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif résidant sous une autre identité et recherché par le Luxembourg pour tentative de meurtre arrêté à La Palma",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "fc6cece9a75f1b3af0f1029e958faba69e6b53cf",
@@ -4698,7 +6379,20 @@
       "topics": [
         "economy"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Grenzaarbechter zu Lëtzebuerg: Téléaarbechten, Chômage, Mindestloun, wat 2027 gëllt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Cross-border workers in Luxembourg: teleworking, unemployment, minimum wage, what applies in 2027",
+          "summary": ""
+        },
+        "de": {
+          "title": "Grenzgänger in Luxemburg: Telearbeit, Arbeitslosigkeit, Mindestlohn, was im Jahr 2027 gilt",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "0097dfa92bfb9a6b954db74c4a8b5594a6ff4eca",
@@ -4715,7 +6409,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu El Paso verhaft, e Fluchflüchtling, dee vu Lëtzebuerg wéinst Mordversuch verhaft gouf",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein von Luxemburg wegen versuchten Mordes gesuchter Flüchtling wurde in El Paso festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive wanted by Luxembourg for attempted murder arrested in El Paso",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif recherché par le Luxembourg pour tentative de meurtre arrêté à El Paso",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6beab1cecd666fc801268a1dec1ad66ca1f69926",
@@ -4732,7 +6443,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu La Palma gëtt e vu Lëtzebuerg behaapt Flüchtling festgeholl",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein von Luxemburg angeklagter Flüchtling wird auf La Palma festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive claimed by Luxembourg is arrested in La Palma",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif réclamé par le Luxembourg est arrêté à La Palma",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "71ca874d249954ae0c4df51f01e3d01c84e8bcb2",
@@ -4749,7 +6477,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Tsume Art huet zu Lëtzebuerg offiziell Faillite erkläert",
+          "summary": ""
+        },
+        "en": {
+          "title": "Tsume Art officially declared bankrupt in Luxembourg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Tsume Art hat in Luxemburg offiziell Insolvenz angemeldet",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "71f32691e18ef1b58e880e41d076ce8e14664b8e",
@@ -4766,7 +6507,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Preventioun fänkt um Dësch: \"Eigentlech e schéinen Guy\" - Wéi Männer Cover an fir gewaltsam Männer",
+          "summary": "Nom Attentat op Glacis, Femizid am Code penal, Knöchelbraceleten a Konditioune ginn diskutéiert. Awer de Staat ass normalerweis de leschte fir iwwer Gewalt am Stot ze wëssen. Frënn, Bridder a Kollegen wëssen dacks scho laang..."
+        },
+        "en": {
+          "title": "Prevention starts at the table: “Actually a fine guy” – How men cover up for violent men",
+          "summary": "After the attack on Glacis, femicide in the criminal code, ankle bracelets and conditions are being discussed. But the state is usually the last to know about domestic violence. Friends, brothers and colleagues often know for a long time..."
+        },
+        "fr": {
+          "title": "La prévention commence à la table : « En fait, c’est un type bien » – Comment les hommes dissimulent les hommes violents",
+          "summary": "Après l'attaque de Glacis, le féminicide est inscrit dans le code pénal, les bracelets de cheville et les conditions sont en discussion. Mais l’État est généralement le dernier informé des violences domestiques. Les amis, frères et collègues le savent souvent depuis longtemps..."
+        }
+      }
     },
     {
       "id": "f97e194947230f4f63fd754782027234b5e1e6d0",
@@ -4783,7 +6537,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "China Southern: 6 Destinatiounen a Südostasien (a Seoul) ab 220 € eng Manéier vu Lëtzebuerg",
+          "summary": ""
+        },
+        "en": {
+          "title": "China Southern: 6 destinations in Southeast Asia (and Seoul) from €220 one way from Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "China Southern : 6 destinations en Asie du Sud-Est (et Séoul) à partir de 220€ aller simple depuis le Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "d1b6e8172c73daa849958097e8525391f3e8c5a7",
@@ -4800,7 +6567,24 @@
       "topics": [
         "eu"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Zu El Paso gëtt e Fluchflüchtling, dee vu Lëtzebuerg wéinst Mordversuch a Gewaltversuch geséchert gëtt, festgeholl",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein von Luxemburg wegen versuchten Mordes und Raubes mit Gewalt gesuchter Flüchtling wird in El Paso festgenommen",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fugitive wanted by Luxembourg for attempted murder and robbery with violence is arrested in El Paso",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un fugitif recherché par le Luxembourg pour tentative de meurtre et vol avec violence est arrêté à El Paso",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "8d8302adc29ac7cdff7fc338226f54807cc5378a",
@@ -4817,7 +6601,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg adoptéiert grouss Finanzreformen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg verabschiedet umfassende Reformen der Finanzregulierung",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg adopte d’importantes réformes de la réglementation financière",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "346fc6bd3566ab2e1569fc89b70910a428fccd77",
@@ -4834,7 +6631,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Hien huet mech an d'Gesiicht geschloen an ass direkt fortgaang\": e professionnelle Cyclist mécht eng Plainte no engem Attentat beim Training",
+          "summary": "E Samschdeg, 26. Dezember war de Lëtzebuerger Coureur vu Groupama-FDJ United, de Kevin Geniets, Affer vun engem Attentat wärend hien am Training war. ..."
+        },
+        "en": {
+          "title": "“He hit me in the face and left straight away”: a professional cyclist files a complaint after an attack during training",
+          "summary": "On Saturday December 26, Luxembourg rider from Groupama-FDJ United, Kevin Geniets, was the victim of an attack while he was training. ..."
+        },
+        "de": {
+          "title": "„Er hat mir ins Gesicht geschlagen und ist sofort weggegangen“: Ein Radprofi erstattet Anzeige nach einem Überfall im Training",
+          "summary": "Am Samstag, den 26. Dezember, wurde der luxemburgische Fahrer von Groupama-FDJ United, Kevin Geniets, während seines Trainings Opfer eines Angriffs. ..."
+        }
+      }
     },
     {
       "id": "7e73d26e0a86f7f8893d62971d0a33b00bc7b40e",
@@ -4851,7 +6661,20 @@
       "topics": [
         "other"
       ],
-      "translations": {},
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg. Wifi geschwënn op Luxair Fligeren?",
+          "summary": "D'Lëtzebuerger Fluchgesellschaft analyséiert den Ament déi technesch a kommerziell Machbarkeet vun enger Internetverbindung u Bord vun hirem Fliger. Wéi och ëmmer, et stellt keen Ofbauplang vir."
+        },
+        "de": {
+          "title": "Luxemburg. Bald WLAN in Luxair-Flugzeugen verfügbar?",
+          "summary": "Die luxemburgische Fluggesellschaft prüft derzeit die technische und kommerzielle Machbarkeit einer Internetverbindung an Bord ihrer Flugzeuge. Es wird jedoch kein Zeitplan für die Bereitstellung vorgeschlagen."
+        },
+        "en": {
+          "title": "Luxembourg. Wifi soon available on Luxair planes?",
+          "summary": "The Luxembourg airline is currently analyzing the technical and commercial feasibility of an internet connection on board its aircraft. However, it does not put forward any deployment schedule."
+        }
+      },
       "enrichedAt": "2026-12-28T08:10:17.709Z"
     },
     {
@@ -4869,7 +6692,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "TER Metz-Lëtzebuerg: Dir kënnt geschwënn an Echtzäit d'Zuel vun de Sëtzplazen an den Zich gesinn",
+          "summary": ""
+        },
+        "de": {
+          "title": "TER Metz-Luxemburg: Bald können Sie die Anzahl der verfügbaren Sitzplätze in den Zügen in Echtzeit sehen",
+          "summary": ""
+        },
+        "en": {
+          "title": "TER Metz-Luxembourg: you will soon be able to see the number of seats available on trains in real time",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "55f250fd5247796cb23e5d924e717611c3e1e8d8",
@@ -4886,7 +6722,24 @@
       "topics": [
         "economy"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Nominell PIB pro Awunner: Monaco vs Lëtzebuerg (2025)",
+          "summary": "Am 2025-Vergläich steet Monaco op der éischter Plaz mat 312.317 US-Dollar pro Kapp, gefollegt vu Lëtzebuerg mat ..."
+        },
+        "de": {
+          "title": "Nominales BIP pro Kopf: Monaco vs. Luxemburg (2025)",
+          "summary": "Im Vergleich 2025 liegt Monaco mit 312.317 US-Dollar pro Kopf an erster Stelle, gefolgt von Luxemburg mit ..."
+        },
+        "fr": {
+          "title": "PIB nominal par habitant : Monaco vs Luxembourg (2025)",
+          "summary": "Dans la comparaison 2025, Monaco arrive en première position avec 312.317 dollars américains par habitant, suivi du Luxembourg avec..."
+        },
+        "en": {
+          "title": "Nominal GDP per capita: Monaco vs Luxembourg (2025)",
+          "summary": "In the 2025 comparison, Monaco ranks first with 312,317 US dollars per capita, followed by Luxembourg with ..."
+        }
+      }
     },
     {
       "id": "bab5a8bf2214fd6443e96eb9cce9221211e4e482",
@@ -4903,7 +6756,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Mëssbrauch vu Rechter angeblech fir eng auslännesch Firma (Holding zu Lëtzebuerg oder an der Belsch): Concours d'Upassung an d'Erhéijung vun 80%",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vorgeworfener Rechtsmissbrauch bei einem ausländischen Unternehmen (Beteiligung in Luxemburg oder Belgien): Anfechtung der Anpassung und der Erhöhung um 80 %",
+          "summary": ""
+        },
+        "en": {
+          "title": "Abuse of rights alleged for a foreign company (holding in Luxembourg or Belgium): contest the adjustment and the 80% increase",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "9951f9410243b3572ea3e70d22ddb47de3ffb727",
@@ -4920,7 +6786,20 @@
       "topics": [
         "economy"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "EXKLUSIV | Luxembourg's Economics of Trust",
+          "summary": "Vum Monsi A. Serrano Ech sinn op eng Säit op Lëtzebuerg gemaach well ech virwëtzeg war. Ech war a villen europäesche Länner, awer aus e puer Grënn huet dëst klengt Land mech ëmmer gefrot wat et anescht gemaach huet. Also ech déc..."
+        },
+        "de": {
+          "title": "EXKLUSIV | Luxemburgs Ökonomie des Vertrauens",
+          "summary": "Von Monsi A. Serrano Ich habe einen Abstecher nach Luxemburg gemacht, weil ich neugierig war. Ich war in vielen europäischen Ländern, aber aus irgendeinem Grund fragte ich mich bei diesem kleinen Land immer wieder, was es so anders macht. Also entscheide ich ..."
+        },
+        "fr": {
+          "title": "EXCLUSIF | L’économie de confiance au Luxembourg",
+          "summary": "Par Monsi A. Serrano J'ai fait un détour par le Luxembourg parce que j'étais curieux à ce sujet. Je suis allé dans de nombreux pays européens, mais pour une raison quelconque, ce petit pays me faisait me demander ce qui le rendait différent. Alors je décide…"
+        }
+      }
     },
     {
       "id": "818683f65e2884a70c75c22eaf67d515dbeb2f51",
@@ -4937,7 +6816,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg Golden Visa ofgeschaf No néng Permisen an néng Joer",
+          "summary": ""
+        },
+        "de": {
+          "title": "Das Goldene Visum für Luxemburg wurde nach neun Genehmigungen in neun Jahren abgeschafft",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Golden Visa luxembourgeois supprimé après neuf permis en neuf ans",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c89807080aa5bfcc2a31b5e55bee7b030f1d66f1",
@@ -4954,7 +6846,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "\"Andy Warhol: d'Linn an d'Bild\" am Lëtzebuerger Musée",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Andy Warhol: die Linie und das Bild“ im Luxemburger Museum",
+          "summary": ""
+        },
+        "en": {
+          "title": "“Andy Warhol: the line and the image” at the Luxembourg Museum",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "cf3282be58db373ab6def884ada07342e22f3eb7",
@@ -4971,7 +6876,20 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Köln – Lëtzebuerg ouni Änneren: Esou fiert den direkten Zuch",
+          "summary": "Direkten Zuch Köln–Lëtzebuerg: Zënter Mëtt Dezember fiert all Dag een Zuch ouni Zich ze wiesselen. Et fänkt um 13.45 Auer un. an..."
+        },
+        "en": {
+          "title": "Cologne – Luxembourg without changing: This is how the direct train travels",
+          "summary": "Direct train Cologne–Luxembourg: Since mid-December, one train has been running every day without changing trains. It starts at 1:45 p.m. in..."
+        },
+        "fr": {
+          "title": "Cologne – Luxembourg sans changement : c’est ainsi que voyage le train direct",
+          "summary": "Train direct Cologne–Luxembourg : depuis la mi-décembre, un train circule chaque jour sans changement de train. Cela commence à 13h45. dans..."
+        }
+      }
     },
     {
       "id": "4d516d06b44a617c7c5d252584d75b109430bd86",
@@ -5049,7 +6967,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg 3-1 Island | Match info | UEFA EURO 2024",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg 3:1 Island | Spielinfo | UEFA EURO 2024",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg 3-1 Islande | Informations sur le match | UEFA EURO 2024",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg 3-1 Iceland | Match info | UEFA EURO 2024",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "39a12adc909ad59affd30b566e8567cf6227ab65",
@@ -5609,7 +7544,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuergesch Kräizung 🇱🇺 Nord op Süd | Scenic Drive Duerch d'Land | 4K HDR",
+          "summary": "Maacht mat op enger scenic Fahrrees duerch Lëtzebuerg, vun Norden op Süden, an dëser immersiver 4K HDR Road Trip. Eis Rees..."
+        },
+        "de": {
+          "title": "Luxemburg-Überquerung 🇱🇺 Von Norden nach Süden | Malerische Fahrt durch das Land | 4K HDR",
+          "summary": "Begleiten Sie uns auf dieser beeindruckenden 4K-HDR-Roadtrip auf einer malerischen Fahrt durch Luxemburg von Norden nach Süden. Unsere Reise..."
+        },
+        "en": {
+          "title": "Luxembourg Crossing 🇱🇺 North to South | Scenic Drive Through the Country | 4K HDR",
+          "summary": "Join us on a scenic driving journey across Luxembourg, from north to south, in this immersive 4K HDR road trip. Our journey..."
+        },
+        "fr": {
+          "title": "Luxembourg Crossing 🇱🇺 Du Nord au Sud | Route panoramique à travers le pays | 4KHDR",
+          "summary": "Rejoignez-nous pour un voyage panoramique en voiture à travers le Luxembourg, du nord au sud, dans ce road trip immersif 4K HDR. Notre voyage..."
+        }
+      }
     },
     {
       "id": "bc000af0670d5e204a0526cddf2e6410978d4035",
@@ -7125,7 +9077,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg: \"E 70 Joer ale Affekot ass super, mee en Trainer muss an d'Pensioun goen?\"",
+          "summary": "Dokter, Affekot a Journalist schaffen weider. Firwat muss den erfuerene Trainer ophalen? 🤔 👉 Weegt den Alter op den Trainer..."
+        },
+        "de": {
+          "title": "Luxemburg: „Ein 70-jähriger Anwalt ist großartig, aber ein Trainer muss in den Ruhestand gehen?“",
+          "summary": "Arzt, Anwalt und Journalist arbeiten weiterhin. Warum muss der erfahrene Trainer aufhören? 🤔 👉 Belastet das Alter Trainer?"
+        },
+        "en": {
+          "title": "Luxembourg: \"A 70-year-old lawyer is great, but a coach has to retire?\"",
+          "summary": "Doctor, lawyer, and journalist continue working. Why does the experienced coach have to stop? 🤔 👉 Does age weigh on coaches..."
+        },
+        "fr": {
+          "title": "Luxembourg : \"Un avocat de 70 ans, c'est bien, mais un entraîneur doit prendre sa retraite ?\"",
+          "summary": "Le médecin, l'avocat et le journaliste continuent de travailler. Pourquoi le coach expérimenté doit-il s’arrêter ? 🤔 👉 L'âge pèse-t-il sur les coachs..."
+        }
+      }
     },
     {
       "id": "39ee109aa6cfe8f25555545b45485edbe820ecb2",
@@ -7240,7 +9209,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Déi saudesch Handballfederatioun annoncéiert d'Lëscht vun der \"Grénger Hand\" fir d'Mazedonien a Lëtzebuerger Camp als Virbereedung op d'Weltmeeschterschaft 2027.",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Saudi Handballverband gibt die „Grüne Hand“-Liste für die Lager Mazedonien und Luxemburg zur Vorbereitung auf die Weltmeisterschaft 2027 bekannt.",
+          "summary": ""
+        },
+        "en": {
+          "title": "The Saudi Handball Federation announces the “Green Hand” list for the Macedonia and Luxembourg camps in preparation for the 2027 World Cup.",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La Fédération saoudienne de handball annonce la liste « Main verte » pour les camps de Macédoine et du Luxembourg en préparation à la Coupe du monde 2027.",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "5bdecf9f2593a8878cc5a28f9b4a95a7e1ae89ee",
@@ -7573,7 +9559,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "D'LAURA PAUSINI erobert LËTZEBUERG ... en italienesche Stolz! 🇮🇹 #laurapausini #italianmusic",
+          "summary": "Vun Sanremo bis international Bühnen bréngt d'Laura Pausini weider italienesch Musek op d'Welt! 🇮🇹❤️ Den 27. Oktober 2026 ..."
+        },
+        "de": {
+          "title": "LAURA PAUSINI erobert LUXEMBURG… ein italienischer Stolz! 🇮🇹 #laurapausini #italienische Musik",
+          "summary": "Von Sanremo bis zu internationalen Bühnen bringt Laura Pausini weiterhin italienische Musik in die Welt! 🇮🇹❤️ Am 27. Oktober 2026 ..."
+        },
+        "fr": {
+          "title": "LAURA PAUSINI conquiert le LUXEMBOURG… une fierté italienne ! 🇮🇹 #laurapausini #musiqueitalienne",
+          "summary": "De Sanremo aux scènes internationales, Laura Pausini continue de faire rayonner la musique italienne dans le monde ! 🇮🇹❤️ Le 27 octobre 2026..."
+        },
+        "en": {
+          "title": "LAURA PAUSINI conquers LUXEMBOURG… an Italian pride! 🇮🇹 #laurapausini #italianmusic",
+          "summary": "From Sanremo to international stages, Laura Pausini continues to bring Italian music to the world! 🇮🇹❤️ On October 27, 2026 ..."
+        }
+      }
     },
     {
       "id": "a32be0fe5e78cf19cd90e25c69f1d5b0f85493c2",
@@ -9750,7 +11753,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Capital Group Emerging Markets Equity Fund (Luxembourg) Z (USD)",
+          "summary": ""
+        },
+        "de": {
+          "title": "Capital Group Emerging Markets Equity Fund (Luxemburg) Z (USD)",
+          "summary": ""
+        },
+        "en": {
+          "title": "Capital Group Emerging Markets Equity Fund (Luxembourg) Z (USD)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Capital Group Emerging Markets Equity Fund (Luxembourg) Z (USD)",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "df0f441c35e3ccff90a854099bd27839a48f52d5",
@@ -9903,7 +11923,58 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Capital Group Eurobond Fund (Luxembourg) Z",
+          "summary": ""
+        },
+        "de": {
+          "title": "Capital Group Eurobond Fund (Luxemburg) Z",
+          "summary": ""
+        },
+        "en": {
+          "title": "Capital Group Eurobond Fund (Luxembourg) Z",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Capital Group Eurobond Fund (Luxembourg) Z",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "66dd65309c759990e3bde1bc4ba9ed0d6ef44e01",
+      "title": "瑞銀 (盧森堡) 大中華股票基金 (美元) I-A1-累積",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMTY4Y0cwdExTNmpvVUFCODRFcm1RdmdudGVKVHVkWWxmT3p6RVEwX2xqWGhKRHRNR1VsdDZ1VjNlRUFES0kzWjA4Nm9iU0k4aDRHaGZDOF9lcHlybWxIaEtuUnZudC1Zc09fWExnVXVqenBNVUlucDk3R0R1OUEwanBIemx6YkNvZHMyQW5rV3lodDRybGdhcnI3TlZPX21FRXh6X0ZmOU50OUtYZUhnV2NFeHNJSVhrSWQ2ejVSMldXWXB0eFlrYmQ2eTVQckduLUdxRkdXZ2RHaVpFOEhrY3d3UkUxXzVBQUxWREkzTjFGUktEQzRreGctOXhnUFRJWDJEa1ZQVFBVM21aWHIwS01BLW43dGpabG50cEh0dG96VFJpODdqQWhxenRkb0h1a0pWY1dYajRXVVdPdWtGQk9mTVA?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "UBS (Luxembourg) Greater China Equity Fund (USD) I-A1-Akkumulation",
+          "summary": ""
+        },
+        "de": {
+          "title": "UBS (Luxembourg) Greater China Equity Fund (USD) I-A1-Thesaurierung",
+          "summary": ""
+        },
+        "en": {
+          "title": "UBS (Luxembourg) Greater China Equity Fund (USD) I-A1-Accumulation",
+          "summary": ""
+        },
+        "fr": {
+          "title": "UBS (Luxembourg) Greater China Equity Fund (USD) I-A1-Accumulation",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "836cd49ceaee9d0f2b5f5e8cd7787ebaaa848991",
@@ -11734,6 +13805,40 @@
       }
     },
     {
+      "id": "3c7f040a3d36b31f9afc3f2c71355c1e3ddd3204",
+      "title": "画廊 卢森堡馆将在2027年威尼斯建筑双年展上通过“过剩！”探讨居住空间的过度消费 - 5",
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPWXZmblRVYTk3TjItcnBza2s4R2UzcVhFcFpwbWlYbmpoNHVScTloVnV6azNsdmR6VUVxSTBfcmVsQjdSMkNaWEpUaGZhcUs4c21YWDJrekVFQUlmSG1XZklsbHY4X2ZrZktaR0hSZ3hxYi1JYW1VYkNjTFNKNklJTHlNMllnNmcwZWxRa1Nodk1xZ3pxSTNIcW5EWTRNZ3BiOUJVVjE4QXJCcmwwY3JiMlB1QVRZZlR3N2JfQmpuQXhJQk9seWhmaHIwU3VXYXdCS29oU1BORkR6NDdCWDFXYWU5MGotMGMxS1JuYWdKRmk2ZnlGRjB0TWVobndVMWlQa2JvZG5iaXJsWUxGR1pLUzFpOGZ6MDFjd1hSV210NjNPV0tIZmplXzY2bDVFVFRTcldXY3FBWU1Ic2JTMm5vVlZFZWxwM2hBa1JYZzM2Tnc4RzBHblJIRk1PNGlqVnJhdk1BMVpKb2N6cVpmVlM4OGJYUkR2YzRFYThQTWpZd0Z4RDVaRVJqUTAzWjcwSXViMHBEM1ZFMTliM2gybnVuWWUtNVh6MWpJVXdoekc3NnVtQ3l0M2RQMExiQ0p4TGh0WHdIX2kyS3VTUnpxcHNFd2Jn?oc=5",
+      "source": "ArchDaily",
+      "sourceCountry": "",
+      "sourceDomain": "archdaily.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T08:05:14.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Galerie vum Lëtzebuerger Pavillon fir Iwwerverbrauch vu Wunnraum op 2027 Venedeg Architekturbiennale mat 'Excess!' - 5",
+          "summary": ""
+        },
+        "de": {
+          "title": "Galerie des Luxemburg-Pavillons untersucht mit „Excess!“ den übermäßigen Wohnraumverbrauch auf der Architekturbiennale in Venedig 2027 - 5",
+          "summary": ""
+        },
+        "en": {
+          "title": "Gallery of Luxembourg Pavilion to Explore Overconsumption of Living Space at 2027 Venice Architecture Biennale with 'Excess!' - 5",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Galerie du pavillon luxembourgeois pour explorer la surconsommation de l'espace de vie à la Biennale d'architecture de Venise 2027 avec « Excess ! » - 5",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "138123837bc262cf3da97a601b1c230991c80c1e",
       "title": "画廊 卢森堡馆将在2027年威尼斯建筑双年展上通过“过剩！”探讨居住空间的过度消费 - 3",
       "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNWFVmWXFlYzBCWm9RVGVDeVVCWGZNUFJlTlNISS13OEFmUGhkeG5xRF96SGZEZUJBd1UwR1A3VGRUNnZFZnZubm9wN2c5WVVqRmZFVmN3cmlHTDhueTQ4YTB1T2V5MGh1SjJhVVFXZl9LemZobVhyazVvS0RQWFRZTUNxZThUZ0NndnpiM3NuZ0FDWURBUDI1Y05LRklxSzdrRzBCLTNXYWdCZkF6d2NCQ1VweUFxV01hbFNINDFVMUc1UVRSN0hUaVFIanJzTkJaTGdQS2Q2dHBLc0o3NFk2X0NXUDFHaXg0TzRDeDVIMFRleWl1WENIVEYwbFFVejJaMXB5aHRPSVZCREVRMUFkUUwxMmdPOEMxdW1VRGxOdEVoaEZTT281MHRDbWpONW8wc1VVQnA1ZUU2VVdxVzR0cU1XbkFreTZINjExT0pRejdHblc5ckY3d0xFTGJ1N1NZaUo0enB4dHBmT2ZoUkp5MmFCVTJiMENhc0gyd01CY0w4VmhtVnJWZWVYdENjUmtvc3dRZjQwSGtKRkx3UHF2MHZobTI3NzBfQTBpSDlKNzFkeHNDb1pvaTljTzRfbTZmbXE3WTZvNXhPdHgzQkNXcnF3?oc=5",
@@ -11797,6 +13902,40 @@
         },
         "fr": {
           "title": "Galerie du pavillon luxembourgeois pour explorer la surconsommation de l'espace de vie à la Biennale d'architecture de Venise 2027 avec « Excess ! » - 2",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "3b760e42ae65f137dbbd1ae79664961dddb00aca",
+      "title": "画廊 卢森堡馆将在2027年威尼斯建筑双年展上通过“过剩！”探讨居住空间的过度消费 - 4",
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPWGFCWjVHZnp0ZnVxWTdBMUFZTzZ5bllKUnVheTNqZERTX1dieGtpN1BCWUw2UzhxMXNyWENsSnQwa3cyM3ozcHg5dWlYTnFteXh5eVBHQUNrS2ZKVHc5Qy1uelB1eW92TTlISW5BRWYxT0pIWkRIdktQRGFGZ2Q0RlVLRkF0X1NGc0VoR2libzNLQXpuRS1Cazk0TU4xWDFFYzRqUERHTUlibEYyQngxVnJiVmJBelZtV2Z4R3g2WENOX3IyMm1RYlpUWjMwemxHVkMzRHJfSW5WVGdIUGt1Wmp1UzlsUGJZbEFBQWQxdmRtdlVoNkk3ODkyekwwX1hMYTQ2S01vWTZ1aDBEYWRDTjR3VTgtdUVwT01kcjN5UzFiQm1ZR0xLdk9kajc4WkJHSUd4NmxmVmk4TU1GZ3VQR05TdVpQWnM4SXU2VnZ5dVN0N3FJbGpwSmdKbE9DaXA2a1J6ZG5uMTBkQ21LcEF1STRraEtpSVNJQVIwaHo1Y28xVkZzYXkzQzZmeTFaM3U2ejYzWEZBc0xYYS1kQjNCWF9SWHp1WGllRHUwOFQ2SGx2MWxSNWZuWjN5eDBYNEFmVGRJNy1rbEg2OWpmUXU0ZlN3?oc=5",
+      "source": "ArchDaily",
+      "sourceCountry": "",
+      "sourceDomain": "archdaily.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T08:05:10.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Galerie vum Lëtzebuerger Pavillon fir Iwwerverbrauch vu Wunnraum op 2027 Venedeg Architekturbiennale mat 'Excess!' - 4",
+          "summary": ""
+        },
+        "de": {
+          "title": "Galerie des Luxemburg-Pavillons untersucht mit „Excess!“ den übermäßigen Wohnraumverbrauch auf der Architekturbiennale in Venedig 2027 - 4",
+          "summary": ""
+        },
+        "en": {
+          "title": "Gallery of Luxembourg Pavilion to Explore Overconsumption of Living Space at 2027 Venice Architecture Biennale with 'Excess!' - 4",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Galerie du pavillon luxembourgeois pour explorer la surconsommation de l'espace de vie à la Biennale d'architecture de Venise 2027 avec « Excess ! » - 4",
           "summary": ""
         }
       }
@@ -12488,7 +14627,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Galerie vum Lëtzebuerger Pavillon fir Iwwerverbrauch vu Wunnraum op 2027 Venedeg Architekturbiennale mat 'Excess!' - 1",
+          "summary": ""
+        },
+        "de": {
+          "title": "Galerie des Luxemburg-Pavillons untersucht mit „Excess!“ den übermäßigen Wohnraumverbrauch auf der Architekturbiennale in Venedig 2027 - 1",
+          "summary": ""
+        },
+        "en": {
+          "title": "Gallery of Luxembourg Pavilion to Explore Overconsumption of Living Space at 2027 Venice Architecture Biennale with 'Excess!' - 1",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Galerie du pavillon luxembourgeois pour explorer la surconsommation de l'espace de vie à la Biennale d'architecture de Venise 2027 avec « Excess ! » - 1",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "91344081d15bae3a1550071fba5d98ab15ed295c",
@@ -13303,7 +15459,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Galerie vum Lëtzebuerger Pavillon fir Iwwerverbrauch vu Wunnraum op 2027 Venedeg Architekturbiennale mat 'Excess!' - 6",
+          "summary": ""
+        },
+        "de": {
+          "title": "Galerie des Luxemburg-Pavillons untersucht mit „Excess!“ den übermäßigen Wohnraumverbrauch auf der Architekturbiennale in Venedig 2027 - 6",
+          "summary": ""
+        },
+        "en": {
+          "title": "Gallery of Luxembourg Pavilion to Explore Overconsumption of Living Space at 2027 Venice Architecture Biennale with 'Excess!' - 6",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Galerie du pavillon luxembourgeois pour explorer la surconsommation de l'espace de vie à la Biennale d'architecture de Venise 2027 avec « Excess ! » - 6",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "de3875e4249b5d0ac3c5fdcc419e739508cc585b",
@@ -14257,7 +16430,24 @@
       "topics": [
         "culture"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Highlights: Leckere Start vun der U21 Nationalequipe géint Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Höhepunkte: Leckerer Start für die U21-Nationalmannschaft gegen Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Highlights: Tasty start for the U21 national team against Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Temps forts : Début savoureux pour l'équipe nationale U21 contre le Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c0acb650f970d9b1a77c50ba8d5387f00e4b7488",
@@ -15420,7 +17610,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "gedréchent Rosmarinmaart zu Lëtzebuerg 2026",
+          "summary": ""
+        },
+        "de": {
+          "title": "Markt für getrockneten Rosmarin in Luxemburg 2026",
+          "summary": ""
+        },
+        "en": {
+          "title": "Dried rosemary market in Luxembourg 2026",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché du romarin séché au Luxembourg 2026",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "6155d1a1eb19d51afbd58cc55e81d75dab71610a",
@@ -15437,7 +17644,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg Wonton Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Wonton-Markt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Wonton Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois des wontons 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "292a27cdb927dea7cdba08dc692a872d6e7fef4f",
@@ -18168,7 +20392,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Firwat Zu Lëtzebuerg liewen ass onméiglech",
+          "summary": "Firwat liewen bal d'Halschent vun den Aarbechter zu Lëtzebuerg ausserhalb vun engem vun de räichste Länner vun der Welt? Lëtzebuerg bitt attraktiv ..."
+        },
+        "de": {
+          "title": "Warum ein Leben in Luxemburg unmöglich ist",
+          "summary": "Warum lebt fast die Hälfte der luxemburgischen Arbeitnehmer außerhalb eines der reichsten Länder der Welt? Luxemburg bietet attraktive ..."
+        },
+        "en": {
+          "title": "Why Living In Luxembourg Is Impossible",
+          "summary": "Why do nearly half of Luxembourg's workers live outside one of the richest countries in the world? Luxembourg offers attractive ..."
+        },
+        "fr": {
+          "title": "Pourquoi vivre au Luxembourg est impossible",
+          "summary": "Pourquoi près de la moitié des travailleurs luxembourgeois vivent-ils en dehors de l'un des pays les plus riches du monde ? Le Luxembourg offre des ..."
+        }
+      }
     },
     {
       "id": "b37aa72271ed0260e002fa82ae81f95feeb5521e",
@@ -18279,7 +20520,24 @@
       "topics": [
         "sport"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "San Marino-Lëtzebuerg | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "de": {
+          "title": "San Marino-Luxemburg | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Saint-Marin-Luxembourg | Ligue des Nations féminine de l'UEFA 2027/28",
+          "summary": ""
+        },
+        "en": {
+          "title": "San Marino-Luxembourg | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "c3ac3b4a1d67dd1d1dee8163568e51bba0a65ac9",
@@ -19400,7 +21658,24 @@
       "topics": [
         "sport"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Bosnien an Herzegowina-Lëtzebuerg | Gruppen | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "de": {
+          "title": "Bosnien und Herzegowina-Luxemburg | Gruppen | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "en": {
+          "title": "Bosnia and Herzegovina-Luxembourg | Groups | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Bosnie-Herzégovine-Luxembourg | Groupes | Ligue des Nations féminine de l'UEFA 2027/28",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4b2cec7bcdb5720fa53fef8fef6bf3911ebe6817",
@@ -19451,7 +21726,24 @@
       "topics": [
         "sport"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg-Bosnien an Herzegowina | Statistiken | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg-Bosnien und Herzegowina | Statistik | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Bosnie-Herzégovine | Statistiques | Ligue des Nations féminine de l'UEFA 2027/28",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg-Bosnia and Herzegovina | Statistics | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "4b2bc5d0e03034901532af6408e9c49886c5b916",
@@ -26217,7 +28509,20 @@
       "topics": [
         "finance"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg 2027: Schlësselupdate fir d'Steierindustrie",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg 2027: Wichtige Updates für die Steuerbranche",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg 2027 : mises à jour clés pour le secteur fiscal",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "37ae391099891dc030a8745e71c35f974f156e32",
@@ -26234,7 +28539,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "de": {
+          "title": "In Luxemburg beantragt Makis Keravnos eine Ausnahmegenehmigung für Heizöl",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Zu Lëtzebuerg fuerdert Makis Keravnos - eng Derogatioun fir Heizöl",
+          "summary": ""
+        },
+        "en": {
+          "title": "In Luxembourg, Makis Keravnos - Requests a derogation for heating oil",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Au Luxembourg, Makis Keravnos - Demande une dérogation pour le fioul",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "241e27a2029a0c07f77361ae3f103816ccea1403",
@@ -29291,7 +31613,20 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Firwat bal all zweeten Employé zu Lëtzebuerg am Ausland wunnt",
+          "summary": "Dir kritt eng Aarbecht zu Lëtzebuerg. Plënnert Dir - oder bleift Dir an Däitschland a pendelt? Bal all Sekonn ..."
+        },
+        "fr": {
+          "title": "Pourquoi presque un employé sur deux au Luxembourg vit à l’étranger",
+          "summary": "Vous obtenez un emploi au Luxembourg. Vous déménagez – ou vous restez en Allemagne et faites la navette ? Presque toutes les secondes..."
+        },
+        "en": {
+          "title": "Why almost every second employee in Luxembourg lives abroad",
+          "summary": "You get a job in Luxembourg. Are you moving – or are you staying in Germany and commuting? Almost every second..."
+        }
+      }
     },
     {
       "id": "1af76d8e8de83c96c70fd0565815237056845b90",
@@ -30485,7 +32820,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Schwedesch Ënnerstëtzung fir de fréiere Premier vu Lëtzebuerg",
+          "summary": ""
+        },
+        "de": {
+          "title": "Schwedische Unterstützung für den ehemaligen Premierminister von Luxemburg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Swedish support for the former Prime Minister of Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Soutien suédois à l'ancien Premier ministre luxembourgeois",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "ccccf9ec2bfe9a4b355ea612018072426dcdb7d0",
@@ -34045,7 +36397,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg verhaft geféierlech Fugitive op Europol Wanterlëscht",
+          "summary": "#Marocco #BreakingNews #MoroccoNews #Spain #Netherlands #EuropeanNews #MaroccanCommunity #News"
+        },
+        "de": {
+          "title": "Luxemburg verhaftet gefährlichen Flüchtling auf der Fahndungsliste von Europol",
+          "summary": "#Marokko #BreakingNews #MarokkoNachrichten #Spanien #Niederlande #EuropäischeNachrichten #MarokkanischeCommunity #Nachrichten"
+        },
+        "en": {
+          "title": "Luxembourg Arrests Dangerous Fugitive on Europol Wanted List",
+          "summary": "#Morocco #BreakingNews #MoroccoNews #Spain #Netherlands #EuropeanNews #MoroccanCommunity #News"
+        },
+        "fr": {
+          "title": "Le Luxembourg arrête un fugitif dangereux figurant sur la liste des personnes recherchées par Europol",
+          "summary": "#Maroc #BreakingNews #MoroccoNews #Espagne #Pays-Bas #EuropeanNews #MaroccanCommunity #News"
+        }
+      }
     },
     {
       "id": "7ef403c363c6bd5e1a6a518e4f75d9a303ba5aa2",
@@ -38642,7 +41011,24 @@
       "topics": [
         "travel"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Wéi e Weekend zu Lëtzebuerg ze verbréngen | Rees Vlog",
+          "summary": "Kommt an zwee Deeg op eng Exploratioun vu Lëtzebuerg... Ech weess, eng ganz kuerz Rees (mee et ass déi ganz Zäit, déi ech hat!). Hoffentlech wäert zréck sinn ..."
+        },
+        "de": {
+          "title": "So verbringen Sie ein Wochenende in Luxemburg | Reise-Vlog",
+          "summary": "Kommen Sie mit auf eine Erkundungstour durch Luxemburg in zwei Tagen ... Ich weiß, es war eine sehr kurze Reise (aber mehr Zeit hatte ich nicht!). Hoffentlich kommen wir wieder..."
+        },
+        "en": {
+          "title": "How to spend a weekend in Luxembourg | Travel vlog",
+          "summary": "Come along on an exploration of Luxembourg in two days... I know, a very short trip (but it's all the time I had!). Hopefully will be back..."
+        },
+        "fr": {
+          "title": "Comment passer un week-end au Luxembourg | Vlog de voyage",
+          "summary": "Venez découvrir le Luxembourg en deux jours... Je sais, un voyage très court (mais c'est tout le temps que j'avais !). J'espère que nous reviendrons..."
+        }
+      }
     },
     {
       "id": "258e85e5ad2ca1fbbceec5ec836cfbc3fe9b94ff",
@@ -44476,7 +46862,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Dignitären aus villen europäesche Länner, dorënner der Schwäiz, Holland, Lëtzebuerg, Polen, Däitschland a Frankräich, koumen een nom aneren a China. China huet geäntwert",
+          "summary": ""
+        },
+        "de": {
+          "title": "Würdenträger aus vielen europäischen Ländern, darunter der Schweiz, den Niederlanden, Luxemburg, Polen, Deutschland und Frankreich, kamen nacheinander nach China. China reagierte",
+          "summary": ""
+        },
+        "en": {
+          "title": "Dignitaries from many European countries, including Switzerland, the Netherlands, Luxembourg, Poland, Germany, and France, came to China one after another. China responded",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Des dignitaires de nombreux pays européens, dont la Suisse, les Pays-Bas, le Luxembourg, la Pologne, l'Allemagne et la France, sont venus en Chine les uns après les autres. La Chine a répondu",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "fe1c9e4065475ba9e4dd6b44123e266a37dce383",
@@ -49345,421 +51748,6 @@
         },
         "fr": {
           "title": "La CNMV demande au nouveau Gouvernement d'accélérer les réformes en cours et de récupérer les fonds qui vont au Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "f7edc223ca6534d58a95547e3e2389881ab1a5a7",
-      "title": "Christmas in Luxembourg City is so beautiful! 😍 Christmas Market Vlog with Sven & Michaela",
-      "url": "https://www.youtube.com/watch?v=pjlkRgZSp98",
-      "source": "danielsparksandmore",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "de",
-      "publishedAt": "2026-12-09T10:05:05.248Z",
-      "summary": "Pure Christmas magic! 🎄✨ Today, Sven, Michaela, and I are embarking on a grand tour of Luxembourg City's Christmas markets ...",
-      "imageUrl": "https://i.ytimg.com/vi/pjlkRgZSp98/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3x18B0AFe4UNB1jIYo_bRXPZ5Uw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Noël à Luxembourg-Ville est tellement beau ! 😍 Vlog du marché de Noël avec Sven & Michaela",
-          "summary": "De la pure magie de Noël ! 🎄✨ Aujourd'hui, Sven, Michaela et moi embarquons pour une grande tournée des marchés de Noël de Luxembourg-Ville..."
-        },
-        "lb": {
-          "title": "Chrëschtdag an der Stad ass sou schéin! 😍 Chrëschtmaart Vlog mam Sven & Michaela",
-          "summary": "Pure Chrëschtmagie! 🎄✨ Haut maachen de Sven, d'Michaela an ech op e groussen Tour duerch d'Stad Chrëschtmäert ..."
-        },
-        "en": {
-          "title": "Christmas in Luxembourg City is so beautiful! 😍 Christmas Market Vlog with Sven & Michaela",
-          "summary": "Pure Christmas magic! 🎄✨ Today, Sven, Michaela, and I are embarking on a grand tour of Luxembourg City's Christmas markets ..."
-        }
-      }
-    },
-    {
-      "id": "e1df78dc5a988eb778068b7cc13a89c003e880f1",
-      "title": "Luxembourg Travel Guide: Old Town & Scenic Nature",
-      "url": "https://www.youtube.com/watch?v=JFHPQBNAi-M",
-      "source": "AYM Travel",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-09T10:05:05.114Z",
-      "summary": "Take a quick Urdu-narrated trip through Luxembourg, from historic Luxembourg City to wooded outdoor scenery in the Mullerthal ...",
-      "imageUrl": "https://i.ytimg.com/vi/JFHPQBNAi-M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA4goL8bj3J_IYx_TWSdsCwGFZZ8A",
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "de": {
-          "title": "Reiseführer für Luxemburg: Altstadt und malerische Natur",
-          "summary": "Machen Sie eine kurze, auf Urdu erzählte Reise durch Luxemburg, von der historischen Stadt Luxemburg bis zur bewaldeten Landschaft im Müllerthal ..."
-        },
-        "lb": {
-          "title": "Lëtzebuerger Reesguide: Alstad & Scenic Nature",
-          "summary": "Maacht e séieren Urdu-erzielte Rees duerch Lëtzebuerg, vun der historescher Stad Lëtzebuerg bis Bëschlandschaften am Mëllerdall ..."
-        },
-        "fr": {
-          "title": "Guide de voyage au Luxembourg : vieille ville et nature pittoresque",
-          "summary": "Faites un voyage rapide raconté en ourdou à travers le Luxembourg, de la ville historique de Luxembourg aux paysages extérieurs boisés du Mullerthal ..."
-        }
-      }
-    },
-    {
-      "id": "dc9ea1b98564185d42ba205954771a82b0d82175",
-      "title": "Au Grand-Duché de Luxembourg, le salaire minimum augmentera de 3,8 % au 1er janvier pour atteindre 2 876 € brut pour un salarié non qualifié",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSlJKak5mVGR3Zl9BZVJMWVRVMGVSa01BRU5kQTdkOTVvWnIxMUpncEtlZWlydVdDdlJTMDNuR2VKYWhiSzN5ZW01LXo2OUNtMWRrdTBtdjFndzZ5YW5kS1BWem9lcFJodkpBVG1NTkxCMW1JMC1wSWxWZnNlaUhOa1FBUEtjWWM4S1AzeVZuQ204TUl4SlREZ0Q0NG9uRUkwZnNVOGdkZ0N4TFVNRmpiQUdWX29pVUVNejVTeWxsVFo2MzRMODE3WEpNczB6bkpxbF9KQjNUMDZJNFhNNV8wUGVWMk10elN0YnJCT3oxdHIwc05KMGMxUXZ2QnZ2M2VoLUozOFVyNEUtVUc3ejEybjEtRGJBcXk0bjJROUlmNHhKakZTZktZZlEtN0xDWHJZcGUyUllXSF9kTDdy?oc=5",
-      "source": "L'Avenir",
-      "sourceCountry": "",
-      "sourceDomain": "lavenir.net",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-09T10:02:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "Im Großherzogtum Luxemburg erhöht sich der Mindestlohn am 1. Januar um 3,8 % auf 2.876 € brutto für einen unqualifizierten Arbeitnehmer",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Am Groussherzogtum Lëtzebuerg klëmmt de Mindestloun den 1. Januar ëm 3,8% bis op 2.876 € Brutto fir en onqualifizéierten Salarié",
-          "summary": ""
-        },
-        "en": {
-          "title": "In the Grand Duchy of Luxembourg, the minimum wage will increase by 3.8% on January 1 to reach €2,876 gross for an unqualified employee",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "38daca7e583bc395517a4b6373fee2963764a9f9",
-      "title": "CRA verde da Opea atrai interesse da Bolsa de Luxemburgo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVpFU3dsR1ViNUJfZnpMZTM4a1lQQ0NYcWtWd0VfeDJXelRXY1RXQ0xOeVQ0QTUwbU9wcXZIZ2g5NHNndHF1TzhEeUl1WU1ZQXozeVFiWktWUDdTZVhhbWZWNmJpN19JbGVDYUJ3OFhyTWNBTEl1UDhkNkRTb05BSXZOVkhPUV9XLUVXMVdEUjhTLS1mQlhjcmZwT0JqN1UzbGdGSHktYmgyX1lqSkNfYnFUYVBWOXFK?oc=5",
-      "source": "Capital Aberto",
-      "sourceCountry": "",
-      "sourceDomain": "capitalaberto.com.br",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-09T10:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "de": {
-          "title": "Opeas grüner CRA weckt Interesse an der Luxemburger Börse",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Dem Opea säi grénge CRA zitt Interessi vun der Lëtzebuerger Bourse un",
-          "summary": ""
-        },
-        "en": {
-          "title": "Opea's green CRA attracts interest from the Luxembourg Stock Exchange",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La CRA verte d'Opea suscite l'intérêt de la Bourse de Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "eeece4ea896fb750d91bf340630c8444d29231ac",
-      "title": "लक्ज़मबर्ग नेशनल डिवीज़न 2022/23 मैचवीक 14 परिणाम",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RcExaVlB2Zmc4N292d1dMSDNEQ1ZpU0RxTGxZdjBUbEF1akhYWDNKUWRMczFreVVROFV3clMxa2cyVWc4VXBPbExOUjljcmc3eDFV?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-09T09:54:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerger Nationaldivisioun 2022/23 Matchweek 14 Resultater",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ergebnisse der Spielwoche 14 der Luxembourg National Division 2022/23",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg National Division 2022/23 Matchweek 14 Results",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Division Nationale Luxembourgeoise 2022/23 Résultats de la 14e journée",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "91708c9ec3d1dbd7945c9f12af686b9551e78702",
-      "title": "Azerbaiyán participa en el tradicional Bazar Internacional de Luxemburgo",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlBKZEIzaDZBcUN3cHVPYkp5eVlwZXpMNXQ4SUNEaWt5eUxXTHJFSWxYNDE3Ukh1RVI2NUVJS0s1aTZkR3o2dEktc21kVnRSRzE3ck9uOEtRQjEtci1tcEhwaTBUYnhvZWlXMERzVmdPZHlwWjRZeW9HX1g4YTVLV2FjeURUUjFrNGU4aVNfWGpzdVhrekY3emdPM21JeHhVVFBFM0c2Y2NzQ0E?oc=5",
-      "source": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
-      "sourceCountry": "",
-      "sourceDomain": "azertag.az",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-09T09:46:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Aserbaidschan nimmt am traditionellen Luxembourg International Bazaar teil",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Aserbaidschan bedeelegt sech um traditionelle Lëtzebuerger Internationale Bazaar",
-          "summary": ""
-        },
-        "en": {
-          "title": "Azerbaijan participates in the traditional Luxembourg International Bazaar",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'Azerbaïdjan participe au traditionnel bazar international de Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "86ed554709445853736ae71cf4361f75e29407f3",
-      "title": "Erbprinz Charles von Luxemburg glänzt in Notre-Dame: Souveräner Handschlag mit dem Bischof",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1lMRUUwcGxEY3NkbTNBUEpKTXNIVXVhTzFDVVI3LU94a1g5WnZpRDJocmQtOVdGWXdSTTZJdXJjaWl3XzhNNklvRDZnQ3lqWGtVb0RpUDYyZFpMYm5fQUFaVEJlTDJDQU82WjI1YVhIazN0eE9ZTFNIRnlGTzU5TXU5TEsyZC1aNDlhaHFvZzVvZUxzX1pqQktfeHBsdWNHRzltUGI5UEhJVWdaT1E?oc=5",
-      "source": "Merkur",
-      "sourceCountry": "",
-      "sourceDomain": "merkur.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-09T09:45:40.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Den Ierfprënz Charles vu Lëtzebuerg blénkt zu Notre-Dame: zouversiichtlech Handschlag mam Bëschof",
-          "summary": ""
-        },
-        "en": {
-          "title": "Hereditary Prince Charles of Luxembourg shines in Notre-Dame: confident handshake with the bishop",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le prince héréditaire Charles de Luxembourg brille à Notre-Dame: poignée de main confiante avec l'évêque",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "66706194b1436d9bd819e6a5c079efffe366575f",
-      "title": "Höjdpunkter: Luxemburg vände och vann",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORy02UVM3Y29ZeGgtcVo0ZkhoU2NaaUd5aVdWNlZBS1R0Vm83RkdXeWhNZUpya2NUZUpDb253QWdMVXgwc2N6WGpNY3FHSTNNWXcxMkRvZU9ETTc0bkhXVUk3VXcxZHg4SGxyenhwcnR1TUVtVU03cXFjV3k0WElRTjBBdTVhTkVFMWlHVlpR?oc=5",
-      "source": "TV4 Nyheterna",
-      "sourceCountry": "",
-      "sourceDomain": "tv4.se",
-      "type": "article",
-      "lang": "sv",
-      "publishedAt": "2026-12-09T09:28:53.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Highlights: Lëtzebuerg huet sech ëmgedréit a gewonnen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Highlights: Luxemburg drehte die Wende und gewann",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Faits marquants : le Luxembourg s'est redressé et a gagné",
-          "summary": ""
-        },
-        "en": {
-          "title": "Highlights: Luxembourg turned around and won",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "6757783a4fb9281efa2f8db9d11b0f4a9964fd74",
-      "title": "Look look Luxembourg ...... 🇱🇺🩵",
-      "url": "https://www.youtube.com/watch?v=Cl3qJ3yKbX4",
-      "source": "주설 JOOSUL",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "ko",
-      "publishedAt": "2026-12-09T09:03:56.146Z",
-      "summary": "INSTA @happy_he2 💁‍♀️ Follow me on Instagram to see more of my updates :) -MAIL jjoosul@gmail.com Luxembourg and me ...",
-      "imageUrl": "https://i.ytimg.com/vi/Cl3qJ3yKbX4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCf6AoZFTBUPgGRM6pFO1jVNRWQFg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Kuckt kuckt Lëtzebuerg...... 🇱🇺🩵",
-          "summary": "INSTA @happy_he2 💁‍♀️ Follegt mech op Instagram fir méi vun mengen Updates ze gesinn :) -MAIL jjoosul@gmail.com Lëtzebuerg an ech ..."
-        },
-        "de": {
-          "title": "Schauen Sie, schauen Sie Luxemburg...... 🇱🇺🩵",
-          "summary": "INSTA @happy_he2 💁‍♀️ Folge mir auf Instagram, um mehr von meinen Updates zu sehen :) -MAIL jjoosul@gmail.com Luxemburg und ich ..."
-        },
-        "en": {
-          "title": "Look look Luxembourg...... 🇱🇺🩵",
-          "summary": "INSTA @happy_he2 💁‍♀️ Follow me on Instagram to see more of my updates :) -MAIL jjoosul@gmail.com Luxembourg and me ..."
-        },
-        "fr": {
-          "title": "Regarde regarde Luxembourg...... 🇱🇺🩵 See More",
-          "summary": "INSTA @happy_he2 💁‍♀️ Suivez-moi sur Instagram pour voir plus de mes mises à jour :) -MAIL jjoosul@gmail.com Luxembourg et moi..."
-        }
-      }
-    },
-    {
-      "id": "ab3bb2f71792b4417b3614f1f0ad3da67758541b",
-      "title": "LUXEMBOURG: Inside The Most Beautiful Tiny Nation on Earth | 4K #luxembourg #luxembourgtravel",
-      "url": "https://www.youtube.com/watch?v=oqktqY19xHo",
-      "source": "Ultimate Planet Travel",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-09T09:03:55.745Z",
-      "summary": "Luxembourg may be one of Europe's smallest countries, but it holds a fortress capital on the UNESCO World Heritage List, ...",
-      "imageUrl": "https://i.ytimg.com/vi/oqktqY19xHo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyF1YVXZpbvjX13GVHShwddjqZzQ",
-      "topics": [
-        "culture",
-        "travel"
-      ],
-      "translations": {
-        "lb": {
-          "title": "LUXEMBOURG: Inside The Most Beautiful Tiny Nation on Earth | 4K #luxembourg #luxembourgtravel",
-          "summary": "Lëtzebuerg ass vläicht ee vun de klengste Länner vun Europa, awer et hält eng Festung Haaptstad op der UNESCO Welterbe Lëscht, ..."
-        },
-        "de": {
-          "title": "LUXEMBURG: Im schönsten kleinen Land der Welt | 4K #luxembourg #luxembourgtravel",
-          "summary": "Luxemburg mag zwar eines der kleinsten Länder Europas sein, besitzt aber eine Festungshauptstadt auf der Liste des UNESCO-Weltkulturerbes, ..."
-        },
-        "fr": {
-          "title": "LUXEMBOURG : À l'intérieur de la plus belle petite nation du monde | 4K #luxembourg #luxembourgtravel",
-          "summary": "Le Luxembourg est peut-être l'un des plus petits pays d'Europe, mais il possède une capitale forteresse inscrite sur la liste du patrimoine mondial de l'UNESCO, ..."
-        }
-      }
-    },
-    {
-      "id": "4792137b333ebe6b753313b86eae93c887849887",
-      "title": "Azerbaijan presents traditional food and culture at Luxembourg Charity Bazaar [PHOTOS]",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyMlpBdElPM0dVQllxa05zeTFiS1lTeGY0eEt5NVl6Z09aOHlRaDcyTm5CY2hUSWg4dmtqQndvbWlnX2YzdVlkaHpuR1VZaklfNHN3M3R3?oc=5",
-      "source": "AzerNews",
-      "sourceCountry": "",
-      "sourceDomain": "azernews.az",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-09T09:02:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Aserbaidschan presentéiert traditionell Iessen a Kultur um Luxembourg Charity Bazaar [FOTOEN]",
-          "summary": ""
-        },
-        "de": {
-          "title": "Aserbaidschan präsentiert traditionelles Essen und Kultur auf dem Luxembourg Charity Bazaar [FOTOS]",
-          "summary": ""
-        },
-        "fr": {
-          "title": "L'Azerbaïdjan présente sa cuisine et sa culture traditionnelles au Luxembourg Charity Bazaar [PHOTOS]",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "5aba9ba2c79a3f83378f7286fb3dcf637a2ef504",
-      "title": "China und Luxemburg vertiefen Finanzkooperation",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UWDR0RDlseXVMV24xNHUxQlhjaWVPdkV0VXZ3aE5CVERQVzh4VVI5dWpUdDF0Z0hxSkFOREk3YkRBV1N1QTg3TFpxMjlERlgwVzRtMWhaWld0MXVqbzJrNUo3TEVWSVFCRElVa0N6bTg?oc=5",
-      "source": "German China.org",
-      "sourceCountry": "",
-      "sourceDomain": "german.china.org.cn",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-09T08:57:07.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "China a Lëtzebuerg verdéiwen déi finanziell Zesummenaarbecht",
-          "summary": ""
-        },
-        "en": {
-          "title": "China and Luxembourg deepen financial cooperation",
-          "summary": ""
-        },
-        "fr": {
-          "title": "La Chine et le Luxembourg approfondissent leur coopération financière",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "9a16005586e279ce1640f02b873e9eaa6456f705",
-      "title": "Jeunesse Esch गोल आंकड़े 2023/24 (लक्ज़मबर्ग नेशनल डिवीज़न): 2.5 से ऊपर, BTTS और क्लीन शीट | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00SjRWZWUyQ0lHZl9nS0dCZmNhYlZPdllRU25oVERnT2Z2WmFfajgzV2t6VjVqUk55bU12U05FVW1DdUJfYlBSMUZvTTBMOW1ka185N2lxbk9YVGt4bXBGU29TZw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-09T08:52:27.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Jeunesse Esch Goalstatistik 2023/24 (Lëtzebuerger Nationaldivisioun): iwwer 2,5, BTTS a propper | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Torstatistik von Jeunesse Esch 2023/24 (Nationale Division Luxemburg): über 2,5, BTTS und Gegentreffer | Alles Fußball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Jeunesse Esch goal statistics 2023/24 (Luxembourg National Division): over 2.5, BTTS and clean sheets | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Statistiques de buts de la Jeunesse Esch 2023/24 (Division Nationale Luxembourgeoise) : plus de 2,5, BTTS et clean sheet | Tout le foot",
           "summary": ""
         }
       }
