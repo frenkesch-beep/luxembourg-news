@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:49:48.237Z",
+  "generatedAt": "2027-01-01T00:40:27.401Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -460,7 +460,7 @@
       },
       "nl.marketscreener.com": {
         "feed": null,
-        "checkedAt": "2026-12-17T21:15:56.000Z"
+        "checkedAt": "2027-01-01T00:39:04.862Z"
       },
       "tradersunion.com": {
         "feed": null,
@@ -520,7 +520,7 @@
       },
       "tridge.com": {
         "feed": null,
-        "checkedAt": "2026-12-17T21:15:56.000Z"
+        "checkedAt": "2027-01-01T00:39:04.862Z"
       },
       "dosyahaber.com": {
         "feed": "https://dosyahaber.com/rss.xml",
@@ -3369,13 +3369,115 @@
       "rechtsanwalt.com": {
         "feed": null,
         "checkedAt": "2026-12-31T18:48:18.582Z"
+      },
+      "mx1onboard.com": {
+        "feed": "https://mx1onboard.com/feed/",
+        "checkedAt": "2027-01-01T00:39:04.862Z"
       }
     },
-    "lastTikTokAt": "2026-12-01T19:31:20.711Z",
-    "lastTikTokResult": "error: Apify HTTP 402 (credit exhausted) — skipped",
+    "lastTikTokAt": "2027-01-01T00:39:04.772Z",
+    "lastTikTokResult": "ok: 7 kept",
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "394d1cfc4905b253e549dfe3dc3b926ed3d54e09",
+      "title": "Campeonato de Luxemburgo de Motocross: campeones y resultados · ONBOARD RESULTS",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QY0doRjQ2YkhXMnZwX3N4ZVBldXd6NXR6Q3NRZ0drLUpaWlNFakJLSWVRU3VyT0FmbHdLMFBSUk1KbmxjSF9wbjlmZzkyaW1WdkFoRGk0Q2xoUnRacFlMajBtUUR2Y2Zv?oc=5",
+      "source": "MX1Onboard.com",
+      "sourceCountry": "",
+      "sourceDomain": "mx1onboard.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2027-01-01T00:29:43.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "eu"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Motocross-Championnat: Championen a Resultater ONBOARD RESULTATER",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburgische Motocross-Meisterschaft: Meister und Ergebnisse ONBOARD-ERGEBNISSE",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Motocross Championship: champions and results ONBOARD RESULTS",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Championnat du Luxembourg de Motocross : champions et résultats RÉSULTATS À BORD",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "4cbb2f699e22b2083295028280517fa3343df421",
+      "title": "Möbel Alvisse Luxembourg. Le bon rapport qualité-prix, des soldes dès le 27 décembre !",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYi1uT1A1NVJwSEpPaWVXc0FaVVpzQW92dmtNdXVjNmRhYTRQMHlIU3FlamhieW5iY3Y1aU1YaWZuMnZYRHFLTDBGWUt5QnctRzBVZ20xNEJ2bkJOWkFNbjBFMi1Ia3NmYlU2bVl4Zm92UzhIWjJSWnZaRENfbnYxVjJOMy1ocm8xSWFYXzUyd21sb0JTamxyUGtBSEp0alRCdGJTQlVYTlNhZHJDbTFwZnpjQi1jQ25OM3k4TjZOZ2RjMEYy?oc=5",
+      "source": "Le Republicain Lorrain",
+      "sourceCountry": "",
+      "sourceDomain": "republicain-lorrain.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2026-12-31T23:05:27.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Möbel Alvisse Luxembourg. Gutt Wäert fir Suen, Verkaf vum 27. Dezember!",
+          "summary": ""
+        },
+        "de": {
+          "title": "Möbel Alvisse Luxemburg. Gutes Preis-Leistungs-Verhältnis, Ausverkauf ab 27. Dezember!",
+          "summary": ""
+        },
+        "en": {
+          "title": "Möbel Alvisse Luxembourg. Good value for money, sales from December 27!",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "812ad6884b7667281599a6d0d4a08e9d21e6d31d",
+      "title": "Luc Frieden apresenta Luxemburgo como país estável e promete continuar reformas",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2FQc0l2ZE4wWUVra2ZIVHNtSmpfZVhTblRlNW1qUk13N3Q1Tmg0WWpseWlNN3Q1Tm8zTm5RQkpCaUJMZ2RGVkVjUkdyMHZfOVk2Vmw2N3ZWTDhWaDFMcXV6OWZOU0ItV29oWWVHZWktTUY1dVhxOFFMVkNKQjVyV0N1TzQ1Q0lXNDk4OTdMVFBBYk9QT2xxRU1MTERmN2M?oc=5",
+      "source": "BOM DIA - Portugal no Mundo",
+      "sourceCountry": "",
+      "sourceDomain": "bomdia.eu",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-31T21:40:22.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "De Luc Frieden presentéiert Lëtzebuerg als stabilt Land a versprécht weider Reformen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luc Frieden präsentiert Luxemburg als stabiles Land und verspricht, die Reformen fortzusetzen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luc Frieden presents Luxembourg as a stable country and promises to continue reforms",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luc Frieden présente le Luxembourg comme un pays stable et promet de poursuivre les réformes",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "16a2e4db2f07643ebf6a8da2a86a3188004438f3",
       "title": "🇱🇺 Luxembourg Holidays 2027 Calendar | Public Holidays & Long Breaks #luxembourg #news #Calendar #gk",
@@ -4290,6 +4392,74 @@
         "de": {
           "title": "UBS (Luxembourg) Euro Non-Investment Grade Bond Fund (EUR) I-A1-Thesaurierung",
           "summary": ""
+        }
+      }
+    },
+    {
+      "id": "9d35e7727935c878dd0a7a43478665a3c1f2a02d",
+      "title": "Visita di Stato dei reali del Lussemburgo in India: 6–11 gennaio | #Shorts",
+      "url": "https://www.youtube.com/watch?v=4VELtQWpnQc",
+      "source": "Trident 360 TV",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-12-31T00:38:38.244Z",
+      "summary": "Il Granduca e la Granduchessa del Lussemburgo visiteranno l'India nel gennaio 2027. L'itinerario prevede tappe a Nuova Delhi ...",
+      "imageUrl": "https://i.ytimg.com/vi/4VELtQWpnQc/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgTIEAofzAP&rs=AOn4CLBffjzGItCthFcpxOZfZ1MYHy0gtw",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Staatsvisite vun der kinneklecher Famill an Indien: 6-11 Januar | #Shorts",
+          "summary": "De Grand-Duc an d'Grande-Duchesse vu Lëtzebuerg wäerten am Januar 2027 Indien besichen."
+        },
+        "de": {
+          "title": "Staatsbesuch des luxemburgischen Königshauses in Indien: 6.–11. Januar | #Shorts",
+          "summary": "Der Großherzog und die Großherzogin von Luxemburg werden Indien im Januar 2027 besuchen. Die Reiseroute umfasst Stopps in Neu-Delhi…"
+        },
+        "en": {
+          "title": "State visit of the Luxembourg royals to India: 6–11 January | #Shorts",
+          "summary": "The Grand Duke and Grand Duchess of Luxembourg will visit India in January 2027. The itinerary includes stops in New Delhi…"
+        },
+        "fr": {
+          "title": "Visite d'État de la famille royale luxembourgeoise en Inde : 6-11 janvier | #Shorts",
+          "summary": "Le Grand-Duc et la Grande-Duchesse de Luxembourg se rendront en Inde en janvier 2027. L'itinéraire comprend des escales à New Delhi…"
+        }
+      }
+    },
+    {
+      "id": "9c9bcf8d4e2fe015a12c63bfc1ffb3e102847838",
+      "title": "Luxembourg Work Visa 2027. Luxembourg Job Visa for Indians. Luxembourg Work Permit Visa.",
+      "url": "https://www.youtube.com/watch?v=nKQOmAv0rdk",
+      "source": "ASHOK L.L.B",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-12-31T00:38:38.244Z",
+      "summary": "2027Luxembourg Jobs for IndiansLuxembourg Work Visa Without IELTSLuxembourg Job Vacancy 2027Luxembourg Visa ...",
+      "imageUrl": "https://i.ytimg.com/vi/nKQOmAv0rdk/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARh_IBMoIDAP&rs=AOn4CLDVLNAFFsYrOhbJ60JE0IU8360Lmw",
+      "topics": [
+        "economy"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuergesch Aarbecht Visa 2027. Lëtzebuergesch Aarbecht Visa fir Indianer bestanen. Lëtzebuerger Aarbechtsgenehmegung Visa.",
+          "summary": "2027Luxembourg Jobs for IndiansLuxembourg Work Visa Ouni IELTSLuxembourg Job Vacancy 2027Luxembourg Visa ..."
+        },
+        "de": {
+          "title": "Luxemburgisches Arbeitsvisum 2027. Luxemburgisches Arbeitsvisum für Inder. Arbeitserlaubnis für Luxemburg. Visum.",
+          "summary": "2027Luxemburg-Jobs für InderLuxemburg-Arbeitsvisum ohne IELTSLuxemburg-Stellenangebot 2027Luxemburg-Visum ..."
+        },
+        "en": {
+          "title": "Luxembourg Work Visa 2027. Luxembourg Job Visa for Indians. Luxembourg Work Permit Visa.",
+          "summary": "2027Luxembourg Jobs for IndiansLuxembourg Work Visa Without IELTSLuxembourg Job Vacancy 2027Luxembourg Visa ..."
+        },
+        "fr": {
+          "title": "Visa de travail luxembourgeois 2027. Visa de travail luxembourgeois pour les Indiens. Visa de permis de travail luxembourgeois.",
+          "summary": "2027Emplois au Luxembourg pour les IndiensVisa de travail au Luxembourg sans IELTSOffre d'emploi au Luxembourg 2027Visa au Luxembourg ..."
         }
       }
     },
@@ -6018,6 +6188,36 @@
       }
     },
     {
+      "id": "04ee8346e12363df7493633e904b45de99f7d713",
+      "title": "Rechtsstreit: Gericht: Grenzkontrollen zu Luxemburg 2025 waren rechtmäßig",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTRRZENpeFEzMmNPeEN4NUo1N3NmYjdyRmc2dkZVZnZSUU5SWWRzcmUtbkZXNVlwQWJRMTBPUXd0aEJib3htNk5memU2Rl9YclhmMUZhOUZZbC1HZHRSckg3Zm85d0FDaEFWVXNrWm9rX0pvUjl4cTJnLWJHQU1COThRQmJhTWRaTlBxczNjUVNfdE9leUdIbC1YSXBBTC11UzlCYlhFY3dEZDRKRkpVMG9fRVJRWnNtMWs1dGVJeG16dw?oc=5",
+      "source": "Volksfreund",
+      "sourceCountry": "",
+      "sourceDomain": "volksfreund.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2026-12-30T10:39:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Juristesch Sträit: Geriicht: Grenzkontrolle mat Lëtzebuerg waren 2025 legal",
+          "summary": ""
+        },
+        "en": {
+          "title": "Legal dispute: Court: Border controls with Luxembourg in 2025 were legal",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Litige juridique : Tribunal : les contrôles aux frontières avec le Luxembourg en 2025 étaient légaux",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "ebf3426831b9bd0f65b69c23ce13f8374cf84183",
       "title": "Au Luxembourg, TF1, M6 et France 2 passent par les offres TV : comment les regarder",
       "url": "https://stephanelarue.com/au-luxembourg-tf1-m6-et-france-2-passent-par-les-offres-tv-comment-les-regarder/",
@@ -6805,6 +7005,36 @@
         "fr": {
           "title": "Le Grand-Duc Guillaume de Luxembourg se rendra en visite d'État en Inde du 6 au 11 janvier",
           "summary": ""
+        }
+      }
+    },
+    {
+      "id": "117ebd4ca228a71214229afb7107696f85f5b164",
+      "title": "CEO's link: Luxembourg's official list of 20 shortage professions, and five agencies free for job se",
+      "url": "https://www.youtube.com/watch?v=ObqtOzmXR9A",
+      "source": "Overseas Connextions",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "en",
+      "publishedAt": "2026-12-30T00:38:38.019Z",
+      "summary": "Luxembourg's official 2026 shortage list names 20 professions. Plus five agencies that are free for job seekers: Randstad, ...",
+      "imageUrl": "https://i.ytimg.com/vi/ObqtOzmXR9A/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgdIEcofzAP&rs=AOn4CLAxdttYbXCUeMJwhhF1wa6SMG6Jwg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "De Link vum CEO: Lëtzebuerger offiziell Lëscht vun 20 Mangelberuffer, a fënnef Agencen fräi fir Aarbechtsplazen",
+          "summary": "Déi offiziell Lëtzebuerger Mangellëscht 2026 nennt 20 Beruffer. Plus fënnef Agenturen déi gratis sinn fir Aarbechtssicher: Randstad, ..."
+        },
+        "de": {
+          "title": "Link des CEO: Luxemburgs offizielle Liste mit 20 Mangelberufen und fünf Agenturen, die für die Jobsuche frei sind",
+          "summary": "Die offizielle Mangelliste 2026 Luxemburgs nennt 20 Berufe. Plus fünf Agenturen, die für Arbeitssuchende kostenlos sind: Randstad, ..."
+        },
+        "fr": {
+          "title": "Lien du PDG : liste officielle luxembourgeoise de 20 métiers en pénurie et cinq agences gratuites pour l'emploi",
+          "summary": "La liste officielle des pénuries luxembourgeoises pour 2026 répertorie 20 professions. Plus cinq agences gratuites pour les demandeurs d'emploi : Randstad, ..."
         }
       }
     },
@@ -11722,6 +11952,36 @@
       "enrichedAt": "2026-12-27T20:42:34.533Z"
     },
     {
+      "id": "bd156d5a6cdff4e734fe2d8ff2710afba6f2e57d",
+      "title": "Desayuna por menos de 5€ en Luxemburgo 😳🇱🇺\n📍Monop’Pasteur (8 Av. Pasteur, Luxemburgo)\n#luxemburgo #supermercado #precios #parati ",
+      "url": "https://www.tiktok.com/@raulcutino/video/7724035511421013250",
+      "source": "@raulcutino",
+      "sourceCountry": "",
+      "sourceDomain": "tiktok.com",
+      "type": "tiktok",
+      "lang": "en",
+      "publishedAt": "2026-12-27T17:22:48.000Z",
+      "summary": "",
+      "imageUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogAEWS8WE4eEkxMCmxcDfFuRlnAFAAUgAbjrIO~tplv-tiktokx-origin.image?dr=14575&x-expires=1798934400&x-signature=vp15zD1bn2WQosIgOMxCZV4BLsA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Desayuna por menos de 5€ en Luxemburgo 😳🇱🇺 📍Monop’Pasteur (8 Av. Pasteur, Luxemburgo) #luxemburgo #supermercado #precios #parati",
+          "summary": ""
+        },
+        "de": {
+          "title": "Für weniger als 5 € in Luxemburg bestellen 😳🇱🇺 📍Monop’Pasteur (8 Av. Pasteur, Luxemburgo) #luxemburgo #supermercado #precios #parati",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Desayuna por menos de 5€ en Luxembourg 😳🇱🇺 📍Monop'Pasteur (8 Av. Pasteur, Luxemburgo) #luxemburgo #supermercado #precios #parati",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "c467f1a6e3098e07ff8d20de1d03b0e7b8f3b297",
       "title": "History: Bulgaria-Luxembourg | European Qualifiers 1970",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOU1MRlcwMTk0TnZINDJkNWNubFh1NnlzUkZvblo1SzBXbmE2UzVsMmVwMDVCdlYxbEpvSEhuTGF4ZWRVSW44VHdmTFNYUlhQQWo1N21NSTQ2TDlGbDBPR2F6WTk5eExjcDI3RS1fN2tXaXBfWmNhR3h1UWRma3VLTFZ4bXBMZno2VFktTA?oc=5",
@@ -14236,6 +14496,36 @@
         },
         "fr": {
           "title": "Arménie SRL vs Luxembourg Srl le 25 décembre, 13h00 dans Simulated Reality League SRL Matchs amicaux internationaux | Football.com Ghana Paris en direct",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "ee276b947bd658f7508537846c722f8844863ad0",
+      "title": "Conociendo más de Luxemburgo ##luxemburgo #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #migrantes_latinos #migrantesporelmundo🌎 ",
+      "url": "https://www.tiktok.com/@carloshernandez4000/video/7723203101963848966",
+      "source": "@carloshernandez4000",
+      "sourceCountry": "",
+      "sourceDomain": "tiktok.com",
+      "type": "tiktok",
+      "lang": "en",
+      "publishedAt": "2026-12-25T11:32:38.000Z",
+      "summary": "",
+      "imageUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAiP4EXPFATiuBYBNVRQABZzAaoIE5yMElwyc~tplv-tiktokx-origin.image?dr=14575&x-expires=1798934400&x-signature=GNA8lMbRuyS9C58WIWQInfVVGKY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Conociendo más de Luxemburgo ##luxemburgo #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #migrantes_latinos #migrantesporelmundo🌎",
+          "summary": ""
+        },
+        "de": {
+          "title": "Conociendo más de Luxemburgo ##luxemburgo #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #migrantes_latinos #migrantesporelmundo🌎",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Conociendo más de Luxemburgo ##luxemburgo #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #migrantes_latinos #migrantesporelmundo🌎",
           "summary": ""
         }
       }
@@ -17282,6 +17572,18 @@
       "translations": {
         "lb": {
           "title": "China's Pony AI fänkt Robotaxi Stroossetest zu Lëtzebuerg un ... Beschleunegt d'Expansioun vum europäesche Maart",
+          "summary": ""
+        },
+        "de": {
+          "title": "Chinas Pony AI beginnt mit der Erprobung von Robotaxi-Straßenfahrzeugen in Luxemburg ... Beschleunigung der europäischen Marktexpansion",
+          "summary": ""
+        },
+        "en": {
+          "title": "China's Pony AI begins robotaxi road testing in Luxembourg... Accelerating European market expansion",
+          "summary": ""
+        },
+        "fr": {
+          "title": "La société chinoise Pony AI commence les essais routiers de robots taxis au Luxembourg... Accélération de l'expansion du marché européen",
           "summary": ""
         }
       }
@@ -33337,7 +33639,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "E mobilt Konsulat bréngt marokkanesch Servicer seng Gemeng zu Lëtzebuerg méi no",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ein mobiles Konsulat bringt marokkanische Dienste seiner Gemeinde in Luxemburg näher",
+          "summary": ""
+        },
+        "en": {
+          "title": "A mobile consulate brings Moroccan services closer to its community in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Un consulat mobile rapproche les services marocains de sa communauté au Luxembourg",
+          "summary": ""
+        }
+      }
     },
     {
       "id": "1dfb9fd80eaf01847b058ab411ce27cd14d748b6",
@@ -51590,232 +51909,6 @@
         },
         "en": {
           "title": "Quarantine pest - No further evidence of fire bacteria in Luxembourg - Economy - SZ.de",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ef72f2a0b4c9a9c9c1d1646d0775f698846a8d40",
-      "title": "El abrigo de encaje de Valentino que Mette Marit llevó en la boda real de Luxemburgo hace 14 años y su hija Ingrid ha recuperado en los Premios Nobel",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMV9IanBNQ0lqOXR2S1VhMmE5d3RWUFZvVUt1THZtdXhXNTBtNm13WjBnR0hEbnRYT2NtZjRJczRzR0pocU90OGpzd2VLQk04LXFVNE5ZeUtkQV9MUHczWW1pd0JtdWJxNUc2c1dPbnQ4aEtIU1lQVGEwS2oySXBRUk1VVmVfQmZJY1FXNnNybUItdkdaWVh4cjkzWDdla00wZ1phMUJ4Y0NxY2hvXzFqZ0pXQUw0UnZOUGN1Vk9PUjJXNmJQWkp2OUJncw?oc=5",
-      "source": "HOLA",
-      "sourceCountry": "",
-      "sourceDomain": "hola.com",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Valentino Spëtzemantel, deen d'Mette Marit virun 14 Joer op der kinneklecher Hochzäit zu Lëtzebuerg an hir Duechter Ingrid bei den Nobelpräisser erholl huet",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der Valentino-Spitzenmantel, den Mette Marit vor 14 Jahren bei der königlichen Hochzeit in Luxemburg und ihre Tochter Ingrid trugen, hat sich bei den Nobelpreisen erholt",
-          "summary": ""
-        },
-        "en": {
-          "title": "The Valentino lace coat that Mette Marit wore at the royal wedding in Luxembourg 14 years ago and her daughter Ingrid has recovered at the Nobel Prizes",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le manteau en dentelle Valentino que Mette Marit portait au mariage royal au Luxembourg il y a 14 ans et que sa fille Ingrid a récupéré aux prix Nobel",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "462b8217bfeab1b848863862c1f57d29c45c44a3",
-      "title": "Gestora de terras no Uruguai prepara fundo em Luxemburgo e busca investidores",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMUIxMXNSS0JURzhnOElFTFQwbjVZTk1Gbm1FSnVVaFNkajkyWGNaYTBIT2wyTFEzRVhjaDQyRUlwRjBaVnF0dEl4dEFNbGJLaGh5QVZtdjgtaDhKcDJyeUZFSWE5SlpMM3IzU3NtTlRTOTRZQ0ltc283VnFvdXRUeW50TE5ySHVfX04tRWpVV3hvcjBIaEpuWWhVQ2xnYXJnajNiWUlDSkFnYmF2Y1ZuMHdHckExNUhTemNhelNFcDU4UHNjdi1vZUdqOXEzMjNs0gHfAUFVX3lxTE5MdUR0X3B0c3JGMzEtY3I3VENGa3ZseWpzS3ZaNWJfdG5MbHF0UUlsSElBWXRyeTl6OGlJZVBfMDllTGhTYkdyQlZ0bHAtdnVxdkVYaEVlNF9lSW1jSU1TSkxteTJMWGpMWDJIT2llelFPWFhWSVFMelVlaFlkLUw4LXhPd2I2dGxNTU80NDBnS2NKQmp5VkNrOHJoTlRyVkpUZzRCRF9feDg1OGRjek9Qenc3SXgtU2VtaGtWd19sSzNRY3ZMRWFlMWs5WHFhT1RQdHNVdnVxMU9CREptSWc?oc=5",
-      "source": "O GLOBO",
-      "sourceCountry": "",
-      "sourceDomain": "oglobo.globo.com",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Land Manager an Uruguay preparéiert Fonds zu Lëtzebuerg a sicht Investisseuren",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Un gestionnaire foncier en Uruguay prépare un fonds au Luxembourg et recherche des investisseurs",
-          "summary": ""
-        },
-        "en": {
-          "title": "Land manager in Uruguay prepares fund in Luxembourg and seeks investors",
-          "summary": ""
-        },
-        "de": {
-          "title": "Landverwalter in Uruguay bereitet Fonds in Luxemburg vor und sucht Investoren",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "570f0b3216fed6bcf4446e4f1fdbd183b699b9dd",
-      "title": "Kein weiterer Nachweis auf Feuerbakterium in Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTHhnaHl6aWNNRWZoWVFYV2Rxc1l5dVBpVnhDU3hSdllnRm51OWpoWVlwWFlac1NHQmpPSi12VXY2N2s5OFN0dFZ4NDVkZWQzS1labUM2WWVkbU94cnVqei13ZEFEWmhDeXUyQ0FDVnZTQUZuVmlWLW5OTlJyYnUzQmMyVXRwSnk4eTFQaUpGWG9wTmMzMmsyQ2xoOFN1aXJBWHM3UlhaTTFBeUktUHU5YV9oNmw3aEl0ZC1mNTIzRGQyNl9fblRmZXIyb3lrcWk3Y2NtWk5UXzJIUFNHTHc2RQ?oc=5",
-      "source": "WELT",
-      "sourceCountry": "",
-      "sourceDomain": "welt.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-11T09:58:51.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Aucune autre preuve de bactérie d’incendie au Luxembourg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Kee weider Beweis vu Brandbakterien zu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "No further evidence of fire bacteria in Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "b56306ae9651d16d85242e8bf8c5024ba58514e5",
-      "title": "Does working in this country make you a millionaire? 💰 | Luxembourg Bangla Vlog",
-      "url": "https://www.youtube.com/watch?v=Z-9wKoY_Fv4",
-      "source": "Shehwar & Maria",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-11T09:55:53.428Z",
-      "summary": "",
-      "imageUrl": "https://i.ytimg.com/vi/Z-9wKoY_Fv4/hq720_custom_1.jpg?sqp=CKTG8dgG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_coAb4JhHI3lpJpGF7JKc0mTw8w",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Maacht Iech e Millionär ze schaffen an dësem Land? 💰 | Lëtzebuerg Bangla Vlog",
-          "summary": ""
-        },
-        "de": {
-          "title": "Macht Sie die Arbeit in diesem Land zum Millionär? 💰 | Luxemburg Bangla Vlog",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Travailler dans ce pays fait-il de vous un millionnaire ? 💰 | Vlog luxembourgeois en bangla",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "226884daf961146c6cb2f81c77260d357c15cf0a",
-      "title": "Frontaliers lorrains : une avancée vers des crèches cofinancées et le chômage remboursé par le Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQU5aRTM3aWhqUmVLQVJYcF9nUkVhVlQ1ZWVSQTNRTTRJaVJYcUhZQnRMclZTQmdZRUdzMEdGN0pNVlEzb0lJLWl1TVl6OW1HejNyRm1Jc1V2WFlDa3Brd3ZVT2JhYU1yUkpBYUZmdjVKT0tVY09sUFVSTHk3UEFGRDFDc1RqMHAyQnpzSjRPWEFHWllrTGpKUXJwNUhFUWxTNHVSeDJtajNoRlkxSVdzd0x2UUdtQQ?oc=5",
-      "source": "www.rcf.fr",
-      "sourceCountry": "",
-      "sourceDomain": "rcf.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-11T08:45:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lorraine Grenzaarbechter: Fortschrëtter a Richtung cofinanzéiert Crèchen a Chômage rembourséiert vu Lëtzebuerg",
-          "summary": ""
-        },
-        "de": {
-          "title": "Lothringische Grenzgänger: Fortschritte in Richtung kofinanzierter Kinderkrippen und von Luxemburg erstatteter Arbeitslosengelder",
-          "summary": ""
-        },
-        "en": {
-          "title": "Lorraine cross-border workers: progress towards co-financed crèches and unemployment reimbursed by Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ddd2fee87af17af2afaad6a4a86ce5cd252d01a9",
-      "title": "룩셈부르크 니파 설탕 시장 2026: 무역 데이터·동향",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPXzdPUTRqX3M2UHR4Ti1KWXBkNWU4eDdEZV9SU0RfZThzQWdIaUE5MXZfNURhaFpsb1ZscmRKUVRDanFuZWhYS2NvUDdRQ2toVmlmaGU1RUtVOGN2TklNMGI3M1BGZw?oc=5",
-      "source": "Tridge",
-      "sourceCountry": "",
-      "sourceDomain": "tridge.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg Nipa Zocker Maart 2026: Handel Daten an Trends",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburger Nipa-Zuckermarkt 2026: Handelsdaten und Trends",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Nipa Sugar Market 2026: Trade Data and Trends",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Marché luxembourgeois du sucre Nipa 2026 : données commerciales et tendances",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "0c52594b265d1cac6de3099bbeb5a1a52fc67c9c",
-      "title": "룩셈부르크 건조 홍삼 뿌리 시장 2026: 무역 데이터·동향",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vWk5BMDNmWXhZU253cmJ6dXJkcUFrcEMwQ1psd19CVnZmelB3Z1hrT3R0Ujk1WTNoNHFLZnlxU2hZUXQ3eW5WOVFxS294bXpieEtKcTN2SjBXcTRMYl9POXVYYm5yb0hDcmFZa2EzZHZ3bzVOTW1Z?oc=5",
-      "source": "Tridge",
-      "sourceCountry": "",
-      "sourceDomain": "tridge.com",
-      "type": "article",
-      "lang": "ko",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg gedréchent Red Ginseng Root Maart 2026: Handel Daten & Trends",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburger Markt für getrocknete rote Ginsengwurzeln 2026: Handelsdaten und Trends",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Dried Red Ginseng Root Market 2026: Trade Data & Trends",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Marché des racines de ginseng rouge séchées du Luxembourg 2026 : données commerciales et tendances",
           "summary": ""
         }
       }
