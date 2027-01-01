@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:40:27.401Z",
+  "generatedAt": "2027-01-01T08:25:08.182Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -3373,6 +3373,18 @@
       "mx1onboard.com": {
         "feed": "https://mx1onboard.com/feed/",
         "checkedAt": "2027-01-01T00:39:04.862Z"
+      },
+      "band.com.br": {
+        "feed": "https://www.band.com.br/rss/noticias.xml",
+        "checkedAt": "2027-01-01T08:23:33.283Z"
+      },
+      "glarus24.ch": {
+        "feed": null,
+        "checkedAt": "2027-01-01T08:23:33.283Z"
+      },
+      "news.qq.com": {
+        "feed": null,
+        "checkedAt": "2027-01-01T08:23:33.283Z"
       }
     },
     "lastTikTokAt": "2027-01-01T00:39:04.772Z",
@@ -3380,6 +3392,262 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "f8b036d5776bac64c9bc00f9d7c19e5ac51351da",
+      "title": "Breaking news: Luxembourg takes its open data portal offline after a cyberattack",
+      "url": "https://www.youtube.com/watch?v=jh3bz2iM0-w",
+      "source": "Iulian Datcu",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "nl",
+      "publishedAt": "2027-01-01T07:23:07.246Z",
+      "summary": "Breaking news: Luxembourg has taken its national open data portal, data.public.lu, offline after a cyberattack. The government ...",
+      "imageUrl": "https://i.ytimg.com/vi/jh3bz2iM0-w/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhQIGMoZTAP&rs=AOn4CLAKngJaOMQUXrkVgxTy1N4HxvT6-g",
+      "topics": [
+        "politics",
+        "tech"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Breaking news: Lëtzebuerg hëlt säin oppenen Dateportal no enger Cyberattack offline",
+          "summary": "Breaking News: Lëtzebuerg huet säin nationalen oppenen Dateportal, data.public.lu, no engem Cyberattack offline geholl. D'Regierung ..."
+        },
+        "de": {
+          "title": "Eilmeldung: Luxemburg schaltet sein Open-Data-Portal nach einem Cyberangriff offline",
+          "summary": "Eilmeldung: Luxemburg hat sein nationales Open-Data-Portal data.public.lu nach einem Cyberangriff offline genommen. Die Regierung..."
+        },
+        "en": {
+          "title": "Breaking news: Luxembourg takes its open data portal offline after a cyberattack",
+          "summary": "Breaking news: Luxembourg has taken its national open data portal, data.public.lu, offline after a cyberattack. The government..."
+        },
+        "fr": {
+          "title": "Dernières nouvelles : le Luxembourg met hors ligne son portail de données ouvertes après une cyberattaque",
+          "summary": "Dernière nouvelle : le Luxembourg a mis hors ligne son portail national de données ouvertes, data.public.lu, après une cyberattaque. Le gouvernement..."
+        }
+      }
+    },
+    {
+      "id": "f127f8c0befd508cffa1e062cc23409ccd931e99",
+      "title": "«Feliz, sano y exitoso»: Luxemburgo saluda 2027 #Shorts",
+      "url": "https://www.youtube.com/watch?v=_pAY8gpgvLQ",
+      "source": "Familia Real Noticias",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2027-01-01T07:23:07.080Z",
+      "summary": "Los grandes duques Guillermo y Stephanie de Luxemburgo publicaron el 31 de diciembre de 2026 nuevas fotos familiares con ...",
+      "imageUrl": "https://i.ytimg.com/vi/_pAY8gpgvLQ/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBzgWAAoAKigIMCAAQARgeIDMofzAP&rs=AOn4CLDB05FkI0JJBDePYsMJZrRJDFsV7w",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "\"Happy, gesond an erfollegräich\": Lëtzebuerg begréisst 2027 #Shorts",
+          "summary": "D'Groussherzog Wëllem a Stéphanie vu Lëtzebuerg hunn den 31. Dezember 2026 nei Familljefotoe mat..."
+        },
+        "de": {
+          "title": "“Happy, healthy and successful”: Luxembourg greets 2027 #Shorts",
+          "summary": "The Grand Dukes William and Stephanie of Luxembourg published new family photos on December 31, 2026 with..."
+        },
+        "en": {
+          "title": "“Happy, healthy and successful”: Luxembourg greets 2027 #Shorts",
+          "summary": "The Grand Dukes William and Stephanie of Luxembourg published new family photos on December 31, 2026 with..."
+        },
+        "fr": {
+          "title": "« Heureux, en bonne santé et réussi » : le Luxembourg salue 2027 #Shorts",
+          "summary": "Les Grands-Ducs Guillaume et Stéphanie de Luxembourg ont publié de nouvelles photos de famille le 31 décembre 2026 avec..."
+        }
+      }
+    },
+    {
+      "id": "504188c109a59c70ef0b4f22af2884ee34787947",
+      "title": "Consommation. Soldes : un lancement un samedi de vacances qui promet un grand cru en Lorraine",
+      "url": "https://www.estrepublicain.fr/economie/2027/01/01/soldes-avec-un-demarrage-un-samedi-de-vacances-en-lorraine-toutes-les-planetes-sont-alignees-pour-un-grand-cru-2027",
+      "source": "L'Est Républicain",
+      "sourceCountry": "FR",
+      "sourceDomain": "estrepublicain.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "summary": "Les soldes d’hiver démarrent en Lorraine ce samedi 2 janvier pour cinq semaines. Avec quatre jours d’avance sur le reste du pays pour s’aligner sur le Luxembourg. Une date qui fait le bonheur des commerçants, bien décidés à rattraper une fin d’année 2026 en demi-teinte.",
+      "imageUrl": "https://cdn-s-www.estrepublicain.fr/images/5472E9C4-75F4-4B66-9FA6-CED27B93080D/FB1200/photo-1798732694.jpg",
+      "topics": [
+        "travel"
+      ],
+      "enrichedAt": "2027-01-01T08:24:35.428Z",
+      "translations": {
+        "lb": {
+          "title": "Konsum. Verkaf: e Start op e Feierdeeg Samschdeg deen e flotte Vintage an der Lorraine versprécht",
+          "summary": "De Wanterverkaf fänkt dëse Samschdeg den 2. Januar zu Lorraine fir fënnef Wochen un. Véier Deeg virum Rescht vum Land fir sech mat Lëtzebuerg auszeschléissen. En Datum deen Händler begeeschtert, gutt entscheet ..."
+        },
+        "de": {
+          "title": "Verbrauch. Verkauf: Ein Start an einem Feiertagssamstag, der einen großartigen Jahrgang in Lothringen verspricht",
+          "summary": "Der Winterschlussverkauf beginnt in Lothringen an diesem Samstag, dem 2. Januar, und läuft fünf Wochen lang. Vier Tage vor dem Rest des Landes, um sich Luxemburg anzuschließen. Ein Termin, der Händler glücklich macht, gut entschieden…"
+        },
+        "en": {
+          "title": "Consumption. Sales: a launch on a holiday Saturday which promises a great vintage in Lorraine",
+          "summary": "The winter sales start in Lorraine this Saturday January 2 for five weeks. Four days ahead of the rest of the country to align with Luxembourg. A date that makes traders happy, well decided…"
+        }
+      }
+    },
+    {
+      "id": "72d56a9eceaaa5a651bceaaeadd381e74352003f",
+      "title": "Lorraine. Soldes d'hiver : un départ un samedi de vacances qui promet un grand cru 2027",
+      "url": "https://www.republicain-lorrain.fr/economie/2027/01/01/soldes-avec-un-demarrage-un-samedi-de-vacances-en-lorraine-toutes-les-planetes-sont-alignees-pour-un-grand-cru-2027",
+      "source": "Le Républicain Lorrain",
+      "sourceCountry": "FR",
+      "sourceDomain": "republicain-lorrain.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2027-01-01T06:30:00.000Z",
+      "summary": "Les soldes d’hiver démarrent en Lorraine ce samedi 2 janvier pour cinq semaines. Avec quatre jours d’avance sur le reste du pays pour s’aligner sur le Luxembourg. Une date qui fait le bonheur des commerçants, bien décidés à rattraper une fin d’année 2026 en demi-teinte.",
+      "imageUrl": "https://cdn-s-www.republicain-lorrain.fr/images/5472E9C4-75F4-4B66-9FA6-CED27B93080D/FB1200/photo-1798732694.jpg",
+      "topics": [
+        "culture",
+        "travel"
+      ],
+      "enrichedAt": "2027-01-01T08:24:35.428Z",
+      "translations": {
+        "lb": {
+          "title": "Lorraine. Wanterverkaaf: en Départ op engem Feierdeeg Samschdeg deen 2027 e super Vintage versprécht",
+          "summary": "De Wanterverkaf fänkt dëse Samschdeg den 2. Januar zu Lorraine fir fënnef Wochen un. Véier Deeg virum Rescht vum Land fir sech mat Lëtzebuerg auszeschléissen. En Datum deen Händler begeeschtert, gutt entscheet ..."
+        },
+        "de": {
+          "title": "Lothringen. Winterschlussverkauf: ein Aufbruch an einem Feiertagssamstag, der einen großartigen Jahrgang im Jahr 2027 verspricht",
+          "summary": "Der Winterschlussverkauf beginnt in Lothringen an diesem Samstag, dem 2. Januar, und läuft fünf Wochen lang. Vier Tage vor dem Rest des Landes, um sich Luxemburg anzuschließen. Ein Termin, der Händler glücklich macht, gut entschieden…"
+        },
+        "en": {
+          "title": "Lorraine. Winter sales: a departure on a holiday Saturday which promises a great vintage in 2027",
+          "summary": "The winter sales start in Lorraine this Saturday January 2 for five weeks. Four days ahead of the rest of the country to align with Luxembourg. A date that makes traders happy, well decided…"
+        }
+      }
+    },
+    {
+      "id": "1f7f787fa82867db7120d69e5de86b3d6fa50f57",
+      "title": "Lorraine. Soldes 2027 : pourquoi les commerçants s’apprêtent à vivre une édition spéciale dès ce samedi",
+      "url": "https://www.vosgesmatin.fr/economie/2027/01/01/soldes-avec-un-demarrage-un-samedi-de-vacances-en-lorraine-toutes-les-planetes-sont-alignees-pour-un-grand-cru-2027",
+      "source": "Vosges Matin",
+      "sourceCountry": "FR",
+      "sourceDomain": "vosgesmatin.fr",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2027-01-01T06:30:00.000Z",
+      "summary": "Les soldes d’hiver démarrent en Lorraine ce samedi 2 janvier pour cinq semaines. Avec quatre jours d’avance sur le reste du pays pour s’aligner sur le Luxembourg. Une date qui fait le bonheur des commerçants, bien décidés à rattraper une fin d’année 2026 en demi-teinte.",
+      "imageUrl": "https://cdn-s-www.vosgesmatin.fr/images/5472E9C4-75F4-4B66-9FA6-CED27B93080D/NW_listB/soldes-2027-pourquoi-les-commercants-s-appretent-a-vivre-une-edition-speciale-des-ce-samedi-1798732694.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lorraine. 2027 Verkaf: firwat Händler bereede sech op eng speziell Editioun dëse Samschdeg ze erliewen",
+          "summary": "De Wanterverkaf fänkt dëse Samschdeg den 2. Januar zu Lorraine fir fënnef Wochen un. Véier Deeg virum Rescht vum Land fir sech mat Lëtzebuerg auszeschléissen. En Datum deen Händler begeeschtert, gutt entscheet ..."
+        },
+        "de": {
+          "title": "Lothringen. Ausverkauf 2027: Warum Einzelhändler sich darauf vorbereiten, diesen Samstag eine Sonderedition zu erleben",
+          "summary": "Der Winterschlussverkauf beginnt in Lothringen an diesem Samstag, dem 2. Januar, und läuft fünf Wochen lang. Vier Tage vor dem Rest des Landes, um sich Luxemburg anzuschließen. Ein Termin, der Händler glücklich macht, gut entschieden…"
+        },
+        "en": {
+          "title": "Lorraine. 2027 sales: why retailers are preparing to experience a special edition this Saturday",
+          "summary": "The winter sales start in Lorraine this Saturday January 2 for five weeks. Four days ahead of the rest of the country to align with Luxembourg. A date that makes traders happy, well decided…"
+        }
+      }
+    },
+    {
+      "id": "d0dfd608157ea25fae95c776d37ea1dae6862b42",
+      "title": "卢森堡11月宝马增长32.5%夺回第一、特斯拉下滑79.1%，大盘增长7.9%",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQXVFY25ZTUFuUTV6dTdxZlZmS1VNdXRDMmdDakt3SExzbno3U19hM1NoT2dQY3JrV0I3ZXJ4WEtKMDFFY2d4RmR6UzFsR045X0VBUVRB?oc=5",
+      "source": "腾讯新闻",
+      "sourceCountry": "",
+      "sourceDomain": "news.qq.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T06:18:18.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Zu Lëtzebuerg ass BMW am November ëm 32,5% gewuess fir déi éischt Plaz erëm ze kréien, Tesla ass 79,1% gefall, an de Maart ass ëm 7,9% gewuess.",
+          "summary": ""
+        },
+        "de": {
+          "title": "In Luxemburg wuchs BMW im November um 32,5 % und eroberte den ersten Platz zurück, Tesla fiel um 79,1 % und der Markt wuchs um 7,9 %",
+          "summary": ""
+        },
+        "en": {
+          "title": "In Luxembourg, BMW grew 32.5% in November to regain the first place, Tesla fell 79.1%, and the market grew 7.9%",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Au Luxembourg, BMW a progressé de 32,5% en novembre pour reprendre la première place, Tesla a chuté de 79,1% et le marché a progressé de 7,9%",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "70ee939809a8db1b56bc5c7cea4d6cfb54d17e94",
+      "title": "Porto (OPO) to Luxembourg (LUX) January 2028 Flight Schedule",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PZWlUM2RDQ29HdXNhRGFCeE93N0NuT2dWc2w1SGswSlZON2J5eHZQdjA1emZkZG9yWWw5RGJKa3Q4cWdiSm9rOVk5TmRBdnZVakJ0UU1WM2h0NXFtM1lsSGRIdFkwU0ZJdXM5OU5DbkEzMUc1YUE?oc=5",
+      "source": "FlyTeam",
+      "sourceCountry": "",
+      "sourceDomain": "flyteam.jp",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2027-01-01T05:49:25.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Porto (OPO) zu Lëtzebuerg (LUX) Januar 2028 Flugplang",
+          "summary": ""
+        },
+        "de": {
+          "title": "Flugplan von Porto (OPO) nach Luxemburg (LUX) Januar 2028",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Horaire des vols de Porto (OPO) vers Luxembourg (LUX) pour janvier 2028",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "10d85368052f01fb99f2ec49207abf6e9e057fe7",
+      "title": "Lio Wickihalder stand in Luxemburg dreimal im Final",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDR3UlRCcnhtdU5ielFjYjZzV3dpTTNKTXZ6QXVBZTlNT3QtMFN5VHc5czhSYzVvZ0h0MXM0RThEdlpmeHl6cDdQaEZqUkRaZDNlMVpKd3pXbTNZeE1kY2RyRXpzeEhteEFwWWk5RThiUkRNc2ZRMEI4dkdYZ21PRS1rSWNqMndraGt1WVM2RnlJX2hTYWc?oc=5",
+      "source": "Glarus24",
+      "sourceCountry": "",
+      "sourceDomain": "glarus24.ch",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2027-01-01T04:34:54.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "De Lio Wickihalder huet zu Lëtzebuerg dräimol d'Finale gepackt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Lio Wickihalder reached the final three times in Luxembourg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Lio Wickihalder a atteint trois fois la finale au Luxembourg",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "394d1cfc4905b253e549dfe3dc3b926ed3d54e09",
       "title": "Campeonato de Luxemburgo de Motocross: campeones y resultados · ONBOARD RESULTS",
@@ -3474,6 +3742,40 @@
         },
         "fr": {
           "title": "Luc Frieden présente le Luxembourg comme un pays stable et promet de poursuivre les réformes",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "c52e4e16758b8b79150df0891d500dd73c2a0894",
+      "title": "San Marino-Lussemburgo | Gironi | UEFA Under 17 2027",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEttZ3pVRURzUzFxeDg4Mzg0bnpRMDJ6Q213c216cVFhR1l4WTczejQyWDc1eFlZTk1RaE0yMmRSS0lmNWUyWWtuSGdOLWlCeWQ3TVQ5QzB0RmdGcGFkaldVNk1YM0hhSkI5V0o4UXlfR0tnbE0xcXlsUXpMd2pmMi1zRFE?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "it.uefa.com",
+      "type": "article",
+      "lang": "it",
+      "publishedAt": "2026-12-31T18:29:03.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "San Marino-Lëtzebuerg | Gruppen | UEFA Under 17 2027",
+          "summary": ""
+        },
+        "de": {
+          "title": "San Marino-Luxemburg | Gruppen | UEFA U17 2027",
+          "summary": ""
+        },
+        "en": {
+          "title": "San Marino-Luxembourg | Groups | UEFA Under 17 2027",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Saint-Marin-Luxembourg | Groupes | UEFA Moins de 17 ans 2027",
           "summary": ""
         }
       }
@@ -3599,6 +3901,40 @@
         "en": {
           "title": "Refueling: Fuel prices in Luxembourg: Petrol is becoming more expensive, diesel cheaper",
           "summary": "What fuel prices apply at gas stations in Luxembourg? Here you will find the current overview for Super 95, Super 98 and Diesel. The maximum prices are set by the state."
+        }
+      }
+    },
+    {
+      "id": "1248f2035a1f9839d479ba9d830fc6311c986a94",
+      "title": "Marcelinho Carioca: \"Eu não teria brigado com Luxemburgo\"",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUm1LRkF4M0lWcEJ0VE5lb2dsaldPbnB2djAwdXFXSzFSRXFsTnp4Rm45REhfSjhTWl9rVC1IZ09WbXNqaTdvNFNadmpkSXVvNnVzdUppZUFpWDl6SmNDUmdZUDVRaVlFUXdaamRHa09leHo3TGt0bnk1cm91S0EwUjJTb1ZGTzZTOGVodlVYWEVNeGg4QW5lSE03WQ?oc=5",
+      "source": "band.com.br",
+      "sourceCountry": "",
+      "sourceDomain": "band.com.br",
+      "type": "article",
+      "lang": "pt",
+      "publishedAt": "2026-12-31T16:54:10.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Marcelinho Carioca: \"Ech hätt net mat Lëtzebuerg gekämpft\"",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marcelinho Carioca : \"Je n'aurais pas combattu avec le Luxembourg\"",
+          "summary": ""
+        },
+        "en": {
+          "title": "Marcelinho Carioca: \"I wouldn't have fought with Luxembourg\"",
+          "summary": ""
+        },
+        "de": {
+          "title": "Marcelinho Carioca: „Ich hätte nicht mit Luxemburg gekämpft“",
+          "summary": ""
         }
       }
     },
@@ -3753,6 +4089,40 @@
         },
         "en": {
           "title": "Bad weather - Yellow warning for slippery conditions in the provinces of Liège and Luxembourg",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "058b9ffd5752b41c58e953ac1aff667e22f2d463",
+      "title": "История: Лихтенштейн 0-1 Люксембург | UEFA EURO 2024",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ydnRiWGIwT1JrV0t0eXNUZ3d1U0tPUE5XRnZTdW43Y2dRbXBDb081VTdyYzRFVGZtNkNZdHNNVGN0UEZ0dy1iUVUtdXltSEVYTEFyTnNMWU5LRE5MQWtoR3dSVnhMd29pbkhRRHlRbFBpME90NldXanpfR0I?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "ru.uefa.com",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2026-12-31T12:01:40.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Geschichte: Liechtenstein 0-1 Luxemburg | UEFA EURO 2024",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Geschicht: Liechtenstein 0-1 Lëtzebuerg | UEFA EURO 2024",
+          "summary": ""
+        },
+        "en": {
+          "title": "History: Liechtenstein 0-1 Luxembourg | UEFA EURO 2024",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Histoire : Liechtenstein 0-1 Luxembourg | UEFA EURO 2024",
           "summary": ""
         }
       }
@@ -4140,6 +4510,108 @@
       }
     },
     {
+      "id": "71bc83eaf5577cb45911edbc50a0d7b098ab23ca",
+      "title": "룩셈부르크 제분용 밀 시장 2026: 주요 공급업체·동향",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8welY5ek0xU0ZwcmRDVjNOQnRQUVJ1QWlrSFNlT1QzQy1PRlU0U3M4MnU5RS1SbEszcHN1Slh1QkVIa2tPdWJWTFJWT3BmNEx2Q1cyMklJbU5md2hZRnFOTmpTek8zN3ZWV1VyU1prczB0Zw?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-31T08:36:04.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Luxembourg Milling Wheat Market 2026: Schlëssel Fournisseuren an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Mahlweizenmarkt 2026: Wichtige Lieferanten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Milling Wheat Market 2026: Key Suppliers and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois du blé meunier 2026 : principaux fournisseurs et tendances",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "4a580f6d007afb50f054b732c46c873732158aa0",
+      "title": "ルクセンブルクで4ヶ国語以上が話される理由 | Niharica Raizada #Shorts",
+      "url": "https://www.youtube.com/watch?v=cCKLGv9sIQQ",
+      "source": "MRTV",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T08:23:07.537Z",
+      "summary": "グローバル市民はどこからでも生まれる。🌍 ニハリカー・ライザダは7ヶ国語を話し、ルクセンブルクの人々が少なくとも4ヶ国語を話す理由を解説します。 多くの国々 ...",
+      "imageUrl": "https://i.ytimg.com/vi/cCKLGv9sIQQ/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgTIEUofzAP&rs=AOn4CLCNJ4NsgWc3EDTL-FjF6nSMeOO31A",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Firwat méi wéi 4 Sproochen zu Lëtzebuerg geschwat ginn | Niharica Raizada #Shorts",
+          "summary": "Globale Bierger kënnen iwwerall kommen. 🌍 Niharika Raizada schwätzt 7 Sproochen an erkläert firwat d'Leit zu Lëtzebuerg op d'mannst 4 Sprooche schwätzen. Vill Länner ..."
+        },
+        "de": {
+          "title": "Warum in Luxemburg mehr als 4 Sprachen gesprochen werden | Niharica Raizada #Shorts",
+          "summary": "Weltbürger können von überall kommen. 🌍 Niharika Raizada spricht 7 Sprachen und erklärt, warum die Menschen in Luxemburg mindestens 4 Sprachen sprechen. Viele Länder..."
+        },
+        "en": {
+          "title": "Why more than 4 languages are spoken in Luxembourg | Niharica Raizada #Shorts",
+          "summary": "Global citizens can come from anywhere. 🌍 Niharika Raizada speaks 7 languages ​​and explains why people in Luxembourg speak at least 4 languages. Many countries..."
+        },
+        "fr": {
+          "title": "Pourquoi plus de 4 langues sont parlées au Luxembourg | Niharica Raizada #Shorts",
+          "summary": "Les citoyens du monde peuvent venir de n’importe où. 🌍 Niharika Raizada parle 7 langues et explique pourquoi les Luxembourgeois parlent au moins 4 langues. De nombreux pays..."
+        }
+      }
+    },
+    {
+      "id": "e81b735a370812040c53f99004de510aa4cf8fe9",
+      "title": "How many Luxembourgs fit inside Brazil? #luxembourg #brazil",
+      "url": "https://www.youtube.com/watch?v=UHabS8Yg2YY",
+      "source": "Atlas Dive",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-12-31T08:23:07.172Z",
+      "summary": "Luxembourg: 2586 km² (CIA World Factbook). It fits inside Brazil about 3293 times. Brazil: 8515770 km² (CIA World Factbook).",
+      "imageUrl": "https://i.ytimg.com/vi/UHabS8Yg2YY/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgqIBcofzAP&rs=AOn4CLA2zh4spdAd3oGkdhVJ7l8GAJd8HA",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Wéivill Lëtzebuerger passen a Brasilien? #Lëtzebuerg #Brasilien",
+          "summary": "Lëtzebuerg: 2586 km² (CIA World Factbook). Et passt a Brasilien ongeféier 3293 Mol. Brasilien: 8515770 km² (CIA World Factbook)."
+        },
+        "de": {
+          "title": "Wie viele Luxemburger passen in Brasilien? #luxemburg #brasilien",
+          "summary": "Luxemburg: 2586 km² (CIA World Factbook). Es passt etwa 3293 Mal in Brasilien. Brasilien: 8515770 km² (CIA World Factbook)."
+        },
+        "en": {
+          "title": "How many Luxembourgs fit inside Brazil? #luxembourg #brazil",
+          "summary": "Luxembourg: 2586 km² (CIA World Factbook). It fits inside Brazil about 3293 times. Brazil: 8515770 km² (CIA World Factbook)."
+        },
+        "fr": {
+          "title": "Combien de Luxembourgeois peuvent vivre au Brésil ? #luxembourg #brésil",
+          "summary": "Luxembourg : 2586 km² (CIA World Factbook). Il rentre au Brésil environ 3293 fois. Brésil : 8515770 km² (CIA World Factbook)."
+        }
+      }
+    },
+    {
       "id": "5c9277620fa37a8ce19ff9c4ea3f5e3544853a35",
       "title": "\"Mon coeur se serre\" : le message émouvant de la grande-duchesse Maria Teresa de Luxembourg, née à Cuba",
       "url": "https://www.parismatch.be/actualites/people/2026/12/31/mon-coeur-se-serre-le-message-emouvant-de-la-grande-duchesse-maria-teresa-de-luxembourg-nee-a-cuba-UYJ27FNGOFGPPA4XGOPAY3E7VM/",
@@ -4196,6 +4668,36 @@
         "en": {
           "title": "Court: Border controls with Luxembourg were legal",
           "summary": "Note: The narration in this video is AI generated. Script, research, graphics and music are self-created. New..."
+        }
+      }
+    },
+    {
+      "id": "de53f5b4f4a476b4f8cb971a9e304fe5ca4331e5",
+      "title": "Luxembourg: high salaries are drawing Cypriots—but here is what it actually costs to live there",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWlkXzVKU01QcFRnY2NVMmk0SzFhbXpRdE9nWHJfUzJLUHJ5ZjkwSzF6a014TUZTcG9vb1hrNmRwZ0t1enpzdGhUMm1TVHNQbzhPRmVuY2FEYUtJYnp2dHZST0ZzblpoTFI0cVRzQlNFR29qYzhBbV9HWDFQVi1fRmd0d0NNaWNjOUNadDJ3SW51TVctdnZRSklUbmhKelFUV3BCdTB2UDZrMl8xV2NJNkJPMGVhLU85VU1v?oc=5",
+      "source": "Ink.com",
+      "sourceCountry": "",
+      "sourceDomain": "ink.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2026-12-31T07:11:51.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg: Héich Gehälter zéien Zyprioten un - mee hei ass wat et eigentlech kascht do ze liewen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg: Hohe Gehälter ziehen Zyprioten an – aber hier erfahren Sie, was es tatsächlich kostet, dort zu leben",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg : les salaires élevés attirent les Chypriotes, mais voici ce que coûte réellement la vie là-bas",
+          "summary": ""
         }
       }
     },
@@ -6436,6 +6938,40 @@
         "fr": {
           "title": "Le Grand-Duc du Luxembourg en tournée en Inde du 6 au 11 janvier",
           "summary": ""
+        }
+      }
+    },
+    {
+      "id": "b5d0149efed2885043fa1bcfb4d6df933f96fe47",
+      "title": "\"Il mio cuore soffre\" — La Granduchessa di Lussemburgo, nata all'Avana, rompe il silenzio su Cuba",
+      "url": "https://www.youtube.com/watch?v=M6COX7hYSEI",
+      "source": "Daily Fame Report",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "it",
+      "publishedAt": "2026-12-30T08:23:07.172Z",
+      "summary": "La Granduchessa Maria Teresa del Lussemburgo ha rotto il silenzio su Cuba, l'isola in cui è nata. In un messaggio diffuso il ...",
+      "imageUrl": "https://i.ytimg.com/vi/M6COX7hYSEI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBnhP6RBBcHpVzqlYOUXo1p_cF50w",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "\"Mäi Häerz ass wéi\" - d'Havana-gebuer Groussherzogin vu Lëtzebuerg brécht d'Stille op Kuba",
+          "summary": "D'Grande-Duchesse Maria Teresa vu Lëtzebuerg huet hir Rou op Kuba gebrach, der Insel wou si gebuer gouf. An engem Message verëffentlecht op ..."
+        },
+        "de": {
+          "title": "„Mir tut das Herz weh“ – Die in Havanna geborene Großherzogin von Luxemburg bricht ihr Schweigen zu Kuba",
+          "summary": "Großherzogin Maria Teresa von Luxemburg hat ihr Schweigen zu Kuba, der Insel, auf der sie geboren wurde, gebrochen. In einer Nachricht veröffentlicht am ..."
+        },
+        "en": {
+          "title": "“My heart aches” — Havana-born Grand Duchess of Luxembourg breaks silence on Cuba",
+          "summary": "Grand Duchess Maria Teresa of Luxembourg has broken her silence on Cuba, the island where she was born. In a message released on ..."
+        },
+        "fr": {
+          "title": "«J'ai mal au cœur» — La Grande-Duchesse de Luxembourg, née à La Havane, brise le silence sur Cuba",
+          "summary": "La grande-duchesse Maria Teresa de Luxembourg a rompu son silence à Cuba, son île natale. Dans un message publié le..."
         }
       }
     },
@@ -16823,6 +17359,40 @@
       }
     },
     {
+      "id": "840c92e51db7321e06f3393186534f8f624c7c47",
+      "title": "Luxembourg Immigration 2027 — Work, Study & PR Visa Rules | The World Guide",
+      "url": "https://www.youtube.com/watch?v=PL6CC085Yf4",
+      "source": "The World Guide",
+      "sourceCountry": "",
+      "sourceDomain": "youtube.com",
+      "type": "video",
+      "lang": "es",
+      "publishedAt": "2026-12-24T08:23:07.802Z",
+      "summary": "Planning to move to Luxembourg in 2027? This complete immigration guide explains the main visa and residence pathways for ...",
+      "imageUrl": "https://i.ytimg.com/vi/PL6CC085Yf4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFJNsPh_rTdn4P1_5iP7QMd_5rvA",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Immigratioun 2027 — Aarbecht, Studie & PR Visa Regelen | De World Guide",
+          "summary": "Dir plangt 2027 op Lëtzebuerg ze plënneren? Dëse komplette Immigratiounsguide erkläert d'Haaptvisum- a Residenzweeër fir ..."
+        },
+        "de": {
+          "title": "Luxembourg Immigration 2027 — Work, Study & PR Visa Rules | Der Weltführer",
+          "summary": "Planen Sie, im Jahr 2027 nach Luxemburg zu ziehen? This complete immigration guide explains the main visa and residence pathways for..."
+        },
+        "en": {
+          "title": "Luxembourg Immigration 2027 — Work, Study & PR Visa Rules | The World Guide",
+          "summary": "Planning to move to Luxembourg in 2027? This complete immigration guide explains the main visa and residence pathways for..."
+        },
+        "fr": {
+          "title": "Immigration luxembourgeoise 2027 — Règles relatives aux visas de travail, d'études et de relations publiques | Le guide du monde",
+          "summary": "Vous envisagez de vous installer au Luxembourg en 2027 ? Ce guide complet sur l'immigration explique les principales voies de visa et de résidence pour..."
+        }
+      }
+    },
+    {
       "id": "d811bf57a99bbb2dd9c909670d842fa72a07b73e",
       "title": "資本集團新興市場股票基金(盧森堡)Z(美元)",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNUzBjM2c1RUZCMGNFOWQ5NVN2UTI0MWd0VXhJRkZxSG5ueVVlczZXcmpoWEhydGNpS3ROZzROM2RuNFBWRUFHWUxYakh6X2RlLS1VLWFkRkFKV3NKdlY0d3EzV3JydkJvd3hrZTN0VVgzYlJ1TGJrSGZUR05nbzZOY250SjZ0MmwtdFpKUXpSRWhsSnNlWTgwbWdzME5tdUI3Ul9qRXBvZWRhbWFaNEdrd2ZyUEJ2Q2dudEJpYWFkRXdGS2o2b1NOaDZfazl3TUtlTWpiT0VEa0ZjY0RNUkpJcVVWYUFlbHczeGd2dnhKZnhONXlhQVBhSEl1T2tYVnhPcUFacGRlbG9idnNhUDg4bktUaTNsZTdSVUV4WnZDT3BqY2ZZTmJmbFdpd3Q?oc=5",
@@ -22913,6 +23483,74 @@
         },
         "fr": {
           "title": "Marché luxembourgeois des wontons 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "ddd2fee87af17af2afaad6a4a86ce5cd252d01a9",
+      "title": "룩셈부르크 니파 설탕 시장 2026: 무역 데이터·동향",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPXzdPUTRqX3M2UHR4Ti1KWXBkNWU4eDdEZV9SU0RfZThzQWdIaUE5MXZfNURhaFpsb1ZscmRKUVRDanFuZWhYS2NvUDdRQ2toVmlmaGU1RUtVOGN2TklNMGI3M1BGZw?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg Nipa Zocker Maart 2026: Handel Daten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Nipa-Zuckermarkt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Nipa Sugar Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois du sucre Nipa 2026 : données commerciales et tendances",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "3b3d96bf2e00462fc99470da21c35fe7f4e38440",
+      "title": "룩셈부르크 카민 시장 2026: 무역 데이터·동향",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuYU1wY3UxVXNhRFBvN0Roa3hNbkRXbUpVY3NLcGQ5VVh2M0xyY3p2aVBMMHRXc0ZFcjI3YUF2NjNsdEd3LVJlRmZIMmprakZEWWE3OXFBN184MV8wY20yNDhwMA?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerger Karminmaart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburger Karminmarkt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Carmine Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché du carmin luxembourgeois 2026 : données commerciales et tendances",
           "summary": ""
         }
       }
@@ -51310,606 +51948,6 @@
         "fr": {
           "title": "✨Marcher dans le pays le plus riche d'Europe | Vlog de voyage à Luxembourg-Ville 🏰🚆",
           "summary": "Bienvenue sur UnpackedHorizon ! ✈️ Aujourd'hui, nous explorons la ville de Luxembourg, un lieu où se mêlent forteresses médiévales, spectaculaires..."
-        }
-      }
-    },
-    {
-      "id": "5178c49e639e4e11bdbe3baf6540bb9eae67af0c",
-      "title": "Pourquoi le Luxembourg est-il si petit ? 🇱🇺",
-      "url": "https://www.youtube.com/watch?v=Opjak_m3MlI",
-      "source": "Le Monde D'Antan",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-12-11T16:37:07.983Z",
-      "summary": "En Belgique, une province s'appelle Luxembourg… et elle est plus grande que le pays du même nom. 🗺️ Il y a quatre siècles, ...",
-      "imageUrl": "https://i.ytimg.com/vi/Opjak_m3MlI/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARh_IBMoJzAP&rs=AOn4CLDIomCvMUbwRe5ZpFfNGgi3XaWJMw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Firwat ass Lëtzebuerg esou kleng? 🇱🇺",
-          "summary": "An der Belsch gëtt eng Provënz Lëtzebuerg genannt ... an et ass méi grouss wéi d'Land mam selwechten Numm. 🗺️ Virun véier Joerhonnerte gouf..."
-        },
-        "en": {
-          "title": "Why is Luxembourg so small? 🇱🇺",
-          "summary": "In Belgium, a province is called Luxembourg… and it is larger than the country of the same name. 🗺️ Four centuries ago,..."
-        },
-        "de": {
-          "title": "Warum ist Luxemburg so klein? 🇱🇺",
-          "summary": "In Belgien heißt eine Provinz Luxemburg… und sie ist größer als das gleichnamige Land. 🗺️ Vor vier Jahrhunderten..."
-        }
-      }
-    },
-    {
-      "id": "cd3b145ba9358a776b8735ff6e9b38bf85e31277",
-      "title": "Результат Грузия U21 vs Люксембург U21 (0-3) – UEFA U21 Championship: составы и статистика | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54WjRmcFlpNEdWMUgtUUtaQUJiRk9OMkxBS0NpX3kxNnN4UkYxVXRqbDJib2c1QThGWVZaLWF5TEdONGtMM1hUQTlxbWVGeFVIRlc0?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-11T15:39:29.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Resultat Georgia U21 vs Luxembourg U21 (0-3) – UEFA U21 Championship: Opstellungen a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ergebnis Georgien U21 vs. Luxemburg U21 (0-3) – UEFA U21-Meisterschaft: Aufstellungen und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultat Géorgie U21 vs Luxembourg U21 (0-3) – Championnat UEFA U21 : composition et statistiques | Tout le foot",
-          "summary": ""
-        },
-        "en": {
-          "title": "Result Georgia U21 vs Luxembourg U21 (0-3) – UEFA U21 Championship: lineups and statistics | All Football",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "11d69343e18bec1b80c427e68b32a63b71472112",
-      "title": "Orquesta Filarmónica de Luxemburgo",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV1FtWXhPNzJVeDdNQkhKQk5rZ2JwQ04yOXotbzlzd0JCMUxNaHFUcVBjX3RoVjkwc3lqRDZDR1RKdmQxOWlYUEZtNUwwWXJLUzEtQ3g4Zk9Dc3h4NjNRSGxKdkMtM2ZzZFVkYmFvUWR3LUxBVTRoVzJZcDlwR3dUamRmZFNPaWxEbXJrMzBWVFNhWUhybTlyWHF4Ykc4aTJIdkRQRURPOG1sdS11U1hRYWN5dTRWWU1xbFEzMnRn?oc=5",
-      "source": "Teatro Mayor Julio Mario Santo Domingo",
-      "sourceCountry": "",
-      "sourceDomain": "teatromayor.org",
-      "type": "article",
-      "lang": "es",
-      "publishedAt": "2026-12-11T15:23:13.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Luxemburger Philharmoniker",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Orchestre Philharmonique du Luxembourg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg Philharmonic Orchestra",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Orchestre Philharmonique du Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "95a9fd34e074880c4174278ea3fb4861e89efdbe",
-      "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6NZ6) Other Price and Quote",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTFJUEdHVjRvZ0o0a21hSlZkUWZjUHNHLVd4UzBYdUF6V2xtajVaX3pESlkycjBLenZtdmNmbnVBczY4VDZkYi1FaEFJNC1HczkyVTk5cm45YlNKdk1lUXdwb2hOUXBCRzJmMWlsVC1vN094UHNKUUx1UW91N202bVZmQ1hmSVpMR3p2ajRnUmZPX3JpNlAyU0QtUWxiVEJqaXlvMThzRUxEdw?oc=5",
-      "source": "London Stock Exchange",
-      "sourceCountry": "",
-      "sourceDomain": "londonstockexchange.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-11T15:19:56.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "finance"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6NZ6) Aner Präis an Devis",
-          "summary": ""
-        },
-        "de": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6NZ6) Sonstiger Preis und Angebot",
-          "summary": ""
-        },
-        "fr": {
-          "title": "CITIGROUP GLOBAL MARKETS FUNDING LUXEMBOURG S C A (6NZ6) Autres prix et devis",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3791e5aa39e3c819976e9292e6450af683f05954",
-      "title": "Luxembourg: the language dropped from 55.8% to 48.9% in a decade",
-      "url": "https://www.youtube.com/watch?v=guMi7AlWFTc",
-      "source": "Languages & Countries",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-11T14:55:52.773Z",
-      "summary": "In October 1941, every household in Luxembourg filled out a census form asking for citizenship, mother tongue and ethnic group.",
-      "imageUrl": "https://i.ytimg.com/vi/guMi7AlWFTc/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLC3tdua_JjliJPLctcmP_u-apMx3w",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg: D'Sprooch ass an engem Joerzéngt vu 55,8% op 48,9% erofgaang",
-          "summary": "Am Oktober 1941 huet all Stot zu Lëtzebuerg e Vollekszielungsformular ausgefëllt, deen no Nationalitéit, Mammesprooch an Ethnie gefrot huet."
-        },
-        "de": {
-          "title": "Luxemburg: Die Sprache sank innerhalb eines Jahrzehnts von 55,8 % auf 48,9 %",
-          "summary": "Im Oktober 1941 füllte jeder Haushalt in Luxemburg ein Volkszählungsformular aus, in dem nach Staatsbürgerschaft, Muttersprache und ethnischer Zugehörigkeit gefragt wurde."
-        },
-        "fr": {
-          "title": "Luxembourg : la langue est passée de 55,8% à 48,9% en une décennie",
-          "summary": "En octobre 1941, chaque foyer luxembourgeois remplissait un formulaire de recensement demandant sa citoyenneté, sa langue maternelle et son groupe ethnique."
-        }
-      }
-    },
-    {
-      "id": "25483e14d5d97238879f0bd9ce8690bbec936f9e",
-      "title": "Diana Santos. Caso de portuguesa morta no Luxemburgo chega ao Supremo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR3diWkpleDllUm1HV3h5bUxfU1JRbXR6TW5mU3JIU0JVemFDeDdRcjlJcnduVHRTMU1xei0zUGpuSlJ5b29jYUVEVUZYQ0NCME1KYk5HQy0weGM0ajE2YzNtbVNZNTFKODZleXhocWpwRVowN3otRUZ6YnlfaVJiVEJhOEtVTjdNMU9Ba3JNLWpNalRueWI3RkgyMWFtZ0J2S0hWVkpzbTN3ZTJ5MXJQSzZCRVM?oc=5",
-      "source": "Notícias ao Minuto",
-      "sourceCountry": "",
-      "sourceDomain": "noticiasaominuto.com",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-11T14:51:00.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Diana Santos. De Fall vun enger portugisescher Fra ëmbruecht zu Lëtzebuerg erreecht den Ieweschte Geriichtshaff",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Diane Santos. Le cas d'une Portugaise tuée au Luxembourg arrive devant la Cour suprême",
-          "summary": ""
-        },
-        "en": {
-          "title": "Diana Santos. Case of Portuguese woman killed in Luxembourg reaches the Supreme Court",
-          "summary": ""
-        },
-        "de": {
-          "title": "Diana Santos. Der Fall einer in Luxemburg getöteten Portugiesin erreicht den Obersten Gerichtshof",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "70f3c339ad33eb370091a392506bf7e52b3fae45",
-      "title": "Économie. La quantité de tabac et de cigarettes que vous pouvez rapporter du Luxembourg va baisser",
-      "url": "https://www.republicain-lorrain.fr/societe/2026/12/11/la-quantite-de-tabac-et-cigarettes-que-vous-pouvez-ramener-du-luxembourg-va-baisser",
-      "source": "Le Republicain Lorrain",
-      "sourceCountry": "",
-      "sourceDomain": "republicain-lorrain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-11T13:45:40.000Z",
-      "summary": "L'Union européenne serre la vis en ce qui concerne la quantité de tabac et de produits contenant de la nicotine qu'il est possible de rapporter d'un pays européen à un autre pour sa consommation personnelle. Les nouvelles règles devraient entrer en vigueur à partir de 2028.",
-      "imageUrl": "https://cdn-s-www.republicain-lorrain.fr/images/F6D58870-E74E-4695-B022-E6D148C5B929/FB1200/photo-1796994375.jpg",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Wirtschaft. D'Quantitéit un Tubak an Zigaretten, déi Dir vu Lëtzebuerg zréckbrénge kënnt, wäert erofgoen",
-          "summary": "D'Europäesch Unioun schrauwen d'Schrauwen un der Quantitéit un Tubak an Nikotinhaltege Produkter, déi vun engem europäesche Land an dat anert fir perséinleche Konsum bruecht kënne ginn. Déi nei…"
-        },
-        "de": {
-          "title": "Wirtschaft. Die Menge an Tabak und Zigaretten, die Sie aus Luxemburg mitbringen können, wird sinken",
-          "summary": "Die Europäische Union verschärft die Menge der tabak- und nikotinhaltigen Produkte, die für den Eigenverbrauch von einem europäischen Land in ein anderes eingeführt werden dürfen. Das neue…"
-        },
-        "en": {
-          "title": "Economy. The quantity of tobacco and cigarettes you can bring back from Luxembourg will decrease",
-          "summary": "The European Union is tightening the screws on the quantity of tobacco and nicotine-containing products that can be brought from one European country to another for personal consumption. The new…"
-        }
-      },
-      "enrichedAt": "2026-12-11T20:57:21.937Z"
-    },
-    {
-      "id": "a33ae7eaa4396946323526c335e47dd79472e467",
-      "title": "Reizigers mogen binnenkort nog maar 1 slof sigaretten meebrengen uit EU-landen",
-      "url": "https://vrtnws.be/p.pAxX6wPj4",
-      "source": "VRT NWS",
-      "sourceCountry": "BE",
-      "sourceDomain": "vrtnws.be",
-      "type": "article",
-      "lang": "nl",
-      "publishedAt": "2026-12-11T13:40:26.000Z",
-      "summary": "Rokers mogen in de toekomst nog maximaal 1 slof sigaretten meenemen uit andere lidstaten van de Europese Unie. Daarover hebben de ministers van Financiën gisteren een akkoord bereikt. De nieuwe richtlijn moet voorkomen dat rokers massaal goedkopere sigaretten inslaan in landen als Luxemburg.",
-      "imageUrl": "https://images.vrt.be/vrtnws_share/2026/01/05/884e5ba7-2431-4750-a165-9d114ef0f541.jpg",
-      "topics": [
-        "politics"
-      ],
-      "enrichedAt": "2026-12-11T20:57:21.937Z",
-      "translations": {
-        "lb": {
-          "title": "Reesend dierfen geschwënn nëmmen 1 Kartong Zigaretten aus EU-Länner bréngen",
-          "summary": "An Zukunft dierfen Fëmmerten maximal 1 Kartong Zigaretten aus anere Memberstaaten vun der Europäescher Unioun bréngen. D'Finanzminister hunn sech gëschter doriwwer eens ginn. Déi nei Direktiv soll verhënneren…"
-        },
-        "de": {
-          "title": "Reisende dürfen aus EU-Ländern bald nur noch eine Schachtel Zigaretten mitnehmen",
-          "summary": "Künftig dürfen Raucher maximal 1 Schachtel Zigaretten aus anderen Mitgliedsstaaten der Europäischen Union mitbringen. Darauf haben sich die Finanzminister gestern geeinigt. Die neue Richtlinie soll verhindern…"
-        },
-        "fr": {
-          "title": "Les voyageurs ne seront bientôt autorisés à emporter qu'une seule cartouche de cigarettes en provenance des pays de l'UE",
-          "summary": "À l'avenir, les fumeurs seront autorisés à apporter au maximum 1 cartouche de cigarettes en provenance d'autres États membres de l'Union européenne. Les ministres des Finances sont parvenus hier à un accord à ce sujet. La nouvelle directive devrait empêcher…"
-        },
-        "en": {
-          "title": "Travelers will soon be allowed to bring only 1 carton of cigarettes from EU countries",
-          "summary": "In the future, smokers will be allowed to bring a maximum of 1 carton of cigarettes from other member states of the European Union. The finance ministers reached an agreement on this yesterday. The new directive should prevent…"
-        }
-      }
-    },
-    {
-      "id": "a6abdc0980658de1cf9f6af6853741d21f774a53",
-      "title": "Festival 2027: Neue Band angekündigt – Diese Acts kommen nächstes Jahr zum Luxexpo Open-Air",
-      "url": "https://www.volksfreund.de/region/luxemburg/luxexpo-open-air-2027-diese-bands-kommen-nach-luxemburg_aid-159878925",
-      "source": "Trierischer Volksfreund – Luxemburg",
-      "sourceCountry": "DE",
-      "sourceDomain": "volksfreund.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-11T13:15:00.000Z",
-      "summary": "Für das Luxexpo Open-Air 2027 sind bereits mehrere hochkarätige Künstler angekündigt. Wir verraten, wer kommendes Jahr nach Luxemburg kommt und wie teuer die Tickets werden.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/1/5/3/6/9/7/7/tok_b2ed0f4cab563da0b3147bc0a3958040/w950_h950_x1024_y683_placebo_5-bca2e989c0a2332b.jpg",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Festival 2027 : Annonce d’un nouveau groupe – Ces artistes seront présents à Luxexpo Open-Air l’année prochaine",
-          "summary": "Plusieurs artistes de premier plan ont déjà été annoncés pour Luxexpo Open-Air 2027. Nous vous révélons qui viendra au Luxembourg l'année prochaine et quel sera le prix des billets."
-        },
-        "lb": {
-          "title": "Festival 2027: Nei Band annoncéiert - Dës Acte kommen d'nächst Joer op Luxexpo Open-Air",
-          "summary": "Fir d'Luxexpo Open-Air 2027 si schonn eng Rei Top-Kënschtler ugekënnegt. Mir verroden wien d'nächst Joer op Lëtzebuerg kënnt a wéi deier d'Tickete wäerten sinn."
-        },
-        "en": {
-          "title": "Festival 2027: New band announced – These acts are coming to Luxexpo Open-Air next year",
-          "summary": "Several top-class artists have already been announced for Luxexpo Open-Air 2027. We reveal who is coming to Luxembourg next year and how expensive the tickets will be."
-        }
-      }
-    },
-    {
-      "id": "d22f205e0fba92a9b01bf8a867b421aa5a15181e",
-      "title": "Streit um Vignette: Bis 125 Euro im Jahr? Was die belgische Maut für Eifeler bedeutet",
-      "url": "https://www.volksfreund.de/region/bitburg-pruem/keine-mautfreie-grenzzone-eifeler-cdu-mann-schnieder-protestiert_aid-159876503",
-      "source": "Trierischer Volksfreund – Luxemburg",
-      "sourceCountry": "DE",
-      "sourceDomain": "volksfreund.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-11T13:14:09.000Z",
-      "summary": "Ein Essen in St. Vith, ein Tag im Hohen Venn – bald wird der Ausflug teurer. Belgien führt ab Mai 2027 eine Maut ein, auch für kurze Grenzfahrten. Warum CDU-Mann Schnieder protestiert.",
-      "imageUrl": "https://www.volksfreund.de/imgs/28/2/9/1/5/3/1/4/8/9/tok_457dadff20d41003c62e2eaa82cff9f7/w950_h950_x1060_y707_Belgien-d7593e478781e01d.jpg",
-      "topics": [
-        "travel"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Litige autour de la vignette : jusqu'à 125 euros par an ? Ce que le péage belge signifie pour les habitants de l'Eifel",
-          "summary": "Un repas à Saint-Vith, une journée dans les Hautes Fagnes – le voyage deviendra bientôt plus cher. La Belgique introduira un péage à partir de mai 2027, même pour les courts trajets frontaliers. Pourquoi Schnieder, homme de la CDU, proteste."
-        },
-        "lb": {
-          "title": "Sträit iwwer Vignette: bis zu 125 Euro d'Joer? Wat bedeit déi belsch Maut fir d'Awunner vun der Eifel",
-          "summary": "En Iessen zu St. D'Belsch wäert ab Mee 2027 eng Maut aféieren, och fir kuerz Grenzreesen. Firwat CDU Mann Schnieder protestéiert."
-        },
-        "en": {
-          "title": "Dispute over vignette: up to 125 euros a year? What the Belgian toll means for Eifel residents",
-          "summary": "A meal in St. Vith, a day in the High Fens – the trip will soon become more expensive. Belgium will introduce a toll from May 2027, even for short border journeys. Why CDU man Schnieder is protesting."
-        }
-      }
-    },
-    {
-      "id": "45e87898b4c76441e75a26e99dc67ecd2982c3ef",
-      "title": "F91 Dudelange vs Progres Niedercorn का नतीजा (1-0) – लक्ज़मबर्ग नेशनल डिवीज़न: लाइनअप और आंकड़े | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QdkRwalpaU0NncldpYzBHWkFQZ05Ea1dUbkp4NUpaV1c5UHY3SmI0T0RIU3RaaURsajg1WFhHbUIxT3YtQ2lZTVQzTEk0aV93a2Nr?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-11T12:56:33.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Ergebnis von F91 Dudelange gegen Progres Niedercorn (1-0) – Luxemburgische Nationaldivision: Aufstellungen und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Resultat vum F91 Diddeleng vs Progres Niedercorn (1-0) – Nationaldivisioun Lëtzebuerg: Opstellungen a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Result of F91 Dudelange vs Progres Niedercorn (1-0) – Luxembourg National Division: Lineups and Statistics | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultat de F91 Dudelange vs Progres Niedercorn (1-0) – Division Nationale Luxembourgeoise : Composition et Statistiques | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3c4627a8a4b4b200b824c84fb36520107ddd6ced",
-      "title": "Lucembursko - Litva | ONLINE | 26.3.2027 20:45 | Kvalifikace na ME 2026/2027 | ŽIVĚ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1M1WTN1UGgzRG9yandqcFpaQzM2aTRqZnR1Ui1TZDJMakd4NkZrTmZNOVBSczEzSGl1cnd6V2hSdVlwRmZDYnVHaGxoSG1FakVENENPd1VCWEFCQjA0MWhONkxtWlRoZ1FzNVJTdDhrZmZWVU9hZWFzaGRsZ3Y5MlhXMm1iU2ZQTGtpWEEweTVwVEsyQlVfM081UTFmZ2c0T2U3T2VB?oc=5",
-      "source": "iSport.cz",
-      "sourceCountry": "",
-      "sourceDomain": "isport.blesk.cz",
-      "type": "article",
-      "lang": "cs",
-      "publishedAt": "2026-12-11T12:22:30.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg - Litauen | ONLINE | 3/26/2027 20:45 | Qualifikatioun fir EM 2026/2027 | LIEWEN",
-          "summary": ""
-        },
-        "de": {
-          "title": "Luxemburg - Litauen | ONLINE | 26.03.2027 20:45 | Qualifikation zur Europameisterschaft 2026/2027 | LEBEN",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Luxembourg - Lituanie | EN LIGNE | 26/03/2027 20h45 | Qualification pour le Championnat d'Europe 2026/2027 | EN DIRECT",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg - Lithuania | ONLINE | 3/26/2027 8:45 PM | Qualification for European Championship 2026/2027 | LIVE",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "717a17d698a5bf3a0bf0aef70b39ee47242e4de8",
-      "title": "CMA CGM Adds New Container Ship \"CMA CGM Luxembourg\" with Capacity of 24,212 TEU",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3VWSC1ScWNyVGdZbG9jUE5kWEtfQUlWeEZEODRVcjVnQUY5cmxKNnQ0RzBSQ2otT2NPTTVpRVpEa3V4YTM4UW1fMklwZXN5RjJVU2x2TlVpS2xvVmItZ0poRzlNejd4UzhNMmk2bndQWVFmbFFLVzZQTHotYzBOeU5xbw?oc=5",
-      "source": "Puente de Mando",
-      "sourceCountry": "",
-      "sourceDomain": "puentedemando.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-11T11:58:34.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "CMA CGM fiert neit Containerschëff \"CMA CGM Luxembourg\" mat Kapazitéit vun 24.212 TEU",
-          "summary": ""
-        },
-        "de": {
-          "title": "CMA CGM fügt neues Containerschiff „CMA CGM Luxembourg“ mit einer Kapazität von 24.212 TEU hinzu",
-          "summary": ""
-        },
-        "fr": {
-          "title": "CMA CGM ajoute un nouveau porte-conteneurs « CMA CGM Luxembourg » d'une capacité de 24 212 EVP",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "611a57a93c79077e4916091b2b7431403d0d0cb2",
-      "title": "Endstation vor dem Kirchberg: Neuer Luxemburg-Fahrplan sorgt für Ärger",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFh6eldJUmROWXBoNTk3VTdrMkRIYjl6Z0dIemtOZm9fUFpfLTNsQ1lyRzd4LXVCaEllc05Ib0tjVUVXVDhtUkRXWW9JUFR5dWVEUWlZU3pJRDdLdkR6Ulh4UERtdDM1UW1IbzBuTjNoSnRHOWVQb1RZUnBqSTlreHVDczRYWU10d0hCYQ?oc=5",
-      "source": "lokalo.de",
-      "sourceCountry": "",
-      "sourceDomain": "lokalo.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-11T11:12:55.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Dernier arrêt avant le Kirchberg : le nouvel horaire luxembourgeois sème le trouble",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Schlussstopp virum Kierchbierg: Neie Lëtzebuerger Fuerplang suergt fir Problemer",
-          "summary": ""
-        },
-        "en": {
-          "title": "Final stop before Kirchberg: New Luxembourg timetable causes trouble",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "5cc918d2eb37ad9ff617a6dd756f9c282d586f30",
-      "title": "47% of Luxembourg's Workers Live in Another Country",
-      "url": "https://www.youtube.com/watch?v=SIb_mVPiTws",
-      "source": "Where Money Lives",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-11T11:09:32.624Z",
-      "summary": "Almost half the people who work in Luxembourg do not live there: about 230000 of 489000 employees crossed a border to get to ...",
-      "imageUrl": "https://i.ytimg.com/vi/SIb_mVPiTws/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBzgWAAoAKigIMCAAQARhHIFgocjAP&rs=AOn4CLA1mwV1ZjxNpVQ92L-PX0nYJNdNog",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "47% vun de Lëtzebuerger Aarbechter liewen an engem anere Land",
-          "summary": "Bal d'Halschent vun de Leit, déi zu Lëtzebuerg schaffen, wunnen net do: ronn 230.000 vu 489.000 Salariéë sinn iwwer d'Grenz gaangen fir op ..."
-        },
-        "de": {
-          "title": "47 % der luxemburgischen Arbeitnehmer leben in einem anderen Land",
-          "summary": "Fast die Hälfte der Menschen, die in Luxemburg arbeiten, lebt nicht dort: Etwa 230.000 der 489.000 Arbeitnehmer überquerten eine Grenze, um nach ... zu gelangen."
-        },
-        "fr": {
-          "title": "47% des travailleurs luxembourgeois vivent dans un autre pays",
-          "summary": "Près de la moitié des personnes qui travaillent au Luxembourg n'y résident pas : environ 230 000 des 489 000 salariés ont traversé une frontière pour se rendre ..."
-        }
-      }
-    },
-    {
-      "id": "7f860d1f2f52aa6538902de8700bc756d8b91738",
-      "title": "Luxembourg Can Afford America's Patriot - It Is Leaning Toward a French-Italian Shield",
-      "url": "https://www.youtube.com/watch?v=y_KenSJ5la8",
-      "source": "Euro Contract Watch",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-11T11:09:32.624Z",
-      "summary": "Luxembourg needs a long range air defence system, and it could afford almost anything, including America's Patriot. According to ...",
-      "imageUrl": "https://i.ytimg.com/vi/y_KenSJ5la8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA86Xs2930F0cx1kprZdualrBZSUQ",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Lëtzebuerg ka sech den Amerika Patriot leeschten - Et leet sech op e franséisch-italienescht Schëld",
-          "summary": "Lëtzebuerg brauch e laangstrecken Loftverteidegungssystem, an et kéint sech bal alles leeschten, och den Amerika Patriot. Laut ..."
-        },
-        "de": {
-          "title": "Luxemburg kann sich Amerikas Patrioten leisten – es tendiert zu einem französisch-italienischen Schutzschild",
-          "summary": "Luxemburg braucht ein Luftverteidigungssystem mit großer Reichweite und könnte sich fast alles leisten, einschließlich der amerikanischen Patriot. Laut ..."
-        },
-        "fr": {
-          "title": "Le Luxembourg peut se permettre le Patriot américain – il penche vers un bouclier franco-italien",
-          "summary": "Le Luxembourg a besoin d'un système de défense aérienne à longue portée, et il pourrait se permettre presque tout, y compris le Patriot américain. D'après..."
-        }
-      }
-    },
-    {
-      "id": "1f9c4caddf5ddb55b922645c704ecb4067262759",
-      "title": "Spotkanie \"Dziennik podróżny Pani Zofii: Stolice europejskie - Luksemburg\" w Podgórzu",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNy1jNWR1bEdzSl9YN2liMHplbGJIZENHN2h2R281RHVLNTR3VV81eGtzZTVGUHJSeFctQ0w1VF8wMXVIYlN6aTJUbkZkVVZ1dXpXVHZZQmdJX1J0cC1XekdSbFQ2QXIyRzRvSVRMNmN2bUN0MHgxNHNYYXNDTVNLb1FPTHliUHFwc05JS1otdUE5WTlkWXdkVjcxSEZGLTlMYUVmMFlFTHI0clE?oc=5",
-      "source": "Nasze Miasto",
-      "sourceCountry": "",
-      "sourceDomain": "naszemiasto.pl",
-      "type": "article",
-      "lang": "pl",
-      "publishedAt": "2026-12-11T11:06:30.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Rendez-vous \"Mme Zofia's travel diary: European Capitals - Luxembourg\" zu Podgórze",
-          "summary": ""
-        },
-        "de": {
-          "title": "Treffen „Reisetagebuch von Frau Zofia: Europäische Hauptstädte – Luxemburg“ in Podgórze",
-          "summary": ""
-        },
-        "en": {
-          "title": "Meeting \"Ms. Zofia's travel diary: European capitals - Luxembourg\" in Podgórze",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Rencontre \"Carnet de voyage de Mme Zofia : Capitales européennes - Luxembourg\" à Podgórze",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8e9ae39569b22d8cd39cd425c431c125465ccb79",
-      "title": "Quarantäneschädling: Kein weiterer Nachweis auf Feuerbakterium in Luxemburg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTQ3OGZGa0E3ejlpMlBZMGhQNlRJZk5ObC12RzZPUUpzNWVWMkI2V3F1SzRHR0I1MldDTE13VzlxTlJUeGJvVk9VZEpoWlVfc3JsVC1mYXJlaW5QVTdjQk1JZDZPUWRQNTV6b0pkSXh5em5Ja2pHQWRnOHZLZU1XdER4N3VqZTlHNldiQlZVa1p6UXY5?oc=5",
-      "source": "DIE ZEIT",
-      "sourceCountry": "",
-      "sourceDomain": "zeit.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-11T10:28:47.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Organisme de quarantaine: plus aucune preuve de bactérie d'incendie au Luxembourg",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Quarantänepescht: Kee weider Beweiser vu Brandbakterien zu Lëtzebuerg",
-          "summary": ""
-        },
-        "en": {
-          "title": "Quarantine pest: No further evidence of fire bacteria in Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "3382f447dcfadfee0e817c0a844e5197741c8cf3",
-      "title": "Quarantäneschädling - Kein weiterer Nachweis auf Feuerbakterium in Luxemburg - Wirtschaft - SZ.de",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV29pcE82UkxQLWUzM1RuWXp4eFNRS1VTY21HcGNyOWxNN1dXbFk3ZVRWVTNDNWVNM2JwU05kdy1PaC04OGQ3VzA1TWhiYjZ6eUI1LW9WejUzNTB4djBGZ094UlItM1FkWHpyUWpJa2FQVndCLTdaa2ZVT3llckhkOFA0SUZiclg1cUJlZHRtUFVickFYWG4wY1pMOTRFT3hxMjZYS2Z5dG5PQzJ6TVE5ZFJhZUdNUVpTRF9RTG9RM1dkckpUVHFmZ1E5YU1JR2g1bTdvbE1VUjhTMlhEdGxydUUxU3liYlQ5dHB2U2dITnp5azdMbUkxbg?oc=5",
-      "source": "SZ.de",
-      "sourceCountry": "",
-      "sourceDomain": "sueddeutsche.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-11T10:28:47.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Organisme de quarantaine - Plus aucune preuve de bactérie d'incendie au Luxembourg - Economie - SZ.de",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Quarantänpest - Kee weider Beweiser vu Brandbakterien zu Lëtzebuerg - Wirtschaft - SZ.de",
-          "summary": ""
-        },
-        "en": {
-          "title": "Quarantine pest - No further evidence of fire bacteria in Luxembourg - Economy - SZ.de",
-          "summary": ""
         }
       }
     },
