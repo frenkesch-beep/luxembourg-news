@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:42:21.285Z",
+  "generatedAt": "2027-01-02T06:23:30.648Z",
   "meta": {
     "publisherFeeds": {
       "site:https://www.welt.de/themen/luxemburg/": {
@@ -384,7 +384,7 @@
       },
       "bastillepost.com": {
         "feed": null,
-        "checkedAt": "2026-12-02T16:08:21.829Z"
+        "checkedAt": "2027-01-02T06:22:40.712Z"
       },
       "onefootball.com": {
         "feed": null,
@@ -708,7 +708,7 @@
       },
       "londonstockexchange.com": {
         "feed": null,
-        "checkedAt": "2026-12-19T02:14:13.285Z"
+        "checkedAt": "2027-01-02T06:22:40.712Z"
       },
       "avi-go.com": {
         "feed": null,
@@ -3310,10 +3310,6 @@
         "feed": "https://lecannabiste.com/feed/",
         "checkedAt": "2026-12-31T02:44:59.441Z"
       },
-      "newstodaynet.com": {
-        "feed": "https://newstodaynet.com/feed/",
-        "checkedAt": "2026-12-31T02:44:59.441Z"
-      },
       "al-kas.com": {
         "feed": "https://al-kas.com/feed/",
         "checkedAt": "2026-12-31T10:59:29.956Z"
@@ -3401,6 +3397,18 @@
       "blog.joinsteer.com": {
         "feed": "https://blog.joinsteer.com/article/rss.xml",
         "checkedAt": "2027-01-01T23:41:08.729Z"
+      },
+      "wyborcza.pl": {
+        "feed": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml",
+        "checkedAt": "2027-01-02T06:22:40.712Z"
+      },
+      "ruik.cz": {
+        "feed": "https://ruik.cz/feed",
+        "checkedAt": "2027-01-02T06:22:40.712Z"
+      },
+      "antwerpia.be": {
+        "feed": "https://antwerpia.be/feed/",
+        "checkedAt": "2027-01-02T06:22:40.712Z"
       }
     },
     "lastTikTokAt": "2027-01-01T00:39:04.772Z",
@@ -3408,6 +3416,304 @@
     "tiktokBackoffUntil": "2026-12-31T19:31:20.711Z"
   },
   "items": [
+    {
+      "id": "5ae14359ae314f522323d2382f50de2dfeb7165e",
+      "title": "Pasjonaci meteorologii będą zachwyceni Luksemburgiem, rowerzyści mniej",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2kxbjU3WmNoRURHeWQ4djEzS0gyZEYzbndZa2dvSTJYVjBBOEt2SmNkQ1g1Qm9MbHdXQTJQbmpMbEdfV0phY2VrMW1oRnBzbGY3X2xkZEFMaWNXZExCOHp3SlZGbEsxLWdlOW82dFRBOUpHVmNHUDM2TWJraXdzSEVBWW4?oc=5",
+      "source": "Wyborcza.pl",
+      "sourceCountry": "",
+      "sourceDomain": "wyborcza.pl",
+      "type": "article",
+      "lang": "pl",
+      "publishedAt": "2027-01-02T04:45:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Meteorologiebegeisterte werden von Luxemburg begeistert sein, Radfahrer weniger",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Meteorologiebegeeschterten wäerte sech iwwer Lëtzebuerg freeën, Cyclisten manner",
+          "summary": ""
+        },
+        "en": {
+          "title": "Meteorology enthusiasts will be delighted with Luxembourg, cyclists less so",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Les passionnés de météorologie seront ravis du Luxembourg, les cyclistes moins",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "6895667b38250942b96b0bd0ced8e46781c73743",
+      "title": "Lüksemburg Büyükelçisi Cruzdan İzmire iş birliği mesajı – Haber Şefi – Haberler – Güncel Haberler – Haber Sitesi",
+      "url": "https://habersefi.com/luksemburg-buyukelcisi-cruzdan-izmire-is-birligi-mesaji/",
+      "source": "Habersefi",
+      "sourceCountry": "TR",
+      "sourceDomain": "habersefi.com",
+      "type": "article",
+      "lang": "tr",
+      "publishedAt": "2027-01-02T00:45:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "enrichedAt": "2027-01-02T06:22:51.593Z",
+      "translations": {
+        "lb": {
+          "title": "Kooperatiounsmessage vum Lëtzebuerger Ambassadeur Cruz un Izmi – News Chef – News – Aktuell Neiegkeeten – News Site",
+          "summary": ""
+        },
+        "de": {
+          "title": "Kooperationsbotschaft des luxemburgischen Botschafters Cruz an Izmi – Nachrichtenchef – Nachrichten – Aktuelle Nachrichten – Nachrichtenseite",
+          "summary": ""
+        },
+        "en": {
+          "title": "Cooperation message from Luxembourg Ambassador Cruz to Izmi – News Chief – News – Current News – News Site",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Message de coopération de l’ambassadeur luxembourgeois Cruz à Izmi – News Chief – Actualités – Actualités – Site d’actualités",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "ba28f9c57e6c32f5962849b9495d5ee665fac27d",
+      "title": "Из Люксембурга и Роттердама в Киев : как Украина строит « пантеон » из нацистских костей",
+      "url": "https://news.mail.ru/politics/73687149/",
+      "source": "MAIL",
+      "sourceCountry": "RU",
+      "sourceDomain": "news.mail.ru",
+      "type": "article",
+      "lang": "ru",
+      "publishedAt": "2027-01-01T22:45:00.000Z",
+      "summary": "2026 год чётко показал, куда движется Украина и зачем нужна СВО. Пока Россия обретала мощи Дмитрия Донского и проводила крестные ходы, Киев выкапывал из европейских могил останки нацистских главарей и хоронил их с салютом.",
+      "imageUrl": "https://resizer.mail.ru/p/ec077757-b4e2-5298-945c-01e6282edc5f/AQAGsMB1o3jpAVszsGa2C4M6f5UI7EVZ0LeGWB3pvNd1x0yipEGdx6WV3KOANxSCXpJsj4qtRVPrTC0qOxarz709PnE.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Vu Lëtzebuerg a Rotterdam bis Kiew: wéi d'Ukraine e \"Pantheon\" aus Nazi-Schanken opbaut",
+          "summary": "D'Joer 2026 huet kloer gewisen, wou d'Ukraine hi geet a firwat den NWO gebraucht gëtt. Wärend Russland d'Reliquië vum Dmitry Donskoy erfaasst a reliéis Cortège hält, huet Kiew d'Iwwerreschter vun den Nazi-Leaderen aus europäesche Griewer gegruewen an se mat Freedefeier begruewen ..."
+        },
+        "de": {
+          "title": "Von Luxemburg und Rotterdam nach Kiew: Wie die Ukraine aus Nazi-Knochen ein „Pantheon“ aufbaut",
+          "summary": "Das Jahr 2026 hat deutlich gezeigt, wohin die Reise der Ukraine geht und warum die NWO nötig ist. Während Russland die Reliquien von Dmitri Donskoi erwarb und religiöse Prozessionen abhielt, grub Kiew die Überreste von Naziführern aus europäischen Gräbern aus und begrub sie mit Feuerwerkskörpern ..."
+        },
+        "en": {
+          "title": "From Luxembourg and Rotterdam to Kyiv: how Ukraine is building a “pantheon” from Nazi bones",
+          "summary": "The year 2026 clearly showed where Ukraine is heading and why the NWO is needed. While Russia was acquiring the relics of Dmitry Donskoy and holding religious processions, Kyiv was digging up the remains of Nazi leaders from European graves and burying them with fireworks..."
+        },
+        "fr": {
+          "title": "De Luxembourg et Rotterdam à Kiev : comment l’Ukraine construit un « panthéon » à partir des ossements nazis",
+          "summary": "L’année 2026 a clairement montré vers où se dirige l’Ukraine et pourquoi le NOM est nécessaire. Pendant que la Russie acquérait les reliques de Dmitri Donskoï et organisait des processions religieuses, Kiev déterrait les restes des dirigeants nazis des tombes européennes et les enterrait avec des feux d'artifice..."
+        }
+      },
+      "enrichedAt": "2027-01-02T06:22:51.593Z"
+    },
+    {
+      "id": "c51f4bf43187bc332c522b4a7e9f85d305048457",
+      "title": "BGL Ligue (Lucembursko): #1 FC Differdange 03 (40)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DbFM5bEd3MGl3VnZBQXdJckppbzV6UEF4UzlFYmpvT1Q4SWpSakZ1V0U2NDZBMUJtMHVjU2E0UkhLLXFRWDhIQkllUi01SVBqSmc?oc=5",
+      "source": "懂球帝",
+      "sourceCountry": "",
+      "sourceDomain": "m.dongqiudi.com",
+      "type": "article",
+      "lang": "cs",
+      "publishedAt": "2027-01-01T22:17:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "BGL Ligue (Lëtzebuerg): #1 FC Déifferdeng 03 (40)",
+          "summary": ""
+        },
+        "fr": {
+          "title": "BGL Ligue (Luxembourg) : #1 FC Differdange 03 (40)",
+          "summary": ""
+        },
+        "de": {
+          "title": "BGL Ligue (Luxemburg): #1 FC Differdange 03 (40)",
+          "summary": ""
+        },
+        "en": {
+          "title": "BGL Ligue (Luxembourg): #1 FC Differdange 03 (40)",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "c1283f395d93df82e47d75dc25a75b3d9fcc8c63",
+      "title": "Cyberattack in Luxembourg: a group of seven companies confirms data theft",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1BReUw3aGpIOTV4eDlkbmVkRXRPQ0tYWFU5U3ZBQlFqN3J6UHROVno2VzQ1bzBzajB3bWdXeEZxODIteHE4WVFmMUNNaDBvM3BLQzIyQTdPN2JTNUE1b2tRTXJVSWlsYi1oOEx4SWFSNjROalQzOWVsU2JuaXItOWZwTQ?oc=5",
+      "source": "FrenchBreaches",
+      "sourceCountry": "",
+      "sourceDomain": "frenchbreaches.com",
+      "type": "article",
+      "lang": "en",
+      "publishedAt": "2027-01-01T21:55:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "tech"
+      ],
+      "translations": {
+        "de": {
+          "title": "Cyberangriff in Luxemburg: Eine Gruppe von sieben Unternehmen bestätigt Datendiebstahl",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Cyberattack zu Lëtzebuerg: e Grupp vu siwe Firme bestätegt Dateklau",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Cyberattaque au Luxembourg : un groupe de sept entreprises confirme un vol de données",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "b994ea0c3393190e4888dacbf3efcfda4243254f",
+      "title": "Cyberattaque au Luxembourg : un groupe de sept entreprises confirme un vol de données",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFpfS1ZUbnE2MGU2QlNNUHNCQ3U2UXdyV2pkcXBJa0pvMllEazJQX0R3OV9XMDBjVERnVHdLR3pkUTJ3QW9tY3JVb2ZINkJYaDkwdk9jWDVIMUFaRXpoRWU1SktBM0x5WUdpVlY0cHllNnJLY1I2TXl5a3hIYkxDTkdQMmZZZw?oc=5",
+      "source": "FrenchBreaches",
+      "sourceCountry": "",
+      "sourceDomain": "frenchbreaches.com",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2027-01-01T21:55:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "travel",
+        "tech"
+      ],
+      "translations": {
+        "de": {
+          "title": "Cyberangriff in Luxemburg: Eine Gruppe von sieben Unternehmen bestätigt Datendiebstahl",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Cyberattack zu Lëtzebuerg: e Grupp vu siwe Firme bestätegt Dateklau",
+          "summary": ""
+        },
+        "en": {
+          "title": "Cyberattack in Luxembourg: a group of seven companies confirms data theft",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "089eb196c7733ae810923c15312b6756b9520445",
+      "title": "La petite Yasmine, premier bébé 2027 au Grand-Duché de Luxembourg",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVXd5c3g0bHI0ZEVnYl85UTh5bUZwd2NISHJmb2pScU5CR1NVOFI1WUZqVVE0UmNGbVJkaTB6OFN1UXJWcGJBRjBpNW8xRjM0bGZfdGJWNGNfZVktMk5tenZGSzB1aUF4MGJEeTg0X3JhOUFhaEdvZVRlMER0Zll3Q3o0RjdacVdOektSLXlNNENCaTQ0OEoyQjh5ZHpUc21Cb08yVjRfMExITnBvSlJwM04tSzRuby1CNFpuUHNIWDdxRWMyRjM3SGU0VlhnSzJBTW01WDNaQ1FiUDdjMU5R?oc=5",
+      "source": "L'Avenir",
+      "sourceCountry": "",
+      "sourceDomain": "lavenir.net",
+      "type": "article",
+      "lang": "fr",
+      "publishedAt": "2027-01-01T18:58:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Die kleine Yasmine, erstes Baby 2027 im Großherzogtum Luxemburg",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Little Yasmine, éischte Puppelchen 2027 am Grand-Duché de Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Little Yasmine, first baby 2027 in the Grand Duchy of Luxembourg",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "794f48fbb620e9b167b20ef85230196e29e3f0c0",
+      "title": "謝志偉出席比利時台僑元旦升旗！強調持續深化台灣與歐盟、比利時及盧森堡合作| 中央社 | 新聞",
+      "url": "https://www.storm.mg/article/11196733",
+      "source": "風傳媒",
+      "sourceCountry": "",
+      "sourceDomain": "storm.mg",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T18:24:00.000Z",
+      "summary": "比利時台僑舉辦元旦升旗典禮，駐歐盟兼駐比利時代表處共襄盛舉，駐歐盟代表謝志偉致詞時感謝僑界一直以來的支持，並強調會持續深化台灣與歐洲夥伴的合作與交流。",
+      "imageUrl": "https://images.storm.mg/i/w_1600,h_900,x_0.5,y_0.422,s_jpeg/gallery/2224295/Y4zWqOHC2ZYltyX1xc5WXzP2DXXgkm0oSZOkTSp3.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "De Xie Zhiwei ass bei der Neijoerschdag Fändelhiewung vun taiwaneseschen auslännesche Chinesen an der Belsch deelgeholl! Betount déi weider Verdiefung vun der Zesummenaarbecht tëscht Taiwan an der EU, der Belsch a Lëtzebuerg | Zentral Noriichtenagence | Neiegkeeten",
+          "summary": "Déi taiwanesesch iwwerséiesch Chineesen an der Belsch hunn eng Neijoerschdag Fändelhiewen Zeremonie ofgehalen, an d'Vertriederbüroen an der EU an der Belsch hunn un der Manifestatioun deelgeholl. D'Vertrieder vun der EU, Xie Zhiwei, huet der iwwerséiesch Chinesesch Gemeinschaft Merci gesot fir hir weider Ënnerstëtzung a senger Ried, a betount datt hien d'Zesummenaarbecht an den Austausch tëscht Taiwan an europäesche Partner weider géif verdéiwen."
+        },
+        "de": {
+          "title": "Xie Zhiwei nahm an der Neujahrsflaggenhissung taiwanesischer Auslandschinesen in Belgien teil! Betont die kontinuierliche Vertiefung der Zusammenarbeit zwischen Taiwan und der EU, Belgien und Luxemburg | Zentrale Nachrichtenagentur | Nachrichten",
+          "summary": "Die taiwanesischen Auslandschinesen in Belgien hielten am Neujahrstag eine Zeremonie zum Hissen der Flagge ab, und die Vertretungen in der EU und in Belgien nahmen an der Veranstaltung teil. Der Vertreter bei der EU, Xie Zhiwei, dankte in seiner Rede der chinesischen Gemeinschaft im Ausland für ihre anhaltende Unterstützung und betonte, dass er die Zusammenarbeit und den Austausch zwischen Taiwan und europäischen Partnern weiter vertiefen werde."
+        },
+        "en": {
+          "title": "Xie Zhiwei attended the New Year's Day flag-raising of Taiwanese overseas Chinese in Belgium! Emphasizing the continued deepening of cooperation between Taiwan and the EU, Belgium and Luxembourg | Central News Agency | News",
+          "summary": "The Taiwanese overseas Chinese in Belgium held a New Year's Day flag-raising ceremony, and the representative offices in the EU and Belgium participated in the event. Representative to the EU, Xie Zhiwei, thanked the overseas Chinese community for their continued support in his speech, and emphasized that he would continue to deepen cooperation and exchanges between Taiwan and European partners."
+        },
+        "fr": {
+          "title": "Xie Zhiwei a assisté au lever du drapeau des Chinois taïwanais d'outre-mer le jour de l'An en Belgique ! Soulignant l'approfondissement continu de la coopération entre Taiwan et l'UE, la Belgique et le Luxembourg | Agence centrale de presse | Actualités",
+          "summary": "Les Chinois taïwanais d'outre-mer en Belgique ont organisé une cérémonie de lever du drapeau le jour de l'An, et les bureaux de représentation de l'UE et de la Belgique ont participé à l'événement. Le représentant de l'UE, Xie Zhiwei, a remercié la communauté chinoise d'outre-mer pour son soutien continu dans son discours et a souligné qu'il continuerait à approfondir la coopération et les échanges entre Taiwan et les partenaires européens."
+        }
+      },
+      "enrichedAt": "2027-01-02T06:22:51.593Z"
+    },
+    {
+      "id": "d547e288afac26cbf51000e2f92702f711f7e7ad",
+      "title": "To Λουξεμβούργο διεκδικεί το Ευρωμπάσκετ Γυναικών του 2029",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE82d0tyZ2loU0dWVGd6ZEZmbU83YzBkOVU0b1M0eTZIUk8tZzZPWTF0X3M4YUYzWDBtcDlKMUs5YTRmX211a0YzQ204ZVhheGtSRkxWTEN6U3E5bXNPV092RDlIaFpBTUh3czRhMmY5QjRVT2hSSFo4Q0l1cTJSaV85QlVPamJXVElmUmtlSmgyU2RJS1R2SzIteVJleC1nZVZHVGhGV2RHR29zbWlOcjh2b9IBqwFBVV95cUxNdUZfMUVQMGhnVGlaT2daeHhUN0JNMC1EXy1LVW84OWU3ck1JUUF1YkJNNmF5V3FvM0RrbE5aYkx3cVprQ2w0Z2lLV3ZZazhaaW1JOVd0elJJbXlWcnYtRVc3UkFROGpkdTQ5R2s3cVBjd0p1aXJtckRnX1lwMGRubjVEcDBrMll5b1I0dE9kVlo5ZHFXVTkxWXRMTjNQSTUtWXFzNXFhZldCM2s?oc=5",
+      "source": "bwinΣΠΟΡ FM 94.6",
+      "sourceCountry": "",
+      "sourceDomain": "sport-fm.gr",
+      "type": "article",
+      "lang": "el",
+      "publishedAt": "2027-01-01T18:20:31.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg bitt fir den EuroBasket vun den Damen 2029",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg bewirbt sich um die Frauen-Europameisterschaft 2029",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg is bidding for the 2029 Women's EuroBasket",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le Luxembourg candidat à l'EuroBasket féminin 2029",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "9c8f7fd36d42d7ad0c32b4d27d3e6a529254736a",
       "title": "Tankrabatt weg – 80 Liter Diesel in Luxemburg 47 Euro günstiger als in Saarbrücken",
@@ -3598,6 +3904,37 @@
       }
     },
     {
+      "id": "41671e50900d4e03846fe64b92edef5f51e3dde3",
+      "title": "Prinz François + Prinz Charles : Brüderliche Silvestergre aus Luxemburg",
+      "url": "https://www.gala.de/royals/allgemein/prinz-fran%C3%A7ois---prinz-charles--bruederliche-silvestergruesse-aus-luxemburg-22009140.html",
+      "source": "GALA",
+      "sourceCountry": "DE",
+      "sourceDomain": "gala.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2027-01-01T14:15:00.000Z",
+      "summary": "Großherzog Henri und Großherzogin Maria Teresa von Luxemburg leben mit ihren Kindern Guillaume, Félix, Louis, Alexandra und Sébastian, deren Ehepartner:innen und den Enkelkindern ihr Familienglück voll aus. GALA zeigt die schönsten Bilder der Großfamilie.",
+      "imageUrl": "https://image.gala.de/24746948/t/eo/v5/w1440/r1.7778/-/charles-francois.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "fr": {
+          "title": "Prince François + Prince Charles : Vœux fraternels du Nouvel An du Luxembourg",
+          "summary": "Le Grand-Duc Henri et la Grande-Duchesse Maria Teresa de Luxembourg vivent pleinement leur bonheur familial avec leurs enfants Guillaume, Félix, Louis, Alexandra et Sébastian, leurs conjoints et leurs petits-enfants. GALA montre le…"
+        },
+        "lb": {
+          "title": "Prënz François + Prënz Charles: Bridderlech Neijoersch Gréiss vu Lëtzebuerg",
+          "summary": "De Grand-Duc Henri an d'Grande-Duchesse Maria Teresa vu Lëtzebuerg liewen hiert Familljegléck voll mat hire Kanner Guillaume, Félix, Louis, Alexandra a Sébastian, hire Ehepartner an hiren Enkelkanner. GALA weist de…"
+        },
+        "en": {
+          "title": "Prince François + Prince Charles: Fraternal New Year's Greetings from Luxembourg",
+          "summary": "Grand Duke Henri and Grand Duchess Maria Teresa of Luxembourg live their family happiness to the full with their children Guillaume, Félix, Louis, Alexandra and Sébastian, their spouses and their grandchildren. GALA shows the…"
+        }
+      },
+      "enrichedAt": "2027-01-02T06:22:51.593Z"
+    },
+    {
       "id": "354d9e45943d840ffff9f72863ee725b7868e712",
       "title": "Luxembourg (LUX) to Amsterdam (AMS) January 2028 Flight Schedule",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qeEV6NTlkVHZaUU9URWQ3YWVfaGlHb05zWUNJMkV3cjd6SEFnZE1ua0dmelExb2tIMU9RX3pHYkFtQ1R5M1h5d1psOWFSb0d5Rng4TDVRb25EYjBUdWt1TFZUdERhWFdsTkFWN2V3NmVfeFNSaVE?oc=5",
@@ -3786,6 +4123,36 @@
       }
     },
     {
+      "id": "b258623f18140d6e02a3f08d1450e343f09a4437",
+      "title": "Luxemburg: Betrunkener Geisterfahrer auf Autobahn – Reifen nicht mehr auf Felge",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ20xWnBBVEtVdkRFeExsVGFJRWJLbEFIZndGaXFiaEY2NHBtSEJhclROTmFYMlprUGlsd3VIYkp6TEdJX25LYk9ScFdCVjVkejIyMWtMNTh5U3pWRU9VMFB4YzNpcjFaWlFjRVdPRTZYSWZ1M2hCV1hxcWc5OTFyQ25VWkVqU1d1RzM4V3Vray0tX3QxYVg3eXJuSEVvdjd4NGxvbHR5SzFTSFA3UDA4?oc=5",
+      "source": "lokalo.de",
+      "sourceCountry": "",
+      "sourceDomain": "lokalo.de",
+      "type": "article",
+      "lang": "de",
+      "publishedAt": "2027-01-01T10:49:11.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "fr": {
+          "title": "Luxembourg : Conducteur ivre à contresens sur autoroute – le pneu n’est plus sur la jante",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Lëtzebuerg: Gedronk falsche Chauffer op der Autobunn - Pneu net méi um Felg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg: Drunk wrong-way driver on the motorway – tire no longer on rim",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "c3628b3bd4182a1a8006f79aea10bb05700f9fdf",
       "title": "Star Academy en Suisse et au Luxembourg : voici horaires, replay et concerts à Genève",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVNoUENUQVNza2llWXZZZ3ROQWJQaFNpTDFzRzVQYXlEd3ctNWFjWUc5U25Tbkh4cGRQRmpZSnBTQzdvN29IbjdUZG5FSjZFWE1qYWJUSDJBN0VMajVVOVVJX21iR0ZLOHZwd1dEVFhBdzRWLWVwRVlXUm1WeFFOQ29hMl9JZldvQjBLQnZzSUtDWmdoZ2ZES0NxcUhOdFVSRE9sekwxT2ZMVGJvUWc?oc=5",
@@ -3811,6 +4178,40 @@
         },
         "de": {
           "title": "Star Academy in der Schweiz und Luxemburg: Hier finden Sie Spielpläne, Wiederholungen und Konzerte in Genf",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "9976dff7ad713fa6ad432843bcca2d8410c3c317",
+      "title": "資本集團歐元債券基金(盧森堡)Zd",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPNlRZNmJrZk9LOVhlQ1M2YXJlQkF5XzdnZ1FCTDRiVEhSX0dmUmtFMGVLWlZCdk5ZcmhzS1lRX2J2aGdudkhWZ1dNOFBXVWZ1SDF0dTBlWHBjS0l2QmRobHBXSEVTUzNNdDZEajNETnpJakZ4bHZvZW9YZ3gyaWFhS0ZMS0VXNG00TlJIUTZpYmdZSlFrbFplby1ndVZ1bkFCQWFOSk9sQUlLTWRsME9DUHpqRGxudWVpNTJocnBvaFpCWW5XWk00NndpXzdRUXRQTDR5NG4teWl1M2FUajVkODNTcUY2Y0lOMzRWZVlvcGNDa29jem56RjlyOW1oYlBRcWswYXN0RllISmR3Mk13Y1ltSlVBa1JmY1Q1N0ZYbTNWUzVDdS12ZDAxeElMNXN0OTFvdUVHNDBXS1JXX19UVjk3LVlzRnFkU0N0Yw?oc=5",
+      "source": "鉅亨網",
+      "sourceCountry": "",
+      "sourceDomain": "invest.cnyes.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T09:55:55.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Capital Group Eurobond Fund (Luxembourg) Zd",
+          "summary": ""
+        },
+        "de": {
+          "title": "Capital Group Eurobond Fund (Luxemburg) Zd",
+          "summary": ""
+        },
+        "en": {
+          "title": "Capital Group Eurobond Fund (Luxembourg) Zd",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Capital Group Eurobond Fund (Luxembourg) Zd",
           "summary": ""
         }
       }
@@ -4174,6 +4575,108 @@
       }
     },
     {
+      "id": "dff42a985609351fc5fb84c3189aecae83800f79",
+      "title": "Lucembursko - Portugalsko 0:2 | Euro 17. 11. 2019",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zeWk5dC1BRWp4MlhDQmRZcTJvamFvaTFoeWVxT1JHRzBJbW81S2pwYmxCQVJXT2Y2UGNicFdPZVlEN25PdHFvTFFEM1ZsYWlRVUVaakducjJIdXd1bGR0eHhPLVQySFZiVlhzbXBvV243cGI5TF9V?oc=5",
+      "source": "Ruik",
+      "sourceCountry": "",
+      "sourceDomain": "ruik.cz",
+      "type": "article",
+      "lang": "cs",
+      "publishedAt": "2027-01-01T05:28:22.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg - Portugal 0:2 | Euro 17/11/2019",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg - Portugal 0:2 | Euro 17/11/2019",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg - Portugal 0:2 | Euro 17.11.2019",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg - Portugal 0:2 | Euro 17/11/2019",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "efa545e41a23ecebd13125cf1958c50aed281454",
+      "title": "Höjdpunkter: Cypern vände och vann hemma mot Luxemburg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkRCWXVQNU5UNi1aa3RTM3RFbEdqMG1nOHFVZnNkSjlFUnp6ZFlKdVhmQ1JBNEROSFk5MjBQZU44MHFhcUNFQXNNWGdfQXk4UmhoWWJOTEZzYU8tZjNUZnAwUi1hU25rVlQtVHpjaFFfNlBDV0x5eHhuZE40OEQzeTdPR2ducVhuSmV2dGFDSWdLb1BjY084dG9QXzZwOHhlWHlUTA?oc=5",
+      "source": "TV4 Nyheterna",
+      "sourceCountry": "",
+      "sourceDomain": "tv4.se",
+      "type": "article",
+      "lang": "sv",
+      "publishedAt": "2027-01-01T05:17:51.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Highlights: Zypern huet sech ëmgedréit an doheem géint Lëtzebuerg gewonnen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Höhepunkte: Zypern drehte die Wende und gewann zu Hause gegen Luxemburg",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Temps forts : Chypre s'est redressée et a gagné à domicile contre le Luxembourg",
+          "summary": ""
+        },
+        "en": {
+          "title": "Highlights: Cyprus turned around and won at home to Luxembourg",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "c47031b65d52f8aec87ae913c3c375acb8ea7e09",
+      "title": "Armenia-Luxemburgo | Grupos | Femenino sub-19 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXM3Z2lvdHBBdk8wRkN5Zk9IeDY5cTFHM1FBV1prSjZ2b0FkX3BvV3JtaWVldE5hY2p5Q1NjamNGNUg3LWVTMWZHc0RPRUZpelE2OWpGUWNCVTRhT3lKRE14Tm05cGFmWEJwVmhFTlhMNDM4OFdMRFpmWEpkYUhENVYwNjlPTVdZ?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "es.uefa.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2027-01-01T04:44:51.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Armenien-Lëtzebuerg | Gruppen | Fraen ënner 19 2027",
+          "summary": ""
+        },
+        "de": {
+          "title": "Armenien-Luxemburg | Gruppen | Frauen unter 19 Jahren 2027",
+          "summary": ""
+        },
+        "en": {
+          "title": "Armenia-Luxembourg | Groups | Women's under-19 2027",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Arménie-Luxembourg | Groupes | Femmes moins de 19 ans 2027",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "10d85368052f01fb99f2ec49207abf6e9e057fe7",
       "title": "Lio Wickihalder stand in Luxemburg dreimal im Final",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDR3UlRCcnhtdU5ielFjYjZzV3dpTTNKTXZ6QXVBZTlNT3QtMFN5VHc5czhSYzVvZ0h0MXM0RThEdlpmeHl6cDdQaEZqUkRaZDNlMVpKd3pXbTNZeE1kY2RyRXpzeEhteEFwWWk5RThiUkRNc2ZRMEI4dkdYZ21PRS1rSWNqMndraGt1WVM2RnlJX2hTYWc?oc=5",
@@ -4252,7 +4755,24 @@
       "topics": [
         "other"
       ],
-      "translations": {}
+      "translations": {
+        "lb": {
+          "title": "Et sinn 10 Joer hier, datt ech Seng Majestéit de Keeser kennegeléiert hunn, a 7 Joer zënter ech de Prënz Akishino kennegeléiert hunn. Hutt Dir Iech de selwechten Dag erëm begéint?",
+          "summary": "Den 10. Juni 2024 sinn ech am Nomëtteg an de Keeserpalast an den Akishino Palais owes gaangen. Déi zwee hu sech fir d'éischte Kéier zanter laanger Zäit erëm getraff wéi de Guillaume, deemols Krounprënz vu Lëtzebuerg..."
+        },
+        "de": {
+          "title": "Es ist 10 Jahre her, seit ich Seine Majestät den Kaiser traf, und 7 Jahre, seit ich Prinz Akishino traf. Habt ihr euch am selben Tag noch einmal getroffen?",
+          "summary": "Am 10. Juni 2024 besuchte ich nachmittags den Kaiserpalast und abends den Akishino-Palast. Die beiden trafen sich zum ersten Mal seit langer Zeit wieder, als Guillaume, der damalige Kronprinz von Luxemburg ..."
+        },
+        "en": {
+          "title": "It's been 10 years since I met His Majesty the Emperor, and 7 years since I met Prince Akishino. Did you meet again on the same day?",
+          "summary": "On June 10, 2024, I went to the Imperial Palace in the afternoon and the Akishino Palace in the evening. The two met again for the first time in a long time when Guillaume, then Crown Prince of Luxembourg..."
+        },
+        "fr": {
+          "title": "Cela fait 10 ans que j'ai rencontré Sa Majesté l'Empereur, et 7 ans que j'ai rencontré le Prince Akishino. Vous êtes-vous revu le même jour ?",
+          "summary": "Le 10 juin 2024, je me suis rendu au Palais Impérial l'après-midi et au Palais Akishino le soir. Les deux se retrouvent pour la première fois depuis longtemps lorsque Guillaume, alors prince héritier de Luxembourg..."
+        }
+      }
     },
     {
       "id": "4cbb2f699e22b2083295028280517fa3343df421",
@@ -4867,6 +5387,40 @@
       }
     },
     {
+      "id": "b8f5c6e030a7061ff856a26c1cd116e65f0b9422",
+      "title": "„Narzeczony na niby 2” – polska komedia romantyczna w kinach Belgii i Luksemburga",
+      "url": "https://antwerpia.be/narzeczony-na-niby-2-w-kinach-belgii-i-luksemburga/",
+      "source": "Antwerpia",
+      "sourceCountry": "",
+      "sourceDomain": "antwerpia.be",
+      "type": "article",
+      "lang": "pl",
+      "publishedAt": "2026-12-31T11:18:30.000Z",
+      "summary": "Od 22 stycznia 2027 roku polska komedia romantyczna w kinach Kinepolis w Belgii i Luksemburgu. Sprawdź repertuar. The post „Narzeczony na niby 2” – polska komedia romantyczna w kinach Belgii i Luksemburga first appeared on Flandria po polsku.",
+      "imageUrl": "https://antwerpia.be/wp-content/uploads/2026/12/Narzeczony-na-niby-2-plakat.jpg",
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "„The Fake Fiance 2“ – eine polnische Liebeskomödie in den Kinos in Belgien und Luxemburg",
+          "summary": "Ab dem 22. Januar 2027 wird die polnische Liebeskomödie in den Kinepolis-Kinos in Belgien und Luxemburg gezeigt. Überprüfen Sie das Repertoire. Der Beitrag „The Make-Up Fiancé 2“ – eine polnische Liebeskomödie in Kinos in Belgien und Luxemburg erschien zuerst…"
+        },
+        "lb": {
+          "title": "\"The Fake Fiance 2\" - eng polnesch romantesch Komedie an de Kinoen an der Belsch a Lëtzebuerg",
+          "summary": "Vum 22. Januar 2027 un ass déi polnesch romantesch Komedie an de Kinepolis-Kinoen an der Belsch a Lëtzebuerg gewisen. Kuckt de Repertoire. De Post \"The Make-Up Fiancé 2\" - eng polnesch romantesch Komedie an de Kinoen an der Belsch a Lëtzebuerg koum fir d'éischt op ..."
+        },
+        "en": {
+          "title": "\"The Fake Fiance 2\" - a Polish romantic comedy in cinemas in Belgium and Luxembourg",
+          "summary": "From January 22, 2027, the Polish romantic comedy will be shown in Kinepolis cinemas in Belgium and Luxembourg. Check the repertoire. The post \"The Make-Up Fiancé 2\" - a Polish romantic comedy in cinemas in Belgium and Luxembourg first appeared…"
+        },
+        "fr": {
+          "title": "\"The Fake Fiance 2\" - une comédie romantique polonaise en salles en Belgique et au Luxembourg",
+          "summary": "A partir du 22 janvier 2027, la comédie romantique polonaise sera projetée dans les cinémas Kinepolis de Belgique et du Luxembourg. Vérifiez le répertoire. L'article \"The Make-Up Fiancé 2\" - une comédie romantique polonaise dans les cinémas belges et luxembourgeois est apparu pour la première fois…"
+        }
+      }
+    },
+    {
       "id": "f382e29e78da8a0eaa28d6f2bd2f471884e3bac3",
       "title": "Luxembourg : mauvaise nouvelle pour les frontaliers, les travaux sur l’autoroute A3 vont durer plus longtemps que prévu",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTJvMjZyWnlGejhMUERWd1lTWm1fUmI0MXNyNWZlT2hjT3pwNFpiSmdFRGNfLXJJd1hCTC05cDFqNnBZam95NlhkVlQzbEdkMmhGdUk3RVZsZG9Id1lod3Vkc2xxRms2bURMOFpGaG04YUo2bkNOU1FUUUozYm1aRFRKamZZbFBBbHhhQXRaNVlTWmR0MGxwQzdrQzVUYU1CY3NVc05QZ2ZmRVB4RDdoamwzMWxSU0JTOEZxb3JXWm1xUlhucUFpSHMzdFJXUzJUNGJaT2RLWW5wWUpjbVYtOHFqWHNDR2c5eXc?oc=5",
@@ -5312,6 +5866,40 @@
         "lb": {
           "title": "\"Mäi Häerz sënnegt\": de beweegleche Message vun der Groussherzogin Maria Teresa vu Lëtzebuerg, gebuer zu Kuba",
           "summary": "No den amerikanesche Streiken op Kuba wollt d'Groussherzogin Maria Teresa vu Lëtzebuerg, déi op der Karibikinsel gebuer gouf, ausschwätzen. ..."
+        }
+      }
+    },
+    {
+      "id": "0688ba51ec23ffdbb0fb858d3630406127744b86",
+      "title": "「這是世界上最漂亮的路」：一名盧森堡退休警察有份見證8 億人脫貧的中國奇跡",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPMTQ2eFFVYmRfWS1UT05kT2k3aVJLRjdzNkw1M0twRXB6N3k1V2UxRE1VVGR4NW9xR05hblh0c2lOQ29iWlBrWFZSLWVXa19TTmhpSnhlOWpQd1d5ZG1TV2R2eE01cjI2V0d6M0o0RlVtek5RNmFybkh6TzdBSGFESGNuX1JBc2JYcUxXdlM1U1dEakNkek5lcVAwM1dtaFZWTXQxSDZleEprdEk4aTEzSDJ1LVVENXoxcmo1UkZTMktfRzA0djUyaXVBaTVjSmIzY2JxeE5XenVHemVuaEtOZFdMcWRRTGJvck1kZ0p0eU5tUi0zYW53b2NHeGZQTGNCd2YxLTRpNEVfTFNORHJseU5sV0dSODVVY3djeTZydlo3Vm8xMGFiNkZZMVJLUm9rTEdPeTQ1TlF3SWFWVEJjV3A1N2MwUERiSEhRRlB4V1A5d2JTZG1nOG1pN2pmT2JyZ0hndjdkNExnZDFKelE?oc=5",
+      "source": "巴士的報",
+      "sourceCountry": "",
+      "sourceDomain": "bastillepost.com",
+      "type": "article",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "\"Dëst ass déi schéinste Strooss vun der Welt\": E pensionnéierte Lëtzebuerger Polizist war Zeie vum chinesesche Wonner, fir 800 Millioune Leit aus der Aarmut erauszehiewen",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Das ist die schönste Straße der Welt“: Ein pensionierter luxemburgischer Polizist war Zeuge des chinesischen Wunders, 800 Millionen Menschen aus der Armut zu befreien",
+          "summary": ""
+        },
+        "en": {
+          "title": "\"This is the most beautiful road in the world\": A retired Luxembourg policeman witnessed the Chinese miracle of lifting 800 million people out of poverty",
+          "summary": ""
+        },
+        "fr": {
+          "title": "\"C'est la plus belle route du monde\" : un policier luxembourgeois à la retraite a été témoin du miracle chinois qui a sorti 800 millions de personnes de la pauvreté",
+          "summary": ""
         }
       }
     },
@@ -7646,6 +8234,40 @@
         "fr": {
           "title": "«J'ai mal au cœur» — La Grande-Duchesse de Luxembourg, née à La Havane, brise le silence sur Cuba",
           "summary": "La grande-duchesse Maria Teresa de Luxembourg a rompu son silence à Cuba, son île natale. Dans un message publié le..."
+        }
+      }
+    },
+    {
+      "id": "20e1d1271da0920fa6c838692afde17ba3946473",
+      "title": "룩셈부르크 아몬드 오일 시장 2026: 무역 데이터·동향",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IaHFJMktjaTl4Rmw4dGZrcTBvYXMzMjJSRkhNNmFYZzV4TVc5eXZzOU93ZFBPNDNia1Y2WVJrU0tUTXdfdUdkcXV3U0tZTzRjaHl5SDVUUWZpeTh3Nkd2Z1F2SU5LUQ?oc=5",
+      "source": "Tridge",
+      "sourceCountry": "",
+      "sourceDomain": "tridge.com",
+      "type": "article",
+      "lang": "ko",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "de": {
+          "title": "Luxemburger Mandelölmarkt 2026: Handelsdaten und Trends",
+          "summary": ""
+        },
+        "lb": {
+          "title": "Luxembourg Mandel Ueleg Maart 2026: Handelsdaten an Trends",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg Almond Oil Market 2026: Trade Data and Trends",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Marché luxembourgeois de l’huile d’amande 2026 : données commerciales et tendances",
+          "summary": ""
         }
       }
     },
@@ -26458,6 +27080,40 @@
       }
     },
     {
+      "id": "d01e45bc65de8e4b1d1c1201b859a6bbfc26191d",
+      "title": "Teruggang in Luxemburg remt omzetgroei Allianz Benelux Leven",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVGpvWVE4RjN1cWtOVG1nVmxseUhmLVVBazMwZ0d1bzI1MTV2NzdhdkdvQmczSW52RWtWMld1TjhnYjVJdVAtTHUxRUUzUVZfRlBKWUlmcGRycS1ROXEwWWloLUcxSWdPRVZFSE5rSFo5LXZnM01idzdiY1pJeG1UdFBiOFU5VW5ocl9kZmxWRFg2Nzg?oc=5",
+      "source": "VVP online -",
+      "sourceCountry": "",
+      "sourceDomain": "vvponline.nl",
+      "type": "article",
+      "lang": "nl",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "other"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Réckgang zu Lëtzebuerg verlangsamt den Allianz Benelux Leven Verkafswuesstem",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Le déclin au Luxembourg ralentit la croissance des ventes d'Allianz Benelux Leven",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Rückgang in Luxemburg verlangsamt das Umsatzwachstum von Allianz Benelux Leven",
+          "summary": ""
+        },
+        "en": {
+          "title": "Decline in Luxembourg slows down Allianz Benelux Leven sales growth",
+          "summary": ""
+        }
+      }
+    },
+    {
       "id": "c3d69e4e482aad60a48108e83729460a627a56d0",
       "title": "- | TF1+ Luxembourg 🇱🇺",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkYmMzRnVVTktiMndIby11VjVuWUhnQ2QwWldlaHNSa0ZiZVhXaWhDVTlfWDZYZ2FpbU1GM3NnUHM2cS1rOFhPQk1ELUlkZjNuSGF5MC1lMm9YeUluaW9tZVdncmthcDcyWE1HWFE3bVkwQ3Z0czlR?oc=5",
@@ -28474,6 +29130,40 @@
         },
         "fr": {
           "title": "Bosnie-Herzégovine-Luxembourg | Groupes | Ligue des Nations féminine de l'UEFA 2027/28",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "6875b8a9ac2b3e0cd4c8703f06951a6f91458a3f",
+      "title": "Luxemburgo-San Marino | UEFA Women's Nations League 2027/28",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1FKYjA1U25PX3A1eTdsVDZPVW1RRF9fbGphZ20tMEdpZTZRakJ1cURQQnd0Q2xxbGRvMDE2RlBWRVBNQWZXYlBRNG82VS1MbEFmeTQ4NzdZcU15YmlWaTZaMHh5NTRkZmIwUE1scmg3eDFoRVZFcjZublRQMUdfM0lETVhERVFqaDJyT1J3YnY1WE0?oc=5",
+      "source": "UEFA.com",
+      "sourceCountry": "",
+      "sourceDomain": "es.uefa.com",
+      "type": "article",
+      "lang": "es",
+      "publishedAt": "2026-12-20T01:11:53.000Z",
+      "summary": "",
+      "imageUrl": null,
+      "topics": [
+        "sport"
+      ],
+      "translations": {
+        "lb": {
+          "title": "Lëtzebuerg-San Marino | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "de": {
+          "title": "Luxemburg-San Marino | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "en": {
+          "title": "Luxembourg-San Marino | UEFA Women's Nations League 2027/28",
+          "summary": ""
+        },
+        "fr": {
+          "title": "Luxembourg-Saint-Marin | Ligue des Nations féminine de l'UEFA 2027/28",
           "summary": ""
         }
       }
@@ -51322,713 +52012,6 @@
         },
         "fr": {
           "title": "Aperçu de l'UEFA Nations League : le Luxembourg a perdu 4 matchs d'affilée sans marquer de but, l'Islande est à un pas de la promotion",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ae2dabae054e83020560126c9b144e3486c3b120",
-      "title": "FC Wiltz 71 कॉर्नर और कार्ड आंकड़े 2026/27 (लक्ज़मबर्ग नेशनल डिवीज़न): प्रति मैच कॉर्नर, पीले कार्ड, शॉट्स | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81V3plWUlqTHJTbjRReFpZVFV0Q3M4bDJoZmJwelFYYWhwS2VwMnVZandscUgybXNsdXNUZFhqaGYwalQzbm44QXlJNDc3U0dfQmdyRkpiWmluSzEwNWZFdWctaU9CUQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-12T15:02:03.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "FC Wiltz 71 Eck- und Kartenstatistik 2026/27 (Luxemburger Nationaldivision): Eckbälle, gelbe Karten, Schüsse pro Spiel | Alles Fußball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "FC Wiltz 71 Corner a Kaartestatistiken 2026/27 (Lëtzebuerger Nationaldivisioun): Corner, Giel Kaarten, Schëss pro Match | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "FC Wiltz 71 Corners and cards statistics 2026/27 (Luxembourg National Division): Corners, yellow cards, shots per match | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "FC Wiltz 71 Statistiques de corner et cartons 2026/27 (Division Nationale Luxembourgeoise): Corners, cartons jaunes, tirs par match | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "331f53b0fc8afe9fabb7bbbdd63403e4b6324b17",
-      "title": "Salário mínimo no Luxemburgo aumenta mais do dobro do que o português em 2027?",
-      "url": "https://poligrafo.iol.pt/fact-checks/economia/aumento-do-salario-minimo-em-2027-no-luxemburgo-supera-em-mais-do-dobro-o-aumento-que-o-salario-minimo-vai-registar-em-portugal-no-proximo-ano",
-      "source": "Polígrafo",
-      "sourceCountry": "",
-      "sourceDomain": "poligrafo.iol.pt",
-      "type": "article",
-      "lang": "pt",
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "summary": "Num \"tweet\", há quem critique o Executivo de Luís Montenegro por aumentar o salário mínimo em apenas 50 euros, quando outros países avançam com progressões mais consideráveis. Dá-se o exemplo do Luxemburgo, onde o salário mínimo vai aumentar alegadamente 105 euros. Será?",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Mindestloun zu Lëtzebuerg klëmmt méi wéi duebel sou vill wéi a Portugal 2027?",
-          "summary": "An engem Tweet ginn et déi, déi dem Luís Montenegro seng Executive kritiséieren fir de Mindestloun ëm just 50 Euro ze erhéijen, wann aner Länner méi grouss Fortschrëtter maachen. Huelt d'Beispill vu Lëtzebuerg, wou d'Pai ..."
-        },
-        "fr": {
-          "title": "Le salaire minimum au Luxembourg augmentera plus de deux fois plus qu'au Portugal en 2027 ?",
-          "summary": "Dans un tweet, certains critiquent l'exécutif de Luís Monténégro pour avoir augmenté le salaire minimum de seulement 50 euros, alors que d'autres pays font des progrès plus considérables. Prenons l’exemple du Luxembourg, où le salaire…"
-        },
-        "en": {
-          "title": "Minimum wage in Luxembourg increases more than twice as much as in Portugal in 2027?",
-          "summary": "In a tweet, there are those who criticize Luís Montenegro's Executive for increasing the minimum wage by just 50 euros, when other countries are making more considerable progress. Take the example of Luxembourg, where the salary…"
-        },
-        "de": {
-          "title": "Mindestlohn steigt in Luxemburg im Jahr 2027 mehr als doppelt so stark wie in Portugal?",
-          "summary": "In einem Tweet kritisieren manche die Exekutive von Luís Montenegro für die Erhöhung des Mindestlohns um nur 50 Euro, während andere Länder größere Fortschritte machen. Nehmen Sie das Beispiel Luxemburg, wo das Gehalt…"
-        }
-      },
-      "enrichedAt": "2026-12-13T02:58:29.332Z"
-    },
-    {
-      "id": "74ecfec5ece60f7ab6aeea3c29c9da6d5edcc398",
-      "title": "Arrêt maladie au Luxembourg, à savoir pour les frontaliers de France, de Belgique et d’Allemagne",
-      "url": "https://www.youtube.com/watch?v=Ih6FxkLMoWs",
-      "source": "luxsearch®",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T14:13:37.881Z",
-      "summary": "Arrêt maladie au Luxembourg, à savoir pour les frontaliers de France, de Belgique et d'Allemagne Votre salaire continue d'être ...",
-      "imageUrl": "https://i.ytimg.com/vi/Ih6FxkLMoWs/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLAIb-R3G3Y_ihF3iQKQ0X76mcUvmg",
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "Krankheitsurlaub in Luxemburg, insbesondere für Grenzgänger aus Frankreich, Belgien und Deutschland",
-          "summary": "Krankheitsurlaub in Luxemburg, und zwar für Grenzgänger aus Frankreich, Belgien und Deutschland Ihr Gehalt beträgt weiterhin ..."
-        },
-        "lb": {
-          "title": "Krankecongé zu Lëtzebuerg, nämlech fir Grenzaarbechter aus Frankräich, der Belsch an Däitschland",
-          "summary": "Krankecongé zu Lëtzebuerg, nämlech fir Grenzaarbechter aus Frankräich, der Belsch an Däitschland Är Pai bleift weider ..."
-        },
-        "en": {
-          "title": "Sick leave in Luxembourg, namely for cross-border workers from France, Belgium and Germany",
-          "summary": "Sick leave in Luxembourg, namely for cross-border workers from France, Belgium and Germany Your salary continues to be ..."
-        }
-      }
-    },
-    {
-      "id": "edb7c011a798b3405bebd4f9cac7f1514927ee5f",
-      "title": "Hoe Luxemburg is ontstaan: 1000 jaar in 3 minuten 🇱🇺 #shorts",
-      "url": "https://www.youtube.com/watch?v=LJFvFmYTDTg",
-      "source": "Illusion of Opinion",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "nl",
-      "publishedAt": "2026-12-12T12:57:14.248Z",
-      "summary": "How did a rock fortress above a river become one of the richest countries in the world? In under three minutes, this Short follows ...",
-      "imageUrl": "https://i.ytimg.com/vi/LJFvFmYTDTg/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIF0oMzAPovOX_wMOCMnp9NgGGODqBCDgqAE=&rs=AOn4CLBASpUZTUkf3CKi38HJt-o0EEZsnw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Wéi Lëtzebuerg entstanen ass: 1000 Joer an 3 Minutten 🇱🇺 #Shorts",
-          "summary": "Wéi ass eng Fielsfestung iwwer engem Floss ee vun de räichste Länner vun der Welt ginn? An ënner dräi Minutten follegt dëse Short ..."
-        },
-        "de": {
-          "title": "Wie Luxemburg entstand: 1000 Jahre in 3 Minuten 🇱🇺 #shorts",
-          "summary": "Wie wurde aus einer Felsenfestung über einem Fluss eines der reichsten Länder der Welt? In weniger als drei Minuten folgt dieser Kurzfilm ..."
-        },
-        "fr": {
-          "title": "Comment le Luxembourg a été créé : 1000 ans en 3 minutes 🇱🇺 #shorts",
-          "summary": "Comment une forteresse rocheuse au-dessus d’une rivière est-elle devenue l’un des pays les plus riches du monde ? En moins de trois minutes, ce court métrage suit..."
-        },
-        "en": {
-          "title": "How Luxembourg was created: 1000 years in 3 minutes 🇱🇺 #shorts",
-          "summary": "How did a rock fortress above a river become one of the richest countries in the world? In under three minutes, this Short follows ..."
-        }
-      }
-    },
-    {
-      "id": "c6f9deb29cc5a91ab0f30ea2b36c51cc906e36e8",
-      "title": "De quatre à une seule cartouche de cigarettes ? Ce qui va changer pour les Français qui achètent leur tabac en Espagne, en Italie ou au Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQemJtNVNiLVBLbjNOMG42NGlYWU9wZmJtUENuOVNJbzBwbkN5T1VDWXdzaDdqUWtXWWtyWlJuMVNaaVBXQmhfUHVBYmttV3czOVo2X1QxWVhUdWlaeUFxQVJzRjNhOXNhYzdoeXJPa2xKd2Zidm1iYU5RMVVuQW11QWlqTkR2NWRhbXJmN19BR0tmbW5kdENtNjVwVXNOR0NscGtEaEJ4R1o0ZWdlV3JOZzhxN1ViaU9PX2JMUWpWMnFUNFFYbjNRMElQR1J3bnhXaUh6endDdV9BV1E0WWlmUnpBa01LZWV5X1g5anViaGhkWDdaS2VfUmhwU3JxZzFFMFQxTWtCTkdwRTZhampiQnJBTUtlNThNRmRGOTViUzlzRGYtd21V?oc=5",
-      "source": "RTL",
-      "sourceCountry": "",
-      "sourceDomain": "rtl.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T11:15:44.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Von vier auf nur eine Schachtel Zigaretten? Was wird sich für Franzosen ändern, die ihren Tabak in Spanien, Italien oder Luxemburg kaufen?",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Vu véier bis nëmmen ee Kartong Zigaretten? Wat ännert sech fir Fransousen, déi hiren Tubak a Spuenien, Italien oder Lëtzebuerg kafen",
-          "summary": ""
-        },
-        "en": {
-          "title": "From four to just one carton of cigarettes? What will change for French people who buy their tobacco in Spain, Italy or Luxembourg",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "8b0df7eab2927551d24a700c63b59e48ea39800a",
-      "title": "Work in Luxembourg? New Permit Rules: 90-Day Decisions 🇱🇺 2-Year First Permit #Shorts",
-      "url": "https://www.youtube.com/watch?v=OldB_Eu1m8k",
-      "source": "Study Abroad Pulse",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "en",
-      "publishedAt": "2026-12-12T11:08:32.624Z",
-      "summary": "Source: Luxembourg Law of 18 November 2026 (Legilux, in force Dec 5, 2026) ...",
-      "imageUrl": "https://i.ytimg.com/vi/OldB_Eu1m8k/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhSIEMofzAP&rs=AOn4CLC2AgWCi5Ot82TRiOseHWvtijhTGA",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Aarbecht zu Lëtzebuerg? Nei Permit Regelen: 90-Dag Entscheedungen 🇱🇺 2-Joer Éischt Permit #Shorts",
-          "summary": "Source: Lëtzebuerger Gesetz vum 18. November 2026 (Legilux, a Kraaft vum 5. Dez. 2026) ..."
-        },
-        "de": {
-          "title": "Arbeiten Sie in Luxemburg? Neue Genehmigungsregeln: 90-Tage-Entscheidungen 🇱🇺 2-jährige erste Genehmigung #Shorts",
-          "summary": "Quelle: Luxemburger Gesetz vom 18. November 2026 (Legilux, in Kraft 5. Dezember 2026) ..."
-        },
-        "fr": {
-          "title": "Travailler au Luxembourg ? Nouvelles règles de permis : décisions dans les 90 jours 🇱🇺 Premier permis de 2 ans #Shorts",
-          "summary": "Source : Loi luxembourgeoise du 18 novembre 2026 (Legilux, en vigueur le 5 décembre 2026)..."
-        }
-      }
-    },
-    {
-      "id": "cf8bcc506ad742039c65b25be332ee789af5c598",
-      "title": "Статистика голів Люксембург 2027 (Відбір на жіночий ЧС – Європа): ТБ 2,5, Обидві заб'ють і сухі матчі | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DcmNOTmdmN2dTdDZuZnF6NzllWkRhMHNtOEJkMFNmaEQ1SEdVUGk4aVZUSTMwaDV0bGthdUZIcnBCTEtGUFB6WmFWTEswS2FvUmZ5ZjNzNlhpcExpUTE0dm1Bbw?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "uk",
-      "publishedAt": "2026-12-12T10:49:02.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Torstatistik Luxemburg 2027 (Frauen-WM-Qualifikation – Europa): TB 2,5, sowohl Tor- als auch Trockenspiele | Alles Fußball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Goal Stats Luxembourg 2027 (Qualifying Weltmeeschterschaft Fraen - Europa): TB 2,5, Souwuel fir Score wéi och dréchen Matcher | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "Goal Stats Luxembourg 2027 (Women's World Cup Qualifying - Europe): TB 2.5, Both to Score and Dry Matches | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Stats des buts Luxembourg 2027 (Qualifications Coupe du Monde Féminine - Europe) : TB 2.5, à la fois buteur et matchs secs | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "62efce96bcbbcfb029650cef8ffc5490c8dc3d11",
-      "title": "THE WORLD’S RICHEST COUNTRY: LUXEMBOURG - Wilco Gurbette",
-      "url": "https://www.youtube.com/watch?v=cH6v7psQ8Ok",
-      "source": "Turkish Global Society",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "tr",
-      "publishedAt": "2026-12-12T09:54:22.245Z",
-      "summary": "How did Luxembourg become so wealthy? What is life like for Turks in one of Europe’s smallest countries, and how do they keep ...",
-      "imageUrl": "https://i.ytimg.com/vi/cH6v7psQ8Ok/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaWuk2R2P04RZcGBIJb9oyDIezvw",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "DAS REICHSTE LAND DER WELT: LUXEMBURG – Wilco Gurbette",
-          "summary": "Wie ist Luxemburg so reich geworden? Wie leben Türken in einem der kleinsten Länder Europas und wie halten sie sich ..."
-        },
-        "lb": {
-          "title": "DÉI REICHSTE LAND DER WELT: LËTZEBUERG - Wilco Gurbette",
-          "summary": "Wéi ass Lëtzebuerg esou räich ginn? Wéi ass d'Liewen fir d'Tierken an engem vun de klengste Länner vun Europa, a wéi halen se ..."
-        },
-        "en": {
-          "title": "THE WORLD'S RICHEST COUNTRY: LUXEMBOURG - Wilco Gurbette",
-          "summary": "How did Luxembourg become so wealthy? What is life like for Turks in one of Europe's smallest countries, and how do they keep ..."
-        },
-        "fr": {
-          "title": "LE PAYS LE PLUS RICHE DU MONDE : LE LUXEMBOURG - Wilco Gurbette",
-          "summary": "Comment le Luxembourg est-il devenu si riche ? À quoi ressemble la vie des Turcs dans l’un des plus petits pays d’Europe et comment parviennent-ils à ..."
-        }
-      }
-    },
-    {
-      "id": "247bd6e3df28b012d4db01bbdeb674f6aa4972a9",
-      "title": "Peter Gerhardsson inför EM-playoff mot Luxemburg och om Glas avsked",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmlUdVpnbHlha0NUY3EyUGRRVXcyRVpMUlA2S2ZlZ3ZXRlhEV2ZwY21qczU1MEpTV3NMSjJuOVpjbm9lcHBROU9iaUxoSUNpYWgxcjRva0tpWGxIWFhGaGNleGNMcEltOG01TnliVy16Q0lUVzlkUWhLVDhibzZoRGwxamFxUmt1ZF84QThIa1VtY3R2b3htbXhWb3hyUW5OM0RfUW1ES3lNT1FPejJEY3dtLXBMbE0?oc=5",
-      "source": "TV4 Nyheterna",
-      "sourceCountry": "",
-      "sourceDomain": "tv4.se",
-      "type": "article",
-      "lang": "sv",
-      "publishedAt": "2026-12-12T09:27:11.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "De Peter Gerhardsson virum EM-Playoff géint Lëtzebuerg an iwwer den Depart vum Glas",
-          "summary": ""
-        },
-        "de": {
-          "title": "Peter Gerhardsson vor dem EM-Playoff gegen Luxemburg und über Glas' Abgang",
-          "summary": ""
-        },
-        "en": {
-          "title": "Peter Gerhardsson ahead of the EC playoff against Luxembourg and about Glas' departure",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Peter Gerhardsson avant les éliminatoires de la CE contre le Luxembourg et à propos du départ de Glas",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "2bdc354aa5e64996db0c64dc0a7f5397cf6f44e7",
-      "title": "Le Scharoun Ensemble, l’excellence berlinoise de la musique de chambre à Luxembourg",
-      "url": "https://www.resmusica.com/2026/12/12/le-scharoun-ensemble-lexcellence-berlinoise-de-la-musique-de-chambre-a-luxembourg/",
-      "source": "ResMusica",
-      "sourceCountry": "",
-      "sourceDomain": "resmusica.com",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T08:58:38.000Z",
-      "summary": "Luxembourg. Philharmonie. Salle de musique de chambre. 8-XII-2026. Wolfgang Amadeus Mozart (1756-1791) : concerto pour cor n° 3 KV 447, version pour cor et quatuor à cordes de Roland Horvath ; Hans Werner Henze (1926-2012) : Quattro Fantasie ; Franz Schubert (1797-1828) : octuor pour clarinette, ba…",
-      "imageUrl": "https://www.resmusica.com/wp-content/uploads/2026/12/csm_Scharoun-Ensemble-2025_mit_horak_c_PeterAdamik_4655ed_6494bb7592-380x163.jpg",
-      "topics": [
-        "culture"
-      ],
-      "translations": {
-        "de": {
-          "title": "Das Scharoun Ensemble, Berliner Exzellenz in der Kammermusik in Luxemburg",
-          "summary": "Luxemburg. Philharmonie. Kammermusikraum. 8-XII-2026. Wolfgang Amadeus Mozart (1756-1791): Hornkonzert Nr. 3 KV 447, Fassung für Horn und Streichquartett von Roland Horvath; Hans Werner Henze (1926-20…"
-        },
-        "lb": {
-          "title": "The Scharoun Ensemble, Berlin excellence in Chamber music in Luxembourg",
-          "summary": "Lëtzebuerg. Philharmonie. Kammermusek Sall. 8-XII-2026. Wolfgang Amadeus Mozart (1756-1791): Hornkonzert Nr. 3 KV 447, Versioun fir Horn a Sträichquartett vum Roland Horvath; Hans Werner Henze (1926-20..."
-        },
-        "en": {
-          "title": "The Scharoun Ensemble, Berlin excellence in chamber music in Luxembourg",
-          "summary": "Luxembourg. Philharmonic. Chamber music room. 8-XII-2026. Wolfgang Amadeus Mozart (1756-1791): horn concerto No. 3 KV 447, version for horn and string quartet by Roland Horvath; Hans Werner Henze (1926-20…"
-        }
-      },
-      "enrichedAt": "2026-12-12T11:11:05.041Z"
-    },
-    {
-      "id": "4b63f7bbd3b33f2a6c568418c68390d6fed8cdb4",
-      "title": "De Thionville à Longwy, ces villes françaises transformées par les salaires du Luxembourg",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd2xQbVNPc1ZSUGt0Szktd0JlQjlFNXJ3VDljZGk4T3VZT2JQYTYyUzZBVFl4UVJ3MTJydk5CdXNqTjNVdjZOdFd3azdCamt1T0l6RlNCRUN4RVBiTEtNa3VrRTdUUGJGMHdfUWZqODM4WWtqV0tfTDVidEhoOXJuWmlBc3BCcy1tS0dkbVdwWFVaeWxiZEFWNjZBZ1BDUkhhaUkycHJPVVc5Rk1Ick5tR24tam5mQWV3ZXB6Y2ZJR3QzbXJJalE?oc=5",
-      "source": "Infosimmo",
-      "sourceCountry": "",
-      "sourceDomain": "infosimmo.com",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T08:48:21.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "economy"
-      ],
-      "translations": {
-        "de": {
-          "title": "Von Thionville bis Longwy verwandelten sich diese französischen Städte durch luxemburgische Löhne",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Vun Thionville op Longwy, dës franséisch Uertschaften duerch lëtzebuergesch Léin transforméiert",
-          "summary": ""
-        },
-        "en": {
-          "title": "From Thionville to Longwy, these French towns transformed by Luxembourg wages",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "362bb4f6b5b85e88d37dff2a2ed586eb9adc1eb8",
-      "title": "Il ministro Lamorgese al Consiglio GAI a Lussemburgo (Justice and Home Affairs Council)",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdVNHUFF2OUJRVmRNYjhrdDdLZllQV0w4WXdYalhIcDNMWkJud3RiS3czbXU1V1JPa0hhNzJUajJnVUVNaDdLZW9hakNSc19UcVk1WHFfWUdJdjVTNm92aU9KMFZjaWEzSXdrbFY0cjVLMWFHYjROVW1wbk9MR1U4VWVSUTBQRWI3U3NxREV5bzFrclZNRDVDaVQzQ0xZXzVjNEI0VGIybld5QlpEbEVmU1doRkhkdHBZTlhsdU41TnJGWHlYT0ktUEdMYzBRSVFKUngyaVRhVm5RcXB2OEZ6LV9LZDIyVFZBVnVZZWY0S1NCT1QtWHQ2YUJIckVINFpzSzYzQTQ5WjlzX1VaV05N?oc=5",
-      "source": "Ministero dell‘Interno",
-      "sourceCountry": "",
-      "sourceDomain": "interno.gov.it",
-      "type": "article",
-      "lang": "it",
-      "publishedAt": "2026-12-12T08:47:09.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "politics"
-      ],
-      "translations": {
-        "de": {
-          "title": "Minister Lamorgese beim JI-Rat in Luxemburg (Rat für Justiz und Inneres)",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Minister Lamorgese am JHA-Conseil zu Lëtzebuerg (Conseil Justice an Inneminister)",
-          "summary": ""
-        },
-        "en": {
-          "title": "Minister Lamorgese at the JHA Council in Luxembourg (Justice and Home Affairs Council)",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le ministre Lamorgese au Conseil JAI à Luxembourg (Conseil Justice et Affaires intérieures)",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "825c687937784ee8c2e9fa7a9f0205c683458a04",
-      "title": "France - Luxembourg : Une diplomatie au service des territoires frontaliers",
-      "url": "https://www.youtube.com/watch?v=1DfS6F10JcQ",
-      "source": "New Diplo TV",
-      "sourceCountry": "",
-      "sourceDomain": "youtube.com",
-      "type": "video",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T07:57:57.354Z",
-      "summary": "",
-      "imageUrl": "https://i.ytimg.com/vi/1DfS6F10JcQ/hq720_2.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgTIEMofzAP&rs=AOn4CLCNUALZ5TCguQ6WAmlO5Hx3VcfH8A",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Frankräich - Lëtzebuerg : Eng Diplomatie am Déngscht vun de Grenzgebidder",
-          "summary": ""
-        },
-        "en": {
-          "title": "France - Luxembourg: A diplomacy at the service of border territories",
-          "summary": ""
-        },
-        "de": {
-          "title": "Frankreich – Luxemburg: Eine Diplomatie im Dienste der Grenzgebiete",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "da02dd00ed6a83af61b214beed645e89389f21bf",
-      "title": "Tanken in Luxemburg aktuell: Was Benzin und Diesel am heutigen Samstag kosten",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2VmaFhuRWdvNW85Y244U0VzZk44REZod0JIT2FOT0xDcDFoMnhVbmVVcFFtNDdRc19ZTHJXUWp2enF6RDNCYm5kV1o3bGdVVnRXVFh0TjlOMVkzYWg2aDN5Z3lYWUhTY1FlQUZVRFQyQnZoSjhEVFpMa2pNNXhvWXZzemdGZktzRW5WemhjS0RCMjY4Q2VaSDJodUpyZjlPTGoyRFBWMVM2Q3dDbmF2TE85SVhPSVVZV3Rz?oc=5",
-      "source": "SOL.DE",
-      "sourceCountry": "",
-      "sourceDomain": "sol.de",
-      "type": "article",
-      "lang": "de",
-      "publishedAt": "2026-12-12T07:17:35.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "fr": {
-          "title": "Faire le plein actuellement au Luxembourg : combien coûtent l'essence et le diesel ce samedi",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Am Moment zu Lëtzebuerg tanken: Wat de Bensin an Diesel dëse Samschdeg kaschten",
-          "summary": ""
-        },
-        "en": {
-          "title": "Refueling in Luxembourg currently: What petrol and diesel cost this Saturday",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4dfaa98414e3874d477e171d4fc89f12a9c30211",
-      "title": "Football - National 2. Luxembourg, Albanie, Moldavie… Mathieu Leroux, un globe-trotter européen à l'US Alençon",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzRMRmxOMTB6N3pPNFR1MjY5Ukw5bm1jUzZwM1V2Q2VMZ01YYlQ0N0UyTVNRT2MxUjQ5ZnhWT05HRlJtNUJMNl94TW1rU0haajNoUHZHaGgtQ3Y2aDBwNlA0TVI3QmRoQnMwTEw5UHRSZU56d2E1cEZ0czdUYkZGLXQ0eHR6X2dZLWZTZDVHenJBVUUwOU94NXdwMUlkZVpzZkkxQTZzQ1MySEtRWk90MjhhRUF6T1gtV1RpZ3hfOFFXU05VTkxoQU9tX1I4UGoyVkpCd1ctdk8wMW5kY1ZadXBldTJCU1V6ZDl6Ug?oc=5",
-      "source": "Actu.fr",
-      "sourceCountry": "",
-      "sourceDomain": "actu.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T07:14:02.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Football - National 2. Lëtzebuerg, Albanien, Moldawien… Mathieu Leroux, en europäesche Globetrotter bei US Alençon",
-          "summary": ""
-        },
-        "de": {
-          "title": "Fußball – National 2. Luxemburg, Albanien, Moldawien… Mathieu Leroux, ein europäischer Weltenbummler bei US Alençon",
-          "summary": ""
-        },
-        "en": {
-          "title": "Football - National 2. Luxembourg, Albania, Moldova… Mathieu Leroux, a European globetrotter at US Alençon",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ec5176a2971cfe6e47373f29316f6a5a43e2e892",
-      "title": "مباراة لوكسمبورغ ضد إستونيا: الأهداف وتشكيلة الفريقين وآخر الإحصاءات",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdEd2a2p2QzFsajM1MWo5MlpvR2tJVlo4bzV0RFlzd3VESUJ1VUJSbnVRdkxDa3ZMZDJXVVF4X20welZOSV9seEVDUjFjWWctNkZBcUpqaHJwdFVVbk41WHdNMG1ZdThRWVRPaGdYY1ptUzJvcEpfWnRIWmZ3SEtNN09scEExMmxRSkhDZ04wbTZYZUw0cGJIRWtaQThFNE05YVFiV3hHS0kxdXRrakZmOVZ4em54MFRtd1NRaFROd1U3NkROVTQ4blpBdEt5cmw2dTBCbnA2c1FabkhyNGJteUVKRDdfMFVhUmwwTXNtbWN0Ukg1RlZJ?oc=5",
-      "source": "العربي الجديد",
-      "sourceCountry": "",
-      "sourceDomain": "alaraby.co.uk",
-      "type": "article",
-      "lang": "ar",
-      "publishedAt": "2026-12-12T06:54:55.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Spiel Luxemburg gegen Estland: Tore, Aufstellungen und aktuelle Statistiken",
-          "summary": ""
-        },
-        "lb": {
-          "title": "Match Lëtzebuerg vs Estland: Ziler, Opstellungen a lescht Statistiken",
-          "summary": ""
-        },
-        "en": {
-          "title": "Luxembourg vs Estonia match: goals, lineups, and latest statistics",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Match Luxembourg vs Estonie : buts, compositions et dernières statistiques",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "52263429101c3c53bd37039ecb54e85f3a5f8ecc",
-      "title": "رئيس وزراء لوكسمبورغ يصل إلى عمّان",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KZUtqdHlfVFVxeGNHT2JpWnhDNUNpc2E0VmFvc3JjekZvakoyOXhOQ3BYZmIzZ0NXZ0ZrOXpoZDd6ZzQ5QXVvbkNOQ0ppcFU?oc=5",
-      "source": "جفرا نيوز",
-      "sourceCountry": "",
-      "sourceDomain": "jfranews.com.jo",
-      "type": "article",
-      "lang": "ar",
-      "publishedAt": "2026-12-12T06:10:18.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "de": {
-          "title": "Der luxemburgische Premierminister trifft in Amman ein",
-          "summary": ""
-        },
-        "lb": {
-          "title": "De Lëtzebuerger Premier kënnt zu Amman",
-          "summary": ""
-        },
-        "en": {
-          "title": "The Prime Minister of Luxembourg arrives in Amman",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le Premier ministre luxembourgeois arrive à Amman",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "1f999df3bc63a0a58d4cd78cfb419f52df64bb4a",
-      "title": "Chômage des frontaliers : le pays d'emploi paiera à partir du 2 novembre 2028, mais pas le Luxembourg avant 2031",
-      "url": "https://www.jechange.fr/banques/news/chomage-frontaliers-pays-emploi-paiera-2-novembre-2028-luxembourg-2031",
-      "source": "JeChange",
-      "sourceCountry": "",
-      "sourceDomain": "jechange.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T05:45:00.000Z",
-      "summary": "Frontaliers vivant en France : dès le 2 novembre 2028, le pays d'emploi versera le chômage après 22 semaines de travail. Pour le Luxembourg, pas avant 2031.",
-      "imageUrl": "https://images.jechange.fr/www.jechange.fr/news/v2/chomage-frontaliers-pays-emploi-paiera-2-novembre-2028-luxembourg-2031.webp",
-      "topics": [
-        "economy",
-        "culture"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Chômage vun de Grenzaarbechter: d'Aarbechtsland bezuelt vum 2. November 2028 un, awer net Lëtzebuerg virum 2031",
-          "summary": "Grenzaarbechter, déi a Frankräich wunnen: vum 2. November 2028 bezilt d'Aarbechtsland no 22 Wochen Aarbecht de Chômage. Fir Lëtzebuerg net virun 2031."
-        },
-        "de": {
-          "title": "Arbeitslosigkeit von Grenzgängern: Das Beschäftigungsland zahlt ab dem 2. November 2028, Luxemburg jedoch nicht vor 2031",
-          "summary": "In Frankreich lebende Grenzgänger: Ab dem 2. November 2028 zahlt das Beschäftigungsland die Arbeitslosigkeit nach 22 Arbeitswochen. Für Luxemburg nicht vor 2031."
-        },
-        "en": {
-          "title": "Unemployment of cross-border workers: the country of employment will pay from November 2, 2028, but not Luxembourg before 2031",
-          "summary": "Cross-border workers living in France: from November 2, 2028, the country of employment will pay unemployment after 22 weeks of work. For Luxembourg, not before 2031."
-        }
-      }
-    },
-    {
-      "id": "7d50688a7a3f6cf059c7810f055d39cbe6dbe160",
-      "title": "L’enquête. Succès, échecs retentissants, procès... Plongée dans la vie rocambolesque de Gérard Lopez",
-      "url": "https://www.republicain-lorrain.fr/economie/2026/12/12/succes-echecs-retentissants-proces-plongee-dans-la-vie-rocambolesque-de-gerard-lopez",
-      "source": "Le Républicain Lorrain",
-      "sourceCountry": "FR",
-      "sourceDomain": "republicain-lorrain.fr",
-      "type": "article",
-      "lang": "fr",
-      "publishedAt": "2026-12-12T05:30:00.000Z",
-      "summary": "Il a fait fortune en misant sur de bons chevaux. Mais l’homme d’affaires luxembourgeois Gérard Lopez, 54 ans, a aussi mis à mal tous les projets sportifs qu’il a portés. Alors que s’ouvre ce lundi son procès sur trois jours au Grand-Duché, nous avons voulu savoir qui se cache derrière cet affairist…",
-      "imageUrl": "https://cdn-s-www.vosgesmatin.fr/images/FD7E5E83-9385-4E35-836B-25FD2C8238A7/NW_listB/succes-echecs-retentissants-proces-plongee-dans-la-vie-rocambolesque-de-gerard-lopez-1797003600.jpg",
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "D'Enquête. Erfolleger, iwwerraschend Feeler, Tester... En Tauche an dat onheemlecht Liewen vum Gérard Lopez",
-          "summary": "Hien huet säi Verméigen op gutt Päerd wetten. Mä de Lëtzebuerger Geschäftsmann Gérard Lopez, 54, huet och all déi sportlech Projeten ënnergruewen, déi hien duerchgefouert huet. Wéi säin dräi Deeg Prozess dëse Méindeg opmaacht ..."
-        },
-        "de": {
-          "title": "Die Untersuchung. Erfolge, durchschlagende Misserfolge, Prüfungen... Ein Tauchgang in das unglaubliche Leben von Gérard Lopez",
-          "summary": "Er verdiente sein Vermögen mit Wetten auf gute Pferde. Aber auch der luxemburgische Geschäftsmann Gérard Lopez, 54, hat alle von ihm durchgeführten Sportprojekte zunichte gemacht. Da sein dreitägiger Prozess diesen Montag beginnt ..."
-        },
-        "en": {
-          "title": "The investigation. Successes, resounding failures, trials... A dive into the incredible life of Gérard Lopez",
-          "summary": "He made his fortune betting on good horses. But Luxembourg businessman Gérard Lopez, 54, has also undermined all the sporting projects he has carried out. As his three-day trial opens this Monday..."
-        }
-      }
-    },
-    {
-      "id": "2be19fb7a320a9bf412632be68ce8bcc042bd74f",
-      "title": "Результат Люксембург vs Сан-Марино (3-0) – Лига наций УЕФА: составы и статистика | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRHJ0VmVxMzFVYW93ZTZieFl6Rk9JWTlFLVlrendaOVozUTV4dm94aEwxenBMZktGclJXaGNTSTdNMzJIRzJBTlhhY3pBdzlIU2tF?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "ru",
-      "publishedAt": "2026-12-12T05:25:09.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Resultat Lëtzebuerg vs San Marino (3-0) – UEFA Nations League: Opstellungen a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ergebnis Luxemburg gegen San Marino (3:0) – UEFA Nations League: Aufstellungen und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Résultat Luxembourg vs Saint-Marin (3-0) – UEFA Nations League : composition et statistiques | Tout le foot",
-          "summary": ""
-        },
-        "en": {
-          "title": "Result Luxembourg vs San Marino (3-0) – UEFA Nations League: lineups and statistics | All Football",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "4111ee4271a45291a7d2015ce139a0cce4d17d91",
-      "title": "FC Victoria Rosport की टीम 2023/24: लक्ज़मबर्ग नेशनल डिवीज़न खिलाड़ी, शर्ट नंबर और आंकड़े | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpeThGTmZ0bU1WZjJBNWhtYjR5MDB5MUJkd2pJNHFscXp0cmFRemd5YmlLcDlkZTJiZ01lSE9HM1V6aEU0N3RrTHNRR1U0N0JQQ3d2aFY4dXljUTQ?oc=5",
-      "source": "懂球帝",
-      "sourceCountry": "",
-      "sourceDomain": "m.dongqiudi.com",
-      "type": "article",
-      "lang": "hi",
-      "publishedAt": "2026-12-12T04:56:52.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "sport"
-      ],
-      "translations": {
-        "de": {
-          "title": "Kader des FC Victoria Rosport 2023/24: Spieler der luxemburgischen Nationalliga, Trikotnummern und Statistiken | Alles Fußball",
-          "summary": ""
-        },
-        "lb": {
-          "title": "FC Victoria Rosport Kader 2023/24: Spiller vun der Lëtzebuerger Nationaldivisioun, Shirtnummeren a Statistiken | All Fussball",
-          "summary": ""
-        },
-        "en": {
-          "title": "FC Victoria Rosport squad 2023/24: Luxembourg National Division players, shirt numbers and statistics | All Football",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Effectif du FC Victoria Rosport 2023/24 : joueurs de la Division Nationale luxembourgeoise, numéros de maillot et statistiques | Tout le foot",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "ba3cdefd7aa6e0eac3c2e493d009bfc23a5b85a8",
-      "title": "Direct Luxembourg to Düsseldorf Train Is Back on the Dec. 14 Timetable",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXlUVzBYLXZxa3NtVEtkZHN0SUI1ZVQ0SVRVQjUxNzlJWms4MC1uTDE0My1kbk9GdnBUdl9EMlZvS2djRWxKakZ2VTZzQ29XUkdQRXFyeWV1WFFfZlZQTHJNUkkxRWx3Wk15N0duUUItYlJ6OFRQcXVwMEZLcUZPREpIWjE5ZEpQYy1JVHFpQ01qSGs?oc=5",
-      "source": "deeparrival.com",
-      "sourceCountry": "",
-      "sourceDomain": "deeparrival.com",
-      "type": "article",
-      "lang": "en",
-      "publishedAt": "2026-12-12T04:36:33.000Z",
-      "summary": "",
-      "imageUrl": null,
-      "topics": [
-        "other"
-      ],
-      "translations": {
-        "lb": {
-          "title": "Direkt Lëtzebuerg op Düsseldorf Zuch ass zréck op de 14. Dezember Zäitplang",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der direkte Zug von Luxemburg nach Düsseldorf ist am 14. Dezember wieder im Fahrplan",
-          "summary": ""
-        },
-        "fr": {
-          "title": "Le train direct Luxembourg-Düsseldorf est de retour à l'horaire du 14 décembre",
           "summary": ""
         }
       }
